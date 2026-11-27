@@ -1,3 +1,4 @@
+import base64
 import json
 import os
 import urllib.parse
@@ -83,18 +84,25 @@ def fetch_xml(url):
     return ET.fromstring(raw)
 
 
-def push_ntfy(title, body, link, priority="4", tags="loudspeaker"):
-    topic = os.environ["NTFY_TOPIC"].strip()
+def push_ntfy(title, body, link="", priority="4", tags="loudspeaker"):
+    raw_topic = os.environ.get("NTFY_TOPIC", "").strip()
+    if not raw_topic:
+        raise RuntimeError("Secrets에 NTFY_TOPIC이 비어 있습니다. 이름을 확인해 주세요.")
+    topic = raw_topic.replace("https://ntfy.sh/", "").replace("http://ntfy.sh/", "").strip("/")
+
+    encoded_title = "=?UTF-8?B?" + base64.b64encode(title.encode("utf-8")).decode("ascii") + "?="
+
     req = urllib.request.Request(
         f"https://ntfy.sh/{topic}",
         data=body.encode("utf-8"),
         method="POST",
     )
-    req.add_header("Title", title.encode("utf-8"))
-    req.add_header("Priority", priority)
+    req.add_header("Title", encoded_title)
+    req.add_header("Priority", str(priority))
     req.add_header("Tags", tags)
-    if link:
+    if link and all(ord(c) < 128 for c in link):
         req.add_header("Click", link)
+
     with urllib.request.urlopen(req, timeout=10):
         pass
 
@@ -131,7 +139,7 @@ def check_dart(seen, now_kst):
             link = f"https://dart.fss.or.kr/dsaf001/main.do?rcpNo={rcept_no}"
             push_ntfy(
                 title=f"[DART Tier1] {corp}",
-                body=f"{report_nm}\n접수번호: {rcept_no}",
+                body=f"{report_nm}\n접수번호: {rcept_no}\n{link}",
                 link=link,
                 priority="5",
                 tags="rotating_light",
@@ -159,7 +167,7 @@ def check_kind(seen):
         if is_market_buyback or is_target_stock:
             push_ntfy(
                 title="[KIND 거래소공시]",
-                body=title,
+                body=f"{title}\n{link}",
                 link=link,
                 priority="5",
                 tags="rotating_light",
@@ -187,7 +195,7 @@ def check_kr_rss(seen):
                 prio = "5" if source_name == "한국은행" or "케빈 워시" in title else "4"
                 push_ntfy(
                     title=f"[촉매 속보] {source_name}",
-                    body=title,
+                    body=f"{title}\n{link}",
                     link=link,
                     priority=prio,
                     tags="newspaper",
@@ -214,7 +222,7 @@ def check_fed_warsh(seen):
                 tag_label = "[케빈 워시 직수신]" if "warsh" in combined else f"[{source_name}]"
                 push_ntfy(
                     title=tag_label,
-                    body=title,
+                    body=f"{title}\n{link}",
                     link=link,
                     priority="5",
                     tags="bank",
@@ -246,11 +254,12 @@ def check_finnhub(seen, now_kst):
             if art_id in seen:
                 continue
             headline = art.get("headline", "")
+            link = art.get("url", "")
             if any(k in headline.lower() for k in US_TIER1_KW):
                 push_ntfy(
                     title=f"[US Tier1] {ticker}",
-                    body=headline,
-                    link=art.get("url", ""),
+                    body=f"{headline}\n{link}",
+                    link=link,
                     priority="4",
                     tags="chart_with_upwards_trend",
                 )
