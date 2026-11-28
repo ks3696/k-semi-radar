@@ -1,6 +1,6 @@
-import base64
 import json
 import os
+import urllib.error
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
@@ -8,6 +8,7 @@ from datetime import datetime, timedelta, timezone
 
 KST = timezone(timedelta(hours=9))
 STATE_FILE = "seen.json"
+LOG_FILE = "catalysts_log.json"
 
 TARGET_STOCKS = {
     "000660": "SK하이닉스",
@@ -72,6 +73,24 @@ def save_seen(seen):
         json.dump(trimmed, f, ensure_ascii=False, indent=2)
 
 
+def load_log():
+    if os.path.exists(LOG_FILE):
+        try:
+            with open(LOG_FILE, "r", encoding="utf-8") as f:
+                data = json.load(f)
+                if isinstance(data, list):
+                    return data
+        except Exception:
+            pass
+    return []
+
+
+def save_log(logs):
+    trimmed = logs[-300:]
+    with open(LOG_FILE, "w", encoding="utf-8") as f:
+        json.dump(trimmed, f, ensure_ascii=False, indent=2)
+
+
 def fetch_xml(url):
     req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
     with urllib.request.urlopen(req, timeout=15) as resp:
@@ -84,30 +103,47 @@ def fetch_xml(url):
     return ET.fromstring(raw)
 
 
-def push_ntfy(title, body, link="", priority="4", tags="loudspeaker"):
+def push_ntfy(title, body, link="", priority="4", tags="loudspeaker", logs=None, record=True):
     raw_topic = os.environ.get("NTFY_TOPIC", "").strip()
     if not raw_topic:
-        raise RuntimeError("Secrets에 NTFY_TOPIC이 비어 있습니다. 이름을 확인해 주세요.")
-    topic = raw_topic.replace("https://ntfy.sh/", "").replace("http://ntfy.sh/", "").strip("/")
+        raise RuntimeError("Secrets에 NTFY_TOPIC이 비어 있습니다.")
+    topic = raw_topic.replace("https://ntfy.sh/", "").replace("http://ntfy.sh/", "").strip().strip("/")
 
-    encoded_title = "=?UTF-8?B?" + base64.b64encode(title.encode("utf-8")).decode("ascii") + "?="
+    payload = {
+        "topic": topic,
+        "title": title,
+        "message": body,
+        "priority": int(priority),
+        "tags": [t.strip() for t in tags.split(",") if t.strip()],
+    }
+    if link and link.startswith("http"):
+        payload["click"] = link
 
     req = urllib.request.Request(
-        f"https://ntfy.sh/{topic}",
-        data=body.encode("utf-8"),
+        "https://ntfy.sh",
+        data=json.dumps(payload, ensure_ascii=False).encode("utf-8"),
+        headers={"Content-Type": "application/json; charset=utf-8"},
         method="POST",
     )
-    req.add_header("Title", encoded_title)
-    req.add_header("Priority", str(priority))
-    req.add_header("Tags", tags)
-    if link and all(ord(c) < 128 for c in link):
-        req.add_header("Click", link)
+    try:
+        with urllib.request.urlopen(req, timeout=10):
+            pass
+    except urllib.error.HTTPError as e:
+        err_detail = e.read().decode("utf-8", errors="replace")
+        raise RuntimeError(f"ntfy 전송 거절 ({e.code}): {err_detail} / 입력된 토픽 길이={len(topic)}")
 
-    with urllib.request.urlopen(req, timeout=10):
-        pass
+    if record and logs is not None:
+        first_line = body.splitlines()[0].strip() if body else ""
+        logs.append({
+            "time_kst": datetime.now(KST).strftime("%Y-%m-%d %H:%M:%S"),
+            "source": title,
+            "headline": first_line,
+            "link": link,
+            "priority": int(priority),
+        })
 
 
-def check_dart(seen, now_kst):
+def check_dart(seen, logs, now_kst):
     api_key = os.environ.get("DART_API_KEY", "").strip()
     if not api_key:
         return
@@ -143,11 +179,12 @@ def check_dart(seen, now_kst):
                 link=link,
                 priority="5",
                 tags="rotating_light",
+                logs=logs,
             )
         seen.add(uid)
 
 
-def check_kind(seen):
+def check_kind(seen, logs):
     try:
         root = fetch_xml(KIND_RSS_URL)
     except Exception:
@@ -171,11 +208,12 @@ def check_kind(seen):
                 link=link,
                 priority="5",
                 tags="rotating_light",
+                logs=logs,
             )
         seen.add(uid)
 
 
-def check_kr_rss(seen):
+def check_kr_rss(seen, logs):
     for source_name, feed_url in KR_RSS_FEEDS:
         try:
             root = fetch_xml(feed_url)
@@ -199,11 +237,12 @@ def check_kr_rss(seen):
                     link=link,
                     priority=prio,
                     tags="newspaper",
+                    logs=logs,
                 )
             seen.add(uid)
 
 
-def check_fed_warsh(seen):
+def check_fed_warsh(seen, logs):
     for source_name, feed_url in FED_RSS_FEEDS:
         try:
             root = fetch_xml(feed_url)
@@ -226,11 +265,12 @@ def check_fed_warsh(seen):
                     link=link,
                     priority="5",
                     tags="bank",
+                    logs=logs,
                 )
             seen.add(uid)
 
 
-def check_finnhub(seen, now_kst):
+def check_finnhub(seen, logs, now_kst):
     api_key = os.environ.get("FINNHUB_API_KEY", "").strip()
     if not api_key:
         return
@@ -262,6 +302,7 @@ def check_finnhub(seen, now_kst):
                     link=link,
                     priority="4",
                     tags="chart_with_upwards_trend",
+                    logs=logs,
                 )
             seen.add(art_id)
 
@@ -275,12 +316,15 @@ if __name__ == "__main__":
             link="https://github.com/ks3696/k-semi-radar",
             priority="5",
             tags="white_check_mark",
+            record=False,
         )
     now_kst = datetime.now(KST)
     seen_set = load_seen()
-    check_dart(seen_set, now_kst)
-    check_kind(seen_set)
-    check_kr_rss(seen_set)
-    check_fed_warsh(seen_set)
-    check_finnhub(seen_set, now_kst)
+    logs_list = load_log()
+    check_dart(seen_set, logs_list, now_kst)
+    check_kind(seen_set, logs_list)
+    check_kr_rss(seen_set, logs_list)
+    check_fed_warsh(seen_set, logs_list)
+    check_finnhub(seen_set, logs_list, now_kst)
     save_seen(seen_set)
+    save_log(logs_list)
