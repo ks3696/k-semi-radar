@@ -2,20 +2,6 @@
   {
     "time_kst": "2026-11-30 12:22:26",
     "source": "[인포스탁]",
-    "headline": "EU 양자내성암호 의무화 추진 모멘텀 지속, 연이은 해킹 소식 등에 상승",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-30 12:22:26",
-    "source": "[인포스탁]",
-    "headline": "12월 초 북중정상회담 기대감 등에 상승",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-30 12:22:26",
-    "source": "[인포스탁]",
     "headline": "로봇/ 스마트팩토리 등",
     "link": "",
     "priority": 4
@@ -2797,6 +2783,20 @@
     "source": "[촉매 속보] 소부장·증안펀드·수급",
     "headline": "'증안펀드' 확대 추진에‥코스피 6% 급등",
     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBwNTJCTGJLZGF3WjJVdnpBRnEzLThibjM2MGN4Uy10OEU1TTNNQ2JlbTU0TWN2Ti1uOTBadE52YnpFaHpTdHFmV3F2VlQ4eTZvYUtzRnJuam5YZU1lY2FyaGxyLWJ1Zm5YT1pqUC1YLVVQZm9DcVdMZkhR0gF6QVVfeXFMTWVZNVdIa3ZwbjdFSWhJUmo0bGZ2VkhGSHBSZy01Vm5CTzdrX2NGOWlFUUZYYTItVmFWWkQwUHhjNUw2RTlnR0ctR1Q0ZXRtWnVSMmlzUEpYa3FENHRBQ1pON2lPTDhvZHJpMmtPSFRacXdxalVTSXVDeEE?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-01 08:45:32",
+    "source": "[촉매 속보] 연합경제",
+    "headline": "증권가 \"증권업, 증안펀드 확대 기대감에 투자심리 개선\"",
+    "link": "https://www.yna.co.kr/view/AKR20261201026600008",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-01 08:45:33",
+    "source": "[촉매 속보] 반도체·자사주",
+    "headline": "\"HBM 가격 150% 올린다\"…삼성전자, 실적·주주환원 쌍끌이 기대",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBJOUNIVlg1SkFQTWxjVWxfSEk4MjNxOXR5WlcyaWRaWGluN18tdHFaOE9neFg3VXpoZ0k1YkUxVTBMQU9YaTRQbXRlQ201eF9CZ2R2UmhjdThyUQ?oc=5",
     "priority": 5
   }
 ]
