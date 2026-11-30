@@ -2,13 +2,6 @@
   {
     "time_kst": "2026-11-28 21:53:59",
     "source": "[인포스탁]",
-    "headline": "* 유럽 최대 소프트웨어업체 SAP, 1만명 구조조정 검토",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-28 21:53:59",
-    "source": "[인포스탁]",
     "headline": "* 런정페이 화웨이 창업자 \"미국 제재 덕에 자립\"",
     "link": "",
     "priority": 4
@@ -2798,5 +2791,12 @@
     "headline": "[마켓인사이드] 다시 시작된 연준의 시간…12월 FOMC, 금리 인상폭에 촉각",
     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8wUkpRYm9nT1FWdmFLa2tVLU4zYXVHa0l1Ynd2cS1nVTY4NDVldjVrRnZPN0k5SllxMjJvRUdVMXJjQWFXNHR5Q1hNUEthbFBCckdaV0hOR1AzU2QtNHc?oc=5",
     "priority": 4
+  },
+  {
+    "time_kst": "2026-12-01 01:30:47",
+    "source": "[촉매 속보] 소부장·증안펀드·수급",
+    "headline": "코스피 6% 급등 5천 탈환‥증안펀드 기대감",
+    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBVWkJScVBaSjFhVUpjUVN5VVl6TktYcVprbmZ1dDNMNTBRRTM0ZC1CTHhhblNuU254dDVJZnQ0ZHBJMk5fUlNaQjI2UkxhZWhRaThnMGtubE1nV1hDUzdaNk9ucWtOVVRCejNKWllFdDFPMURiSFFvNNIBeEFVX3lxTFA2WmZzczRNaEZMMzV6ZHFaVjFkb3RkazhoaWpvLW1qOFV3aURYbjc4cXJpNFN3YXhvWWs3Z0hGLU8zLVdaZ1h6TWtjVVBLZDlPR1QzQkZFRnBmNjhldElBNWtEOW44ZXVyM3NjOW52UkJXeGVqOC1pWA?oc=5",
+    "priority": 5
   }
 ]
