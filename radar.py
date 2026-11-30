@@ -15,49 +15,89 @@ TARGET_STOCKS = {
     "005930": "삼성전자",
     "009150": "삼성전기",
     "402340": "SK스퀘어",
+    "007660": "이수페타시스",
+    "353200": "대덕전자",
     "042700": "한미반도체",
     "240810": "원익IPS",
     "036930": "주성엔지니어링",
     "058470": "리노공업",
+    "319660": "피에스케이",
+    "095610": "테스",
+    "131290": "티에스이",
 }
 TARGET_NAMES = list(TARGET_STOCKS.values())
 
 DART_TIER1_KW = [
     "자기주식", "소각", "취득", "처분", "단일판매", "공급계약",
-    "잠정", "영업실적", "기업가치", "밸류업", "신규시설", "투자판단", "배당", "조회공시"
+    "잠정", "영업실적", "기업가치", "밸류업", "신규시설", "투자판단",
+    "배당", "조회공시", "전환사채", "유상증자"
 ]
 DART_BLOCK_KW = ["임원ㆍ주요주주", "주주총회소집", "증권신고서(채무증권)"]
 
 KIND_RSS_URL = (
     "https://kind.krx.co.kr/disclosure/rsstodaydistribute.do"
     "?method=searchRssTodayDistribute&repIsuSrtCd=&mktTpCd=0"
-    "&searchCorpName=¤tPageSize=50"
+    "&searchCorpName=&currentPageSize=50"
 )
-KIND_MARKET_KW = ["유가증권시장 자기주식매매 신청내역"]
+KIND_MARKET_KW = [
+    "유가증권시장 자기주식매매 신청내역",
+    "자기주식",
+    "공매도 과열",
+    "시장경보",
+]
 KIND_STOCK_KW = [
     "공매도 과열", "조회공시", "풍문", "단일판매", "공급계약",
-    "자기주식", "소각", "잠정실적", "신규시설", "기업가치"
+    "자기주식", "소각", "잠정실적", "신규시설", "기업가치", "투자판단"
 ]
 
 KR_RSS_FEEDS = [
     ("한국은행", "https://www.bok.or.kr/portal/bbs/P0000559/news.rss?menuNo=200690"),
     ("정책브리핑", "https://www.korea.kr/rss/policy.xml"),
     ("연합경제", "https://www.yna.co.kr/rss/economy.xml"),
+    (
+        "반도체·자사주",
+        "https://news.google.com/rss/search?q="
+        + urllib.parse.quote('(SK하이닉스 OR 삼성전자 OR 이수페타시스 OR 대덕전자 OR HBM OR 자사주) (공시 OR 수주 OR 실적 OR 목표가 OR 매수)')
+        + "&hl=ko&gl=KR&ceid=KR:ko",
+    ),
+    (
+        "소부장·증안펀드·수급",
+        "https://news.google.com/rss/search?q="
+        + urllib.parse.quote('(피에스케이 OR 테스 OR 티에스이 OR 한미반도체 OR 증안펀드 OR 공매도 OR FOMC) (반도체 OR 코스피 OR 금리)')
+        + "&hl=ko&gl=KR&ceid=KR:ko",
+    ),
 ]
-KR_CATALYST_KW = [
-    "증안펀드", "증시안정", "자사주", "공매도", "케빈 워시", "워시 의장",
-    "금융통화위원회", "통화정책방향", "기준금리", "외환시장", "외환보유액",
-    "SK하이닉스", "삼성전자", "삼성전기", "HBM", "FC-BGA", "MLCC", "마이크론", "브로드컴"
+
+KR_CATALYST_TIER1_KW = [
+    "증안펀드", "증시안정펀드", "자사주", "소각", "공매도",
+    "HBM", "HBM4", "FC-BGA", "파운드리", "단일판매", "공급계약", "어닝", "실적"
 ]
-NOISE_KW = ["[시황]", "[마감]", "[출발]", "[특징주]", "[포토]", "[인사]", "[부고]", "코스피 출발", "코스피 마감"]
+KR_CATALYST_KW = KR_CATALYST_TIER1_KW + [
+    "케빈 워시", "워시 의장", "금융통화위원회", "통화정책방향", "기준금리",
+    "외환시장", "외환보유액", "FOMC", "파월",
+    "SK하이닉스", "삼성전자", "삼성전기", "SK스퀘어",
+    "이수페타시스", "대덕전자", "한미반도체", "원익IPS",
+    "주성엔지니어링", "리노공업", "피에스케이", "테스", "티에스이",
+    "MLCC", "소켓", "마이크론", "브로드컴", "엔비디아", "마벨",
+    "외국인", "선물", "사이드카", "넥스트레이드", "목표주가"
+]
+
+NOISE_KW = [
+    "[시황]", "[마감]", "[출발]", "[특징주]", "[포토]", "[인사]", "[부고]",
+    "[날씨]", "[부음]", "[동정]", "코스피 출발", "코스피 마감", "코스닥 출발", "코스닥 마감"
+]
 
 FED_RSS_FEEDS = [
     ("Fed 연설·증언", "https://www.federalreserve.gov/feeds/speeches_and_testimony.xml"),
     ("Fed 통화정책", "https://www.federalreserve.gov/feeds/press_monetary.xml"),
 ]
 
-US_TICKERS = ["MU", "AVGO", "NVDA", "MRVL"]
-US_TIER1_KW = ["guidance", "hbm", "buyback", "upgrade", "downgrade", "beats", "misses", "8-k", "capex", "warsh"]
+US_TICKERS = ["MU", "AVGO", "NVDA", "MRVL", "AMD", "TSM", "AMAT", "LRCX", "ASML"]
+US_TIER1_KW = [
+    "guidance", "hbm", "buyback", "upgrade", "downgrade",
+    "beats", "misses", "8-k", "capex", "warsh", "fomc",
+    "export", "tariff", "earnings", "ai chip", "foundry"
+]
 
 
 def load_seen():
@@ -68,7 +108,7 @@ def load_seen():
 
 
 def save_seen(seen):
-    trimmed = sorted(list(seen))[-2000:]
+    trimmed = sorted(list(seen))[-2500:]
     with open(STATE_FILE, "w", encoding="utf-8") as f:
         json.dump(trimmed, f, ensure_ascii=False, indent=2)
 
@@ -86,13 +126,18 @@ def load_log():
 
 
 def save_log(logs):
-    trimmed = logs[-300:]
+    trimmed = logs[-400:]
     with open(LOG_FILE, "w", encoding="utf-8") as f:
         json.dump(trimmed, f, ensure_ascii=False, indent=2)
 
 
 def fetch_xml(url):
-    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+    req = urllib.request.Request(
+        url,
+        headers={
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+        },
+    )
     with urllib.request.urlopen(req, timeout=15) as resp:
         raw = resp.read()
     for enc in ("utf-8", "euc-kr", "cp949"):
@@ -220,17 +265,22 @@ def check_kr_rss(seen, logs):
         except Exception:
             continue
 
-        for item in root.findall(".//item")[:30]:
-            title = (item.findtext("title") or "").strip()
+        for item in root.findall(".//item")[:35]:
+            raw_title = (item.findtext("title") or "").strip()
+            title = raw_title.rsplit(" - ", 1)[0].strip() if " - " in raw_title and "google.com" in feed_url else raw_title
             link = (item.findtext("link") or "").strip()
-            uid = f"KR:{link or title}"
+            uid = f"KR:{title}"
             if uid in seen:
                 continue
             if any(n in title for n in NOISE_KW):
                 seen.add(uid)
                 continue
             if any(k in title for k in KR_CATALYST_KW):
-                prio = "5" if source_name == "한국은행" or "케빈 워시" in title else "4"
+                is_tier1 = (
+                    source_name == "한국은행"
+                    or any(tk in title for tk in KR_CATALYST_TIER1_KW)
+                )
+                prio = "5" if is_tier1 else "4"
                 push_ntfy(
                     title=f"[촉매 속보] {source_name}",
                     body=f"{title}\n{link}",
@@ -249,7 +299,7 @@ def check_fed_warsh(seen, logs):
         except Exception:
             continue
 
-        for item in root.findall(".//item")[:15]:
+        for item in root.findall(".//item")[:20]:
             title = (item.findtext("title") or "").strip()
             link = (item.findtext("link") or "").strip()
             desc = (item.findtext("description") or "").strip()
@@ -274,8 +324,6 @@ def check_finnhub(seen, logs, now_kst):
     api_key = os.environ.get("FINNHUB_API_KEY", "").strip()
     if not api_key:
         return
-    if 0 <= now_kst.hour < 6 or (now_kst.hour == 6 and now_kst.minute < 20):
-        return
     date_from = (now_kst - timedelta(days=1)).strftime("%Y-%m-%d")
     date_to = now_kst.strftime("%Y-%m-%d")
     for ticker in US_TICKERS:
@@ -289,18 +337,21 @@ def check_finnhub(seen, logs, now_kst):
         except Exception:
             continue
 
-        for art in articles[:10]:
+        for art in articles[:20]:
             art_id = f"US:{art.get('id')}"
             if art_id in seen:
                 continue
             headline = art.get("headline", "")
             link = art.get("url", "")
             if any(k in headline.lower() for k in US_TIER1_KW):
+                prio = "5" if ticker in ("MU", "AVGO", "NVDA") and any(
+                    w in headline.lower() for w in ("guidance", "buyback", "hbm", "warsh", "fomc", "earnings")
+                ) else "4"
                 push_ntfy(
                     title=f"[US Tier1] {ticker}",
                     body=f"{headline}\n{link}",
                     link=link,
-                    priority="4",
+                    priority=prio,
                     tags="chart_with_upwards_trend",
                     logs=logs,
                 )
