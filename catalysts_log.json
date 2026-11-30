@@ -2,41 +2,6 @@
   {
     "time_kst": "2026-11-28 21:29:15",
     "source": "[인포스탁]",
-    "headline": "[준회원 가입 바로가기(클릭)]",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-28 21:29:15",
-    "source": "[인포스탁]",
-    "headline": "KOSPI 종합",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-28 21:29:15",
-    "source": "[인포스탁]",
-    "headline": "KOSDAQ 종합",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-28 21:29:15",
-    "source": "[인포스탁]",
-    "headline": "KOSPI200",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-28 21:29:15",
-    "source": "[인포스탁]",
-    "headline": "일본 NIKKEI 225",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-28 21:29:15",
-    "source": "[인포스탁]",
     "headline": "중국 CSI 300",
     "link": "",
     "priority": 4
@@ -2790,6 +2755,48 @@
     "source": "[촉매 속보] 소부장·증안펀드·수급",
     "headline": "코스피, 증안펀드 기대에 6.21% 급등한 5,221.17 마감",
     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBLX2NDQXZEUmFHdGR6clQ1bkpxMElVb0JWdUdOdndWZWR0bWpPbERlWXV0T3ZpeUIwTGJ1bnpIeFZsRmpZLVhqSGdFbFcwRm9FNFVFV0FpWlcxbXpNUDJVTXp0QXFiVThUNXdsUG4yTHLSAXRBVV95cUxNZEJYZlczVEdKOEh2ZzZjT1dldTFURV83NUJPUGpBRU8xVmw4enYxSlF3VnprVzVWc05iT1JkOExBaHJ0bzRYbWlxdFFseG9naGx6MFVGdEZreUpfR2s2TWlJS2w3LTFKclZDWW0xbUItR1JOMw?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-11-30 16:00:43",
+    "source": "[KIND 거래소공시]",
+    "headline": "[코]티엘비 자기주식처분결과보고서",
+    "link": "http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261130000775&docno=",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-11-30 16:00:43",
+    "source": "[KIND 거래소공시]",
+    "headline": "[코]유니테스트 [정정]단일판매ㆍ공급계약체결",
+    "link": "http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261130000732&docno=",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-11-30 16:00:43",
+    "source": "[KIND 거래소공시]",
+    "headline": "[유]SK 자기주식처분결과보고서",
+    "link": "http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261130000748&docno=",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-11-30 16:00:48",
+    "source": "[촉매 속보] 소부장·증안펀드·수급",
+    "headline": "[증시 레이더] 코스피 6.21% 급등 5,221선 탈환⋯증안펀드 기대감에 3일째 상승",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE40ZWZPTmZzYWhfZ2ZnOFRWRTNaN3FXQnB0UzNfR0E3dUdrRnIzZE9RUHI0NWtDNjBxSWRvWUZzUEtkcF9TYndZUkJGODBYWnlyaWtkZmZZUWdsaVBObENj?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-11-30 16:00:48",
+    "source": "[촉매 속보] 소부장·증안펀드·수급",
+    "headline": "[속보] 미국 기술주 강세, 증안펀드 기대감···코스피지수 5,221.17로 마감",
+    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE8yYjhWbDBzS3RBTHFFSVhnX19GYlJwVnFwbXNtX3ZpMUh3Tll3endYZzg2a2paLXNGQjlpdm5vZVRyVGljdDRwb1c2RGo?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-11-30 16:00:48",
+    "source": "[촉매 속보] 소부장·증안펀드·수급",
+    "headline": "모건스탠리, 내년 코스피 목표치 9000에서 7000으로 하향...“증안펀드가 ‘구원군’ 될 수도”",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQaXlMOEdnc2Y3SWEySk1ZYU1JckJPeE5qWThsVjllamRSR1VlSWZuQUJESGxoeV8yS2JWc3hncXBZX3owVXQwZEZJdmNBVGRnOTB4eEJWTnNyVkFEMlNCVklGVW95U3BlMmZjT0ZrYUFvQV9nXzhWVUlBVmtqZ3NJMFZqMmdsdE160gGcAUFVX3lxTE42clRoOU5ySUtrM1VVQTBHam1BMTZndzF1a0owY0V2ZEpLUjhRaEJUYVdfSkpxVUxjckNyUy1TNi1JeXpZdVdBbHpJQXc4OGpyS2JLUkV5M1RjU3BXUkNzdDJZY0dWZHpxMDhzeGRxdjYxbjFRR0w4UURSZ0VXNkt5MXlmc25qamxfc0hsRUJqTXV1U2pWSmtyMlB3cw?oc=5",
     "priority": 5
   }
 ]
