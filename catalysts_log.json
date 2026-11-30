@@ -1,404 +1,5 @@
 [
   {
-    "time_kst": "2026-11-28 21:53:59",
-    "source": "[인포스탁]",
-    "headline": "* 현대차證 “반도체 기판주, 최악 반영한 주가⋯AI 수요·공급 부족은 여전”",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-28 21:53:59",
-    "source": "[인포스탁]",
-    "headline": "* 반도체는 美, 자동차는 EU…보호무역 확산에 재계 '비상'",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-28 21:53:59",
-    "source": "[인포스탁]",
-    "headline": "* 펩트론, 글로벌 제약사 페링과 스마트데포 기술평가 계약 체결",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-28 21:53:59",
-    "source": "[인포스탁]",
-    "headline": "* 삼성바이오에피스, 中서 오픈이노베이션 추진…\"유망 바이오텍과 협력\"",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-28 21:53:59",
-    "source": "[인포스탁]",
-    "headline": "* \"스페이스X, 우주 데이터센터 '스타마인드'…2028년 실적 기여\"-NH",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-28 21:53:59",
-    "source": "[인포스탁]",
-    "headline": "* \"AI 반도체·PCB 주가, 최악 반영\"…증설·수주 증가에 주목",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-28 21:53:59",
-    "source": "[인포스탁]",
-    "headline": "* SK증권 \"LG CNS, 내년부터 AI 인프라 사업 성장 본격화\"",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-29 05:45:30",
-    "source": "[촉매 속보] 연합경제",
-    "headline": "증안펀드 20조원까지 커지나…5대 금융 최대 2조씩 검토",
-    "link": "https://www.yna.co.kr/view/AKR20261128040900002",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-29 05:45:30",
-    "source": "[촉매 속보] 연합경제",
-    "headline": "10조원대 증안펀드 가동 채비…공매도 금지엔 당국 난색",
-    "link": "https://www.yna.co.kr/view/AKR20261128040600002",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-29 06:15:31",
-    "source": "[촉매 속보] 연합경제",
-    "headline": "증안펀드 실탄 투입되나…급등락 끝 반등한 코스피 향해 주목",
-    "link": "https://www.yna.co.kr/view/AKR20261128025800008",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-29 06:30:41",
-    "source": "[촉매 속보] 연합경제",
-    "headline": "증안펀드 가동 논의에 채권시장도 촉각…추가 출자 규모가 변수",
-    "link": "https://www.yna.co.kr/view/AKR20261128018400008",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-29 19:45:29",
-    "source": "[촉매 속보] 연합경제",
-    "headline": "10조원대 증안펀드 자금 납입키로…발동요건도 재논의",
-    "link": "https://www.yna.co.kr/view/AKR20261129053400002",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-30 06:15:32",
-    "source": "[촉매 속보] 연합경제",
-    "headline": "기준금리 인상에 은행 예금금리 줄인상…연 4%대 속속 등장",
-    "link": "https://www.yna.co.kr/view/AKR20261128052700002",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-30 07:02:08",
-    "source": "[인포스탁]",
-    "headline": "[준회원 가입 바로가기(클릭)]",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-30 07:02:08",
-    "source": "[인포스탁]",
-    "headline": "KOSPI 종합",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-30 07:02:08",
-    "source": "[인포스탁]",
-    "headline": "KOSDAQ 종합",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-30 07:02:08",
-    "source": "[인포스탁]",
-    "headline": "KOSPI200",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-30 07:02:08",
-    "source": "[인포스탁]",
-    "headline": "KOSPI200 야간선물",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-30 07:02:08",
-    "source": "[인포스탁]",
-    "headline": "MSCI KOREA ETF (EWY)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-30 07:02:08",
-    "source": "[인포스탁]",
-    "headline": "일본 NIKKEI 225",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-30 07:02:08",
-    "source": "[인포스탁]",
-    "headline": "중국 CSI 300",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-30 07:02:08",
-    "source": "[인포스탁]",
-    "headline": "DOW JONES",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-30 07:02:08",
-    "source": "[인포스탁]",
-    "headline": "NASDAQ 100",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-30 07:02:08",
-    "source": "[인포스탁]",
-    "headline": "필라델피아반도체",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-30 07:02:08",
-    "source": "[인포스탁]",
-    "headline": "유로스탁스 50",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-30 07:02:08",
-    "source": "[인포스탁]",
-    "headline": "영국 FTSE 100",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-30 07:02:08",
-    "source": "[인포스탁]",
-    "headline": "독일 DAX40",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-30 07:02:08",
-    "source": "[인포스탁]",
-    "headline": "프랑스 CAC40",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-30 07:02:08",
-    "source": "[인포스탁]",
-    "headline": "WTI(USD/배럴)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-30 07:02:08",
-    "source": "[인포스탁]",
-    "headline": "구리(USD/파운드)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-30 07:02:08",
-    "source": "[인포스탁]",
-    "headline": "금(USD/온스)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-30 07:02:08",
-    "source": "[인포스탁]",
-    "headline": "은(USD/온스)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-30 07:02:08",
-    "source": "[인포스탁]",
-    "headline": "韓 국고채 3년",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-30 07:02:08",
-    "source": "[인포스탁]",
-    "headline": "韓 국고채 10년",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-30 07:02:08",
-    "source": "[인포스탁]",
-    "headline": "美 국채 2년물",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-30 07:02:08",
-    "source": "[인포스탁]",
-    "headline": "美 국채 10년물",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-30 07:02:08",
-    "source": "[인포스탁]",
-    "headline": "비트코인(USD/BTC)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-30 07:02:08",
-    "source": "[인포스탁]",
-    "headline": "1. 개장 전 주요 이슈 점검 / 주요 뉴스 클리핑",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-30 07:02:08",
-    "source": "[인포스탁]",
-    "headline": "* 트럼프 \"이란전, 언제든 원할때 끝내…분명히 곡괭이산 타격\"",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-30 07:02:08",
-    "source": "[인포스탁]",
-    "headline": "* 젠슨황 증언 벼르는 美의회 대중 매파…與의원 \"황, 신뢰 없어\"",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-30 07:02:08",
-    "source": "[인포스탁]",
-    "headline": "* OPEC+, 생산 목표 재조정 내년 6월로 연기…회원국 간 이견",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-30 07:02:08",
-    "source": "[인포스탁]",
-    "headline": "* 美 공화당서도 '관세 재검토' 목소리…트럼프 무역정책 균열 조짐",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-30 07:02:08",
-    "source": "[인포스탁]",
-    "headline": "* 후티 반군 \"사우디 제2 도시 제다 등 5곳 정밀 타격\"",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-30 07:02:08",
-    "source": "[인포스탁]",
-    "headline": "* 이란군 \"美 해상봉쇄 돌파 작전 시점 도래\"",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-30 07:02:08",
-    "source": "[인포스탁]",
-    "headline": "* 쿠웨이트, 드론 공격에 이란대사 초치…이란 \"자국 겨냥한 위장작전\"",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-30 07:02:08",
-    "source": "[인포스탁]",
-    "headline": "* 블프 환호한 증시에 10년물 금리 8.8bp 상승",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-30 07:02:08",
-    "source": "[인포스탁]",
-    "headline": "* 달러, 위험선호 회복·연준 긴축 전망에 상승",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-30 07:02:08",
-    "source": "[인포스탁]",
-    "headline": "* 美 고용, 인플레 압력으로 가세할까…임금 '다크호스'",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-30 08:00:47",
-    "source": "[촉매 속보] 연합경제",
-    "headline": "금융위, 오늘 금융권 긴급회의…10조원대 증안펀드 가동 주목",
-    "link": "https://www.yna.co.kr/view/AKR20261130013800002",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-30 08:30:40",
-    "source": "[촉매 속보] 연합경제",
-    "headline": "[마켓뷰] 증안펀드 가동 기대감…코스피, 상승세 이어갈까",
-    "link": "https://www.yna.co.kr/view/AKR20261130017300008",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-30 09:45:35",
-    "source": "[촉매 속보] 연합경제",
-    "headline": "코스피, 증안펀드 기대감 등에 3%대 급등…'5천피' 탈환(종합)",
-    "link": "https://www.yna.co.kr/view/AKR20261130037700008",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-30 10:45:30",
-    "source": "[촉매 속보] 연합경제",
-    "headline": "증안펀드, 유동성 가뭄에 단비될까…시장은 벌써 '들썩'",
-    "link": "https://www.yna.co.kr/view/AKR20261130063300008",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-30 11:00:47",
-    "source": "[촉매 속보] 연합경제",
-    "headline": "[속보] 증안펀드 규모, 변동성 확대 대응토록 추가 확대키로",
-    "link": "https://www.yna.co.kr/view/AKR20261130070700002",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-30 11:00:47",
-    "source": "[촉매 속보] 연합경제",
-    "headline": "[속보] 증안펀드 출자기관, 오늘부터 자금납입 신속 개시",
-    "link": "https://www.yna.co.kr/view/AKR20261130070300002",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-30 11:15:30",
-    "source": "[촉매 속보] 연합경제",
-    "headline": "증안펀드 규모 확대키로…기존 10.7조원 오늘부터 납입",
-    "link": "https://www.yna.co.kr/view/AKR20261130074000002",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-30 12:22:26",
-    "source": "[인포스탁]",
-    "headline": "인포스탁 모바일 주식 신문",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-30 12:22:26",
-    "source": "[인포스탁]",
-    "headline": "2026. 11. 30 11:30",
-    "link": "",
-    "priority": 4
-  },
-  {
     "time_kst": "2026-11-30 12:22:26",
     "source": "[인포스탁]",
     "headline": "기준시간 : 2026년 11월 30일 11시 18분. 미국 : 10분 지연. 아시아 : 15분 지연. 대만 : 20분 지연.",
@@ -2798,5 +2399,404 @@
     "headline": "두 달 새 1600p 밀린 코스피…증안펀드로 연말 반전 랠리?",
     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBrMGZqeXpuMXFIbjE5ZTBSVk5MNFRJbXJRblA0TndwUnJwbE1xaXdRLThQVTlyUmFjMDBDOWhMenZrcXF0MFcwQTJudkFTZjlQU0dtMG5iRmpKQVpzbzRYadIBeEFVX3lxTE10VHBrRFVNWEozTktfb2N2N1Z6djJlSnhETkQwaDQxOFBodEZRckxseXBGY1hFMmpMX3pXT19IT0lMRkt1eGdKenpvekhZT3pNOEE1MFAtM1htT1BkdklJeURRLVU2UXlqZ21NLWNrWnFkOXV5SEhNZg?oc=5",
     "priority": 5
+  },
+  {
+    "time_kst": "2026-12-01 07:01:01",
+    "source": "[인포스탁]",
+    "headline": "2026. 12. 01 06:58 초판",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-01 07:01:01",
+    "source": "[인포스탁]",
+    "headline": "· 테슬라, 휴머노이드 서밋서 옵티머스(Optimus) 공개(현지시간)",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-01 07:01:01",
+    "source": "[인포스탁]",
+    "headline": "· 美) 11월 ISM 제조업지수(현지시간)",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-01 07:01:01",
+    "source": "[인포스탁]",
+    "headline": "· 미셸 보우만 연준 부의장 연설(현지시간)",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-01 07:01:01",
+    "source": "[인포스탁]",
+    "headline": "· 젠슨 황 엔비디아 CEO, 美 하원 출석(현지시간)",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-01 07:01:01",
+    "source": "[인포스탁]",
+    "headline": "· 유럽연합(EU), 하이브리드 자동차 관련 세이프가드 조치(현지시간)",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-01 07:01:01",
+    "source": "[인포스탁]",
+    "headline": "· 에이피알, 병원용 초음파 리프팅 장비 '메디큐브 맥스트리' 출시",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-01 07:01:01",
+    "source": "[인포스탁]",
+    "headline": "· 이수페타시스, 대구국가산단에 7공장 신설…5천억원 투자 보도에 대한 조회공시 답변 관련 재공시 기한",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-01 07:01:01",
+    "source": "[인포스탁]",
+    "headline": "· 10월 온라인쇼핑동향",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-01 07:01:01",
+    "source": "[인포스탁]",
+    "headline": "· 케이씨티 거래재개(상장유지 결정)",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-01 07:01:01",
+    "source": "[인포스탁]",
+    "headline": "· 하나33호스팩 상장폐지",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-01 07:01:01",
+    "source": "[인포스탁]",
+    "headline": "· 엔키화이트햇 공모청약",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-01 07:01:01",
+    "source": "[인포스탁]",
+    "headline": "· 브릴스 보호예수 해제",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-01 07:01:01",
+    "source": "[인포스탁]",
+    "headline": "· 에이텀 보호예수 해제",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-01 07:01:01",
+    "source": "[인포스탁]",
+    "headline": "· 美) 11월 제조업 PMI 확정치(현지시간)",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-01 07:01:01",
+    "source": "[인포스탁]",
+    "headline": "· 美) 10월 구인 및 이직(JOLTs) 보고서(현지시간)",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-01 07:01:01",
+    "source": "[인포스탁]",
+    "headline": "· 美) 10월 건설지출(현지시간)",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-01 07:01:01",
+    "source": "[인포스탁]",
+    "headline": "· 美) 마벨 테크놀로지 실적발표(현지시간)",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-01 07:01:01",
+    "source": "[인포스탁]",
+    "headline": "· 유로존) 11월 소비자물가지수(CPI) 예비치(현지시간)",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-01 07:01:01",
+    "source": "[인포스탁]",
+    "headline": "· 유로존) 11월 제조업 PMI 확정치(현지시간)",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-01 07:01:01",
+    "source": "[인포스탁]",
+    "headline": "· 독일) 11월 제조업 PMI 확정치(현지시간)",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-01 07:01:01",
+    "source": "[인포스탁]",
+    "headline": "· 영국) 11월 제조업 PMI 확정치(현지시간)",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-01 07:01:01",
+    "source": "[인포스탁]",
+    "headline": "· 中) 11월 레이팅독 제조업 PMI",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-01 07:01:01",
+    "source": "[인포스탁]",
+    "headline": "· 日) 10월 실업률",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-01 07:01:01",
+    "source": "[인포스탁]",
+    "headline": "· 日) 11월 제조업 PMI 확정치",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-01 07:01:01",
+    "source": "[인포스탁]",
+    "headline": "· 美) 11월 ADP취업자 변동(현지시간)",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-01 07:01:01",
+    "source": "[인포스탁]",
+    "headline": "· 2027년도 정부 예산안 처리 시한",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-01 07:01:01",
+    "source": "[인포스탁]",
+    "headline": "· 나토(NATO) 외교장관회의(현지시간)",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-01 07:01:01",
+    "source": "[인포스탁]",
+    "headline": "· 차세대 통신 기술 및 솔루션 전시회(COMNEXT 2026)",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-01 07:01:01",
+    "source": "[인포스탁]",
+    "headline": "· 제이알글로벌리츠, 사채권자집회 개최",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-01 07:01:01",
+    "source": "[인포스탁]",
+    "headline": "· 11월 소비자물가동향",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-01 07:01:01",
+    "source": "[인포스탁]",
+    "headline": "· 우리투자제1호스팩 공모청약",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-01 07:01:01",
+    "source": "[인포스탁]",
+    "headline": "· 아이텍 추가상장(CB전환)",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-01 07:01:01",
+    "source": "[인포스탁]",
+    "headline": "· 파두 추가상장(주식매수선택권행사)",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-01 07:01:01",
+    "source": "[인포스탁]",
+    "headline": "· 키스트론 보호예수 해제",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-01 07:01:01",
+    "source": "[인포스탁]",
+    "headline": "· 美) 주간 MBA 모기지 신청건수(현지시간)",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-01 07:01:01",
+    "source": "[인포스탁]",
+    "headline": "· 美) 주간 원유재고(현지시간)",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-01 07:01:01",
+    "source": "[인포스탁]",
+    "headline": "· 美) 메이시스 실적발표(현지시간)",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-01 07:01:01",
+    "source": "[인포스탁]",
+    "headline": "· 美) 세일즈포스 실적발표(현지시간)",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-01 07:01:01",
+    "source": "[인포스탁]",
+    "headline": "· 美) 스노우플레이크 실적발표(현지시간)",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-01 07:01:01",
+    "source": "[인포스탁]",
+    "headline": "· 유로존) 유럽중앙은행(ECB) 라가르드 총재 연설(현지시간)",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-01 07:01:01",
+    "source": "[인포스탁]",
+    "headline": "· 유로존) 10월 실업률(현지시간)",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-01 07:01:01",
+    "source": "[인포스탁]",
+    "headline": "· 日) 11월 소비자신뢰지수",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-01 07:01:01",
+    "source": "[인포스탁]",
+    "headline": "· 신영스팩12호 신규 상장",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-01 07:01:01",
+    "source": "[인포스탁]",
+    "headline": "· 美) 11월 ISM 비제조업지수(현지시간)",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-01 07:01:01",
+    "source": "[인포스탁]",
+    "headline": "· 젠슨 황 엔비디아 CEO, 美 상원 청문회 출석(현지시간)",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-01 07:01:01",
+    "source": "[인포스탁]",
+    "headline": "· 상해 에너지 저장기술 박람회(ES Shanghai 2026)",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-01 07:01:01",
+    "source": "[인포스탁]",
+    "headline": "· 조이시티, '프리스타일 풋볼2' 글로벌 정식 출시",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-01 07:01:01",
+    "source": "[인포스탁]",
+    "headline": "· 'Sh수협은행, 상상인증권 인수 추진' 관련 보도 에 대한 조회공시 답변 관련 재공시 기한",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-01 07:01:01",
+    "source": "[인포스탁]",
+    "headline": "· 래블업 보호예수 해제",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-01 07:01:01",
+    "source": "[인포스탁]",
+    "headline": "· 애드바이오텍 보호예수 해제",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-01 07:01:01",
+    "source": "[인포스탁]",
+    "headline": "· 위츠 보호예수 해제",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-01 07:01:01",
+    "source": "[인포스탁]",
+    "headline": "· 美) 주간 신규 실업수당 청구건수(현지시간)",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-01 07:01:01",
+    "source": "[인포스탁]",
+    "headline": "· 美) 11월 서비스업 PMI 확정치(현지시간)",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-01 07:01:01",
+    "source": "[인포스탁]",
+    "headline": "· 美) 11월 합성 PMI 확정치(현지시간)",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-01 07:01:01",
+    "source": "[인포스탁]",
+    "headline": "· 美) 10월 공장주문(현지시간)",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-01 07:01:01",
+    "source": "[인포스탁]",
+    "headline": "· 유로존) 유럽중앙은행(ECB) 총회 협의회(현지시간)",
+    "link": "",
+    "priority": 4
   }
 ]
