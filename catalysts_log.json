@@ -1,68 +1,5 @@
 [
   {
-    "time_kst": "2026-11-28 21:53:09",
-    "source": "[인포스탁]",
-    "headline": "* SK증권 \"LG CNS, 내년부터 AI 인프라 사업 성장 본격화\"",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-28 21:53:59",
-    "source": "[인포스탁]",
-    "headline": "[준회원 가입 바로가기(클릭)]",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-28 21:53:59",
-    "source": "[인포스탁]",
-    "headline": "KOSPI 종합",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-28 21:53:59",
-    "source": "[인포스탁]",
-    "headline": "KOSDAQ 종합",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-28 21:53:59",
-    "source": "[인포스탁]",
-    "headline": "KOSPI200",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-28 21:53:59",
-    "source": "[인포스탁]",
-    "headline": "일본 NIKKEI 225",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-28 21:53:59",
-    "source": "[인포스탁]",
-    "headline": "중국 CSI 300",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-28 21:53:59",
-    "source": "[인포스탁]",
-    "headline": "1. 장마감 주요 이슈 점검 / 주요 뉴스 클리핑",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-28 21:53:59",
-    "source": "[인포스탁]",
-    "headline": "* 이스라엘 공격에 가자지구서 최소 10명 사망…하마스, 보복 시사",
-    "link": "",
-    "priority": 4
-  },
-  {
     "time_kst": "2026-11-28 21:53:59",
     "source": "[인포스탁]",
     "headline": "* 美의회, '中 자동차 규제법' 내달 처리 추진…미중 긴장 커지나",
@@ -2797,6 +2734,69 @@
     "source": "[촉매 속보] 소부장·증안펀드·수급",
     "headline": "[마켓뷰] 돌아온 외국인·증안펀드 확대 기대… 코스피, 5220선 회복",
     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQ1RSTDVTaDdzOU1fNWdMQXQ3c3R5WjdsaE5UQXRmd0lLSVZ4ekxPUEVNME8taUFfVXNQTVBJQkJQTS1GQ1ZiRDhNaVRDZmZYcEJ3enQtMXN1aHBydUFHblpGQ1phdnl5MHpYN1lGOXZJNkJkeFlTNGpzMmQtQVltTHczRS1WSWI00gGcAUFVX3lxTFBfTi1FYVZRNHl5RGo2OEd3OGt6QVlRRkU5bnhGUHhMTnhEd2NCeUYteEh6Z2xYSU9sTV9aOFl2VDZTR0NjSXdWdzFnRW9ydVJieGhuWEoxbFBsN2wzZTQ1RGdQdElSa3YzMVZRTmp5aWhjVG9MTjRzdDlWTW9Ga1E0bThkLWlaOWs0WVY5bTJHdU5qbUJUQUNUU1dpSQ?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-11-30 20:15:29",
+    "source": "[KIND 거래소공시]",
+    "headline": "[코]큐리언트 공매도 과열종목 지정(공매도 거래 금지 적용)",
+    "link": "http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261130001297&docno=",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-11-30 20:15:29",
+    "source": "[KIND 거래소공시]",
+    "headline": "[코]아이엘 공매도 과열종목 지정(공매도 거래 금지 적용)",
+    "link": "http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261130001298&docno=",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-11-30 20:15:29",
+    "source": "[KIND 거래소공시]",
+    "headline": "[코]KH바텍 공매도 과열종목 지정(공매도 거래 금지 적용)",
+    "link": "http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261130001300&docno=",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-11-30 20:15:30",
+    "source": "[KIND 거래소공시]",
+    "headline": "[코]우리기술 공매도 과열종목 지정(공매도 거래 금지 적용)",
+    "link": "http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261130001301&docno=",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-11-30 20:15:30",
+    "source": "[KIND 거래소공시]",
+    "headline": "유가증권시장 자기주식매매 신청내역(유가증권시장)",
+    "link": "http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261130001296&docno=",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-11-30 20:15:30",
+    "source": "[KIND 거래소공시]",
+    "headline": "코스닥시장 자기주식매매신청내역(코스닥시장)",
+    "link": "http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261130001295&docno=",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-11-30 20:15:30",
+    "source": "[KIND 거래소공시]",
+    "headline": "유가증권시장 자기주식매매 체결내역(유가증권시장)",
+    "link": "http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261130001286&docno=",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-11-30 20:15:31",
+    "source": "[KIND 거래소공시]",
+    "headline": "코스닥시장 자기주식매매체결내역(코스닥시장)",
+    "link": "http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261130001285&docno=",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-11-30 20:15:34",
+    "source": "[촉매 속보] 소부장·증안펀드·수급",
+    "headline": "증안펀드 증액, 시장안정 기대감에 코스피 5000 회복",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5XTjI0aXYxaVVoMS1XaFZHTllvNjBiRmxXWWhiZGVTSkRIWXFwVXY2Y2RtMnFnTExsMFl6TDhTMkxMTEhQSnRfa0FkRHBUVzFSakZUcTV6X1hFQXFWdkxsX1p5UXZ6NlNrWjFoZDJJLUplamFjb1HSAWZBVV95cUxOOUNEZk5FemFGNFNYSWpJdVYwU1VjeEV3TDdNY3RaVndkNHBBZTJ4MW14VVlHbWlWSEpDaEdBUm5jNzJPUWhBeklDNUxZRUNVeF81eEVycmJkYXQ5cGpVOVdlSG0xcmc?oc=5",
     "priority": 5
   }
 ]
