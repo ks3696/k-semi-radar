@@ -2,13 +2,6 @@
   {
     "time_kst": "2026-11-28 21:53:59",
     "source": "[인포스탁]",
-    "headline": "* 中 10월 공업기업 이익 20.1%↑…5개월 만에 최고",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-28 21:53:59",
-    "source": "[인포스탁]",
     "headline": "* 日銀, 3개월만에 다시 금리 올리나…심의위원 \"가능성 충분\"",
     "link": "",
     "priority": 4
@@ -2798,5 +2791,12 @@
     "headline": "코스피, 증안펀드 확대·외국인 폭풍 매수에 6.21% 급등…5221.17 마감",
     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBIVnFKWG1oNWo2Rlc2STFMLWJFbkdIS3pyeHBMbDhUdlpMMEFTWnloVHgtbGhXVG9ITFNKa0NNNGhuNEtCTEhQZ294dUMtX29Za05KTmpR?oc=5",
     "priority": 5
+  },
+  {
+    "time_kst": "2026-12-01 04:00:52",
+    "source": "[촉매 속보] 반도체·자사주",
+    "headline": "삼성전자 7.04%, SK하이닉스 11.44% 급등…코스피 5,000선 탈환",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9TYk9kel9YQ09pTEp2VzJ0anM0a1FqeVdYTDB0a2hzbU9jUUUyVEVxemxyeFpFSHlULTkxVnBlTHBfRF9kckxqVlhhVnNFTzVpaGlDNEJGOXlvd00?oc=5",
+    "priority": 4
   }
 ]
