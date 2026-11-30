@@ -2,20 +2,6 @@
   {
     "time_kst": "2026-11-28 21:53:59",
     "source": "[인포스탁]",
-    "headline": "* UBS \"연준 긴축 등 시장의 우려 과도\"",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-28 21:53:59",
-    "source": "[인포스탁]",
-    "headline": "* 도이체방크 \"기술주 바닥 임박…내년 S&P 9,000 전망\"",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-28 21:53:59",
-    "source": "[인포스탁]",
     "headline": "* 골드만 \"헤지펀드, 주식 익스포저 축소…장기 투자자금은 유입 지속\"",
     "link": "",
     "priority": 4
@@ -2797,6 +2783,20 @@
     "source": "[촉매 속보] 소부장·증안펀드·수급",
     "headline": "'증안펀드' 자금 조성하고 확대도 추진..코스피 6% 급등",
     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1lN2hWd0Q5cFVxX1c2QWdZLXNaWXhRdV82Rm1FeThCZnBJeF93Nk5SNlF0dmFjcGRnbDZfbUxfZ3dEZGN0a3h1RHd6OW9idkVDV0dPM1c3bkU1ZEQtUUVVMDZQVGZBN1pDT3ZHeGRBTllUZTVqSHpUNdIBeEFVX3lxTE1sVFpwVGJtOGVBbUZHNHk4eDNSTzRDbU5SMkZrUEt0TEotWkJqYkxrY0swSUhDc19XMDAzMFItSVl3czJPUXM3R1l3VnAxYXVVcGxKRnRrSUJmeFFTSjdwdWdMNnhiMkpqSk9DVkxXY0h4MFY0MFJUVg?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-11-30 21:30:44",
+    "source": "[촉매 속보] 반도체·자사주",
+    "headline": "[공시] 12월 1일, 코스닥 상장사 77개 종목 자사주 매수 신청",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBUY2JlYXNrQWU4c29hVkYtOXVNUndSQlNZSUVxdTQ2THl2Y1lCUGl3TUU0VXpZTlZ5cVp5OFZxNkxqY2E3b0Zscm1VMUg5WDNhNFVvRnQyX2VmekVCZU50c0NRZldUcVIyRGc?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-11-30 21:30:45",
+    "source": "[촉매 속보] 소부장·증안펀드·수급",
+    "headline": "“코스피 내년 목표치 9000→7000 하향, 단 ‘증안펀드’는 구원군”-모건스탠리",
+    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5UX0Q5YXkxWUpUb2dnRk5Jbkh3VmxFRWlkTTdrT3NoVXg5Z0kyT1lxbmlhZUFmak5sRHIwbzFETThVYkNNaGNmNHBOYWZPdzVw?oc=5",
     "priority": 5
   }
 ]
