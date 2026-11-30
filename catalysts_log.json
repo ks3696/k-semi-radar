@@ -2,41 +2,6 @@
   {
     "time_kst": "2026-11-28 21:36:53",
     "source": "[인포스탁]",
-    "headline": "* \"美, 유럽 병력 재배치 검토결과 내년으로 발표 미룰 듯\"",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-28 21:36:53",
-    "source": "[인포스탁]",
-    "headline": "* 유럽 최대 소프트웨어업체 SAP, 1만명 구조조정 검토",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-28 21:36:53",
-    "source": "[인포스탁]",
-    "headline": "* 메모리 가격 상승에 美 스마트폰 출하량 9% 감소",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-28 21:36:53",
-    "source": "[인포스탁]",
-    "headline": "* 역대 최대 3차 ESS 정부 입찰서 삼성SDI 63%·SK온 37% 수주",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-28 21:36:53",
-    "source": "[인포스탁]",
-    "headline": "* 유진證 \"2040년 휴머노이드 787만대 시대…현장 성과 입증 기업·병목 부품사 주목\"",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-28 21:36:53",
-    "source": "[인포스탁]",
     "headline": "* 현대차證 “반도체 기판주, 최악 반영한 주가⋯AI 수요·공급 부족은 여전”",
     "link": "",
     "priority": 4
@@ -2797,6 +2762,41 @@
     "source": "[촉매 속보] 소부장·증안펀드·수급",
     "headline": "[속보]'증안펀드 기대감' 코스피 5,200선 가뿐 6%대 급등…외인 2조 순매수",
     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE56SG1SLWg5WDllcG4tM3R2LUJzQ1pNc3Q4Zkg1RDRpNnZrakI0T0xDblV6eW1ldEJlczM0d3FkbFNhR0RCSHlacHZab1RvcUlIMk11cG9GMFEtNTNqQkF1eA?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-11-30 18:15:29",
+    "source": "[KIND 거래소공시]",
+    "headline": "코넥스시장 자기주식매매체결내역(코넥스시장)",
+    "link": "http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261130001246&docno=",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-11-30 18:15:29",
+    "source": "[KIND 거래소공시]",
+    "headline": "코넥스시장 자기주식매매신청내역(코넥스시장)",
+    "link": "http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261130001248&docno=",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-11-30 18:15:33",
+    "source": "[촉매 속보] 반도체·자사주",
+    "headline": "[IB토마토](공시톺아보기)9703억 자사주 소각…현금 한 푼 안 나가는 이유",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5nSlA2eF9uaEFrUkN2ZDJLSlNnMmcyeGhGT2hWOVFJVWRoOWJVWFNobmo5OXBibXFsNk9semp3MTUxT1dCOTVuRjcyRHdFdE40amZNRkRUWXlYRGJFWWpoYw?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-11-30 18:15:34",
+    "source": "[촉매 속보] 소부장·증안펀드·수급",
+    "headline": "증안펀드 가동 본격화…코스피 ‘들썩’",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1NWU1fSTVLZmt1cVhWcnF1aEpsMzVPN0drM2JlRTlOVDJzbktCalJXS1VENGVOb3ZfdTZrVlp5ZHZPUkQtWlZBaFVZM211ZWFlRUs3ZEhkZmF0V1pWaUdJdjN6SEFjQXczcTNOUlR0SFVkT1k?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-11-30 18:15:34",
+    "source": "[촉매 속보] 소부장·증안펀드·수급",
+    "headline": "증안펀드 기대에 코스피 6% 급등…5천피 탈환",
+    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5JVkp0QWlBZUVpNGJjU0tHZmYyZkdhcW5wa2MxR1ZnXzFqUGVwTUo0QlhDNHVvODk2QkdYdEZzS0pQRFpNOGpmUFlua1dWa0tzY3pJ0gFYQVVfeXFMT19TWUZQQ3RLbllSdW9SLXJBeWhURnBDa3BmWmZGcVNvdlRLWERGMXhGS3BBMDc1aEpWcjd2OHFVRmxFd1ZHVkEtNHM4a3g2TzY2Y2V2T1RWTg?oc=5",
     "priority": 5
   }
 ]
