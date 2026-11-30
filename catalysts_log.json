@@ -2,13 +2,6 @@
   {
     "time_kst": "2026-11-28 21:53:59",
     "source": "[인포스탁]",
-    "headline": "* ECB, 추가 금리인상 시사…10월 통화정책회의 의사록",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-28 21:53:59",
-    "source": "[인포스탁]",
     "headline": "* 젤렌스키 \"러시아, 수일 내 대규모 공습 준비…경보에 주의하라\"",
     "link": "",
     "priority": 4
@@ -2797,6 +2790,13 @@
     "source": "[촉매 속보] 소부장·증안펀드·수급",
     "headline": "코스피 6% 넘게 급등…증안펀드 규모 키운다",
     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9oN0Jvb2wyTlNZVTZLazRGMDNDQVdQa2p5ckZxZ2luS0huX2VjR0RHZUFLaUtVSE9GN1hXX0dzdFE3U252c3c4NVZIQjd2Zkw0YVJNUzBqdWh0X0wxWE9EOUFoZUo3Zw?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-11-30 23:00:52",
+    "source": "[촉매 속보] 소부장·증안펀드·수급",
+    "headline": "[e마켓클로징] 증안펀드 증액 합의에 코스피 5200선 회복",
+    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5DMi00emVVbXlNUFhSM2tkdnpwdlhacTVnLWQ1c2VWUEluWnV5LTdpVXh6U1Ayb09qcVJyT1d5U2NPVmZsMWdQN1Vwd3JuTUpfUEh0eDNfYkN0RERKcmYwY1ZSMVpfWEZnNHNxNFpQTG8tUQ?oc=5",
     "priority": 5
   }
 ]
