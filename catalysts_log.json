@@ -2,20 +2,6 @@
   {
     "time_kst": "2026-11-28 21:53:09",
     "source": "[인포스탁]",
-    "headline": "* 펩트론, 글로벌 제약사 페링과 스마트데포 기술평가 계약 체결",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-28 21:53:09",
-    "source": "[인포스탁]",
-    "headline": "* 삼성바이오에피스, 中서 오픈이노베이션 추진…\"유망 바이오텍과 협력\"",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-28 21:53:09",
-    "source": "[인포스탁]",
     "headline": "* \"스페이스X, 우주 데이터센터 '스타마인드'…2028년 실적 기여\"-NH",
     "link": "",
     "priority": 4
@@ -2797,6 +2783,20 @@
     "source": "[촉매 속보] 소부장·증안펀드·수급",
     "headline": "수급 공백 메울까…증안펀드 기대에 코스피 '들썩'",
     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNc2FNd192MWk4TkJ3cmRtOFBJc0dtV01jZ0pfMklzV0N6XzlsUWwwb05iY0NURnBOeEtxdjZJMXVfUlc2bEdIMHowb2dMcjFRNEtXeEV0c3RmR1NXWjQ5a1ZHeVhId3A3Mm1QdGE3ZUo4TWxHV2dqVGtNRm9fWjZSVC15ci1LYW4y?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-11-30 19:30:43",
+    "source": "[촉매 속보] 소부장·증안펀드·수급",
+    "headline": "[e마켓클로징] 증안펀드 증액 합의에 코스피 5200선 회복 |",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9hWXZkUVpnSXlpeWY0UDZmRG9GYnpHc0FlWWlHSmZOR2drSVBSRUJUQm9WUlF2REFXOHAtMHJaYlk2OUF4Vl9ZV2ZvTXI4TnR5cm1LV2VkeWpJZlRlc3BCeHpNQ3BtOS1rTVlhR3FHMEhOUk1kUVE?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-11-30 19:30:43",
+    "source": "[촉매 속보] 소부장·증안펀드·수급",
+    "headline": "코스피, 증안펀드 납입 소식에 6% 넘게 상승 마감...매수 사이드카",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1SNjB2OVN0VU54R0RkamM5WkVobnpqZGpHRnVNZDA1RmFVTnV6VkZTU0Z1bG4xeWgwNGh0dng2bGlmTThaTzdOUXVFeDk3bHc4OTF3b2ZfTkZvZUs4SHc?oc=5",
     "priority": 5
   }
 ]
