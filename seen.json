@@ -11,6 +11,7 @@
   "DART:20261130000243",
   "DART:20261130000285",
   "DART:20261130000375",
+  "DART:20261130000500",
   "FED:https://www.federalreserve.gov/newsevents/pressreleases/monetary20260617a.htm",
   "FED:https://www.federalreserve.gov/newsevents/pressreleases/monetary20260708a.htm",
   "FED:https://www.federalreserve.gov/newsevents/pressreleases/monetary20260709a.htm",
@@ -262,6 +263,7 @@
   "KR:https://www.yna.co.kr/view/AKR20261130037500064",
   "KR:https://www.yna.co.kr/view/AKR20261130037700008",
   "KR:https://www.yna.co.kr/view/AKR20261130039300055",
+  "KR:https://www.yna.co.kr/view/AKR20261130040000030",
   "KR:https://www.yna.co.kr/view/AKR20261130040500003",
   "KR:https://www.yna.co.kr/view/AKR20261130040900055",
   "KR:https://www.yna.co.kr/view/AKR20261130041600065",
@@ -287,5 +289,10 @@
   "KR:https://www.yna.co.kr/view/AKR20261130053900002",
   "KR:https://www.yna.co.kr/view/AKR20261130055600062",
   "KR:https://www.yna.co.kr/view/AKR20261130055800061",
-  "KR:https://www.yna.co.kr/view/AKR20261130055900004"
+  "KR:https://www.yna.co.kr/view/AKR20261130055900004",
+  "KR:https://www.yna.co.kr/view/AKR20261130057400011",
+  "KR:https://www.yna.co.kr/view/AKR20261130061800003",
+  "KR:https://www.yna.co.kr/view/AKR20261130061900064",
+  "KR:https://www.yna.co.kr/view/AKR20261130063300008",
+  "KR:https://www.yna.co.kr/view/AKR20261130063900002"
 ]
