@@ -2,20 +2,6 @@
   {
     "time_kst": "2026-11-28 21:53:59",
     "source": "[인포스탁]",
-    "headline": "* JP모건·씨티 등, AI 채권 관련 익스포저 줄인다",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-28 21:53:59",
-    "source": "[인포스탁]",
-    "headline": "* 머스크 \"스페이스X 가치, 세계 경제의 100만배 될 수도\"",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-28 21:53:59",
-    "source": "[인포스탁]",
     "headline": "* ECB, 추가 금리인상 시사…10월 통화정책회의 의사록",
     "link": "",
     "priority": 4
@@ -2797,6 +2783,20 @@
     "source": "[촉매 속보] 소부장·증안펀드·수급",
     "headline": "‘증안펀드’ 20조원대로 커지나…기존 10조원은 납입 시작",
     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBVbVhVRXlGdlRpZzU4NmVTTEJnWEFHS0U1QzdiVjEtUGlfZ0V4bnNOZmpRWm5XN3RqMUJncHZQcmFIWnZYSHBUSTJ1dGpEWHNfSnU2RjVMNWZqQdIBX0FVX3lxTE1ISUhPZ3o1S3hCUmMyU3JKUXJ0WXBDaF82NmY4ZGc4UWRCblRyQXJaVnJ2blJCRjdZTTV2OGpJa2tmV2hteHFLTHF5YnhGbVRqSGN5Uk5LXzNoTVdjZUg0?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-11-30 22:00:52",
+    "source": "[촉매 속보] 반도체·자사주",
+    "headline": "SK하이닉스 자사주 매수 2배 확대…70만주로 늘려 : 한국증시",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9LQzJMTzdwQnBHcDZaWGsza25UVDFuTTBRT0UtSlV4eDZnQ1lKaXp4RUlDMnpPbEhjZkFWa3RRR3dBMWZFclBmT0M3cw?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-11-30 22:00:53",
+    "source": "[촉매 속보] 소부장·증안펀드·수급",
+    "headline": "코스피 6% 넘게 급등…증안펀드 규모 키운다",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9oN0Jvb2wyTlNZVTZLazRGMDNDQVdQa2p5ckZxZ2luS0huX2VjR0RHZUFLaUtVSE9GN1hXX0dzdFE3U252c3c4NVZIQjd2Zkw0YVJNUzBqdWh0X0wxWE9EOUFoZUo3Zw?oc=5",
     "priority": 5
   }
 ]
