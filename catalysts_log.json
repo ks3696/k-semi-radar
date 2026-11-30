@@ -2,41 +2,6 @@
   {
     "time_kst": "2026-11-28 21:36:53",
     "source": "[인포스탁]",
-    "headline": "KOSPI 종합",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-28 21:36:53",
-    "source": "[인포스탁]",
-    "headline": "KOSDAQ 종합",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-28 21:36:53",
-    "source": "[인포스탁]",
-    "headline": "KOSPI200",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-28 21:36:53",
-    "source": "[인포스탁]",
-    "headline": "미니 NASDAQ100 선물",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-28 21:36:53",
-    "source": "[인포스탁]",
-    "headline": "미니 S&P500 선물",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-28 21:36:53",
-    "source": "[인포스탁]",
     "headline": "일본 NIKKEI 225",
     "link": "",
     "priority": 4
@@ -2797,6 +2762,41 @@
     "source": "[촉매 속보] 소부장·증안펀드·수급",
     "headline": "'증안펀드 랠리' 코스피 5100선 넘었다…외인 1.5조 '사자'[장중시황]",
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBhOWdjcHNTWTR5U3JLUXl6VjlVSUNZRklNWGxQeEJKU3FPcnRrUDhMLXBKbjRIdVJCU1hHRXFpOF92ekJsZVBjeGRDaEY5Q2ZaYlNRZmpiVjVPUWZFM1pn?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-11-30 17:30:38",
+    "source": "[KIND 거래소공시]",
+    "headline": "[유]현대모비스 자기주식처분결과보고서",
+    "link": "http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261130001176&docno=",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-11-30 17:30:38",
+    "source": "[KIND 거래소공시]",
+    "headline": "[유]신흥 자기주식처분결과보고서",
+    "link": "http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261130001157&docno=",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-11-30 17:30:41",
+    "source": "[촉매 속보] 반도체·자사주",
+    "headline": "삼성전자 7%·SK하이닉스 11% 상승…외국인 매수 폭발",
+    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4tQU9YWDN1M0Y0ZXJ4UWJUMDZ2d3E3U2tjdGlYTXZpcTBoNFM4cENUSzBHVXlDQlBIMHNndXB3azdYOEhIb0VOT0ZVbU9lV1V1STIw?oc=5",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-11-30 17:30:42",
+    "source": "[촉매 속보] 소부장·증안펀드·수급",
+    "headline": "코스피 6.2% 급등…증안펀드 규모 확대한다",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9fOC0tQUlDVFlNNElYUzNfZDlHUFl5NFlSaGNlRUFuQ01ESkJLaGdQcVU0OFJmTG9QZTdSUEduZDBaTmE5dTlVUm16Tng0NDlVeFZYN3IzLTMydFk?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-11-30 17:30:42",
+    "source": "[촉매 속보] 소부장·증안펀드·수급",
+    "headline": "증시 구원투수된 증안펀드…코스피 랠리 재개 가능할까",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9HUUNaZUNzTUJxRDF6YjFoVGt3SjhWczVxOUFqaEVkSlFQaTRZYmQxRkpPLVpNNERQd3JETmJuNXgyZG42c1FUc19XcTAxUXJBSDlPN3gyOVhUdw?oc=5",
     "priority": 5
   }
 ]
