@@ -2,13 +2,6 @@
   {
     "time_kst": "2026-11-28 21:53:09",
     "source": "[인포스탁]",
-    "headline": "* 반도체는 美, 자동차는 EU…보호무역 확산에 재계 '비상'",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-28 21:53:09",
-    "source": "[인포스탁]",
     "headline": "* 펩트론, 글로벌 제약사 페링과 스마트데포 기술평가 계약 체결",
     "link": "",
     "priority": 4
@@ -2798,5 +2791,12 @@
     "headline": "엑시콘 (092870)",
     "link": "",
     "priority": 4
+  },
+  {
+    "time_kst": "2026-11-30 19:15:34",
+    "source": "[촉매 속보] 소부장·증안펀드·수급",
+    "headline": "수급 공백 메울까…증안펀드 기대에 코스피 '들썩'",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNc2FNd192MWk4TkJ3cmRtOFBJc0dtV01jZ0pfMklzV0N6XzlsUWwwb05iY0NURnBOeEtxdjZJMXVfUlc2bEdIMHowb2dMcjFRNEtXeEV0c3RmR1NXWjQ5a1ZHeVhId3A3Mm1QdGE3ZUo4TWxHV2dqVGtNRm9fWjZSVC15ci1LYW4y?oc=5",
+    "priority": 5
   }
 ]
