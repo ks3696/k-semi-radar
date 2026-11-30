@@ -2735,5 +2735,26 @@
     "headline": "코스피, 증안펀드 가동 기대감에 5% 가까이 급등...매수 사이드카",
     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZnUzWFRLYzg4b1FCdXlJcTgzOW1aUDJmWThaeW4zOTZTOXNOR1NGWlVmSVk0MXFTZ1hkZmQ0Q3owdVAxVVRHejMyTUpwMmhyNkktbkxSWFo3Y2pkTWFWTUZ2TWczSmNINTd4TE0tLW1xb2hwU3VZNndlcFg5RnZ6bQ?oc=5",
     "priority": 5
+  },
+  {
+    "time_kst": "2026-11-30 15:30:40",
+    "source": "[KIND 거래소공시]",
+    "headline": "[코]에스트래픽 자기주식취득 신탁계약 해지 결정",
+    "link": "http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261130000574&docno=",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-11-30 15:30:44",
+    "source": "[촉매 속보] 반도체·자사주",
+    "headline": "하루 만에 SK하이닉스 매수한 초고수들…바이오·로봇 '팔자'",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBnbndtXzlBdVdFQlk1aUVxb3kzX3F6bzZPRUFiRC1ETTFMMjFOYUtKR0JiMFVBTmg2VUIxZkJRVG1xcUljWkppT1lHUlRnVkZhRzZDVVM2Z3Qzdw?oc=5",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-11-30 15:30:44",
+    "source": "[촉매 속보] 소부장·증안펀드·수급",
+    "headline": "\"증안펀드 규모 확대\"…코스피, 외국인 '사자'에 5100선 넘겨",
+    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9Qb2pYSXpKQUJwNXNKZ3M2b0RVTkJ2eHgzN3l6RmZGVzF2VmRxNlRpNE1uMVl4UWhrWC1QT3Nva1ZENEdaRUtlSzB3MnMzcEVoYVVwc1RCRWd0Q0lq?oc=5",
+    "priority": 5
   }
 ]
