@@ -159,5 +159,19 @@
     "headline": "[단독]PBR 0.85배 밑돌면 증안펀드 가동한다",
     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9uWkd6clc5bjhMdVZlNW83bDktdVJOUXU3V25qRmxIQlBQN1ZtUXdPMjVqVnk0YVctLWI1aG91eUNMWWx0MEtNR2NXRUNKT0RycEHSAVNBVV95cUxQUVR5RlM3Y1FzTFlLZEdzb0FxN1Z6Wi1jUEhDTjJySGdxY2VqMTdVY0JmZk9BWkpVZnFaY3kyZDlvYTJZeWktNW14ODlaaFpnWG44SQ?oc=5",
     "priority": 5
+  },
+  {
+    "time_kst": "2026-12-01 20:15:29",
+    "source": "[KIND 핵심공시]",
+    "headline": "유가증권시장 자기주식매매 체결내역(유가증권시장)",
+    "link": "http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261201000903&docno=",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-01 20:15:30",
+    "source": "[KIND 핵심공시]",
+    "headline": "유가증권시장 자기주식매매 신청내역(유가증권시장)",
+    "link": "http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261201000913&docno=",
+    "priority": 5
   }
 ]
