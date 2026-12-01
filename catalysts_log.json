@@ -96,5 +96,19 @@
     "headline": "[유]SK하이닉스 조회공시 요구(풍문 또는 보도)에 대한 답변(부인)",
     "link": "http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261201000674&docno=",
     "priority": 5
+  },
+  {
+    "time_kst": "2026-12-01 17:15:37",
+    "source": "[촉매 속보] 거시·정책·수급",
+    "headline": "코스피, 외국인 3거래일 연속 순매수에 5280선 안착…반도체 수출 호조",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9FWmp6UWUyUG9PNU5MOTl6SGxxNzRrQUVsMkI1eXdzRkYtZkVjYlpQT2pjVUp3b19yYXB6NXFDZ0xqbVd2eU9LeThjWUhmdmFrMnhIdGpJcHNNbURfeFNOVm5iTFc2bm9MLUpvZg?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-01 17:15:38",
+    "source": "[촉매 속보] 거시·정책·수급",
+    "headline": "10.7조 증안펀드 납입 시작…코스피 사흘 새 11% 반등",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBpYjRyb1ZtTVVJckNfN0Z5S3IyekVvLVJWZkZzOVgzZm9xWlBOUGRMcGFiekRCRDJwZEpyeVAwckJfc0FuVzdhZExmbTZLVmF3cERnREVSMjc4dUhVVTVKNXI2YVMxNmlKRzRBbWp3?oc=5",
+    "priority": 5
   }
 ]
