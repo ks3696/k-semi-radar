@@ -173,5 +173,12 @@
     "headline": "유가증권시장 자기주식매매 신청내역(유가증권시장)",
     "link": "http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261201000913&docno=",
     "priority": 5
+  },
+  {
+    "time_kst": "2026-12-01 23:00:51",
+    "source": "[촉매 속보] 거시·정책·수급",
+    "headline": "증안펀드 납입 개시, 실탄 20조로 늘린다…투심 살아날까",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1LOFJwLTd0YXBNYm5tZi1sZ2Fta3lBMVM2MDAxckN5QVFDLU5FcGo5N29iMHU1SEZHU2tvN3VEeUNVOWRoM2Mzd05XM3AzVzN6cVQ0RTlVcWxQZ2JyTUR6NC1xXzZSZFk30gFuQVVfeXFMT3YyeElwUGwyVDFVb0wwZWJZZ3lnNS14cTlmOURpejRzY1RMNUdGQkM2X1NRVkR3NEVuVkFMaHNsbjZHSDUwQnE1Uzhkb1VsX25OaEc1U2NvbmxXTUo4U3dEQmxjbzBRakdobVprYnc?oc=5",
+    "priority": 5
   }
 ]
