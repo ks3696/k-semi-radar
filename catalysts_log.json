@@ -2,20 +2,6 @@
   {
     "time_kst": "2026-11-30 12:22:26",
     "source": "[인포스탁]",
-    "headline": "로봇/ 스마트팩토리 등",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-30 12:22:26",
-    "source": "[인포스탁]",
-    "headline": "삼성전자 'CES 2027'서 휴머노이드 공개 기대감 지속 등에 상승",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-30 12:22:26",
-    "source": "[인포스탁]",
     "headline": "이재명 대통령 추가 원전 건설 검토 발언 및 대만 탈원전 정책 공식 폐기 소식 등에 상승",
     "link": "",
     "priority": 4
@@ -2797,6 +2783,20 @@
     "source": "[촉매 속보] 반도체·자사주",
     "headline": "\"HBM 가격 150% 올린다\"…삼성전자, 실적·주주환원 쌍끌이 기대",
     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBJOUNIVlg1SkFQTWxjVWxfSEk4MjNxOXR5WlcyaWRaWGluN18tdHFaOE9neFg3VXpoZ0k1YkUxVTBMQU9YaTRQbXRlQ201eF9CZ2R2UmhjdThyUQ?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-01 09:00:51",
+    "source": "[촉매 속보] 연합경제",
+    "headline": "KB증권 \"삼성전자 메모리 수요 둔화 징후 없어\"",
+    "link": "https://www.yna.co.kr/view/AKR20261201030900008",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-01 09:00:52",
+    "source": "[촉매 속보] 소부장·증안펀드·수급",
+    "headline": "증시 살리는 20조 증안펀드, 대출금리 자극하나",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBfUUY0bTdEUmt1dUJKaWpPVEdveUlPOEs5YjlXcFFOZVd4QVIzWE9FRXhKT3RIcms5djhELWEzSzhGUnNUdGd6NlRTS200UnMtQ3ZmRzdqOWVERXBwNUxuZzQ1YmZsWnVUZmc?oc=5",
     "priority": 5
   }
 ]
