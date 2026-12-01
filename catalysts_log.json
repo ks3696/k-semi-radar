@@ -2,27 +2,6 @@
   {
     "time_kst": "2026-11-30 12:22:26",
     "source": "[인포스탁]",
-    "headline": "이재명 대통령 추가 원전 건설 검토 발언 및 대만 탈원전 정책 공식 폐기 소식 등에 상승",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-30 12:22:26",
-    "source": "[인포스탁]",
-    "headline": "오세훈 시장 '한강버스 허위사실 공표 의혹' 경찰 소환조사 소식 등에 하락",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-30 12:22:26",
-    "source": "[인포스탁]",
-    "headline": "[인포스탁 테마분류를 통해서 상세한 기업개요 및 테마개요/관련종목 확인하시길 바랍니다.]",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-30 12:22:26",
-    "source": "[인포스탁]",
     "headline": "[특징 종목 : 코스피]",
     "link": "",
     "priority": 4
@@ -2797,6 +2776,27 @@
     "source": "[촉매 속보] 소부장·증안펀드·수급",
     "headline": "증시 살리는 20조 증안펀드, 대출금리 자극하나",
     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBfUUY0bTdEUmt1dUJKaWpPVEdveUlPOEs5YjlXcFFOZVd4QVIzWE9FRXhKT3RIcms5djhELWEzSzhGUnNUdGd6NlRTS200UnMtQ3ZmRzdqOWVERXBwNUxuZzQ1YmZsWnVUZmc?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-01 09:15:34",
+    "source": "[촉매 속보] 연합경제",
+    "headline": "[속보] 반도체 11월 수출 630억달러…역대 최대 실적",
+    "link": "https://www.yna.co.kr/view/AKR20261201035700003",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-01 09:15:35",
+    "source": "[촉매 속보] 소부장·증안펀드·수급",
+    "headline": "코스피, 5300선 회복…美 훈풍·증안펀드 기대감에 상승세",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0yLW1YWWFBT21VTjJmUEh4Q2Iwc0JldHhORlZnMDFTZk5YbHMzNEVmeV9DdFVkTy1aOTBlWUt4ZjhPY1U4YVNZUG9qazQtTVF6RGEydzNoUDRNQQ?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-01 09:15:35",
+    "source": "[촉매 속보] 소부장·증안펀드·수급",
+    "headline": "증안펀드 기대감에 증권주 급등…“단기 트레이딩 전략 유효”[오늘 나온 보고서]",
+    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9BYXJGTzdMY19ySG1CR29DNUFWMkpiRVc5UmtSUUZEcVlWanVfZDlvaW96SFlVeGNaQmwwNnc0UXhwbl9TMFJVdEZEaklDWkZUcEE?oc=5",
     "priority": 5
   }
 ]
