@@ -1,2802 +1,499 @@
-[
-  {
-    "time_kst": "2026-11-30 12:30:57",
-    "source": "[촉매 속보] 반도체·자사주",
-    "headline": "SK하이닉스, 자사주 매수 주문량 2배 확대…하루 70만 주",
-    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOQmpxelFEVjhEbGVGdTAzVHVFREw4aXJ2Rm1VTWd5ZFR3SWV6d05OVlBxZURuZXhZZXRDWUV4aVMxMXNNQlE1S2RFU2RiZjVUR01GdFBHY3Flak9ibjE0ZEdlTmt2cmh2Z2J3R3EycnVHWFFCTTQzR0RpcXVROGNxZmJGYXR3Zw?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 12:30:57",
-    "source": "[촉매 속보] 반도체·자사주",
-    "headline": "자사주 매입 한도 완화 첫 주 '효과無'…하이닉스ㆍ카카오, 추가 매입 안했다",
-    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZ1FDNU5kYzhpSmhmV1lmN0U2VUJXLWRWR2NsMUgwUlFUaWp6X3B4QnpvaWxfOEd5amZ5UzFPUllNckVlX2loVmxITV83Tkw3T3M1Zm1nVWFSbW0xbGtWNC1UWFhpZU9LWGhSOG03NEJpVFRGcUVPWGh4UnFxeTY3YUwySQ?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 12:30:57",
-    "source": "[촉매 속보] 반도체·자사주",
-    "headline": "[연금] SK하이닉스 매일 3천8백억에서 7천7백억원으로 자사주 매입 늘린다... 금융위 자사주 매입한도 완화",
-    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTmtOT2VraXhxeVA1ai1wMXd5ZUota3pTM3lveElsd1oycUoxc09xc2JrdGRnZG5OeDJFS3cwQVBBcXc5Y2R2R3pRSklnUS12WTJaWXJMeHJLYU00SHhCMEtLN1FEOFo0dzc3eXpEak5PV25LcWV1dTJpZjhMVl95cUN3QVZQZw?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 12:30:57",
-    "source": "[촉매 속보] 반도체·자사주",
-    "headline": "SK하이닉스, 자사주 하루 매수 주문량 2배로…주가 하락에 대응",
-    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9OeVVjS0ZJY09BbTU4QmVmZVU4ZFpZQlVzZ1NfOV9uWFNyM2VkVl83UG5TVms0REQtQmJ5T095T2wwM1JVNk9sa3NpZldtd3V2YzJiTnYtYVJZaUlKMHVQcVVYMGQwSHp6akE?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 12:30:58",
-    "source": "[촉매 속보] 반도체·자사주",
-    "headline": "주가 급락에 자사주 매입 속도 내는 SK하이닉스…하루 매수 주문 70만주로",
-    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBaRC05Z09VZ2M0dEp2aVRSUVAzcEJrOWNlNmxwNWxZR0ZEenJpRVpwbkVqSXd2ZjFNTGt2c3ZEQXZPZHNMSGc3Q2FHZ20wX18tXzNzOTN3?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 12:30:58",
-    "source": "[촉매 속보] 반도체·자사주",
-    "headline": "삼성전자·하이닉스 급락에도 매수 기회?…지금 주목할 투자 신호",
-    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9lVmNRU3BiY3JhVmZuSmFmbW1GYk92N0J5N1Y5Qk03Rld5N0xBaUZEY3pqUVp6RUxyOGF5S1EtdFZVRzJ6TzhQUElsb01aNGNMSDR0OXpEWUJxSGdYS1ZWQdIBeEFVX3lxTE9UR2VCZE1BSXJDTFpXZkMtRHFWYkFGdm5BVkJzcjJjOFh6bGxyeV9mMGZqNkpnWkNHNkFySjZSMGdTbHZ6SkMtVGhhUF80ZXNLVTY2Mjc4OXl5OWJfbUFXZzQzYVRYU2JkOTRJWnZqUjB6YjB3eWFUWQ?oc=5",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-30 12:30:58",
-    "source": "[촉매 속보] 반도체·자사주",
-    "headline": "‘통 큰 매입 결정 기다립니다’…자사주 매수 한도 풀었지만 반도체 대형주 참여 아직 ‘0’",
-    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBUQ0JjNm45bG5lVkFrMEZrbmZwV1F2QkdkcEV4YVh6X01iZWZkbl81dS1uTjVZVEFFUllqQTZZdUFDdmhicVNYZ29FckJscVJ3?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 12:30:58",
-    "source": "[촉매 속보] 반도체·자사주",
-    "headline": "디케이앤디, 자사주 19만주 소각 완료…10억원치 추가 매입 추진[공시]",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1vUHdRT3dNQlE1cVBadF84MVo5MU0wSURfRE5ISnI1QldwbDVvUHRHZ2w5aldoUFhYRFhSMFl4bmhscldLcndTek5OUVcxSVlVS0JpdVEzUTloZw?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 12:30:59",
-    "source": "[촉매 속보] 반도체·자사주",
-    "headline": "AI 데이터센터 투자 확대에 이수페타시스 수주 급증…삼성전기·대덕전자 눈여겨 봐라",
-    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1JeXlDZGhqYV9YeGtvSWNqbklERDFORG56clREXzhKNWs5N1ppZWR3Qy1qSjN4dDhuSFZhNTg2RFRoQXRMQU1mZmlqd0t6azVmaGI1VWpfb0JaeWJUSXd1aXFha3hqcU1UeXlTX3R0djROTkXSAXdBVV95cUxOSHlLRE4yMlNEaWRGNUFvMU9URFFaQjd1VUlTdmQzVG9BRlM0dkVzUWs1blFIMUtLV3hDcVZWelJxQS1XNXBiYlduVV9EOUh6Z3NWdjAtT2l2WHdvZFduZ0lQMzRHVk50WHhOeXdWTmRXYklnZU1wcw?oc=5",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-30 12:30:59",
-    "source": "[촉매 속보] 반도체·자사주",
-    "headline": "SK하이닉스, 밸류업 이행 현황 공시…100조 주주환원 재확인",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBwT0xZVWpNSktvR0c0c0NMUFlEb09FdkNRV3NFX2NsNDZ5T2pYOGx2Wkd6X01YU3o4OFk0TjFlWXpTQm9rWHJtUl96c0RmUzFMRkhXODYxeDl6U1BUbF96dlZwT3dzQVgzNFV3cmZ1QmM?oc=5",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-30 12:30:59",
-    "source": "[촉매 속보] 반도체·자사주",
-    "headline": "삼성전자·SK하이닉스 급락에 매수 고민…전문가 \"아직 바닥 확인 안 돼\"",
-    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1LZTNYYnVJeGV6NVQ4VUJaNG14MDQxaW5XeXBZUDVya25CR3ZmX1Q2UVAtNGZnSnR2QUs4WXBHQTEwRHB0aUJ5bFNmdGh2aUM2OFlicjQtMmZ3Ylo5Y19VVdIBeEFVX3lxTE5ybXk4WmwyRzE1QnByNUZOc25Oa1YzMkNhRnJBU1U1ZVFOZmpJalVCR1BDRGF3aWZXbnRoc3VYNzN4N3ktRWdSSmNCcUdid09wZW51VDZDelFMT2RfTDh4Z1hDUUdoZ1ZHU3RvNjJkZWUzSEhrSXlLSw?oc=5",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-30 12:31:00",
-    "source": "[촉매 속보] 반도체·자사주",
-    "headline": "삼성전자·SK하이닉스 메모리 장기계약 확대…마이크론 공시가 짚은 재고 위험",
-    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaTB0V0RSbFBXOG5raHcxZDR1N3QyQngxaXZpNkN2SV9mR3NRcjQyZmVFRmVOWEdNNERRRzBKQmpKUjRWZFR3NVpzUGhTV2hZSjRvNEtaUU82dFN3T0VTZlkyVUF3WTc4cUFheENaaVBKUlEtcjFHb2llLWRORkNRb3VuTWFNdVhl?oc=5",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-30 12:31:00",
-    "source": "[촉매 속보] 반도체·자사주",
-    "headline": "증시안정 위해 상장사 자사주 매수 한도 완화",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9kT1hHQ21vQkU1bE9aLUptWDhBMHFmX0Q5Z0FRbER6dWRiSmswdWhUYmhUbnR6MmRya29xQ1AyWVk3SHFoc2N2WUhfUEJnQWJObHB1U00wanJUWDA?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 12:31:00",
-    "source": "[촉매 속보] 반도체·자사주",
-    "headline": "김동선의 ‘자사주 공개매수’ 속내",
-    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBYZmJWR2t2dnJKY2dILTVkMkxnUHhicEdKNk1Tc0FUWVE1VEl4c2xJTnMzeVMtTXBaelEybjljR0VOTDFQb0t5blhhUVd4em4tVXhtSjYzTFV2SUZQU2lKd3c5R1JKenBocDhv?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 12:31:00",
-    "source": "[촉매 속보] 반도체·자사주",
-    "headline": "자사주 한도 완화 첫날 매수신청 33%↑…증시 버팀목 될까",
-    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5VdjBNQVJiQmJ5ZUpiRlBCOVdhVE53SWJXVnF2VU4wZUxNenQ3dWstbjVCVEdZS2Qwa0dqeGVMdXhlVnlOSHpJUkFQRGxCT3RhR0xKRHZ0YmltampIUVN4RG1RNm8?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 12:31:00",
-    "source": "[촉매 속보] 반도체·자사주",
-    "headline": "나노, 경영진 4명 6만3489주 장내매수…자사주도 전량 소각",
-    "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9fY0QtU1puaVVwcWQ4SERpa2xoX19hWXl6clBoQ1IyTVIxaWp6d0kyT3MxOE5hSHpkX3NFN2Z4dnBmTGMtaEE?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 12:31:01",
-    "source": "[촉매 속보] 반도체·자사주",
-    "headline": "\"삼성전자 다시 담아라\"…증권사들이 꼽은 12월 유망주",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBLc2Zrdm5hR1pqbXQ3NDFfQVlYYzZlN2k2TkFRM1pfekZSb0pONkpiREdmNTNyaUV3eExuYWFDUmtEdmdQempmWEw2cXg0M3ZuNHdFTktIWERCQQ?oc=5",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-30 12:31:01",
-    "source": "[촉매 속보] 반도체·자사주",
-    "headline": "SK하이닉스, 자사주 매수 2배 확대·추가 취득 방침",
-    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQUWI2d21wcVBlWk5ic0Yydk01THF4NTQ1aU9WOGpFdFI1cU44Uk5PVEtDZ25hM3hXNkQ3YWM3cDZrVDFKUjY4TTVMbXUwTHBzWUVObzlRd3JLa2hIQjNiUlU5dDFrWHg3V0tPQVRNSUdnUktPdWFrSTkydEd6U3pzaW42Q1VwbDctSGd1c3doOHBtVDA?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 12:31:01",
-    "source": "[촉매 속보] 반도체·자사주",
-    "headline": "자사주 풀매수로 코스피 방어?…결국 삼전·닉스에 달렸다",
-    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBXTHk5YmtGaksyVE92dUlJVkdjQWVsTUVOTGlLZGJPMzY0OGc4eXVDLTFPcDY2NF96S0U0dF9Ndlh0elVjVzFvN2hKVU44Vk8xcUtmaGxXOWFlTUxGdEZFMHViTEFtYTJ4R3ZFMWJGYkdjRXM?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 12:31:01",
-    "source": "[촉매 속보] 반도체·자사주",
-    "headline": "자사주 매수 한도 풀리자 제일기획·한화오션 등 매입 결정",
-    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBfTGI0OG1ZNzZ5U0tBekVJLXVVUnZWd2hzNmZMN1drMEJlTy1RMDRfekNVTXFYeXZvQ0FWTUEzNUZ0eXgtc25rWUhmY0dOSXl5bnlYZnozcjlqQ0JYRThvOEQ5cmFaWmE4Q2c?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 12:31:02",
-    "source": "[촉매 속보] 반도체·자사주",
-    "headline": "SK하이닉스, 2026년 3분기 경영실적 발표",
-    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1RbWFPRmUyMjltVDdGN0JoYnVham1kVHJuLWY0NmxVYUxMckNGWTl3NUdDcFlma1k1RTBwZmFZNWVPb25oQWpPR09BRkFxMEM1a0NzYlhwR3hmcFFCdGFoallB?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 12:31:02",
-    "source": "[촉매 속보] 반도체·자사주",
-    "headline": "키움證, SK하이닉스 목표가 180만원으로 하향…\"연말 조정 후 반등\"",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE95SG5QbWRjRzBNWmo1U21ydUtfbkFSQnhIUnh3R0o2ZjcxMVRWaUhpQ0dZbW1HcFljUlcyZHRZR2pmYnhPQlZXN0R0ODZUbEtDbUdsU0lwTjhjaGdNRExOZmNUUW9xbFk2TFBUTFhQUFA?oc=5",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-30 12:31:02",
-    "source": "[촉매 속보] 반도체·자사주",
-    "headline": "‘롤러코스피’에 버팀목 될까…오늘부터 자사주 하루 주문 한도 완화",
-    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ReGVTQmhtZ1JIT01ndEFXTTRiMEQweW5WUzlHam1rTzhYQlA0di1aM2xMRndXZmNlUFQzZVgtbFhCcnZXbWVSTnFSNzloMkx4VkE?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 12:31:02",
-    "source": "[촉매 속보] 반도체·자사주",
-    "headline": "자사주 매수한도 풀었지만 신청물량 31% 감소…SK하이닉스에 매입 여력 집중",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5pWkpGVFpYbEVKNVhwWTMyWE5XblZQei1tMEU0VDgwY3JPc0piS3RXbHljRE9HUy1OZXJfS3JucUNKbE5UZ0cteVF5MXNqZFBvQXRxZV9MTkRwNTc1Q1VFeDdGOEs5TExSVGg5ZXFsMzTSAXBBVV95cUxOaVpKRlRaWGxFSjVYcFkzMlhOV25WUHotbTBFNFQ4MGNyT3NKYkt0V2x5Y0RPR1MtTmVyX0tybnFDSmxOVGdHLXlReTFzamRQb0F0cWVfTE5EcDU3NUNVRXg3RjhLOUxMUlRoOWVxbDM0?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 12:31:03",
-    "source": "[촉매 속보] 반도체·자사주",
-    "headline": "[칼럼] 자사주 매수한도 완화, 급한 불은 끌 수 있어도 시장의 신뢰까지 살 수는 없다",
-    "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5wVFNTcUwtV0ZXVzhIUjZZQlBSWFU2NlVnb3g3RlI1OVpsR3ROQ0FJemROQ1FmWVpRcTBHcjdyV0xqckN6NlE?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 12:31:03",
-    "source": "[촉매 속보] 반도체·자사주",
-    "headline": "SK하이닉스 목표가 '천지 차이'…노무라 470만원 vs 모건스탠리 160만원",
-    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBieFBPRGhBOGY0UUpTRlJSTXkzVzlHZk0zcjRWNDltbTk5SjYtaV9zNVJzQmVGdDBUWklhYzFUUnNDMUpRcDNCMk9ydmQ1U3gzVnc?oc=5",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-30 12:45:29",
-    "source": "[KIND 거래소공시]",
-    "headline": "[유]휴니드테크놀러지스 자기주식취득 신탁계약 체결 결정",
-    "link": "http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261130000389&docno=",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 12:45:33",
-    "source": "[촉매 속보] 연합경제",
-    "headline": "코스피, 4%대 급등…매수 사이드카 발동",
-    "link": "https://www.yna.co.kr/view/AKR20261130090000008",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-30 12:45:34",
-    "source": "[촉매 속보] 반도체·자사주",
-    "headline": "초고수들, 삼성전자 두고 엇갈린 선택...보통주는 팔고, 우선주는 담아",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5CMlNmanAwNWRfZS1GY3FiV25FTFYzVFVwTGxVUzByajJzcG1lSEJPc1pKQWQ5SVJpM3dURlBSbnBXdFdhM0pYNGtHdmZxZFM4S2Q3bG5xdlhZdw?oc=5",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-30 12:45:34",
-    "source": "[촉매 속보] 반도체·자사주",
-    "headline": "[속보]코스피 5,100선 돌파…삼성전자·SK하이닉스 급등에 매수 사이드카 발동",
-    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1FMjdaLWFQNHp2d3RaV0VHQW5VdzdNOW5YU19raHF3eUl3R1RaWE95YlBxSzYxZmZRZzhZeXpIbHJlNmYtSHpUZlR5Ym5lSy1JdTltb202RGFmN0RUNTlVLQ?oc=5",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-30 12:45:34",
-    "source": "[촉매 속보] 반도체·자사주",
-    "headline": "300만원하던 주식 100만원됐다…초고수, SK하이닉스 순매수 1위 [주식 초고수는 지금]",
-    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5zNzVpMjBPODRuZzRUcmdKY0dHN2NEYTNyN0hqd3N2OVVDQW5KR05XODBjN2lQUHBnc2xuTU93cGJZTTNuRU9WcFJXTlp1ZGhKVkHSAVNBVV95cUxPWUFUZVg0NUs4QVU3QmVUbU40cTNCczR4Z1ZkSVQyejVWaGJwRXVOX1U5NWkzY08xR3pPTWJTQ1BjT2FaM2hHVG5kdzZoVElLUlFDQQ?oc=5",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-30 12:45:34",
-    "source": "[촉매 속보] 반도체·자사주",
-    "headline": "금융위, 자사주 매수 한도 3개월간 완화…증시 하락 방어",
-    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbm5ORGFQV2xFR2VsRE9IckpOaUlfTEtwMHZXV2JjTDAzdEFmM2VfT0VBNUZtWF9OSUs4VkxhUW1nOXM0RUc2emZGY20wM3lMRWljS3hfb1dLUDRwNGY5RkNlN0h6LU9ueEdaNFY1S0o5akYyZ1F5NGdJeEttRGtMLWhSdmVKTEo0?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 12:45:34",
-    "source": "[촉매 속보] 반도체·자사주",
-    "headline": "SK하이닉스, 자사주 매입 속도 2배로 높인다…주주가치 제고 강화",
-    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9GdkFNNlZaN2Q4N0FZb09vY00tNlA5M05vR29jUy03d3BVYU1ONTEzT3hKWnFlRzJWMzV4RUVPWjQtT3I1ZV9TWjA3aW94blpWNDRQZWtfcG5Sb0hYa2ZvazNydw?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 12:45:34",
-    "source": "[촉매 속보] 반도체·자사주",
-    "headline": "SK하이닉스, 2026년 2분기 경영실적 발표",
-    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5MMlgyWEpJNjBrakc1SXhabGpuejEtcTVMTWJXM0tWNzh4SEg0UnVXQU5HQTNhd3FIa2xRNWZhRE9pdXI5TGstYWFueFVXRXZuZmx6NEl3THlPM0s5bGZYZ2tn?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 12:45:34",
-    "source": "[촉매 속보] 반도체·자사주",
-    "headline": "SK하이닉스 주가 하락에 자사주 매수 2배 확대 : 기업·산업",
-    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1fZHpTdnVXSXRDYnI1cEJFWUxOOUQtUDUzZzB2d3RCRHVsYS01V0p2RndiQldJdXdkOXYtQ1BfcFdMSmhuSVVGNWhVZw?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 12:45:34",
-    "source": "[촉매 속보] 반도체·자사주",
-    "headline": "[공시] 11월 30일, 코스피 상장사 63개 종목 자사주 매수 신청",
-    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8yUVUteE5vTlBWTXNZVjQyaklzSVRpYjVrVGRpZHhaUGVya2EtTlZzOE4wT0FUbk5SZHA3RFVqSHdGX2phOEJnLWN5RGJoTHNuYkFGYVBfZTZ1a3I0bzBzN2J0VVdrRjR5ZEE?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 12:45:34",
-    "source": "[촉매 속보] 반도체·자사주",
-    "headline": "정부 `증안펀드` 즉시 가동 준비·공매도 3개월 특별감시·자사주 매수 한도 완화",
-    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9NWWVXOW1xdFVpQjNBSFlDX3lVd0owZEdjNm41M2VaNEp4N1JHZnJpSzlqNG05SXl2Q3F0M1ZmMUliWjQ2c0RsRXNnXzloT1dXN0VGTXpoSXV2OWg0TV9USUFn?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 12:45:34",
-    "source": "[촉매 속보] 반도체·자사주",
-    "headline": "식스플래그스, 내부 임원 자사주 매수에 9% 급등",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE12OWMwem1mZkRxUlluSkVZc1lpY3hQQ0ZHd1A3RlkyYk12RWw3R0xMZVZyQ1FjTnVjNzlWbnJITGp1TzlwelFEMWxULWE1U2hyUm55MW1KSUtja2pNS095Wi14RGtpTE85R2Nlb2VUSVrSAXRBVV95cUxPRDE5LUtiTzNyUmNWT1dUQkt4bm9RbUk3TF9IWU5QbTRoVm1yMGJyWFNVT0xuZ25PTkVyUVZMNTd2RkVHMUFyd0lOM0lfTVJvU2RZeTU5dGZzakRyZHhOSDFnbzB1bmhLbUtlSFBvZ29aWUt4Tw?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 12:45:34",
-    "source": "[촉매 속보] 반도체·자사주",
-    "headline": "[공시] 11월 30일, 코스닥 상장사 73개 종목 자사주 매수 신청",
-    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5iNWlITHpvbEIyaFVnT1JKZW9MQVRzZ0dIVWtvZm5yNnJqcU1leWJ3czlrRV9EWkpVT3ZtTENvQ1hLVkdrTWN3VFZiOGY5WlBKZThFdTU3ZUwtZ2pMWnlPS2FpSkdZOGJYR2c?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 12:45:35",
-    "source": "[촉매 속보] 소부장·증안펀드·수급",
-    "headline": "증안펀드 가동과 코스피 상승까지 이시각 주요뉴스",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBiWjFPd3dGZDhLMEJ5cFI5ZUs2Z24zczRmYkFTcnhQTjF6cFVWLU5KQ25pMHJvR2VBTGFseHg2TGpVSC1McVZLZUZIY292Z2ltcUd0TTB0eU43c3ZiQ0pzS1hCSUJXYTZLcUlYdU9zcU3SAXRBVV95cUxORUhseElDaDczcWlpbldOMGV4N0xPZG5WUFJ1TWlqcFVVazZVTl9FRmQ0RU41QXVKNjMySHRVZlctQXJ0aDVuSzRwTE1QOTdsNXE0LW5LanJjN3VDMmhQX0ptb2JPUllwVmhxNVRBWmZjMXFmSg?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 12:45:35",
-    "source": "[촉매 속보] 소부장·증안펀드·수급",
-    "headline": "[개장시황] 美 반도체 랠리·증안펀드 기대감…코스피 5000선 탈환",
-    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9ZNWx1Tlk5cXJLWXlkaENreDJVbWJ0d1k5MkUzb2N6VlgyeFlCYkdNVW56NHBobEluOUJlRVc2UGhyblZKbURZWlRFeUt4a1UtR0dGcXgySl9nZWNr?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 12:45:35",
-    "source": "[촉매 속보] 소부장·증안펀드·수급",
-    "headline": "증안펀드, 코스피 단비 되나… 미래에셋증권, 8%대 ↑ - 머니투데이",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB1RHBjMnNIbHJWaFhnWGNnNFNNXy03cHJXaGVfeW8xdGhJdTMxUVNHcWdrdmp2eEZORF9TZXl1cmtMVzhKN2h5LWw5SUhKSVBqZnA3UWt1dWc4Qmk1dk1pVlR6Y2UzZGMz0gFuQVVfeXFMTVdzRFBkTnNISXA5LWFfR0doY2xzN2x0YmFyc3E2NDRrNVdVRTdfbUl3b240NGZGbElxVTYwR2JicEpaVHBTdDJ4d2VTY2F6clVlQ3pzR0tYVzRLd0ZTSGVlR2dONXpnLTFmZ2d6blE?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 12:45:35",
-    "source": "[촉매 속보] 소부장·증안펀드·수급",
-    "headline": "증안펀드 기대에 코스피 3%대 급등…4거래일 만에 5000선 탈환",
-    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9FVkloLWlXWERyNUJ5dUJUblFmcks4UEtlX3phalhsaWRmRUJ6bUpWX2FrNDIwZWloTUNobkNtOWZIbURqcHNSWGZpNjhjVGJ5OVRvMng4RktpMVlfMG9DVjR6ZDk?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 12:45:35",
-    "source": "[촉매 속보] 소부장·증안펀드·수급",
-    "headline": "[마켓뷰] 증안펀드 가동 기대감…코스피, 상승세 이어갈까",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBYcXpXOG9YUFhHUjNNY1Jha0J0V2xSaDF2RkJXVEZiUmdWRFZ0cVlia1ZUU3dFb0tZb3gtNG5xMU9Ob3hlVS1ib2llZEg2Vy1rRm1NeDI4OEdUS1nSAWBBVV95cUxQTVQ2cG9QZ1k4eGVnYVYwMXIyd2RaMU82SnpKbmV5ZmhicHowQnVlVTJfZzdIWFN3VXZoMzF3ZHA5ZmhjUlp1cVd6cHRRb1BTellPNXdrWmlYQTMzUFY5d2s?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 12:45:35",
-    "source": "[촉매 속보] 소부장·증안펀드·수급",
-    "headline": "증안펀드 기대에 코스피 5000선 회복…3%대 상승",
-    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE42WTNzMGRWdXpkV2dnZkhIeEN1QzRYUFcxdUl2R1hvYy1MTjdZSERnUVZiS0xzV1dLdEpQOW5nTmEtVV81YzVnMmtDZFBBOElieDdHWUszS1o4d1NJbGNFbg?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 12:45:35",
-    "source": "[촉매 속보] 소부장·증안펀드·수급",
-    "headline": "코스피, 증안펀드 확대 기대에 3%대 강세…5080선 안착",
-    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5sd096dHIyY09RVlZ2a28tRjlRYUN6TDd6WjRwdWhURVpGNUc2Q29kN21kWEdTNTdTMDBfeTQzX3lzc3VuLTJHR1FrQkF3cElET1VRWG8yRFRiWVRha3Q3aWhacWl1YnV0NkJqU0MyVQ?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 12:45:35",
-    "source": "[촉매 속보] 소부장·증안펀드·수급",
-    "headline": "코스피 바닥 찍었다?...'증안펀드 확대' 속 12월 대응 전략 및 추천 업종은",
-    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE8yWHhUbk9pb2wtOVR6aWJTNGx3LVlVZmFIXzBvMm5obXVFWndDcEIyR2VZX0FzRjVRVjBUQ1VrazNENHpOOEVoSUpRUG5VbWg2UGU3NHRoXzhiVGpUV3h2dVVpLUc3T1ByU1Y2b05hYnZiQQ?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 12:45:35",
-    "source": "[촉매 속보] 소부장·증안펀드·수급",
-    "headline": "“코스피 추세 반전은 시기상조”…한국투자증권, 12월 FOMC 주목",
-    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5zWWZrNDMyeTFNUGxsaU5rYlduUHg1TFJkd2dJbGRQZ1Vra0xSVzQ5LVdiVjdqT3lqYVNTTlUxeU5DSF9UVFl2U294d1NITzZQLXR1RjBkR2NyNUU1RDUtakl2aW4?oc=5",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-30 12:45:35",
-    "source": "[촉매 속보] 소부장·증안펀드·수급",
-    "headline": "코스피 3%대 급등 ‘5천피 탈환’…증안펀드 규모 확대키로",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9GN05mOGpMOXhLYVJpTjFnQWtlUDBjdTdkcXNGNzRwdzZzakVsRmZyTWkwem1lamMzLTRhRXdVNUcwczB4TUw1NVlLbDEwa2RzbU9Sb0VBV29hbVE?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 12:45:35",
-    "source": "[촉매 속보] 소부장·증안펀드·수급",
-    "headline": "10조원대 증안펀드 가동 채비…코스피 반등 이어갈까",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE53S2Z1ZEZsbUZNbHp6dkhZTFhZaTFFWnNnVUN6aVBwUU1pZTBsbzlZWl9NcHhqRXpIdWw3RkJrZVdnZXJpSWVGXy04VUtwb09DVmFMXzFEeUdFdw?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 12:45:35",
-    "source": "[촉매 속보] 소부장·증안펀드·수급",
-    "headline": "'120만닉스' 재도전…증안펀드 기대에 코스피 5000선 회복",
-    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB6TXhmOUgtaGJtai0yRE5lUVg5RWJmX2p0cDJqd3NxMmxUMnFNeFZDakpRU042cGpqeXRGQzRReGJXNTZtZEo3YzhZSExYdG1ONW9xUHV6a1V0ZFl4TFlLRl8zZ3M4dlFxZGc?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 12:45:35",
-    "source": "[촉매 속보] 소부장·증안펀드·수급",
-    "headline": "20조 증안펀드 추진·美 반도체지수 4.7% 급등…코스피 5000선 되찾나[오늘 아침 당신이 알아야 할 7가지]",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4zOVN5MGFubC14RV9OWjVOcFFBSmlPdUc0SF9HR3F2OENpQXFfTi1hbXdUcUNVT2tuMG5GallkZ1JBR2FBMXQ4dFpGX05Yb2JWS2RYbzh6LVdEZw?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 12:45:35",
-    "source": "[촉매 속보] 소부장·증안펀드·수급",
-    "headline": "코스피, 증안펀드 확대 결정 속 3%대 강세…외인 '사자'",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5ITWZFYW5mQmNqZnNKRnM3bzRyV3M0WENzSWl5RjlkNzhmNVVKYmU1TG9rLXNSTXpDbFc0MGJoRmEwelFJb2Z0V1BZSjNvRUQ1UzM1ODZZclRxazFFVnRFT2VnSkQ0WjBIcHhrWnVvZFU?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 12:45:35",
-    "source": "[촉매 속보] 소부장·증안펀드·수급",
-    "headline": "증안펀드, 유동성 가뭄에 단비될까…시장은 벌써 '들썩'",
-    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE42R3kzMVRvRjQ2eWVtdTczUGVLRFJuVkdCVEpES2l3WWVhakgtamtfcHdsdG4wVHIyZElzLW5OcVVrS0dnYXBxbVVaY1NtbE52VDROeFFXSWUxMklTSWdOeNIBYEFVX3lxTE42R3kzMVRvRjQ2eWVtdTczUGVLRFJuVkdCVEpES2l3WWVhakgtamtfcHdsdG4wVHIyZElzLW5OcVVrS0dnYXBxbVVaY1NtbE52VDROeFFXSWUxMklTSWdOeA?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 12:45:35",
-    "source": "[촉매 속보] 소부장·증안펀드·수급",
-    "headline": "“코스피 5000선 다시 뚫을까”…젠슨 황 청문회·증안펀드에 쏠린 눈",
-    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBMT0U4NmxzVFNOQjh6enNKVHlGdE1VbXdJQTlhQzFkd0RVdzNRbHlTUGF4WTZTTFFQWU54ckZLaTVBUWZiNUdzT1BmOEN3QXp4M2c?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 12:45:35",
-    "source": "[촉매 속보] 소부장·증안펀드·수급",
-    "headline": "증안펀드 가동 기대감…코스피 '오천피' 회복 출발",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1oNE5UYklvYjNQUXBtdndVdjl3XzNjWWVtUmdtcHd4QWpjNXBOa0JWcDJqUERXeF9zbmNBTUM1NUc2S0FTaW84R0lXSlYwS2RORE5WdnpITVdXRVdEMFBtYmNxTTNuajJOam5rN2FDVjM?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 12:45:35",
-    "source": "[촉매 속보] 소부장·증안펀드·수급",
-    "headline": "증안펀드 기대감, 코스피 장초반 3% 올라 5000선 회복...외인 순매수",
-    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1KWHVFTlJsdU9OanpnV2tpeWRkVUNjZWlWQnY0ZG56RThHSHpKejYwRTl3cENxbVdSbzIyOGZWdWo1bllkSWlHZlFhR3AxUFVpYkhlTVZzdVl6amtYcmdzcUFOQzJYXzRCTjRiUzNJRkdCZw?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 12:45:35",
-    "source": "[촉매 속보] 소부장·증안펀드·수급",
-    "headline": "증안펀드 확대에 코스피 강세…5,000선 회복",
-    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5TMFROSGx2VFBNbGxkMTZPQ3ZjS1EtUldVaEJXNnBZVzlhNVF6YW5SRF9vdkQyUXlUZkphQmdXYk4tbGVqWml5dmxoWGVZMU9FNm40QjlRS0tYN3NJTjFMZlZ5VUQxRDA?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 12:45:36",
-    "source": "[촉매 속보] 소부장·증안펀드·수급",
-    "headline": "“증안펀드 가동 기대에 외국인 매수”…코스피 3% 급등, 5000선 탈환",
-    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9WaVNwanJ1azZKLTNDOWRlWWlXSXNEMGptZ1NUNHpPYnhDWmZZNnFaNlVBZ0pZc0hXU2F1a3hEek9iWnY3UzB1UWZIVkpxUmFmdHVkdFpCSEFFMmRVYWJDRG94Tlg?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 12:45:36",
-    "source": "[촉매 속보] 소부장·증안펀드·수급",
-    "headline": "코스피, 5000포인트 회복… AI 투심 회복·증안펀드 기대",
-    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOYzVoUkNRRm02dHhZMXpHLXFUV1hJX2RCbjRJUl9RQjUybktUZlpvUzVNeTl5TXVKd3RPTmlpeW0wWnVUbUFJY19hQXFjdllTNzRfek5hVERjeUhJS3ZuN2loZENKVHc3X3MwVHl6dWRlbUtCcWlKX0lNcExfelpaYXFnYTNkcmRH0gGcAUFVX3lxTE45d2pNVzdwajRmWUNsZE45dDEzdDAxX0lVMUxlSDZpRU55c0NhaUtsSGhJUkktSEZXaXZ6ZkNBT1JaSHA3U0F1SWVYVnRock1PRmJ4UEdXY1Z3OUZmOUpQV296alhGLUFPT2Z0Yk9EOUpSMERfdFotZGNLMXZYVUFRUFhaQ29Uc3p4aktLVWFscjhJSk1IZmJrUTVfUQ?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 12:45:36",
-    "source": "[촉매 속보] 소부장·증안펀드·수급",
-    "headline": "코스피, 증안펀드 기대감 등에 3％대 급등…`5천피` 탈환",
-    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOOUZaT3FKQUdaa1JFdjl0bHRMOFBWVDJBTExTWEM1Z2g0OXV2el9xejFHbWZhdDl0MmFTOTNtV1BydHRCTzZrSi1jVmR0alQ3U3lkQXlJR0hTQzRaWlBuV1JBblI1UkdxZHJST3Q1TnVzaVRtQlF5Tnc4bUFMQW1qSjhBUWJqaWlQ?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 12:45:36",
-    "source": "[촉매 속보] 소부장·증안펀드·수급",
-    "headline": "코스피, 증안펀드 기대감 등에 4％대 급등…`5천피` 탈환",
-    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWGRpUGZkN0wxQlFuOVNIMnVDSXgzSV84V0ZDVDZxSGRNTXNsT2RlT2tFb0l1VjZOb0xQOFNLOEVlSUl5VUg3YzVxeDU0RGtMNDdjYkVzbHNFZUNPT3gzNWtiUHlfUVAyTmhIbkM0UXRWcHZDMTktaTFUYzl2TDFjNWNOX0xOcWVD?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 12:45:36",
-    "source": "[촉매 속보] 소부장·증안펀드·수급",
-    "headline": "코스피, 5000선 회복 출발…AI 수익화·증안펀드 기대감",
-    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZUVtSzhGSk1BeWt0RWxUVENTZkxyUmUxN1dSMDVnQWc5bTF4WXV0SXJNYXN0RVUtUk5rczdYSDRvSWxNVV9lOWtYeHlUNVJxV3c0RDhCWl9fTDlZVTRycDZNc1FKeFY4M0Q1QWloNzhMMXZ2V0sxZXVuRzFtZDBOZ3FMNG1TdWRz?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 12:45:36",
-    "source": "[촉매 속보] 소부장·증안펀드·수급",
-    "headline": "코스피, 美 반도체주 강세·증안펀드 기대에 3%대 급등…5000선 회복",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBTNnlzazkwejBCUjU1MnBBM2I0Q0laU3E2amY3ZWRBOWlZZ3lNdDUzRGtCSjNrLWNzeU1LcGlkVVY4dXFBalV5SWxlQ2w3blVrbTBvRlVNVUNCU0JuWHk0eGJ1aU10R0xk?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 12:45:36",
-    "source": "[촉매 속보] 소부장·증안펀드·수급",
-    "headline": "코스피, 증안펀드 가동 기대감에 3%대 급등…4거래일 만에 5000선 회복",
-    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9EV0w1TmJpSGdXQWU1eXlkSXpHVlBxQXlKTlpwRmVqOUk4WFRaZm1IWHNiNXFNS0NHMkZkU2ZldFNycXJrV2lOYW5McHdMWV93SlV0OWRvOWpmeUs0VUhham1lbGIxQ0FVVUE?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 12:45:36",
-    "source": "[촉매 속보] 소부장·증안펀드·수급",
-    "headline": "\"구원투수 온다\" 4거래일만에 5000피 탈환…증안펀드 기대 '솔솔' - 머니투데이",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5JWHhxSl9zZlQteldlTmxnYzVILUo5bDRCUHFfSnRuTVFnSDRhUDZXT2dReFpSNElNdmRVME11dzh3ZjhmREZIdXRFcGFRSnA5YWt4UmNSY3ZWdGFVTzlUOW5UUTl6Y3JW0gFuQVVfeXFMUE96VVBBTWE1Rnp3VWRjWHFfbnd1WTNieWZkLTUyZ0VCcmxrdzV6Z3dQZ2FlX3VPbDZwSWtvdWc4am1YbDlFZmxTU2w1c0pvb3lNLWxZVVR4aTVmT2x0eWN6Yk8wcXFlRl85Q1FYUFE?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 12:45:36",
-    "source": "[촉매 속보] 소부장·증안펀드·수급",
-    "headline": "[속보] 코스피, 증안펀드 가동 기대감에 3%대 강세",
-    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcjZyUWoxOEdxSGJDZC1yWTBRSHBZbm9QZlJuRW5aQjB6R283OEEyY2tMTlFPaWtDb0xYUFBvYWxERi1Nb2ZYclZKblRsMFZJVUlkaDBJNm14Y0k3Y3B6LXJhVGZlckhTUnlXTzA5Wk5SSlJFZUFhTHpsUUExOExxYWFVRTViQUli0gGcAUFVX3lxTE4zVlZHdW5hNTV3N3o2Q2gyNktCS24xR242akxaRzNSdzQ2WEFaR2tsMDNMekNaWlVfVkZzcTJ4TkdCNkpnN0JScnI0TGppdEdwcXc3VElPWkFOd3E2MnVkelA0MWhxLTVnZWZkZEdPMHp2dEw0aDdwaFUybHc0NHVzNDBDOUhxamdzZlFZaUZJdExvWi1fWHk0NnRBXw?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 12:45:36",
-    "source": "[촉매 속보] 소부장·증안펀드·수급",
-    "headline": "[개장] 코스피 3% 상승… 증안펀드·美반도체 훈풍에 투심 회복",
-    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA3WVhibDBfNXZNa296NE5OSGVSQWZ6dml6UEZUbTU2M2xiRVA2MWZvZzFtOHF5OXJ4OXZFcnN2RmtHLUlWcFNTTlRVQzZ0cDZ1REViVWZZbkN4N2JHYWpYaTRMc3FCRGhvUnFHcDF4amo3MUcw0gF0QVVfeXFMUDdZWGJsMF81dk1rb3o0Tk5IZVJBZnp2aXpQRlRtNTYzbGJFUDYxZm9nMW04cXk5cng5dkVyc3ZGa0ctSVZwU1NOVFVDNnRwNnVERWJVZlluQ3g3YkdhalhpNExzcUJEaG9ScUdwMXhqajcxRzA?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 12:45:36",
-    "source": "[촉매 속보] 소부장·증안펀드·수급",
-    "headline": "코스피, 증안펀드 기대감 등에 3%대 급등…'5천피' 탈환(종합)",
-    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9sUGxNWDIyaGdMNUZGMVh6c284a2pyUF9CUXNlSW1FTVo3eFpxNXo1WThmekVBcGV1Z1hIVTBfOG9vWXB6UzZQTm1YdHFPQm1Wa0E?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 12:45:36",
-    "source": "[촉매 속보] 소부장·증안펀드·수급",
-    "headline": "[테마시황] 증안펀드 가동 기대·美 반도체 급등에 코스피 3%대 상승…증권·AI 인프라 강세",
-    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB3ZG1FU3drLWhSanVzV0VWaUluNW5RN21LY0VGNWo2eFVJX0VkWER6b2RtNG9ZdkJjcy10ZWRQSFNrRjlXSUxoQk5sYTVPakRiSmZOeU90UTBxeVdmMVV2cUhxbVNJNjhCeHZZbG8yYzgzSWc3Wnc?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 12:45:36",
-    "source": "[촉매 속보] 소부장·증안펀드·수급",
-    "headline": "코스피, 반도체주 강세·증안펀드 기대감에 3%대 상승 출발···5000선 회복",
-    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBDUUNLLXA3UDNNWURLZjd0b1d5TVFSbHpTTEJLN0l4Mi11TUt1NHZJNTJrMU15QmJGRmRVMXpMZVdiS3VNYkxwTDZ5Q0R0dlJYT1BnUHB6SFJGNW04MS1VMjVmVHpxX01Wc3c?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 12:45:36",
-    "source": "[촉매 속보] 소부장·증안펀드·수급",
-    "headline": "증안펀드 덕?...SK하닉 8%·삼전 4% ‘쌍끌이’, 코스피 5100 회복",
-    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1aSHZibHBvS180V1RTSzVOeDRsYmtLbnBJR3hCMVd1SUJGaWdOY0VnNHQ0bm5aNjVCMUFuUThtYXRpbjlXTzNseFFNdjM0LUw0VWxuRm1FZXhIMGNURFR3V2NIT0J3TVd1QkE?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 12:45:36",
-    "source": "[촉매 속보] 소부장·증안펀드·수급",
-    "headline": "코스피 5,000선 탈환…美 훈풍·증안펀드 기대",
-    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE43N1ZvMnQwb1FJWWxHeUhHQXRVSnVFd09BanFmdHk0dDFNUF9Ra05rd29iU182NDhxTFlZS2tjN0hURXJzdTVpYVlzNnQ3UnU4X1JmdkhrRUstV3FYa2tEYlJUUzE2SVE?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 12:45:36",
-    "source": "[촉매 속보] 소부장·증안펀드·수급",
-    "headline": "코스피, 증안펀드 확대 기대에 3%대 급등…외국인 8천억 순매수",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1xdWpVM3FWelNWcURvN29lbnNJaFItVll0ZFA0cHJNNUNkSkJJSW9qdjlZMm54UlQtTFRjbEVLWlZ2NUctYmRpWDl1RDFIRGtfRnphek5UMmhJaWtjNGI1QXpScHJ0UGpRZVkwSU9teFHSAXRBVV95cUxNSUFtNDZqLXFLWWJIUE14bE9kTHd4SXdUaXljS2Q5VVJYVDdKMWFCOVo3VTFYekZadTJ6SERHZXNKcENWRXlpSjZ0VlJsT2ZMbzZyZU11YW9tbEZKa2NYSk1PZXdKVHF3VXZIeUgzTkRtcjY0Zg?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 13:00:47",
-    "source": "[DART Tier1] 한미반도체",
-    "headline": "[기재정정]신규시설투자등(자율공시)",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130800418",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 13:00:51",
-    "source": "[촉매 속보] 반도체·자사주",
-    "headline": "美 고용·AI 실적·금리 삼중 변수…삼성전자·SK하이닉스 주목을",
-    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5YTi1ZQ1BzOTFkdExZUnNLb00xT2Q4TU1mOGRfckdDd3AxQ1UtRFRPYldCOGVrLVBIUHpDdkk5c29IR0xKeF92YVQ4bHBIUUJpR0JkNk9pU2taLW9ROVJwbkJuWlNlZnh0SjdyYnBiN2tseG_SAXdBVV95cUxOZWVoYmNZUmpQanhjTG1fS3N1X3NiZWZ0VlVXQXpWM0cxbm5MRXpwdFNrMjloZmNQN2xDUXhZTWZPNl9NTkpKV2NxNzVjWTUxcVhoMTVTLTR1NE9hT3VuV0lqRTVqcDREeWlVSE4zNEJIOERUalZmQQ?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 13:00:51",
-    "source": "[촉매 속보] 반도체·자사주",
-    "headline": "SK하이닉스 주가 급락에 자사주 매입 속도…하루 70만주로 : 한국증시",
-    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1TQnZ2eWxzU1RoSktuLVFNR2RvOV9kSmh2UnJQZ2kyVnMzZnoxVUdrbHhKMTFmOGtvVDFjM3pkNXotcDlFems3Mko0cw?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 13:00:52",
-    "source": "[촉매 속보] 소부장·증안펀드·수급",
-    "headline": "코스피, 외국인 매수·증안펀드 기대에 3%대 급등…‘5천피’ 회복",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4yTXlHLV9DLXFrdjFKZlFDS0pITFYwaFpPRXVUTjN2M1hMdmhnRUFMVGxjOGs4azBveTBnZ2dnRlpMZ01MS3lISFU5SWY3Qnd2cFRONTRxVF9yZUNRbFA3NGJuaXJEb3haNXAzOFNwd3nSAXRBVV95cUxQbWw0VzdMVlVEX1FZaXcyNjRaM0d2U1p3ZnVmTTdPSV9JOUJkS3NrTkNpa0xpWUNteVZCcldxeUtsVDgtZmh5dFNFRDFJQXNOcU5zalYybTBCZDcxeFczd0k4V3hoZmcyTmpUbEpfeWdNQTNaVg?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 13:15:28",
-    "source": "[KIND 거래소공시]",
-    "headline": "[유]한미반도체 [정정]신규시설투자등(자율공시)",
-    "link": "http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261130000418&docno=",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 13:15:33",
-    "source": "[촉매 속보] 소부장·증안펀드·수급",
-    "headline": "코스피, 증안펀드 가동 기대감에 3%대 강세",
-    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZnUzWFRLYzg4b1FCdXlJcTgzOW1aUDJmWThaeW4zOTZTOXNOR1NGWlVmSVk0MXFTZ1hkZmQ0Q3owdVAxVVRHejMyTUpwMmhyNkktbkxSWFo3Y2pkTWFWTUZ2TWczSmNINTd4TE0tLW1xb2hwU3VZNndlcFg5RnZ6bQ?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 13:15:33",
-    "source": "[촉매 속보] 소부장·증안펀드·수급",
-    "headline": "증안펀드 가동 기대감에 코스피 4%대 급등…매수 사이드카 전격 발동",
-    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBsYjBCQWh6MzFybjdHRnBPUmhJTmhXUXlhelJXSkFJUFFBeHdFRHpQUXNaWVl1SjFBdk0zOW9DVjBDVE1DOEhPN3VpMU9IV0FEUTY0Q3FR?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 13:15:33",
-    "source": "[촉매 속보] 소부장·증안펀드·수급",
-    "headline": "\"10조 풀린다\"…증안펀드 가동에 코스피 5150 돌파",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE01R0VzZ2dXN0t1cW5idE9tSy1mb1JBTlRualRmc05FeGVvZ3QtaURqQ2ttYVVkVndCZkxSMmVvbEs3YXRRQ2hHXzh5Y0l6d19RWTFxaHhpLWw4Zw?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 13:30:48",
-    "source": "[촉매 속보] 소부장·증안펀드·수급",
-    "headline": "[경제읽기] 美훈풍·증안펀드 기대감에…코스피 5,000선 탈환",
-    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5GTTRVVjRqcW5DaUJQOTBTenMxSmxiVGRNZG5qNHB4VGdfZ3diUTVnVmpvZGxiZVFWRnR3UGxmOHVqZXlISFp1OFREb1RZTFQ5SmxKUlBNQkZFOWEyQmU1aURJaHRlaGs?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 13:30:48",
-    "source": "[촉매 속보] 소부장·증안펀드·수급",
-    "headline": "금융권, 10조7600억 증안펀드 출자금 납입",
-    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBNLUxqVjEwSWpLQ1JlRkJ5bGx5RUdJcHNFcmZ2WlpaT3Rxb2NKbVM4bDNBUHAxNVhDUGEycW00Q1lORFhMMTNRY3BSNkNsYUtudDMyNm00d3p4NUNXUjhEc1hsZDc1bkxwck1yUnd4RdIBc0FVX3lxTE9VZTMwamxBbmJIak5yU1AtMG1zalFxZUpETk92eFpWN0tjY1dteEdFYXliLW1ENE83eTVvZkhTN3EzYkxEbzZJR2xsQ0xfdVFqazRqR2lGMHJaejVPX0xPcm1ucjNaNlcxT242Nmt1cGIyTzA?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 13:45:30",
-    "source": "[KIND 거래소공시]",
-    "headline": "[유]휴니드테크놀러지스 [정정]자기주식취득 신탁계약 체결 결정",
-    "link": "http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261130000457&docno=",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 13:45:34",
-    "source": "[촉매 속보] 반도체·자사주",
-    "headline": "삼성중공업, 실적 개선에 주주환원 시동…9703억원 자사주 소각",
-    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE16MURlMFdJbmxJcmR0ejJRUEoyT0ZhUzlYY2FLZU5NQy1WMGhqMXMyMDcybmN4TXVaVzRhVE4ySW8yQ0szaDM1NHh2SlQxMS1YQXdiVUFkdi1MSjVnWTA0bg?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 13:45:35",
-    "source": "[촉매 속보] 소부장·증안펀드·수급",
-    "headline": "[테마시황] 증안펀드 가동 기대·美 반도체 급등에 코스피 3%대 상승…증권·AI 인프라 강세 By 인포스탁데일리",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBXTTlETEM5T3oycUl2N1IybnMzM0VjNUNlZjVJMkRPejBBNThUZ1R3d3dUT0tPLTlkZ3c1cDJfNTlHQTFadzVOdGxWUVJIbnFXQkhjal8xSmlrZ0pneEx6ZExhS1JVZmw2Zjd0bFZtNXA?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 13:45:35",
-    "source": "[촉매 속보] 소부장·증안펀드·수급",
-    "headline": "코스피 살리기 나선 정부, 최대 20조 원짜리 ‘증안펀드’ 확대 추진해요~! 💰📈",
-    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB6UjZZWlc2M210ZDJpbzMxZTMyNnA2aWUweVBsUnJtcmlpX2lZZ3JQNDZPM2VrTVJ4bW9UYkFLMDJFYW1IVk02VnplWG5JMnZzR09z?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 13:45:35",
-    "source": "[촉매 속보] 소부장·증안펀드·수급",
-    "headline": "증안펀드 증액 기대감에 코스피 4%대 급등…5150선 탈환",
-    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5SV09qTDV1dlFDYnFLb3NYb1cyX2VfOUJhWUdFUk1Qa0dMUDBYZWRqTHZMUkM3ZHlqRUFDNGhTS0M5QUVWWTlXZlZ5RE9EZFdxOEJrTDJn?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 14:00:46",
-    "source": "[촉매 속보] 연합경제",
-    "headline": "인천경제청, 청라하늘대교 '외국인 통행료 감면' 뒤늦게 검토",
-    "link": "https://www.yna.co.kr/view/AKR20261130100000065",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-30 14:00:47",
-    "source": "[촉매 속보] 소부장·증안펀드·수급",
-    "headline": "한미반도체, HBM 하이브리드 본더 전용공장 투자 446억원으로 확대",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBqUm10RHJlRjcxZ0NaazZXclJPSy1Eb3hIQUw3a2ZOcS1Oa2VvRnhsRHNxQm9YODVEUTdmTVhHU1cyRjI4c05RZkNyX0xZdS1JbV9UTnoyUnlud0VBRnlBaFp5MmY4RTFzNFE4b3ZTaXY?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 14:00:48",
-    "source": "[촉매 속보] 소부장·증안펀드·수급",
-    "headline": "증안펀드 효과에 코스피 매수 사이드카",
-    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1NOXBGQXdRWDRfNVphRVZDb3p5cFRRNWVYT2k5TlRaRHBCUVA4X3laMWlOUDV0VG5QSEhOc05CQ2E4YVZhWGp1RWFodGJYMlhTcGxOYjBvd1Z3M2pHdlhmUHROcmI1cGFCT2V3amJsWDNFUQ?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 14:15:27",
-    "source": "[KIND 거래소공시]",
-    "headline": "[코]에치에프알 자기주식처분결과보고서",
-    "link": "http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261130000535&docno=",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 14:15:31",
-    "source": "[촉매 속보] 반도체·자사주",
-    "headline": "삼성重, 9703억 규모 자사주 전량 소각...주주가치 제고",
-    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5VWDFrZE1lX0lKc1lLN0RBOHZ1dUc5bWhrWWlTRFhCc0NJZTZDTWI5aVlVWUUySzBwdWxHcDJsT2hacERhSDlRczNmWWZhd3F6MHNSRWhBdEhoV2Q5V0c0c2g0RDBVQWdZYjFHatIBb0FVX3lxTE15enQ3TnowZWpKNVdjLVNHbElFcEQ0T3NFdE1VV1ZlY012bGt3WkU2cWNUWm5iVllrS1IzUzNLSU00eUpQb3BpUGJMMFJBTkFfZVRTV0pTaXlOeVJHM0RWc0hPTjFkTE10aFh1cUR5UQ?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 14:15:32",
-    "source": "[촉매 속보] 소부장·증안펀드·수급",
-    "headline": "코스피 ‘증안펀드’ 기대감에 외국인 1조원 유입…매수 사이드카 발동",
-    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBxWHRnLUVzMzdObGEwcWZNZENLbzB5RVJhVkhPTWcwdGhuTzFhU2trUml2RlpyUElTTFUtRnVIYVdaTEtMN3VKb21aVUlVZXJ6YUROanVKak44bE9OT2VxNmM0Wm1DcEE?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 14:30:42",
-    "source": "[촉매 속보] 연합경제",
-    "headline": "증안펀드 규모 확대한다…기존 10.7조원 오늘부터 납입(종합2보)",
-    "link": "https://www.yna.co.kr/view/AKR20261130074052002",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 14:45:32",
-    "source": "[촉매 속보] 연합경제",
-    "headline": "부산 아파트 건설현장에 외국인 360명 불법고용…12명 송치",
-    "link": "https://www.yna.co.kr/view/AKR20261130109600051",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-30 14:45:33",
-    "source": "[촉매 속보] 소부장·증안펀드·수급",
-    "headline": "코스피 4%대 급등 …증안펀드 규모 확대키로",
-    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE45STcxVWEza3BZUUMwOHYzbi15U21hNHJ0d0g5Vks0UmxSV3FkVGVJM2ZNWEpJbEFJM21OSFVtcXRCejliMU5YTVloVXhuQmJfUVNNbnJ2OTV4cjZJU1UzaG01Rl93QQ?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 14:45:33",
-    "source": "[촉매 속보] 소부장·증안펀드·수급",
-    "headline": "증안펀드 기대에 외인 귀환…코스피, 4.7% 상승 5100선 탈환",
-    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYjVnNG0zRW5zaEJuUldVTEZSVlBXbzhaS3ZId2Rlb2pLLVRoMkNFRXRVYWZMdWdXZEs5NUZVVGJpX0hOdk9kWFJiN0FmWjl2Y1VJLU5CaS0zbm03Y19JUnZVY282TGloNW5VZWtLbV91aFlnRWdoSmVLaXdRSWFJQklWT09Fc0Nw?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 14:45:34",
-    "source": "[촉매 속보] 소부장·증안펀드·수급",
-    "headline": "증안펀드 기대감에 코스피 4%대 급등…매수 사이드카 발동",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ZQ1NIVjdYSEg4ZVNoRGl1VzNab0RQWGxFaGFjb25PbnVROVZUUHBhTEtRZjFsUnhYYUR0alRNR2dVcUhTMV85Q2J3YmNJWGxnRExITXRGTGdYZFpveDVpcGFSMS1nQkdT0gFuQVVfeXFMTTQyOGV3TEhFcWlkV2RMTW8zOE5YdDNmU1owN0hIQnhyVXhFenZpRGdJdlpFU3gxSnUyQjhZWjBEUVM0SUFaYnZFNnVrdTlIMks4TjhNYUZmVDQxZERkbjJiR2V2TkhTWlFqZnBzaUE?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 14:45:34",
-    "source": "[촉매 속보] 소부장·증안펀드·수급",
-    "headline": "\"10조 풀린다\" 증안펀드 가동에 증시 들썩…개미들 '환호'",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE01R0VzZ2dXN0t1cW5idE9tSy1mb1JBTlRualRmc05FeGVvZ3QtaURqQ2ttYVVkVndCZkxSMmVvbEs3YXRRQ2hHXzh5Y0l6d19RWTFxaHhpLWw4Zw?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 15:00:44",
-    "source": "[KIND 거래소공시]",
-    "headline": "[코]비아트론 수시공시의무관련사항(공정공시)(주주가치 제고를 위한 자기주식 소각계획 안내)",
-    "link": "http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261130000581&docno=",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 15:15:29",
-    "source": "[KIND 거래소공시]",
-    "headline": "[유]신일전자 자기주식취득결과보고서",
-    "link": "http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261130000625&docno=",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 15:15:29",
-    "source": "[KIND 거래소공시]",
-    "headline": "[코]동방선기 자기주식 취득 결정",
-    "link": "http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261130000604&docno=",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 15:15:34",
-    "source": "[촉매 속보] 반도체·자사주",
-    "headline": "[공시 Pick] 휴니드, 30억원 규모 자사주 취득 소식에 장중 10%대 급등",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE80QzFpaGxuUkNJQXZJRm5VRW1KTnBpTnIwWXBEV2Y3dUhKeDFuU1BEYnZWbzBnNVEwNDBKWVpmUjNoOTd1VVZ4RnJWb2djQ3VoVUhOU3lXcVQwMVpNSEE?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 15:15:34",
-    "source": "[촉매 속보] 소부장·증안펀드·수급",
-    "headline": "코스피, 반도체주 강세 ·증안펀드 기대감에 3%대 상승 출발",
-    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5kNWI3Zk5yZjBLLVhHMWE5UHYxSklacGpvR2VhN2loRm9rRU5oMXhPa2ZxcFhIU3AtNW5pdmlqMTZ2VHJsbU9lZzgwaFdfZHYwT05vQWhn?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 15:15:34",
-    "source": "[촉매 속보] 소부장·증안펀드·수급",
-    "headline": "코스피, 증안펀드 가동 기대감에 5% 가까이 급등...매수 사이드카",
-    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZnUzWFRLYzg4b1FCdXlJcTgzOW1aUDJmWThaeW4zOTZTOXNOR1NGWlVmSVk0MXFTZ1hkZmQ0Q3owdVAxVVRHejMyTUpwMmhyNkktbkxSWFo3Y2pkTWFWTUZ2TWczSmNINTd4TE0tLW1xb2hwU3VZNndlcFg5RnZ6bQ?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 15:30:40",
-    "source": "[KIND 거래소공시]",
-    "headline": "[코]에스트래픽 자기주식취득 신탁계약 해지 결정",
-    "link": "http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261130000574&docno=",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 15:30:44",
-    "source": "[촉매 속보] 반도체·자사주",
-    "headline": "하루 만에 SK하이닉스 매수한 초고수들…바이오·로봇 '팔자'",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBnbndtXzlBdVdFQlk1aUVxb3kzX3F6bzZPRUFiRC1ETTFMMjFOYUtKR0JiMFVBTmg2VUIxZkJRVG1xcUljWkppT1lHUlRnVkZhRzZDVVM2Z3Qzdw?oc=5",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-30 15:30:44",
-    "source": "[촉매 속보] 소부장·증안펀드·수급",
-    "headline": "\"증안펀드 규모 확대\"…코스피, 외국인 '사자'에 5100선 넘겨",
-    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9Qb2pYSXpKQUJwNXNKZ3M2b0RVTkJ2eHgzN3l6RmZGVzF2VmRxNlRpNE1uMVl4UWhrWC1QT3Nva1ZENEdaRUtlSzB3MnMzcEVoYVVwc1RCRWd0Q0lq?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 15:45:31",
-    "source": "[KIND 거래소공시]",
-    "headline": "[코]PN풍년 자기주식취득결과보고서",
-    "link": "http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261130000708&docno=",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 15:45:31",
-    "source": "[KIND 거래소공시]",
-    "headline": "[유]카카오 자기주식 처분 결정",
-    "link": "http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261130000659&docno=",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 15:45:35",
-    "source": "[촉매 속보] 연합경제",
-    "headline": "코스피, 증안펀드 기대감에 6.2% 급등…'5천피' 탈환",
-    "link": "https://www.yna.co.kr/view/AKR20261130129300008",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 15:45:36",
-    "source": "[촉매 속보] 소부장·증안펀드·수급",
-    "headline": "코스피, ‘증안펀드 증액’에 외국인 순매수…5천선 훌쩍 넘겨",
-    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBxWHRnLUVzMzdObGEwcWZNZENLbzB5RVJhVkhPTWcwdGhuTzFhU2trUml2RlpyUElTTFUtRnVIYVdaTEtMN3VKb21aVUlVZXJ6YUROanVKak44bE9OT2VxNmM0Wm1DcEE?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 15:45:36",
-    "source": "[촉매 속보] 소부장·증안펀드·수급",
-    "headline": "코스피, 증안펀드 기대에 6.21% 급등한 5,221.17 마감",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBLX2NDQXZEUmFHdGR6clQ1bkpxMElVb0JWdUdOdndWZWR0bWpPbERlWXV0T3ZpeUIwTGJ1bnpIeFZsRmpZLVhqSGdFbFcwRm9FNFVFV0FpWlcxbXpNUDJVTXp0QXFiVThUNXdsUG4yTHLSAXRBVV95cUxNZEJYZlczVEdKOEh2ZzZjT1dldTFURV83NUJPUGpBRU8xVmw4enYxSlF3VnprVzVWc05iT1JkOExBaHJ0bzRYbWlxdFFseG9naGx6MFVGdEZreUpfR2s2TWlJS2w3LTFKclZDWW0xbUItR1JOMw?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 16:00:43",
-    "source": "[KIND 거래소공시]",
-    "headline": "[코]티엘비 자기주식처분결과보고서",
-    "link": "http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261130000775&docno=",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 16:00:43",
-    "source": "[KIND 거래소공시]",
-    "headline": "[코]유니테스트 [정정]단일판매ㆍ공급계약체결",
-    "link": "http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261130000732&docno=",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 16:00:43",
-    "source": "[KIND 거래소공시]",
-    "headline": "[유]SK 자기주식처분결과보고서",
-    "link": "http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261130000748&docno=",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 16:00:48",
-    "source": "[촉매 속보] 소부장·증안펀드·수급",
-    "headline": "[증시 레이더] 코스피 6.21% 급등 5,221선 탈환⋯증안펀드 기대감에 3일째 상승",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE40ZWZPTmZzYWhfZ2ZnOFRWRTNaN3FXQnB0UzNfR0E3dUdrRnIzZE9RUHI0NWtDNjBxSWRvWUZzUEtkcF9TYndZUkJGODBYWnlyaWtkZmZZUWdsaVBObENj?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 16:00:48",
-    "source": "[촉매 속보] 소부장·증안펀드·수급",
-    "headline": "[속보] 미국 기술주 강세, 증안펀드 기대감···코스피지수 5,221.17로 마감",
-    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE8yYjhWbDBzS3RBTHFFSVhnX19GYlJwVnFwbXNtX3ZpMUh3Tll3endYZzg2a2paLXNGQjlpdm5vZVRyVGljdDRwb1c2RGo?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 16:00:48",
-    "source": "[촉매 속보] 소부장·증안펀드·수급",
-    "headline": "모건스탠리, 내년 코스피 목표치 9000에서 7000으로 하향...“증안펀드가 ‘구원군’ 될 수도”",
-    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQaXlMOEdnc2Y3SWEySk1ZYU1JckJPeE5qWThsVjllamRSR1VlSWZuQUJESGxoeV8yS2JWc3hncXBZX3owVXQwZEZJdmNBVGRnOTB4eEJWTnNyVkFEMlNCVklGVW95U3BlMmZjT0ZrYUFvQV9nXzhWVUlBVmtqZ3NJMFZqMmdsdE160gGcAUFVX3lxTE42clRoOU5ySUtrM1VVQTBHam1BMTZndzF1a0owY0V2ZEpLUjhRaEJUYVdfSkpxVUxjckNyUy1TNi1JeXpZdVdBbHpJQXc4OGpyS2JLUkV5M1RjU3BXUkNzdDJZY0dWZHpxMDhzeGRxdjYxbjFRR0w4UURSZ0VXNkt5MXlmc25qamxfc0hsRUJqTXV1U2pWSmtyMlB3cw?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 16:15:33",
-    "source": "[촉매 속보] 연합경제",
-    "headline": "외국인 '3개월여만 최대' 2.8조 순매수…삼전닉스, 7∼11% 급등(종합)",
-    "link": "https://www.yna.co.kr/view/AKR20261130033251008",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-30 16:15:34",
-    "source": "[촉매 속보] 소부장·증안펀드·수급",
-    "headline": "증안펀드 추가확대 기대감에 코스피 5200선...외국인 2.8조 매수",
-    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9RdWo5bkdFclI5V2E3SGEwNmJPOTNZbE5DcFBPR2JSdVV5OUxVd2hOR05IVHduemx4RklTcEVEN1ZZcFZfaUtWQ2QyM2dGa1RtZjFEaEhjLVBrRHljdGFtR1htalI?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 16:15:34",
-    "source": "[촉매 속보] 소부장·증안펀드·수급",
-    "headline": "\"美 훈풍·증안펀드에 날았다\"…코스피, 6%대 급등해 5220선 마감(종합)",
-    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9IbzM5OGFUUG9fMUVtMmE2VDc5UFAxMGtwU1lKd2RyazN4OGZmZHh0MTl2OThTYmI4SXNzZXVWb2JsVmlLaDM3RlFzNkdZazU1NnhuOGJMSnN0V2dzbkZoVNIBeEFVX3lxTE5VOTBSYm5qeGJ5WmhHZUdIaHBSNVRmN19XOTBIMjZaVU1wU3VQV1dDMWNVUDloVVAtd1RhNFpXME91OWowM3hhT2FCNW1jV2U3a3VMODhoUzFadS1BOUNBQ3JIcGdaMUtLSTd0czR2Q01tSVlVbUltWg?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 16:15:34",
-    "source": "[촉매 속보] 소부장·증안펀드·수급",
-    "headline": "증안펀드 확대 기대에 코스피 급등",
-    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBaaENEYWJNTjhZTEhlMllJTDBvM1V4b1FiQjRlb0YzX0ZKa2ZBNzFqel9xTzlLMVRwVGNjTUVUcWhBcGxMdG9OTHNFZXZXWERNLVpLN2ZpZWxzbV9mTzdaX9IBYEFVX3lxTFBaaENEYWJNTjhZTEhlMllJTDBvM1V4b1FiQjRlb0YzX0ZKa2ZBNzFqel9xTzlLMVRwVGNjTUVUcWhBcGxMdG9OTHNFZXZXWERNLVpLN2ZpZWxzbV9mTzdaXw?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 16:15:34",
-    "source": "[촉매 속보] 소부장·증안펀드·수급",
-    "headline": "한미반도체, HBM 하이브리드 본더 전용공장 투자 446억원으로 확대 |",
-    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5CdUpMMjZUcUlSSTlPUGJrUXllR1ZtSEE4bWtXUkZPMkxBQkN3QkNwN2JwdFZpOWJ0M29ySGcxOVY5Nkotb3Jxa05uQnptQ0RLdDhJN1U3Qzd4ZUNFNExBQXdacjg3OVhEODZWRGlyclhsYk1f?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 16:15:35",
-    "source": "[촉매 속보] 소부장·증안펀드·수급",
-    "headline": "[증시-마감] 증안펀드 기대에 코스피 6%대 급등…외인 2조 순매수",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1zTHlQOUtvZXJLbFFqYlNJYkhER2d5aGp1WDJESXNVRlhQeUJQdHBhb2xGLThOX3h3R0tzSS1yTS11dXNhZWFrSlJWRXZzVE0tbEhOZG81eHJQU3FUOFFvaHEwcDNtRDdTSERQNnBwcDg?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 16:15:35",
-    "source": "[촉매 속보] 소부장·증안펀드·수급",
-    "headline": "증안펀드 기대감에 들썩…코스피 5200선 돌파",
-    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9Ya2tOYVJPMi1QdXRTTXJ3MlA4a1dULW1tWlNGU1NXQVkzTFUzTnRmYUVHdWMwRjd4d1I5OFA0R05IQ3d4VXlOU3ZYaVcxRnFnZFlr0gFYQVVfeXFMTUdjdExBVzZuei1XYjdrU0trd1d1RUtvLU12Nm5hcVhwNk5YSDNrUW1Ecjgtelp1TW16SmJOcjZXT0xhcHJsQ0sydEw1alp2V3A5SG5TZVlFdA?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 16:15:35",
-    "source": "[촉매 속보] 소부장·증안펀드·수급",
-    "headline": "코스피, 증안펀드 기대감에 5%대 급등…5100선 돌파",
-    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1UQzRpamRCTHBOZ2xuX0hLaENlWThBWi1EQjBSTlVHYmhFQWJPNXJ3OHJ0aEVMUENzRkoyVHpCbVlJVW9mV0RWbkhmSjVRVzR4SXp4TVZJa1RaOTJldloyVmt5YnBCRm5kSWc?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 16:15:35",
-    "source": "[촉매 속보] 소부장·증안펀드·수급",
-    "headline": "증안펀드 규모 확대한다…코스피 6%대 급등에 5천피 회복",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE92VjIydk1XVWVPVVYwQ3IxM2F4OUhWU24tVnJNMFpka0p2UUJWeVNFYWlOUGpWaUl5aDFMWUIzQ3VkbjFnREVWLWhLeGl3OUMxdFBrMlVXWld2UQ?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 16:30:43",
-    "source": "[촉매 속보] 연합경제",
-    "headline": "증안펀드, 유동성 가뭄에 단비될까…시장은 벌써 '들썩'(종합)",
-    "link": "https://www.yna.co.kr/view/AKR20261130063351008",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 16:30:43",
-    "source": "[촉매 속보] 연합경제",
-    "headline": "코스피, 증안펀드 기대감에 6.2% 급등…'5천피' 탈환(종합)",
-    "link": "https://www.yna.co.kr/view/AKR20261130137800008",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 16:30:43",
-    "source": "[촉매 속보] 연합경제",
-    "headline": "\"외국인 늘어도 내국인 고용 감소 증거 없어…생산성 향상 미미\"",
-    "link": "https://www.yna.co.kr/view/AKR20261130138000371",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-30 16:30:44",
-    "source": "[촉매 속보] 반도체·자사주",
-    "headline": "[시황발자국] 11월 30일(월) 마감 시황 : 매수 사이드카 발동 속 코스피 5,221선(+6.21%)·코스닥 736선(+3.89%) 폭등 마감! 외국인 2.8조 역대급 폭풍 매",
-    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZnJhQW1PMjdkeUU1RnNDLW5QaTdtV091S1A3YmJYZ0pGMlJZQ0pSNzdrellUM0haNTM4Vjg0MmpwajNPdER3NkNyY0ZNeHN3a2ozaHRHTjJwTXNSd2NNZ1FvQVB4MkhmUGhyZ1RpcDdXQ0Uxak1PY182NU0tWXdZTzhZaU9iQjYw?oc=5",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-30 16:30:44",
-    "source": "[촉매 속보] 반도체·자사주",
-    "headline": "삼성전자 7%·SK하이닉스 11% 급등…외국인 2.3조원 집중 매수",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5FeUdDQy1HTVBlaF9lOUR2WW5yWllkYU1Od252Vlp4a01TaThqZkZ3RTg2REhtTGcwN1dYZWxoMHVJdDVQYUZuUWxOdjNjZ2lmeS1ZRzRFZzc2M0JtLW1SaWtvRUVhUmtsd1hMOV9KQmLSAXRBVV95cUxQb09IMjQxc3VKV29RSWRkQkd5UnBETTRHOUxLU1VZVmFjM3ZQQWdTZkF6eXROM2M4ZnBqZWMxR1ItbDZpUGt6VlJ0bmVGU2hqYkhVM085Rk1qV1QybldPNmdBbGM5em5rRnFfUnJ5SElrZE9jTQ?oc=5",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-30 16:30:44",
-    "source": "[촉매 속보] 반도체·자사주",
-    "headline": "실적 회복한 삼성重, 자사주 전량 소각… 10년 넘게 중단 '배당 재개'는 언제쯤",
-    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE54VURGWjBYNmU5YWlKV2l6cnNnTjVyTmhnN3pxQkV3dmhHNEtBU3dXSFI1cFY5bEhjWnloN3NVT29aaTJTSmtjeEV5bzFjR19jd0EtNUF4Z1kzZWhyWkRSS0pheS1Rb1U?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 16:30:44",
-    "source": "[촉매 속보] 반도체·자사주",
-    "headline": "코스피, 외국인 '폭풍 매수'에 5200선 탈환...삼성전자 7%·SK하이닉스 11%↑",
-    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBOMVpXS0JDNVI1amhyZm9kQVpaTVY5Uzk0UU1zM19hNy03ekFrV0JpQVJfWGp5Qlo0SnpEc2szSmJ6SEdKUXQyVmplVmsxb0pJOC12ZnhZb3RQQkJIZnZCT3hpWlEzY2lwN2hHVF9QWVlvcEnSAXdBVV95cUxNZHVNTTRORmNLV3ZNREFGWFNaMTdRQTNrTnBXTEl0UlU4bjM2cTN5ak02ZFdsTG8xQVBfS2VSZVVIaFB3LUhQTDJhTWkwVFYtbEsyaEVBMU1RazJTSmJ2MFptRk9oSllDNk9tTWFRVEhCUk1OV19HVQ?oc=5",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-30 16:30:45",
-    "source": "[촉매 속보] 소부장·증안펀드·수급",
-    "headline": "코스피, 6.2% 급등해 5천2백선 마감‥\"증안펀드 기대감\"",
-    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5VejNZeW54LWJyMS0wR3U4NmlBeGRoeFkxYXlwaVZYRE9GSTJkbUN3YmlLR0dnWEl3WW13WHBKODdESGNKa2EyamRTMEQtWmtodU4tZlhxN2tVVEwzNjJ1akJ1aTdLcFo1djN2MkdJSmg5MFVx0gF0QVVfeXFMUE1RRG14YUprVWRWMlRBbkE0VkxxemYxdkF5X3BJS09KSFROMGItSTg4OHp3TU5DOGd6ZEVaczlVVkdwT2lsYWs4NEY5ZnlGcG01Vlg3cWZFeE8yWWVUY1hoSFA0emhxbVZnRElaZFVxS3NuNjM?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 16:30:45",
-    "source": "[촉매 속보] 소부장·증안펀드·수급",
-    "headline": "코스피, 증안펀드 기대에 6.21% 급등…5000선 탈환",
-    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE91RVVEYkc3TGZMX2xsZWVmdFhsNnBtaW5lTE43b0tiMzRxSUY4endFN29POGRYNGl4ZFRUNFQtUmJEQmQ0cjZqcVUzUmYtUmJsTnBuSHp6UUVKbEdmWGdsVTVJcFhDamZFMHRteW1QTnJsOW_SAXdBVV95cUxQWTBKSkNkNWRSdnhTVWwtOFlZdkpLVGFGY1FTLVF1N2psUC14eXNOY3ZpcVA0NVc4cXhXb0ZsUUNyYjgxYXJRSDZ6Y0pBRzlWZ2hjeFYwNDIxWkwyM2JlcmVieXZUTHlmOExhSl9aWFl1cnhscjgzcw?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 16:45:33",
-    "source": "[촉매 속보] 반도체·자사주",
-    "headline": "삼성전자 7%·SK하이닉스 11% 상승…외국인 매수 폭발 : 금융",
-    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8yNzd0TmdMeUdKTUtWX241R1h5bXFvcXgxN0dBZVYtZ2R2Yjdob25XY3F5UlBJZUZTUGpMMm5kR0FoazJucHBRRU0wOA?oc=5",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-30 17:00:46",
-    "source": "[KIND 거래소공시]",
-    "headline": "[코]에스트래픽 [정정]자기주식취득 신탁계약 해지 결정",
-    "link": "http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261130001057&docno=",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 17:00:46",
-    "source": "[KIND 거래소공시]",
-    "headline": "[코]대원 자기주식 취득 결정",
-    "link": "http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261130001038&docno=",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 17:00:51",
-    "source": "[촉매 속보] 반도체·자사주",
-    "headline": "SK하이닉스, 자사주 일일 매수 주문량 2배 대폭 늘린 까닭은",
-    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBmdzZ4T2xKMVZ3dEYzcWFWVm10d2Zhd0tlaGR5LW41OFJqUEdOaktOUWdVQmgxRmxUcDV5Ql80bk5lLU9IT2k3YW1uQkJoUHp2eWQzTURKc3lfWExqMTBuR9IBeEFVX3lxTE1wRlktb1JkMDIyNHBDSWZGU2pVcHJNaEhkYzA4QkpoTlRNYUlQek1BdXBiTUkzUllOZ3JXX0duUE1XVjZsYWl1MmFRRm5fSjJVTm9YNlVMT2k0WndlNVBRU0lfdEg0Z3JERFV0d3BzVTVOWTNwRGZQeg?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 17:00:51",
-    "source": "[촉매 속보] 소부장·증안펀드·수급",
-    "headline": "코스피, 6% 상승 5200 탈환…증안펀드 가동 기대감 반영",
-    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1ZRG5ITi1UamVaUEV6N3pMMlVUVWZ1TGNuemI4MTQ2aUlyRzlKbHZ3bkpyVlVZNkdra3BTR2l6Y3JublVWOUlvMG95SnJLUQ?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 17:00:51",
-    "source": "[촉매 속보] 소부장·증안펀드·수급",
-    "headline": "10조 납입 시작한 증안펀드는 코스피를 구할 수 있을까···SK하이닉스 11% 급등",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5lWkk3LV9NS1Q1bHh4NHN0NEFxQWZueVhuUlBuSmt4bEt4cDNCb3NXNlFDSDBOc1VwWVd2VlZLSjFhWkp3VUJqUmJnaERoZFZzc2cwNThFcFE0UdIBX0FVX3lxTFBRWFJhbVM3THBGdW9hem9CelhZS0g3em5ycE51NFUtVXZ1UjUxTWh2cGUtTWMtOF9VTnQ0ZE15MzIxRzFjMzY0cU8tSFB4bzdyWnRYeEd5dEYyNHRPVDY4?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 17:15:32",
-    "source": "[KIND 거래소공시]",
-    "headline": "[코]HPSP 자기주식처분결과보고서",
-    "link": "http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261130001093&docno=",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 17:15:36",
-    "source": "[촉매 속보] 연합경제",
-    "headline": "외국인 오토바이 불법배달 1천명 넘게 적발…\"명의대여 수사 강화\"",
-    "link": "https://www.yna.co.kr/view/AKR20261130149400004",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-30 17:15:36",
-    "source": "[촉매 속보] 연합경제",
-    "headline": "증안펀드 확대 시동…증액 규모·공적자금 투입 여부 주목",
-    "link": "https://www.yna.co.kr/view/AKR20261130146200002",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 17:15:37",
-    "source": "[촉매 속보] 반도체·자사주",
-    "headline": "외국인 2.9조 ‘폭풍 매수’에 코스피 6% 급등…SK하이닉스 11%↑ [투자360]",
-    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1sanJLcHpaS1F4WWtCZ3VSZ2lCeDE5LTlLdlNXUXJXMkFidzA1SXVaaUowOFM2eUF2TWxMdHNOMi0yanlTTUw1WnlHQVpaM3U2ZThjWlhB?oc=5",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-30 17:15:38",
-    "source": "[촉매 속보] 소부장·증안펀드·수급",
-    "headline": "코스피, 증안펀드 확대 기대에 6% 급등…5200선 회복",
-    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5ZamxIclNfOG1fS1JEMXdiSzhOX2pUa3dpSVE3RnhsU210TUpUbXZYc09WMDB4Y0cyWm1fVjNrOHEzUEMzbUlTT2RHbzhsUmNacHRWRkZKc0wtYXI1RkVCNg?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 17:15:38",
-    "source": "[촉매 속보] 소부장·증안펀드·수급",
-    "headline": "코스피 6.2% 급등…‘증안펀드’ 기대감 덕? 외국인 2조원 유입",
-    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBPMmVORjhscVNlYTNYN09NWEtUcF9ScFJqNlRDN1lDdEJEeWRlUDZ3SGdKTDlPWjQ3cEQzeXh6QzRhdjcxY0JPV2ZDYjdEUFc1bHdsNnRLUE1CX2Q1dk10VFFPYzRORlU?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 17:15:38",
-    "source": "[촉매 속보] 소부장·증안펀드·수급",
-    "headline": "'증안펀드 랠리' 코스피 5100선 넘었다…외인 1.5조 '사자'[장중시황]",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBhOWdjcHNTWTR5U3JLUXl6VjlVSUNZRklNWGxQeEJKU3FPcnRrUDhMLXBKbjRIdVJCU1hHRXFpOF92ekJsZVBjeGRDaEY5Q2ZaYlNRZmpiVjVPUWZFM1pn?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 17:30:38",
-    "source": "[KIND 거래소공시]",
-    "headline": "[유]현대모비스 자기주식처분결과보고서",
-    "link": "http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261130001176&docno=",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 17:30:38",
-    "source": "[KIND 거래소공시]",
-    "headline": "[유]신흥 자기주식처분결과보고서",
-    "link": "http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261130001157&docno=",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 17:30:41",
-    "source": "[촉매 속보] 반도체·자사주",
-    "headline": "삼성전자 7%·SK하이닉스 11% 상승…외국인 매수 폭발",
-    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4tQU9YWDN1M0Y0ZXJ4UWJUMDZ2d3E3U2tjdGlYTXZpcTBoNFM4cENUSzBHVXlDQlBIMHNndXB3azdYOEhIb0VOT0ZVbU9lV1V1STIw?oc=5",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-30 17:30:42",
-    "source": "[촉매 속보] 소부장·증안펀드·수급",
-    "headline": "코스피 6.2% 급등…증안펀드 규모 확대한다",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9fOC0tQUlDVFlNNElYUzNfZDlHUFl5NFlSaGNlRUFuQ01ESkJLaGdQcVU0OFJmTG9QZTdSUEduZDBaTmE5dTlVUm16Tng0NDlVeFZYN3IzLTMydFk?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 17:30:42",
-    "source": "[촉매 속보] 소부장·증안펀드·수급",
-    "headline": "증시 구원투수된 증안펀드…코스피 랠리 재개 가능할까",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9HUUNaZUNzTUJxRDF6YjFoVGt3SjhWczVxOUFqaEVkSlFQaTRZYmQxRkpPLVpNNERQd3JETmJuNXgyZG42c1FUc19XcTAxUXJBSDlPN3gyOVhUdw?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 17:45:30",
-    "source": "[DART Tier1] 리노공업",
-    "headline": "[기재정정]신규시설투자등",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130901213",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 17:45:31",
-    "source": "[KIND 거래소공시]",
-    "headline": "[코]SG 자기주식 처분 결정",
-    "link": "http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261130001195&docno=",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 17:45:31",
-    "source": "[KIND 거래소공시]",
-    "headline": "[코]리노공업 [정정]신규시설투자등",
-    "link": "http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261130001213&docno=",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 17:45:34",
-    "source": "[촉매 속보] 연합경제",
-    "headline": "케이위더스, 외국인 인재 취업·정착 돕는 '코리아드림' 개최",
-    "link": "https://www.yna.co.kr/view/AKR20261130155100371",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-30 17:45:35",
-    "source": "[촉매 속보] 소부장·증안펀드·수급",
-    "headline": "증안펀드 가동 초읽기…정책 자금도 반도체 쏠림 우려",
-    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE40T1hDdnhCRGV5UUNRaWxTMURDd25wT0VRSWtFa2pGQVRNbUg2Y0gwdVRJYWFMakE1MlhfZ2RQVXlzc2xNdW94dTFZamcwbDJhZm9EV0pKMkNRbGlLeUMwNw?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 17:45:35",
-    "source": "[촉매 속보] 소부장·증안펀드·수급",
-    "headline": "코스피, 증안펀드 기대에 6.21% 급등…외국인 2.9조 담았다 By EBN",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1YNU94Z1JqcHVDeXlLckZsUFk3RnZVX3BBZ0tvNVJwdjR3UGxCNWNndHJEM0dGMGVyR3FSNzJtV0RQZEJleHBvb3ZCMFNka1hhbTJiOVg3RGk1d2VDVzNvRnowWDltWXJ1dkd1RmNYamQ?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 18:00:48",
-    "source": "[KIND 거래소공시]",
-    "headline": "[코]SG 자기주식처분결과보고서",
-    "link": "http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261130001228&docno=",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 18:00:51",
-    "source": "[촉매 속보] 반도체·자사주",
-    "headline": "코스피 5,100선 돌파…삼성전자·SK하이닉스 급등에 매수 사이드카 발동",
-    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1FMjdaLWFQNHp2d3RaV0VHQW5VdzdNOW5YU19raHF3eUl3R1RaWE95YlBxSzYxZmZRZzhZeXpIbHJlNmYtSHpUZlR5Ym5lSy1JdTltb202RGFmN0RUNTlVLQ?oc=5",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-30 18:00:51",
-    "source": "[촉매 속보] 반도체·자사주",
-    "headline": "\"게임했더니 삼성전자 주식이?\"…SK증권·넥슨 이색 이벤트",
-    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0tMnNMc2tJaEllSTE2azcwWmw3V2tmX2NwWElIemU2T19HUlJPemtma0JwWEp0ZnlDTHlDdmhVLWlnMFdvSWFZRmNJU0VZcTdSaUhRRUdJVzBhUEwx?oc=5",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-30 18:00:51",
-    "source": "[촉매 속보] 반도체·자사주",
-    "headline": "[강관우 칼럼] 외국인 8200억 '순매수'·하이닉스 자사주 주문 2배…반도체 반전 '1막' 올랐다",
-    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5vel9ocFFDRHZVaTdtUUFRbGpOa1FPV3hpUnd6YVFGZ2UtdVhRV2pRcHhzcW5HS3MtWjgyRE9DM1NLUnl1Z2dHeEZDYldsMmZyY193THFDVnY0UXJXelMxN2JJcUwta2g2ZC0tdHcwTQ?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 18:00:52",
-    "source": "[촉매 속보] 소부장·증안펀드·수급",
-    "headline": "코스피 6.2% 급등…‘증안펀드’ 기대감 덕?",
-    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBPMmVORjhscVNlYTNYN09NWEtUcF9ScFJqNlRDN1lDdEJEeWRlUDZ3SGdKTDlPWjQ3cEQzeXh6QzRhdjcxY0JPV2ZDYjdEUFc1bHdsNnRLUE1CX2Q1dk10VFFPYzRORlU?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 18:00:52",
-    "source": "[촉매 속보] 소부장·증안펀드·수급",
-    "headline": "[속보]'증안펀드 기대감' 코스피 5,200선 가뿐 6%대 급등…외인 2조 순매수",
-    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE56SG1SLWg5WDllcG4tM3R2LUJzQ1pNc3Q4Zkg1RDRpNnZrakI0T0xDblV6eW1ldEJlczM0d3FkbFNhR0RCSHlacHZab1RvcUlIMk11cG9GMFEtNTNqQkF1eA?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 18:15:29",
-    "source": "[KIND 거래소공시]",
-    "headline": "코넥스시장 자기주식매매체결내역(코넥스시장)",
-    "link": "http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261130001246&docno=",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 18:15:29",
-    "source": "[KIND 거래소공시]",
-    "headline": "코넥스시장 자기주식매매신청내역(코넥스시장)",
-    "link": "http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261130001248&docno=",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 18:15:33",
-    "source": "[촉매 속보] 반도체·자사주",
-    "headline": "[IB토마토](공시톺아보기)9703억 자사주 소각…현금 한 푼 안 나가는 이유",
-    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5nSlA2eF9uaEFrUkN2ZDJLSlNnMmcyeGhGT2hWOVFJVWRoOWJVWFNobmo5OXBibXFsNk9semp3MTUxT1dCOTVuRjcyRHdFdE40amZNRkRUWXlYRGJFWWpoYw?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 18:15:34",
-    "source": "[촉매 속보] 소부장·증안펀드·수급",
-    "headline": "증안펀드 가동 본격화…코스피 ‘들썩’",
-    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1NWU1fSTVLZmt1cVhWcnF1aEpsMzVPN0drM2JlRTlOVDJzbktCalJXS1VENGVOb3ZfdTZrVlp5ZHZPUkQtWlZBaFVZM211ZWFlRUs3ZEhkZmF0V1pWaUdJdjN6SEFjQXczcTNOUlR0SFVkT1k?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 18:15:34",
-    "source": "[촉매 속보] 소부장·증안펀드·수급",
-    "headline": "증안펀드 기대에 코스피 6% 급등…5천피 탈환",
-    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5JVkp0QWlBZUVpNGJjU0tHZmYyZkdhcW5wa2MxR1ZnXzFqUGVwTUo0QlhDNHVvODk2QkdYdEZzS0pQRFpNOGpmUFlua1dWa0tzY3pJ0gFYQVVfeXFMT19TWUZQQ3RLbllSdW9SLXJBeWhURnBDa3BmWmZGcVNvdlRLWERGMXhGS3BBMDc1aEpWcjd2OHFVRmxFd1ZHVkEtNHM4a3g2TzY2Y2V2T1RWTg?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 18:45:32",
-    "source": "[촉매 속보] 반도체·자사주",
-    "headline": "SK하닉, 하루 70만주 담았다…상장사 자사주 전년比 4배 증액",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBHRnM0anNvdzlBdU5oM3ZkYWlVRm1GVHhlR1NFNFpBYkVoMWNYU0hSZUg0XzNHOWI4ckYzRkRRQ3hnZmtnMmNCbU9WcU1DX0FqUEVIaTlESllkQ0F3Ynpj?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 18:45:33",
-    "source": "[촉매 속보] 반도체·자사주",
-    "headline": "삼성전자·삼성전기 양매수 1·2위 폭발! 양자보안·로봇 급등장 속 지금 담아야 할 핵심 차트 타점 (11.30)",
-    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNNU1jc0hIMVpNeTZfSnB2eENxUmNpaVNLM0JfMXRQTUlkWDZhRk1GODNTLVk4R015ZkdCdEt1SFNEc1ZtYUF1N0o2ZUpIVk9IeVVhQ3k0LUtuZHBic204NW5tVEFTQVBRXzdITTBLbDkxUlBfQmlRRUMza2lRVmVkYmJNYWNISnJMaGc?oc=5",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-30 18:52:24",
-    "source": "[인포스탁]",
-    "headline": "2026. 11. 30 18:30",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-30 18:52:24",
-    "source": "[인포스탁]",
-    "headline": "[투자 주체별 매매 동향 - 코스피]",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-30 18:52:24",
-    "source": "[인포스탁]",
-    "headline": "[투자 주체별 매매 동향 - 코스닥]",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-30 18:52:24",
-    "source": "[인포스탁]",
-    "headline": "[프로그램 매매 동향]",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-30 18:52:24",
-    "source": "[인포스탁]",
-    "headline": "[증시 주변 자금동향]",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-30 18:52:24",
-    "source": "[인포스탁]",
-    "headline": "* 최근(2026/11/26) 기준(거래대금은 당일기준)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-30 18:52:24",
-    "source": "[인포스탁]",
-    "headline": "[국내펀드 자금 유출입 동향]",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-30 18:52:24",
-    "source": "[인포스탁]",
-    "headline": "* 최근(2026/11/27) 기준)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-30 18:52:24",
-    "source": "[인포스탁]",
-    "headline": "11월30일 중국 상해종합지수는 당국의 시장 지원 기대감 지속 등에 강세.",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-30 18:52:24",
-    "source": "[인포스탁]",
-    "headline": "11월30일 일본 니케이지수는 AI·반도체 관련주 강세 등에 급등.",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-30 18:52:24",
-    "source": "[인포스탁]",
-    "headline": "일본 니케이지수는 AI·반도체 관련주 강세 등에 상승하는 모습.",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-30 18:52:24",
-    "source": "[인포스탁]",
-    "headline": "12월 초 북중 정상회담 기대감 등에 상승",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-30 18:52:24",
-    "source": "[인포스탁]",
-    "headline": "5G(5세대 이동통신)/ 통신장비",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-30 18:52:24",
-    "source": "[인포스탁]",
-    "headline": "SpaceX향 통신장비 공급 가시화 전망 등에 상승",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-30 18:52:24",
-    "source": "[인포스탁]",
-    "headline": "증안펀드 규모 추가 확대 및 자금 납입 즉각 개시 소식 속 국내증시 급등 영향 등에 상승",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-30 18:52:24",
-    "source": "[인포스탁]",
-    "headline": "국내 AI 데이터센터 운영용량 대폭 확대 전망 등에 상승",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-30 18:52:24",
-    "source": "[인포스탁]",
-    "headline": "[테마별 등락률 : 상승]",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-30 18:52:24",
-    "source": "[인포스탁]",
-    "headline": "광통신(광케이블/광섬유 등)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-30 18:52:24",
-    "source": "[인포스탁]",
-    "headline": "로봇(산업용/협동로봇 등)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-30 18:52:24",
-    "source": "[인포스탁]",
-    "headline": "고체산화물 연료전지(SOFC)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-30 18:52:24",
-    "source": "[인포스탁]",
-    "headline": "HBM(고대역폭메모리)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-30 18:52:24",
-    "source": "[인포스탁]",
-    "headline": "피지컬 AI/휴머노이드 로봇",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-30 18:52:24",
-    "source": "[인포스탁]",
-    "headline": "[테마별 등락률 : 하락]순위테마명등락률(%)상승종목하락종목전체종목하락비율(%)1통신-1.08%12366.72홈쇼핑-0.84%22450.03백화점-0.73%6060.0",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-30 18:52:24",
-    "source": "[인포스탁]",
-    "headline": "[테마별 등락률 : 하락]",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-30 18:52:24",
-    "source": "[인포스탁]",
-    "headline": "휴니드 (005870)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-30 18:52:24",
-    "source": "[인포스탁]",
-    "headline": "30억원 규모 자사주 취득 신탁계약 체결 결정에 급등",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-30 18:52:24",
-    "source": "[인포스탁]",
-    "headline": "종속회사 효성티앤에스, 노트머신 및 테스트링크 영국 ATM 사업 인수 검토 소식에 급등",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-30 18:52:24",
-    "source": "[인포스탁]",
-    "headline": "국내 최초 바이오 원료 기반 나일론 원사 개발 속 에어백 시장 공략 기대감 등에 강세",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-30 18:52:24",
-    "source": "[인포스탁]",
-    "headline": "베트남 CDMO 공장 생산 점안제 국내 품목허가 획득 소식에 상승",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-30 18:52:24",
-    "source": "[인포스탁]",
-    "headline": "네오클라우드 기업으로 사업구조 개편 기대감 등에 상승",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-30 18:52:24",
-    "source": "[인포스탁]",
-    "headline": "현대그린푸드 (453340)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-30 18:52:24",
-    "source": "[인포스탁]",
-    "headline": "메디굿파트너스 지분 인수 결정 속 메디컬 공급 사업 확장 기대감 등에 상승",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-30 18:52:24",
-    "source": "[인포스탁]",
-    "headline": "삼성중공업 (010140)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-30 18:52:24",
-    "source": "[인포스탁]",
-    "headline": "25,964,429주(9,702.68억원) 규모 주식소각 결정에 상승",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-30 18:52:24",
-    "source": "[인포스탁]",
-    "headline": "범한퓨얼셀 (382900)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-30 18:52:24",
-    "source": "[인포스탁]",
-    "headline": "수소에너지네트워크와 39.00억원 규모 공급계약 체결에 급등",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-30 18:52:24",
-    "source": "[인포스탁]",
-    "headline": "동방선기 (099410)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-30 18:52:24",
-    "source": "[인포스탁]",
-    "headline": "30.03억원 규모 자사주 취득 결정에 급등",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-30 18:52:24",
-    "source": "[인포스탁]",
-    "headline": "엑시콘 (092870)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-30 19:15:34",
-    "source": "[촉매 속보] 소부장·증안펀드·수급",
-    "headline": "수급 공백 메울까…증안펀드 기대에 코스피 '들썩'",
-    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNc2FNd192MWk4TkJ3cmRtOFBJc0dtV01jZ0pfMklzV0N6XzlsUWwwb05iY0NURnBOeEtxdjZJMXVfUlc2bEdIMHowb2dMcjFRNEtXeEV0c3RmR1NXWjQ5a1ZHeVhId3A3Mm1QdGE3ZUo4TWxHV2dqVGtNRm9fWjZSVC15ci1LYW4y?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 19:30:43",
-    "source": "[촉매 속보] 소부장·증안펀드·수급",
-    "headline": "[e마켓클로징] 증안펀드 증액 합의에 코스피 5200선 회복 |",
-    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9hWXZkUVpnSXlpeWY0UDZmRG9GYnpHc0FlWWlHSmZOR2drSVBSRUJUQm9WUlF2REFXOHAtMHJaYlk2OUF4Vl9ZV2ZvTXI4TnR5cm1LV2VkeWpJZlRlc3BCeHpNQ3BtOS1rTVlhR3FHMEhOUk1kUVE?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 19:30:43",
-    "source": "[촉매 속보] 소부장·증안펀드·수급",
-    "headline": "코스피, 증안펀드 납입 소식에 6% 넘게 상승 마감...매수 사이드카",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1SNjB2OVN0VU54R0RkamM5WkVobnpqZGpHRnVNZDA1RmFVTnV6VkZTU0Z1bG4xeWgwNGh0dng2bGlmTThaTzdOUXVFeDk3bHc4OTF3b2ZfTkZvZUs4SHc?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 19:45:34",
-    "source": "[촉매 속보] 소부장·증안펀드·수급",
-    "headline": "'증안펀드 기대감' 코스피 5,200선 가뿐 6%대 급등…외인 2조 순매수",
-    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE56SG1SLWg5WDllcG4tM3R2LUJzQ1pNc3Q4Zkg1RDRpNnZrakI0T0xDblV6eW1ldEJlczM0d3FkbFNhR0RCSHlacHZab1RvcUlIMk11cG9GMFEtNTNqQkF1eA?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 19:45:34",
-    "source": "[촉매 속보] 소부장·증안펀드·수급",
-    "headline": "[마켓뷰] 돌아온 외국인·증안펀드 확대 기대… 코스피, 5220선 회복",
-    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQ1RSTDVTaDdzOU1fNWdMQXQ3c3R5WjdsaE5UQXRmd0lLSVZ4ekxPUEVNME8taUFfVXNQTVBJQkJQTS1GQ1ZiRDhNaVRDZmZYcEJ3enQtMXN1aHBydUFHblpGQ1phdnl5MHpYN1lGOXZJNkJkeFlTNGpzMmQtQVltTHczRS1WSWI00gGcAUFVX3lxTFBfTi1FYVZRNHl5RGo2OEd3OGt6QVlRRkU5bnhGUHhMTnhEd2NCeUYteEh6Z2xYSU9sTV9aOFl2VDZTR0NjSXdWdzFnRW9ydVJieGhuWEoxbFBsN2wzZTQ1RGdQdElSa3YzMVZRTmp5aWhjVG9MTjRzdDlWTW9Ga1E0bThkLWlaOWs0WVY5bTJHdU5qbUJUQUNUU1dpSQ?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 20:15:29",
-    "source": "[KIND 거래소공시]",
-    "headline": "[코]큐리언트 공매도 과열종목 지정(공매도 거래 금지 적용)",
-    "link": "http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261130001297&docno=",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 20:15:29",
-    "source": "[KIND 거래소공시]",
-    "headline": "[코]아이엘 공매도 과열종목 지정(공매도 거래 금지 적용)",
-    "link": "http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261130001298&docno=",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 20:15:29",
-    "source": "[KIND 거래소공시]",
-    "headline": "[코]KH바텍 공매도 과열종목 지정(공매도 거래 금지 적용)",
-    "link": "http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261130001300&docno=",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 20:15:30",
-    "source": "[KIND 거래소공시]",
-    "headline": "[코]우리기술 공매도 과열종목 지정(공매도 거래 금지 적용)",
-    "link": "http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261130001301&docno=",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 20:15:30",
-    "source": "[KIND 거래소공시]",
-    "headline": "유가증권시장 자기주식매매 신청내역(유가증권시장)",
-    "link": "http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261130001296&docno=",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 20:15:30",
-    "source": "[KIND 거래소공시]",
-    "headline": "코스닥시장 자기주식매매신청내역(코스닥시장)",
-    "link": "http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261130001295&docno=",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 20:15:30",
-    "source": "[KIND 거래소공시]",
-    "headline": "유가증권시장 자기주식매매 체결내역(유가증권시장)",
-    "link": "http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261130001286&docno=",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 20:15:31",
-    "source": "[KIND 거래소공시]",
-    "headline": "코스닥시장 자기주식매매체결내역(코스닥시장)",
-    "link": "http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261130001285&docno=",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 20:15:34",
-    "source": "[촉매 속보] 소부장·증안펀드·수급",
-    "headline": "증안펀드 증액, 시장안정 기대감에 코스피 5000 회복",
-    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5XTjI0aXYxaVVoMS1XaFZHTllvNjBiRmxXWWhiZGVTSkRIWXFwVXY2Y2RtMnFnTExsMFl6TDhTMkxMTEhQSnRfa0FkRHBUVzFSakZUcTV6X1hFQXFWdkxsX1p5UXZ6NlNrWjFoZDJJLUplamFjb1HSAWZBVV95cUxOOUNEZk5FemFGNFNYSWpJdVYwU1VjeEV3TDdNY3RaVndkNHBBZTJ4MW14VVlHbWlWSEpDaEdBUm5jNzJPUWhBeklDNUxZRUNVeF81eEVycmJkYXQ5cGpVOVdlSG0xcmc?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 20:45:37",
-    "source": "[촉매 속보] 반도체·자사주",
-    "headline": "[공시] 12월 1일, 코스피 상장사 56개 종목 자사주 매수 신청",
-    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9pdFVkMFVLd3AwY0RVdHFfYmRISExqNmdpWUZVY0VlVjJzLWNaYnBIcG83RFZ2a3oxdmpMeThoaDBIczVGdE0za1pMb09MTE9VX25kdUZ6YXE2SzRobnM0VEtPVWYxUE9ITEE?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 21:00:55",
-    "source": "[촉매 속보] 소부장·증안펀드·수급",
-    "headline": "'증안펀드' 자금 조성하고 확대도 추진..코스피 6% 급등",
-    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1lN2hWd0Q5cFVxX1c2QWdZLXNaWXhRdV82Rm1FeThCZnBJeF93Nk5SNlF0dmFjcGRnbDZfbUxfZ3dEZGN0a3h1RHd6OW9idkVDV0dPM1c3bkU1ZEQtUUVVMDZQVGZBN1pDT3ZHeGRBTllUZTVqSHpUNdIBeEFVX3lxTE1sVFpwVGJtOGVBbUZHNHk4eDNSTzRDbU5SMkZrUEt0TEotWkJqYkxrY0swSUhDc19XMDAzMFItSVl3czJPUXM3R1l3VnAxYXVVcGxKRnRrSUJmeFFTSjdwdWdMNnhiMkpqSk9DVkxXY0h4MFY0MFJUVg?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 21:30:44",
-    "source": "[촉매 속보] 반도체·자사주",
-    "headline": "[공시] 12월 1일, 코스닥 상장사 77개 종목 자사주 매수 신청",
-    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBUY2JlYXNrQWU4c29hVkYtOXVNUndSQlNZSUVxdTQ2THl2Y1lCUGl3TUU0VXpZTlZ5cVp5OFZxNkxqY2E3b0Zscm1VMUg5WDNhNFVvRnQyX2VmekVCZU50c0NRZldUcVIyRGc?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 21:30:45",
-    "source": "[촉매 속보] 소부장·증안펀드·수급",
-    "headline": "“코스피 내년 목표치 9000→7000 하향, 단 ‘증안펀드’는 구원군”-모건스탠리",
-    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5UX0Q5YXkxWUpUb2dnRk5Jbkh3VmxFRWlkTTdrT3NoVXg5Z0kyT1lxbmlhZUFmak5sRHIwbzFETThVYkNNaGNmNHBOYWZPdzVw?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 21:45:35",
-    "source": "[촉매 속보] 소부장·증안펀드·수급",
-    "headline": "코스피 6% 급등…증안펀드 규모 키운다",
-    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE93dFFxYU9qcWJOVmoyakZrS2RQRndGaWM0dHRHRU4ySFpyUEFVWGxIS0VvVXYzdWcxV2RzYm1JTVVxa01KSGlLdTlkWFZnX1RfWUUxVDdBaDQ3d1F2UFFnbURjUWRZUQ?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 21:45:35",
-    "source": "[촉매 속보] 소부장·증안펀드·수급",
-    "headline": "‘증안펀드’ 20조원대로 커지나…기존 10조원은 납입 시작",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBVbVhVRXlGdlRpZzU4NmVTTEJnWEFHS0U1QzdiVjEtUGlfZ0V4bnNOZmpRWm5XN3RqMUJncHZQcmFIWnZYSHBUSTJ1dGpEWHNfSnU2RjVMNWZqQdIBX0FVX3lxTE1ISUhPZ3o1S3hCUmMyU3JKUXJ0WXBDaF82NmY4ZGc4UWRCblRyQXJaVnJ2blJCRjdZTTV2OGpJa2tmV2hteHFLTHF5YnhGbVRqSGN5Uk5LXzNoTVdjZUg0?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 22:00:52",
-    "source": "[촉매 속보] 반도체·자사주",
-    "headline": "SK하이닉스 자사주 매수 2배 확대…70만주로 늘려 : 한국증시",
-    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9LQzJMTzdwQnBHcDZaWGsza25UVDFuTTBRT0UtSlV4eDZnQ1lKaXp4RUlDMnpPbEhjZkFWa3RRR3dBMWZFclBmT0M3cw?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 22:00:53",
-    "source": "[촉매 속보] 소부장·증안펀드·수급",
-    "headline": "코스피 6% 넘게 급등…증안펀드 규모 키운다",
-    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9oN0Jvb2wyTlNZVTZLazRGMDNDQVdQa2p5ckZxZ2luS0huX2VjR0RHZUFLaUtVSE9GN1hXX0dzdFE3U252c3c4NVZIQjd2Zkw0YVJNUzBqdWh0X0wxWE9EOUFoZUo3Zw?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-11-30 23:00:52",
-    "source": "[촉매 속보] 소부장·증안펀드·수급",
-    "headline": "[e마켓클로징] 증안펀드 증액 합의에 코스피 5200선 회복",
-    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5DMi00emVVbXlNUFhSM2tkdnpwdlhacTVnLWQ1c2VWUEluWnV5LTdpVXh6U1Ayb09qcVJyT1d5U2NPVmZsMWdQN1Vwd3JuTUpfUEh0eDNfYkN0RERKcmYwY1ZSMVpfWEZnNHNxNFpQTG8tUQ?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-01 00:00:55",
-    "source": "[촉매 속보] 소부장·증안펀드·수급",
-    "headline": "코스피, 외인 2.8조 ‘순매수’·‘증안펀드’ 호재에 6.21% 급등…5220선 탈환",
-    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBVVDg4QUZkVHRtZ0YyelVhemY3VDlMUGpLeTB3LTE4RHBSV1V4SE1UeFF0bjAtYWMtb1luUklleFJXb3cxVW1BcC1pa2lxQ01lNVE?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-01 01:00:51",
-    "source": "[촉매 속보] 소부장·증안펀드·수급",
-    "headline": "[마켓인사이드] 다시 시작된 연준의 시간…12월 FOMC, 금리 인상폭에 촉각",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8wUkpRYm9nT1FWdmFLa2tVLU4zYXVHa0l1Ynd2cS1nVTY4NDVldjVrRnZPN0k5SllxMjJvRUdVMXJjQWFXNHR5Q1hNUEthbFBCckdaV0hOR1AzU2QtNHc?oc=5",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-01 01:30:47",
-    "source": "[촉매 속보] 소부장·증안펀드·수급",
-    "headline": "코스피 6% 급등 5천 탈환‥증안펀드 기대감",
-    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBVWkJScVBaSjFhVUpjUVN5VVl6TktYcVprbmZ1dDNMNTBRRTM0ZC1CTHhhblNuU254dDVJZnQ0ZHBJMk5fUlNaQjI2UkxhZWhRaThnMGtubE1nV1hDUzdaNk9ucWtOVVRCejNKWllFdDFPMURiSFFvNNIBeEFVX3lxTFA2WmZzczRNaEZMMzV6ZHFaVjFkb3RkazhoaWpvLW1qOFV3aURYbjc4cXJpNFN3YXhvWWs3Z0hGLU8zLVdaZ1h6TWtjVVBLZDlPR1QzQkZFRnBmNjhldElBNWtEOW44ZXVyM3NjOW52UkJXeGVqOC1pWA?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-01 03:30:43",
-    "source": "[촉매 속보] 소부장·증안펀드·수급",
-    "headline": "코스피, 증안펀드 확대·외국인 폭풍 매수에 6.21% 급등…5221.17 마감",
-    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBIVnFKWG1oNWo2Rlc2STFMLWJFbkdIS3pyeHBMbDhUdlpMMEFTWnloVHgtbGhXVG9ITFNKa0NNNGhuNEtCTEhQZ294dUMtX29Za05KTmpR?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-01 04:00:52",
-    "source": "[촉매 속보] 반도체·자사주",
-    "headline": "삼성전자 7.04%, SK하이닉스 11.44% 급등…코스피 5,000선 탈환",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9TYk9kel9YQ09pTEp2VzJ0anM0a1FqeVdYTDB0a2hzbU9jUUUyVEVxemxyeFpFSHlULTkxVnBlTHBfRF9kckxqVlhhVnNFTzVpaGlDNEJGOXlvd00?oc=5",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-01 04:15:41",
-    "source": "[촉매 속보] 반도체·자사주",
-    "headline": "[단독] 마감 10분 만에 501배 옵션 이상 급등…삼성전자 250만주 '사전매매' 의혹",
-    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9qN0twa3QteS1FUW4tRjF5VEhDUU41X21rY054eXRNRmxEQkZ5aVVDN0NNRllLbkJCNUhUY0ZKWnlWR1djLWNNOWFnb1p2c0txSUdaSzVvQzRlZVpRMUZPVTdYSHkzU3B2X19SZWtR?oc=5",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-01 04:15:42",
-    "source": "[촉매 속보] 소부장·증안펀드·수급",
-    "headline": "미국 기술주 강세, 증안펀드 기대감···코스피지수 5,221.17로 마감",
-    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE8yYjhWbDBzS3RBTHFFSVhnX19GYlJwVnFwbXNtX3ZpMUh3Tll3endYZzg2a2paLXNGQjlpdm5vZVRyVGljdDRwb1c2RGo?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-01 04:45:34",
-    "source": "[촉매 속보] 소부장·증안펀드·수급",
-    "headline": "증안펀드 납입 시작, 규모 늘리기로… 코스피는 5000선 회복",
-    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9Vd0VNNS1NQTRQNzE1X3dIZ1p4YUVtb3FkUW5jbUhIYXczQUhsbmV6aGRTN2N1cTZVbHM0MUlveEF6MXZzd0t1blo5TWg2ZlB6NElPZllqbkdSWUNhV0h1M1V6R1k0ZWlRZVgwWnN4RWZkMDlkNWfSAWZBVV95cUxNcEFNc3kzT2JGXzd2Q20tZEFfQ2lEeUE0VkUwVTU3UFY1dFpnam1XMTNSaW9VNVVieERGQzNuZ1lISUxZYXNuamVFQjJXY2gzeFVMR3B0b28zMWRaTUtxX3RocTdBM2c?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-01 05:45:34",
-    "source": "[촉매 속보] 반도체·자사주",
-    "headline": "고점서 59% 빠진 SK하이닉스…목표가 105만 vs 264만원, 왜 이렇게 갈렸나 [숫자 뒤의 진실]",
-    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBGQlV0VjI1SElycS0ybWYwUWthMWRHUTA5Q19qNDZRLU5nM0kzMXd0WWtPR3lzS3Y5cVRTVU1HWTM0Qm1ZU2V6Qzl4NjdqMWNJUzA5TE01UGhIdVhOVTdpcGhpRFQ2bGtfaXRV0gFUQVVfeXFMTmdXbnVOejVldmZ3OVdwdFJSR1V4X0c4X25zM0F3MzBMUG9XLWJ6STl1bWMxQ3lGM0t0QlAtdjRXbjJtR3BOZmJWbUw3RW9DQWdCVUlT?oc=5",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-01 06:00:52",
-    "source": "[촉매 속보] 반도체·자사주",
-    "headline": "반도체 전력기기株 살았다…증안펀드에 증시 수급 회복 기대감",
-    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5PekdOVWV2Yy1Ub3ZNVFR0MFY1MGh5UTdNVkQ2NFRLQ1k5ZERVYmltaEZIeTR1Z1pFVnhCRWFGU2FuMGJpNkF4ZTVzQnNHVTNxUGc?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-01 06:15:33",
-    "source": "[촉매 속보] 소부장·증안펀드·수급",
-    "headline": "두 달 새 1600p 밀린 코스피…증안펀드로 연말 반전 랠리?",
-    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBrMGZqeXpuMXFIbjE5ZTBSVk5MNFRJbXJRblA0TndwUnJwbE1xaXdRLThQVTlyUmFjMDBDOWhMenZrcXF0MFcwQTJudkFTZjlQU0dtMG5iRmpKQVpzbzRYadIBeEFVX3lxTE10VHBrRFVNWEozTktfb2N2N1Z6djJlSnhETkQwaDQxOFBodEZRckxseXBGY1hFMmpMX3pXT19IT0lMRkt1eGdKenpvekhZT3pNOEE1MFAtM1htT1BkdklJeURRLVU2UXlqZ21NLWNrWnFkOXV5SEhNZg?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-01 07:01:01",
-    "source": "[인포스탁]",
-    "headline": "2026. 12. 01 06:58 초판",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-01 07:01:01",
-    "source": "[인포스탁]",
-    "headline": "· 테슬라, 휴머노이드 서밋서 옵티머스(Optimus) 공개(현지시간)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-01 07:01:01",
-    "source": "[인포스탁]",
-    "headline": "· 美) 11월 ISM 제조업지수(현지시간)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-01 07:01:01",
-    "source": "[인포스탁]",
-    "headline": "· 미셸 보우만 연준 부의장 연설(현지시간)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-01 07:01:01",
-    "source": "[인포스탁]",
-    "headline": "· 젠슨 황 엔비디아 CEO, 美 하원 출석(현지시간)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-01 07:01:01",
-    "source": "[인포스탁]",
-    "headline": "· 유럽연합(EU), 하이브리드 자동차 관련 세이프가드 조치(현지시간)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-01 07:01:01",
-    "source": "[인포스탁]",
-    "headline": "· 에이피알, 병원용 초음파 리프팅 장비 '메디큐브 맥스트리' 출시",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-01 07:01:01",
-    "source": "[인포스탁]",
-    "headline": "· 이수페타시스, 대구국가산단에 7공장 신설…5천억원 투자 보도에 대한 조회공시 답변 관련 재공시 기한",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-01 07:01:01",
-    "source": "[인포스탁]",
-    "headline": "· 10월 온라인쇼핑동향",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-01 07:01:01",
-    "source": "[인포스탁]",
-    "headline": "· 케이씨티 거래재개(상장유지 결정)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-01 07:01:01",
-    "source": "[인포스탁]",
-    "headline": "· 하나33호스팩 상장폐지",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-01 07:01:01",
-    "source": "[인포스탁]",
-    "headline": "· 엔키화이트햇 공모청약",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-01 07:01:01",
-    "source": "[인포스탁]",
-    "headline": "· 브릴스 보호예수 해제",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-01 07:01:01",
-    "source": "[인포스탁]",
-    "headline": "· 에이텀 보호예수 해제",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-01 07:01:01",
-    "source": "[인포스탁]",
-    "headline": "· 美) 11월 제조업 PMI 확정치(현지시간)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-01 07:01:01",
-    "source": "[인포스탁]",
-    "headline": "· 美) 10월 구인 및 이직(JOLTs) 보고서(현지시간)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-01 07:01:01",
-    "source": "[인포스탁]",
-    "headline": "· 美) 10월 건설지출(현지시간)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-01 07:01:01",
-    "source": "[인포스탁]",
-    "headline": "· 美) 마벨 테크놀로지 실적발표(현지시간)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-01 07:01:01",
-    "source": "[인포스탁]",
-    "headline": "· 유로존) 11월 소비자물가지수(CPI) 예비치(현지시간)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-01 07:01:01",
-    "source": "[인포스탁]",
-    "headline": "· 유로존) 11월 제조업 PMI 확정치(현지시간)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-01 07:01:01",
-    "source": "[인포스탁]",
-    "headline": "· 독일) 11월 제조업 PMI 확정치(현지시간)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-01 07:01:01",
-    "source": "[인포스탁]",
-    "headline": "· 영국) 11월 제조업 PMI 확정치(현지시간)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-01 07:01:01",
-    "source": "[인포스탁]",
-    "headline": "· 中) 11월 레이팅독 제조업 PMI",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-01 07:01:01",
-    "source": "[인포스탁]",
-    "headline": "· 日) 10월 실업률",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-01 07:01:01",
-    "source": "[인포스탁]",
-    "headline": "· 日) 11월 제조업 PMI 확정치",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-01 07:01:01",
-    "source": "[인포스탁]",
-    "headline": "· 美) 11월 ADP취업자 변동(현지시간)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-01 07:01:01",
-    "source": "[인포스탁]",
-    "headline": "· 2027년도 정부 예산안 처리 시한",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-01 07:01:01",
-    "source": "[인포스탁]",
-    "headline": "· 나토(NATO) 외교장관회의(현지시간)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-01 07:01:01",
-    "source": "[인포스탁]",
-    "headline": "· 차세대 통신 기술 및 솔루션 전시회(COMNEXT 2026)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-01 07:01:01",
-    "source": "[인포스탁]",
-    "headline": "· 제이알글로벌리츠, 사채권자집회 개최",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-01 07:01:01",
-    "source": "[인포스탁]",
-    "headline": "· 11월 소비자물가동향",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-01 07:01:01",
-    "source": "[인포스탁]",
-    "headline": "· 우리투자제1호스팩 공모청약",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-01 07:01:01",
-    "source": "[인포스탁]",
-    "headline": "· 아이텍 추가상장(CB전환)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-01 07:01:01",
-    "source": "[인포스탁]",
-    "headline": "· 파두 추가상장(주식매수선택권행사)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-01 07:01:01",
-    "source": "[인포스탁]",
-    "headline": "· 키스트론 보호예수 해제",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-01 07:01:01",
-    "source": "[인포스탁]",
-    "headline": "· 美) 주간 MBA 모기지 신청건수(현지시간)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-01 07:01:01",
-    "source": "[인포스탁]",
-    "headline": "· 美) 주간 원유재고(현지시간)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-01 07:01:01",
-    "source": "[인포스탁]",
-    "headline": "· 美) 메이시스 실적발표(현지시간)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-01 07:01:01",
-    "source": "[인포스탁]",
-    "headline": "· 美) 세일즈포스 실적발표(현지시간)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-01 07:01:01",
-    "source": "[인포스탁]",
-    "headline": "· 美) 스노우플레이크 실적발표(현지시간)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-01 07:01:01",
-    "source": "[인포스탁]",
-    "headline": "· 유로존) 유럽중앙은행(ECB) 라가르드 총재 연설(현지시간)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-01 07:01:01",
-    "source": "[인포스탁]",
-    "headline": "· 유로존) 10월 실업률(현지시간)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-01 07:01:01",
-    "source": "[인포스탁]",
-    "headline": "· 日) 11월 소비자신뢰지수",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-01 07:01:01",
-    "source": "[인포스탁]",
-    "headline": "· 신영스팩12호 신규 상장",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-01 07:01:01",
-    "source": "[인포스탁]",
-    "headline": "· 美) 11월 ISM 비제조업지수(현지시간)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-01 07:01:01",
-    "source": "[인포스탁]",
-    "headline": "· 젠슨 황 엔비디아 CEO, 美 상원 청문회 출석(현지시간)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-01 07:01:01",
-    "source": "[인포스탁]",
-    "headline": "· 상해 에너지 저장기술 박람회(ES Shanghai 2026)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-01 07:01:01",
-    "source": "[인포스탁]",
-    "headline": "· 조이시티, '프리스타일 풋볼2' 글로벌 정식 출시",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-01 07:01:01",
-    "source": "[인포스탁]",
-    "headline": "· 'Sh수협은행, 상상인증권 인수 추진' 관련 보도 에 대한 조회공시 답변 관련 재공시 기한",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-01 07:01:01",
-    "source": "[인포스탁]",
-    "headline": "· 래블업 보호예수 해제",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-01 07:01:01",
-    "source": "[인포스탁]",
-    "headline": "· 애드바이오텍 보호예수 해제",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-01 07:01:01",
-    "source": "[인포스탁]",
-    "headline": "· 위츠 보호예수 해제",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-01 07:01:01",
-    "source": "[인포스탁]",
-    "headline": "· 美) 주간 신규 실업수당 청구건수(현지시간)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-01 07:01:01",
-    "source": "[인포스탁]",
-    "headline": "· 美) 11월 서비스업 PMI 확정치(현지시간)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-01 07:01:01",
-    "source": "[인포스탁]",
-    "headline": "· 美) 11월 합성 PMI 확정치(현지시간)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-01 07:01:01",
-    "source": "[인포스탁]",
-    "headline": "· 美) 10월 공장주문(현지시간)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-01 07:01:01",
-    "source": "[인포스탁]",
-    "headline": "· 유로존) 유럽중앙은행(ECB) 총회 협의회(현지시간)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-01 08:15:35",
-    "source": "[촉매 속보] 연합경제",
-    "headline": "[마켓뷰] 증안펀드 기대감·美증시 훈풍…코스피, 추가반등? 숨고르기?",
-    "link": "https://www.yna.co.kr/view/AKR20261201022100008",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-01 08:15:36",
-    "source": "[촉매 속보] 소부장·증안펀드·수급",
-    "headline": "증안펀드에 자본시장 개혁까지…채권시장 강세 공식 흔들리나",
-    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9aWWVuQ2JaS1dFeUkzcDZ5QmQxUm8xRjU2TlMyVnM5X3hBbk1tNlRnTTZuQ1ViNHRqOEtXclJHYW8xY2tkaWcyaVJMLUlFRFFPdnUycDRmNEduQktTMV85Q2N6VXdLeU1jb3U4MjBmbzZoUQ?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-01 08:15:36",
-    "source": "[촉매 속보] 소부장·증안펀드·수급",
-    "headline": "[마켓 프리뷰] 증안펀드·MSCI 리밸런싱에 급등…코스닥 연일 '훈풍'",
-    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5WNnlfRnc2OW9lV1EzOVNVRmx2U1VOamtKWGtDenlxSGRVWnJCdjJZY252TDd6MmxNdTRSNjNYU0dXd2RPT0ZTX2tyQWR5QXpneXJN0gFYQVVfeXFMUDVOTW9oMTlicHpmOFo3QnllYVZWcHF3UktET2puNGRSQV8zSVhkSW0zWElVeGJINHhxLVRkbFlfTzZ6Q0hyY3FZLTlTbERsNkRCZDEzQW9HRg?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-01 08:30:42",
-    "source": "[촉매 속보] 반도체·자사주",
-    "headline": "삼성전자 상무 4인, 주식 보유 현황 공시",
-    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOb1FfMENiMS15QVhMZ1I2eGVtTVN1NWdReDFpcy1WYjdsaUtBWDN4aDNuUDVHc1lvUnc4NjBUVEtoSEVlekJNUnBlUmUxNjVjUVhnQ1dfSF9uVDlQUzc2alBWTHlHYUZsUFgxWm5YWmpDbldxbzcwUEZpNmJsWHhpMFBPTXJXZGZfNDF6NE9DWXFqSVhDUUE?oc=5",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-01 08:30:43",
-    "source": "[촉매 속보] 소부장·증안펀드·수급",
-    "headline": "'증안펀드' 확대 추진에‥코스피 6% 급등",
-    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBwNTJCTGJLZGF3WjJVdnpBRnEzLThibjM2MGN4Uy10OEU1TTNNQ2JlbTU0TWN2Ti1uOTBadE52YnpFaHpTdHFmV3F2VlQ4eTZvYUtzRnJuam5YZU1lY2FyaGxyLWJ1Zm5YT1pqUC1YLVVQZm9DcVdMZkhR0gF6QVVfeXFMTWVZNVdIa3ZwbjdFSWhJUmo0bGZ2VkhGSHBSZy01Vm5CTzdrX2NGOWlFUUZYYTItVmFWWkQwUHhjNUw2RTlnR0ctR1Q0ZXRtWnVSMmlzUEpYa3FENHRBQ1pON2lPTDhvZHJpMmtPSFRacXdxalVTSXVDeEE?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-01 08:45:32",
-    "source": "[촉매 속보] 연합경제",
-    "headline": "증권가 \"증권업, 증안펀드 확대 기대감에 투자심리 개선\"",
-    "link": "https://www.yna.co.kr/view/AKR20261201026600008",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-01 08:45:33",
-    "source": "[촉매 속보] 반도체·자사주",
-    "headline": "\"HBM 가격 150% 올린다\"…삼성전자, 실적·주주환원 쌍끌이 기대",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBJOUNIVlg1SkFQTWxjVWxfSEk4MjNxOXR5WlcyaWRaWGluN18tdHFaOE9neFg3VXpoZ0k1YkUxVTBMQU9YaTRQbXRlQ201eF9CZ2R2UmhjdThyUQ?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-01 09:00:51",
-    "source": "[촉매 속보] 연합경제",
-    "headline": "KB증권 \"삼성전자 메모리 수요 둔화 징후 없어\"",
-    "link": "https://www.yna.co.kr/view/AKR20261201030900008",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-01 09:00:52",
-    "source": "[촉매 속보] 소부장·증안펀드·수급",
-    "headline": "증시 살리는 20조 증안펀드, 대출금리 자극하나",
-    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBfUUY0bTdEUmt1dUJKaWpPVEdveUlPOEs5YjlXcFFOZVd4QVIzWE9FRXhKT3RIcms5djhELWEzSzhGUnNUdGd6NlRTS200UnMtQ3ZmRzdqOWVERXBwNUxuZzQ1YmZsWnVUZmc?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-01 09:15:34",
-    "source": "[촉매 속보] 연합경제",
-    "headline": "[속보] 반도체 11월 수출 630억달러…역대 최대 실적",
-    "link": "https://www.yna.co.kr/view/AKR20261201035700003",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-01 09:15:35",
-    "source": "[촉매 속보] 소부장·증안펀드·수급",
-    "headline": "코스피, 5300선 회복…美 훈풍·증안펀드 기대감에 상승세",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0yLW1YWWFBT21VTjJmUEh4Q2Iwc0JldHhORlZnMDFTZk5YbHMzNEVmeV9DdFVkTy1aOTBlWUt4ZjhPY1U4YVNZUG9qazQtTVF6RGEydzNoUDRNQQ?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-01 09:15:35",
-    "source": "[촉매 속보] 소부장·증안펀드·수급",
-    "headline": "증안펀드 기대감에 증권주 급등…“단기 트레이딩 전략 유효”[오늘 나온 보고서]",
-    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9BYXJGTzdMY19ySG1CR29DNUFWMkpiRVc5UmtSUUZEcVlWanVfZDlvaW96SFlVeGNaQmwwNnc0UXhwbl9TMFJVdEZEaklDWkZUcEE?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-01 09:30:41",
-    "source": "[촉매 속보] 소부장·증안펀드·수급",
-    "headline": "美 AI주 반등과 증안펀드 기대감에…코스피, 1.59% 상승",
-    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQjdKM01GU2pTY1JyOVRUdm5oSGdyQWZXV1pzYUFGU1QybDlfcUZUOXdPVVNDX3A2SDF6dHpwWGk0WkM2SDJ0ekZESi1Da1VGdzdqUGFFNmZIczJMYmlxTDNJN2tTN0JhZDliSE1hRTRzdmc2Q1R5Rk55UC1waHZma1h1VjVfY0VG0gGcAUFVX3lxTE1LQXNaTTBFUmQ3VG5pdURGVldfSlFyZGhwQVRoamtjdDhIc3V0OUw0cnVaaXNuVEoxU0tYQW95NWs4d2s0cjZrNjFBRXh4S2Q3OTRxMnJWakdqU1VLa2hVUDBMZVB4WHlVeEZBaW50M3BZVDFQQnN2UTBxN1lxWlV1RG05TEo3S1d2SWJ4ZUZiMWRYYnd6ZXJIc09tRg?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-01 09:45:35",
-    "source": "[촉매 속보] 반도체·자사주",
-    "headline": "[증시 프리즘] 코스피, 외국인 6천억 매수에 5,100선 회복…SK하이닉스 8% 급등",
-    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9ORXc3dkN4Znl2cV9ESnlfT0cyVlRzaEFzSFdqa3V4X0Fhc3BBMEVyTVVKb01rb2ZiSmEtYlExc041MExNemUyUFZHcDRwOHcxXzNGOUFKdUZHUFVoUG9GSUJHX0x1LXREMHc?oc=5",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-01 10:00:45",
-    "source": "[DART Tier1] SK하이닉스",
-    "headline": "조회공시요구(풍문또는보도)",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201800250",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-01 10:00:46",
-    "source": "[KIND 거래소공시]",
-    "headline": "[유]SK하이닉스 조회공시 요구(풍문 또는 보도)",
-    "link": "http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261201000250&docno=",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-01 10:00:50",
-    "source": "[촉매 속보] 반도체·자사주",
-    "headline": "코스피 옵션 501배 폭등…삼성전자 250만주 매수, 도이치 옵션쇼크 재현됐나",
-    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5ISFJQbnpxeDFzMmhVQWRkVS1GUWJiRjMtT2tJeTdxTFNKSVozaFRMSXM3Ym1aMFpBdnNjVDBaeXJuME1aUndjQV9tZDZQSGd2a3hOMVQ2WjZOcVRJdHhSdg?oc=5",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-01 10:00:50",
-    "source": "[촉매 속보] 소부장·증안펀드·수급",
-    "headline": "‘20조 규모’ 증안펀드 기대감에…코스피 6.21% 급등",
-    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBxOVJ6VndJT1ViSTBSRks0Rl9DQzBWeHdER0V4OWdoYjhUanFwODZMczNDaWFhUnNoRmVtMTJMZU8zQ3NvcG9BY0o2S3VNSDR1Z3RIWg?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-01 10:00:50",
-    "source": "[촉매 속보] 소부장·증안펀드·수급",
-    "headline": "'증안펀드 효과'에 코스피 급등…5,200선 탈환",
-    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5Pem5La2hleE96dVFqTlhzX1UzSllPbEZwd2NOTXJOT0xDalhKVWIyLTRHME05TkNMbWZtWjR3MVgwa3J0TERCT2V6S05NZU5DQm5mUGFsY1IzOExhbWlydNIBYEFVX3lxTE5Pem5La2hleE96dVFqTlhzX1UzSllPbEZwd2NOTXJOT0xDalhKVWIyLTRHME05TkNMbWZtWjR3MVgwa3J0TERCT2V6S05NZU5DQm5mUGFsY1IzOExhbWlydA?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-01 10:30:43",
-    "source": "[촉매 속보] 소부장·증안펀드·수급",
-    "headline": "美 AI 훈풍·증안펀드 기대감⋯코스피 '5230선' 강보합",
-    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5FM2FaYWduOTY1VlNYWTBrUFZVRkhrUEZUMFBEV29Ma3Jtb19DdmR1aFBSbERyRkN3ZnZyX0ZmVGYtYzFOTmhDMmRnYw?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-01 10:45:36",
-    "source": "[촉매 속보] 반도체·자사주",
-    "headline": "젠슨 황 '中 칩 밀수 의혹' 청문회 … 삼전·SK하이닉스 HBM 실적에 변수될까",
-    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE41YXlYaHBfVFgzanBoTllDbVlFUlgxc19yYVloY3B1cjRJcmVuTWlLUXJjWFp6QjBEd01XenhxOW51YTlxOGVRdjl1SXJIVDJMT1VXSHhtVUtfMGppZERwVFk4a3JTRlBuNFVGUkJJU3BOM29DZTJ3RVVMb9IBgAFBVV95cUxNa2Jyd3g4S1lKTFVVRWpxWlRyUVpuQWJ1Z3RxMnBoOS1kS3J4aGhEd1Atb2VGNmVtWngzQUdobGk0ZmtjVmhUaDFiS0xDUjhQcGxZbGttdDRFWjZta2FmYXA0M19rdlpBN3NZNE0yWW51V2MwQnZGSXNraG1zUmpsWQ?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-01 10:45:36",
-    "source": "[촉매 속보] 소부장·증안펀드·수급",
-    "headline": "코스피, 5,300선 회복…증안펀드 기대감 이어져",
-    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5GRUp5QWVxZHY2cUxLZXpYeGR3NldlR19HWjRNbmpvVjFTaWxYMHZLNkxrRkRjSExVdXBBcFlSMDFMZDZ0QVZjekZSNnc0bV9RUzRmMXhsbDY0eUtwWGhMMV82VXk3SkU?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-01 10:45:37",
-    "source": "[촉매 속보] 소부장·증안펀드·수급",
-    "headline": "코스피 5300선 회복…증안펀드가 바닥 받쳐도 외국인 귀환은 ‘물음표’",
-    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE44Y2ZONWxTanVENHVFcmwweHBCM3p3bXlqcV9Ldm8wZ2NINzZIa2hPOFNPY0hKMGtmeDNsM00yRU5wZ1gwejJoMUYya2toVTNkaUVfNTZ3?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-01 10:45:37",
-    "source": "[촉매 속보] 소부장·증안펀드·수급",
-    "headline": "40조 증안펀드 기대감…코스피 5300 탈환 성공",
-    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE93WjRBd1JrRUhDMnJ3YjhrSzVLZXFSbHJweGdtdi12YWJRejRMb3JIRUxUQ1l0aEtZREJsdGQ4OHc2QVRwbkRtUXhJbU1CWnU1NmxESV9aUHJlMHZaV014eA?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-01 11:00:46",
-    "source": "[KIND 거래소공시]",
-    "headline": "[코]한컴 자기주식취득 신탁계약 체결 결정",
-    "link": "http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261201000294&docno=",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-01 11:45:39",
-    "source": "[촉매 속보] 연합경제",
-    "headline": "K-뷰티·푸드 날개 단 역직구 수출…10개월만에 작년 실적 넘어",
-    "link": "https://www.yna.co.kr/view/AKR20261201091100003",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-01 11:45:40",
-    "source": "[촉매 속보] 소부장·증안펀드·수급",
-    "headline": "증안펀드에 자본시장 개혁까지…채권시장 강세 공식 흔들리나 |",
-    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB1VEU5c2xtNWRFSEtweGFoT0lSbVV5WGVBLVVpbVVTNktHYmtFN0lsNnRZYXhwYUE1RTg2TXdOekZyUTlodHMxLUhMbmd0WjJIbnBsLUVlQjBnZVRFMHpZdHVnaUJvaWJyY0VCTXNvZHhCN0FT?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-01 12:00:46",
-    "source": "[KIND 거래소공시]",
-    "headline": "[유]황금에스티 자기주식취득 신탁계약 체결 결정",
-    "link": "http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261201000349&docno=",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-01 12:00:46",
-    "source": "[KIND 거래소공시]",
-    "headline": "[유]신일전자 자기주식 취득 결정",
-    "link": "http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261201000330&docno=",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-01 12:00:50",
-    "source": "[촉매 속보] 소부장·증안펀드·수급",
-    "headline": "증안펀드 확대 기대에 증권주 ‘불기둥’…“반등의 시작은 증권주부터”",
-    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPLU9ndFRkc0FyM3dPZjBOU3IzQWliekpsVnFXLTJrdUZ1NURPNngwZ1lzUHJxSndOeTVsMjJMZ0tpVkJvZDF0QVBoNUhaeW16dWFsMm4tbjRQeEJubVlQajNVbHJwaGZmLUZna182MzBOVF9IVXRmN2FNbm1WTHEwRA?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-01 12:15:35",
-    "source": "[촉매 속보] 연합경제",
-    "headline": "미국 금리·기업실적 호조에…3분기 해외증권 투자 212억달러↑",
-    "link": "https://www.yna.co.kr/view/AKR20261201064200002",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-01 12:15:36",
-    "source": "[촉매 속보] 소부장·증안펀드·수급",
-    "headline": "증안펀드 호재·외국인 쌍끌이에 ‘5천피’ 탈환…진바닥 확인?",
-    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8yeGc1Z2RrSktXMzZBUDV2MFZPNGJxWGZ3Z29pUkNOS2VkRjRFSG9TSWVmRXRINHloMHdfcjJKMmpMWkdZQmhEdkF0N1pBVFE5QXAwN3JJcEM0aURDdzhTaFNOMVByUlM3LVE?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-01 12:15:36",
-    "source": "[촉매 속보] 소부장·증안펀드·수급",
-    "headline": "외국인 자금 복귀에 활기 도는 코스피 증안펀드 집행 기대…삼성전자 1%↑",
-    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1WMG13amhpZnJrcU5ZWjNjSHJsZlUwU2RudDJ1eUxVak1aQTF5R1o1Qjc5V01ISExXeXBld205WmZkdWVxbGRhd1BpOEdEdHEzSGVldkpTdU96cTB0dTZQODhSbWxXdTFmSDBFUVdR?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-01 12:45:39",
-    "source": "[촉매 속보] 소부장·증안펀드·수급",
-    "headline": "증안펀드 기대감 코스피 5300 터치…AI 훈풍에 뉴욕증시 상승 마감",
-    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE96UjF3WnFaTmNoMjBUdTIxZ2V1OHd2SU03M1VyVnBuOEF5YjRvMHFNMzZsQ05BWDRNaTM1WWxvNGFXTUZzZHJjSXY1c3NkUm8wangw0gFYQVVfeXFMT0JrZzdTb01YbTlKWlhXUVhaYURRQXBDTWRNM19vUW5JbVRHd3YtM09lX0twQW1pMU92TFEyaWhyNm9rM3JlTXBWQk5Ha3VxM0NsZkthVkw0Vw?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-01 13:02:30",
-    "source": "[인포스탁]",
-    "headline": "인포스탁 모바일 주식 신문",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-01 13:02:30",
-    "source": "[인포스탁]",
-    "headline": "2026. 12. 01 11:30",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-01 13:02:30",
-    "source": "[인포스탁]",
-    "headline": "기준시간 : 2026년 12월 1일 11시 22분. 미국 : 10분 지연. 아시아 : 15분 지연. 대만 : 20분 지연.",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-01 13:02:30",
-    "source": "[인포스탁]",
-    "headline": "[정치/사회/국내 기타]",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-01 13:02:30",
-    "source": "[인포스탁]",
-    "headline": "고체산화물 연료전지(SOFC)/ 수소에너지(수소차/연료전지 등)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-01 13:02:30",
-    "source": "[인포스탁]",
-    "headline": "美 블룸에너지(+18.03%), 스페이스X 우주 데이터센터에 전력 공급 소식 등에 상승",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-01 13:02:30",
-    "source": "[인포스탁]",
-    "headline": "삼성중공업·대한조선·HJ중공업 공급계약 체결 및 K-조선 기자재, MASGA 협력 기대감 등에 상승",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-01 13:02:30",
-    "source": "[인포스탁]",
-    "headline": "우주항공산업(누리호/인공위성 등)/ 스페이스X(SpaceX)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-01 13:02:30",
-    "source": "[인포스탁]",
-    "headline": "테슬라·스페이스X 합병 기대감, 이노스페이스 준궤도 로켓 '세빛' 시험비행 성공 모멘텀 지속 등에 상승",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-01 13:02:30",
-    "source": "[인포스탁]",
-    "headline": "광통신(광케이블/광섬유 등)/ 통신장비/ 5G(5세대 이동통신)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-01 13:02:30",
-    "source": "[인포스탁]",
-    "headline": "삼성전자 파운드리 내년 '광통신 반도체' 사업 본격화 소식 등에 상승",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-01 13:02:30",
-    "source": "[인포스탁]",
-    "headline": "로봇(산업용/협동로봇 등)/ 피지컬 AI/휴머노이드 로봇 등",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-01 13:02:30",
-    "source": "[인포스탁]",
-    "headline": "中 로봇 수출 통제 속 한국 로봇기업 반사이익 기대감 등에 상승",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-01 13:02:30",
-    "source": "[인포스탁]",
-    "headline": "GS그룹, 앤트로픽과 동해 AI 데이터센터 입주 협의 소식 등에 상승",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-01 13:02:30",
-    "source": "[인포스탁]",
-    "headline": "[인포스탁 테마분류를 통해서 상세한 기업개요 및 테마개요/관련종목 확인하시길 바랍니다.]",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-01 13:02:30",
-    "source": "[인포스탁]",
-    "headline": "[특징 종목 : 코스피]",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-01 13:02:30",
-    "source": "[인포스탁]",
-    "headline": "한화시스템 (272210)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-01 13:02:30",
-    "source": "[인포스탁]",
-    "headline": "국방 초거대 AI 사업 수주 소식 등에 급등",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-01 13:02:30",
-    "source": "[인포스탁]",
-    "headline": "삼성전기 (009150)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-01 13:02:30",
-    "source": "[인포스탁]",
-    "headline": "기판 슈퍼사이클 장기화 전망 및 AI향 핵심 부품 초호황 수혜 기대감 등에 상승",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-01 13:02:30",
-    "source": "[인포스탁]",
-    "headline": "두산에너빌리티 (034020)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-01 13:02:30",
-    "source": "[인포스탁]",
-    "headline": "5,418.18억원 규모 공급계약 체결 속 상승",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-01 13:02:30",
-    "source": "[인포스탁]",
-    "headline": "삼성SDI (006400)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-01 13:02:30",
-    "source": "[인포스탁]",
-    "headline": "차세대 소듐 배터리 수명 향상 기술 개발 소식에 상승",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-01 13:02:30",
-    "source": "[인포스탁]",
-    "headline": "일진하이솔루스 (271940)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-01 13:02:30",
-    "source": "[인포스탁]",
-    "headline": "롯데에어리퀴드 에너하이 주식회사와 420바 수소 튜브트레일러 공급 계약 체결에 소폭 상승",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-01 13:02:30",
-    "source": "[인포스탁]",
-    "headline": "SNT에너지 (100840)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-01 13:02:30",
-    "source": "[인포스탁]",
-    "headline": "645억원 규모 LNG 복합화력 발전설비(HRSG) 공급계약 체결에 소폭 상승",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-01 13:02:30",
-    "source": "[인포스탁]",
-    "headline": "[특징 종목 : 코스닥]",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-01 13:02:30",
-    "source": "[인포스탁]",
-    "headline": "에이전트AI (060900)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-01 13:02:30",
-    "source": "[인포스탁]",
-    "headline": "50억원 규모 사모 전환사채권 발행 결정, 시가총액 미달 등 상장폐지 요건 완화 모멘텀 지속 등에 상한가",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-01 13:02:30",
-    "source": "[인포스탁]",
-    "headline": "하나에어로 (271160)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-01 13:02:30",
-    "source": "[인포스탁]",
-    "headline": "대만 에버그린항공우주(EGAT)로부터 보잉 차세대 대형 여객기 생산 장비 수주 소식에 상한가",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-01 13:02:30",
-    "source": "[인포스탁]",
-    "headline": "젬백스 (082270)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-01 13:02:30",
-    "source": "[인포스탁]",
-    "headline": "3,200억원 규모 환경오염제어사업부문 양도 결정 속 신약 임상·신규 사업 투자 기대감 등에 상한가",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-01 13:02:30",
-    "source": "[인포스탁]",
-    "headline": "엠젠솔루션 (032790)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-01 13:02:30",
-    "source": "[인포스탁]",
-    "headline": "1.25조원 규모 전남 장성 폐광산 '지하 AI 데이터센터' 구축 MOU 체결 소식에 상한가",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-01 13:02:30",
-    "source": "[인포스탁]",
-    "headline": "757,575주(20.00억원) 규모 자사주 취득 결정에 급등",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-01 13:02:30",
-    "source": "[인포스탁]",
-    "headline": "옵토닉스 (493260)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-01 13:02:30",
-    "source": "[인포스탁]",
-    "headline": "데이터센터 인프라·HVDC용 광섬유 전류센서 첫 시제품 공급 예정 소식에 급등",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-01 13:02:30",
-    "source": "[인포스탁]",
-    "headline": "래블업 (0147B0)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-01 13:02:30",
-    "source": "[인포스탁]",
-    "headline": "김준기 CTO, AI 인프라·반도체 R&D 공로로 대통령 표창 수상 소식 속 급등",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-01 13:02:30",
-    "source": "[인포스탁]",
-    "headline": "GRT (900290)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-01 13:02:30",
-    "source": "[인포스탁]",
-    "headline": "1분기(6월결산) 호실적에 강세",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-01 13:02:30",
-    "source": "[인포스탁]",
-    "headline": "200억원 규모 자사주 취득 신탁계약 체결 및 주식소각 결정 등에 강세",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-01 13:02:30",
-    "source": "[인포스탁]",
-    "headline": "제이케이시냅스 (060230)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-01 13:02:30",
-    "source": "[인포스탁]",
-    "headline": "日 서킷머테리얼즈와 차세대 유리기판(GCS) 및 고속 통신기판용 초저유전 수지 국내 생산·유통 본계약 체결 소식에 강세",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-01 13:02:30",
-    "source": "[인포스탁]",
-    "headline": "광진실업 (026910)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-01 13:02:30",
-    "source": "[인포스탁]",
-    "headline": "자회사 케이제이글로벌을 통해 중국 면세시장 내 K-컬처 유통사업 본격화 소식에 강세",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-01 13:02:30",
-    "source": "[인포스탁]",
-    "headline": "세미파이브 (490470)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-01 13:02:30",
-    "source": "[인포스탁]",
-    "headline": "286.52억원 규모 데이터센터용 고성능 반도체 ASIC 설계 및 개발 계약 체결에 강세",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-01 13:02:30",
-    "source": "[인포스탁]",
-    "headline": "LSK아이로봇 (091970)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-01 13:02:30",
-    "source": "[인포스탁]",
-    "headline": "자회사를 통해 AI 기반 설계 자동화 사업 확대 소식에 강세",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-01 13:02:30",
-    "source": "[인포스탁]",
-    "headline": "KH바텍 (060720)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-01 13:02:30",
-    "source": "[인포스탁]",
-    "headline": "휴머노이드 로봇 및 AI 데이터센터용 금속 부품 사업 성장 기대감 등에 상승",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-01 13:02:30",
-    "source": "[인포스탁]",
-    "headline": "뷰웍스 (100120)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-01 13:02:30",
-    "source": "[인포스탁]",
-    "headline": "북미영상의학회 'RSNA 2026'서 차세대 디렉터 공개 소식 등에 상승",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-01 13:02:30",
-    "source": "[인포스탁]",
-    "headline": "1,386.00억원 규모 공사 계약 체결에 소폭 상승",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-01 13:02:30",
-    "source": "[인포스탁]",
-    "headline": "AP위성 (211270)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-01 13:02:30",
-    "source": "[인포스탁]",
-    "headline": "147.00억원 규모 군집위성용 AIS 탑재체 비행모델(FM) 개발 계약 체결에 소폭 상승",
-    "link": "",
-    "priority": 4
-  }
+import json
+import os
+import re
+import time
+import urllib.error
+import urllib.parse
+import urllib.request
+import xml.etree.ElementTree as ET
+from datetime import datetime, timedelta, timezone
+from email.utils import parsedate_to_datetime
+
+KST = timezone(timedelta(hours=9))
+STATE_FILE = "seen.json"
+LOG_FILE = "catalysts_log.json"
+MAX_PUSH_PER_RUN = 12
+MAX_AGE_HOURS = 18
+
+TARGET_STOCKS = {
+    "000660": "SK하이닉스",
+    "005930": "삼성전자",
+    "009150": "삼성전기",
+    "402340": "SK스퀘어",
+    "007660": "이수페타시스",
+    "353200": "대덕전자",
+    "042700": "한미반도체",
+    "240810": "원익IPS",
+    "036930": "주성엔지니어링",
+    "058470": "리노공업",
+    "319660": "피에스케이",
+    "095610": "테스",
+    "131290": "티에스이",
+    "000990": "DB하이텍",
+}
+TARGET_NAMES = list(TARGET_STOCKS.values())
+
+DART_TIER1_KW = [
+    "자기주식", "소각", "취득", "처분", "단일판매", "공급계약",
+    "잠정", "영업실적", "기업가치", "밸류업", "신규시설", "투자판단",
+    "배당", "조회공시", "전환사채", "유상증자",
 ]
+DART_BLOCK_KW = ["임원ㆍ주요주주", "주주총회소집", "증권신고서(채무증권)", "일괄신고추가서류"]
+
+KIND_RSS_URL = (
+    "https://kind.krx.co.kr/disclosure/rsstodaydistribute.do"
+    "?method=searchRssTodayDistribute&repIsuSrtCd=&mktTpCd=0"
+    "&searchCorpName=&currentPageSize=50"
+)
+KIND_MARKET_SUMMARY_KW = [
+    "유가증권시장 자기주식매매 신청내역",
+    "유가증권시장 자기주식매매 체결내역",
+]
+KIND_STOCK_KW = [
+    "공매도 과열", "조회공시", "풍문", "단일판매", "공급계약",
+    "자기주식", "소각", "잠정실적", "신규시설", "기업가치", "투자판단",
+]
+
+KR_RSS_FEEDS = [
+    ("한국은행", "https://www.bok.or.kr/portal/bbs/P0000559/news.rss?menuNo=200690"),
+    ("정책브리핑", "https://www.korea.kr/rss/policy.xml"),
+    ("연합경제", "https://www.yna.co.kr/rss/economy.xml"),
+    (
+        "반도체·자사주",
+        "https://news.google.com/rss/search?q="
+        + urllib.parse.quote(
+            '(SK하이닉스 OR 삼성전자 OR 한미반도체 OR 이수페타시스 OR 삼성전기) '
+            '(자사주 OR 소각 OR 공시 OR 수주 OR 공급계약 OR 잠정실적 OR HBM4) when:1d'
+        )
+        + "&hl=ko&gl=KR&ceid=KR:ko",
+    ),
+    (
+        "거시·정책·수급",
+        "https://news.google.com/rss/search?q="
+        + urllib.parse.quote(
+            '(증안펀드 OR 공매도 OR 사이드카 OR FOMC OR 수출) '
+            '(납입 OR 가동 OR 발동 OR 반도체 OR 금리) when:1d'
+        )
+        + "&hl=ko&gl=KR&ceid=KR:ko",
+    ),
+]
+
+MACRO_STANDALONE_KW = [
+    "증안펀드 납입", "증안펀드 가동", "증안펀드 투입", "증시안정펀드",
+    "사이드카 발동", "서킷브레이커", "공매도 전면", "자사주 매수 한도",
+    "금융통화위원회", "통화정책방향", "기준금리", "케빈 워시", "워시 의장",
+    "FOMC", "젠슨 황", "반도체 수출",
+]
+
+STOCK_ACTION_KW = [
+    "자사주", "자기주식", "소각", "단일판매", "공급계약", "수주",
+    "신규시설", "증설", "잠정실적", "어닝", "밸류업", "HBM", "HBM4",
+    "FC-BGA", "하이브리드 본더", "목표가", "목표주가", "가이던스",
+]
+
+NOISE_KW = [
+    "[시황]", "[마감]", "[출발]", "[특징주]", "[포토]", "[인사]", "[부고]",
+    "[날씨]", "[부음]", "[동정]", "[개장시황]", "[장중시황]", "[마감시황]",
+    "[마켓뷰]", "[증시-마감]", "[e마켓클로징]", "[시황발자국]", "[투자360]",
+    "코스피 출발", "코스피 마감", "코스닥 출발", "코스닥 마감",
+    "초고수", "이벤트", "불법고용", "불법배달", "통행료", "취업·정착",
+    "이시각 주요뉴스", "알아야 할", "들썩", "환호", "구원투수", "단비",
+]
+
+FED_RSS_FEEDS = [
+    ("Fed 연설·증언", "https://www.federalreserve.gov/feeds/speeches_and_testimony.xml"),
+    ("Fed 통화정책", "https://www.federalreserve.gov/feeds/press_monetary.xml"),
+]
+
+US_TICKERS = ["MU", "AVGO", "NVDA", "MRVL", "AMD", "TSM", "AMAT", "LRCX", "KLAC", "ASML"]
+US_TIER1_KW = [
+    "guidance", "hbm", "buyback", "repurchase", "upgrade", "downgrade",
+    "beats", "misses", "8-k", "capex", "warsh", "fomc",
+    "export control", "subpoena", "hearing", "tariff", "earnings",
+]
+
+
+def load_seen():
+    if os.path.exists(STATE_FILE):
+        try:
+            with open(STATE_FILE, "r", encoding="utf-8") as f:
+                data = json.load(f)
+                if isinstance(data, list):
+                    return data
+        except Exception:
+            pass
+    return []
+
+
+def add_seen(seen_list, seen_set, uid):
+    if uid not in seen_set:
+        seen_set.add(uid)
+        seen_list.append(uid)
+
+
+def save_seen(seen_list):
+    trimmed = seen_list[-3000:]
+    with open(STATE_FILE, "w", encoding="utf-8") as f:
+        json.dump(trimmed, f, ensure_ascii=False, indent=2)
+
+
+def load_log():
+    if os.path.exists(LOG_FILE):
+        try:
+            with open(LOG_FILE, "r", encoding="utf-8") as f:
+                data = json.load(f)
+                if isinstance(data, list):
+                    return data
+        except Exception:
+            pass
+    return []
+
+
+def save_log(logs):
+    trimmed = logs[-400:]
+    with open(LOG_FILE, "w", encoding="utf-8") as f:
+        json.dump(trimmed, f, ensure_ascii=False, indent=2)
+
+
+def fetch_xml(url):
+    req = urllib.request.Request(
+        url,
+        headers={
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+        },
+    )
+    with urllib.request.urlopen(req, timeout=15) as resp:
+        raw = resp.read()
+    for enc in ("utf-8", "euc-kr", "cp949"):
+        try:
+            return ET.fromstring(raw.decode(enc))
+        except Exception:
+            continue
+    return ET.fromstring(raw)
+
+
+def is_recent_pubdate(item, now_kst, max_hours=MAX_AGE_HOURS):
+    pub_str = (
+        item.findtext("pubDate")
+        or item.findtext("{http://purl.org/dc/elements/1.1/}date")
+        or ""
+    ).strip()
+    if not pub_str:
+        return True
+    try:
+        dt = parsedate_to_datetime(pub_str)
+        if dt.tzinfo is None:
+            dt = dt.replace(tzinfo=KST)
+        return (now_kst - dt.astimezone(KST)) <= timedelta(hours=max_hours)
+    except Exception:
+        try:
+            dt = datetime.fromisoformat(pub_str.replace("Z", "+00:00"))
+            if dt.tzinfo is None:
+                dt = dt.replace(tzinfo=KST)
+            return (now_kst - dt.astimezone(KST)) <= timedelta(hours=max_hours)
+        except Exception:
+            return True
+
+
+def tokenize_headline(text):
+    cleaned = re.sub(r"\[[^\]]*\]", " ", text)
+    cleaned = re.sub(r"[^0-9A-Za-z가-힣\s]", " ", cleaned)
+    stop = {"코스피", "코스닥", "상승", "하락", "급등", "급락", "강세", "약세", "속보", "종합"}
+    return {w for w in cleaned.split() if len(w) >= 2 and w not in stop}
+
+
+def is_similar_duplicate(title, logs, lookback=80, threshold=0.60):
+    tokens_new = tokenize_headline(title)
+    if len(tokens_new) < 3:
+        return False
+    for entry in logs[-lookback:]:
+        old_title = entry.get("headline", "")
+        tokens_old = tokenize_headline(old_title)
+        if not tokens_old:
+            continue
+        overlap = len(tokens_new & tokens_old) / min(len(tokens_new), len(tokens_old))
+        if overlap >= threshold:
+            return True
+    return False
+
+
+def push_ntfy(title, body, link="", priority="4", tags="loudspeaker", logs=None, record=True, counter=None):
+    if counter is not None and counter[0] >= MAX_PUSH_PER_RUN:
+        return False
+
+    raw_topic = os.environ.get("NTFY_TOPIC", "").strip()
+    if not raw_topic:
+        raise RuntimeError("Secrets에 NTFY_TOPIC이 비어 있습니다.")
+    topic = raw_topic.replace("https://ntfy.sh/", "").replace("http://ntfy.sh/", "").strip().strip("/")
+
+    payload = {
+        "topic": topic,
+        "title": title,
+        "message": body,
+        "priority": int(priority),
+        "tags": [t.strip() for t in tags.split(",") if t.strip()],
+    }
+    if link and link.startswith("http"):
+        payload["click"] = link
+
+    req = urllib.request.Request(
+        "https://ntfy.sh",
+        data=json.dumps(payload, ensure_ascii=False).encode("utf-8"),
+        headers={"Content-Type": "application/json; charset=utf-8"},
+        method="POST",
+    )
+    try:
+        with urllib.request.urlopen(req, timeout=10):
+            pass
+    except urllib.error.HTTPError as e:
+        err_detail = e.read().decode("utf-8", errors="replace")
+        raise RuntimeError(f"ntfy 전송 거절 ({e.code}): {err_detail} / 입력된 토픽 길이={len(topic)}")
+
+    if counter is not None:
+        counter[0] += 1
+    time.sleep(0.35)
+
+    if record and logs is not None:
+        first_line = body.splitlines()[0].strip() if body else ""
+        logs.append({
+            "time_kst": datetime.now(KST).strftime("%Y-%m-%d %H:%M:%S"),
+            "source": title,
+            "headline": first_line,
+            "link": link,
+            "priority": int(priority),
+        })
+    return True
+
+
+def check_dart(seen_list, seen_set, logs, now_kst, counter):
+    api_key = os.environ.get("DART_API_KEY", "").strip()
+    if not api_key:
+        return
+    bgn_de = (now_kst - timedelta(days=1)).strftime("%Y%m%d")
+    url = (
+        f"https://opendart.fss.or.kr/api/list.json?crtfc_key={api_key}"
+        f"&bgn_de={bgn_de}&page_count=100"
+    )
+    try:
+        with urllib.request.urlopen(url, timeout=15) as resp:
+            data = json.loads(resp.read().decode("utf-8"))
+    except Exception:
+        return
+
+    for item in reversed(data.get("list", [])):
+        stock_code = item.get("stock_code", "").strip()
+        if stock_code not in TARGET_STOCKS:
+            continue
+        rcept_no = item.get("rcept_no", "")
+        uid = f"DART:{rcept_no}"
+        if uid in seen_set:
+            continue
+        report_nm = item.get("report_nm", "")
+        if any(b in report_nm for b in DART_BLOCK_KW):
+            add_seen(seen_list, seen_set, uid)
+            continue
+        if any(k in report_nm for k in DART_TIER1_KW):
+            corp = TARGET_STOCKS[stock_code]
+            link = f"https://dart.fss.or.kr/dsaf001/main.do?rcpNo={rcept_no}"
+            push_ntfy(
+                title=f"[DART Tier1] {corp}",
+                body=f"{report_nm}\n접수번호: {rcept_no}\n{link}",
+                link=link,
+                priority="5",
+                tags="rotating_light",
+                logs=logs,
+                counter=counter,
+            )
+        add_seen(seen_list, seen_set, uid)
+
+
+def check_kind(seen_list, seen_set, logs, now_kst, counter):
+    try:
+        root = fetch_xml(KIND_RSS_URL)
+    except Exception:
+        return
+
+    for item in root.findall(".//item")[:50]:
+        if not is_recent_pubdate(item, now_kst):
+            continue
+        title = (item.findtext("title") or "").strip()
+        link = (item.findtext("link") or "").strip()
+        uid = f"KIND:{link or title}"
+        if uid in seen_set:
+            continue
+
+        is_market_summary = any(mk in title for mk in KIND_MARKET_SUMMARY_KW)
+        is_target_stock = any(name in title for name in TARGET_NAMES) and any(
+            sk in title for sk in KIND_STOCK_KW
+        )
+        if is_market_summary or is_target_stock:
+            push_ntfy(
+                title="[KIND 핵심공시]",
+                body=f"{title}\n{link}",
+                link=link,
+                priority="5",
+                tags="rotating_light",
+                logs=logs,
+                counter=counter,
+            )
+        add_seen(seen_list, seen_set, uid)
+
+
+def check_kr_rss(seen_list, seen_set, logs, now_kst, counter):
+    today_str = now_kst.strftime("%Y.%m.%d")
+    yesterday_str = (now_kst - timedelta(days=1)).strftime("%Y.%m.%d")
+
+    for source_name, feed_url in KR_RSS_FEEDS:
+        try:
+            root = fetch_xml(feed_url)
+        except Exception:
+            continue
+
+        for item in root.findall(".//item")[:30]:
+            if not is_recent_pubdate(item, now_kst):
+                continue
+
+            raw_title = (item.findtext("title") or "").strip()
+            title = (
+                raw_title.rsplit(" - ", 1)[0].strip()
+                if " - " in raw_title and "google.com" in feed_url
+                else raw_title
+            )
+            link = (item.findtext("link") or "").strip()
+            uid = f"KR:{title}"
+            if uid in seen_set:
+                continue
+
+            # 한국은행 제목에 과거 날짜(예: 2026.10.22)가 박힌 의사록 차단
+            if source_name == "한국은행" and "(202" in title:
+                if today_str not in title and yesterday_str not in title:
+                    add_seen(seen_list, seen_set, uid)
+                    continue
+
+            if any(n in title for n in NOISE_KW):
+                add_seen(seen_list, seen_set, uid)
+                continue
+
+            has_macro = any(mk in title for mk in MACRO_STANDALONE_KW)
+            has_stock_catalyst = any(name in title for name in TARGET_NAMES) and any(
+                ak in title for ak in STOCK_ACTION_KW
+            )
+
+            if has_macro or has_stock_catalyst:
+                if not is_similar_duplicate(title, logs):
+                    prio = "5" if (source_name == "한국은행" or has_macro) else "4"
+                    push_ntfy(
+                        title=f"[촉매 속보] {source_name}",
+                        body=f"{title}\n{link}",
+                        link=link,
+                        priority=prio,
+                        tags="newspaper",
+                        logs=logs,
+                        counter=counter,
+                    )
+            add_seen(seen_list, seen_set, uid)
+
+
+def check_fed_warsh(seen_list, seen_set, logs, now_kst, counter):
+    for source_name, feed_url in FED_RSS_FEEDS:
+        try:
+            root = fetch_xml(feed_url)
+        except Exception:
+            continue
+
+        for item in root.findall(".//item")[:15]:
+            if not is_recent_pubdate(item, now_kst, max_hours=36):
+                continue
+            title = (item.findtext("title") or "").strip()
+            link = (item.findtext("link") or "").strip()
+            desc = (item.findtext("description") or "").strip()
+            uid = f"FED:{link or title}"
+            if uid in seen_set:
+                continue
+            combined = f"{title} {desc}".lower()
+            if "warsh" in combined or source_name == "Fed 통화정책":
+                tag_label = "[케빈 워시 직수신]" if "warsh" in combined else f"[{source_name}]"
+                push_ntfy(
+                    title=tag_label,
+                    body=f"{title}\n{link}",
+                    link=link,
+                    priority="5",
+                    tags="bank",
+                    logs=logs,
+                    counter=counter,
+                )
+            add_seen(seen_list, seen_set, uid)
+
+
+def check_finnhub(seen_list, seen_set, logs, now_kst, counter):
+    api_key = os.environ.get("FINNHUB_API_KEY", "").strip()
+    if not api_key:
+        return
+    date_from = (now_kst - timedelta(days=1)).strftime("%Y-%m-%d")
+    date_to = now_kst.strftime("%Y-%m-%d")
+    cutoff_ts = (now_kst - timedelta(hours=MAX_AGE_HOURS)).timestamp()
+
+    for ticker in US_TICKERS:
+        url = (
+            f"https://finnhub.io/api/v1/company-news?symbol={ticker}"
+            f"&from={date_from}&to={date_to}&token={api_key}"
+        )
+        try:
+            with urllib.request.urlopen(url, timeout=15) as resp:
+                articles = json.loads(resp.read().decode("utf-8"))
+        except Exception:
+            continue
+
+        for art in articles[:20]:
+            art_ts = art.get("datetime", 0)
+            if art_ts and art_ts < cutoff_ts:
+                continue
+            art_id = f"US:{art.get('id')}"
+            if art_id in seen_set:
+                continue
+            headline = art.get("headline", "")
+            link = art.get("url", "")
+            hl_lower = headline.lower()
+            if any(k in hl_lower for k in US_TIER1_KW):
+                if not is_similar_duplicate(headline, logs):
+                    prio = "5" if ticker in ("MU", "AVGO", "NVDA", "MRVL") and any(
+                        w in hl_lower for w in ("guidance", "buyback", "hbm", "warsh", "fomc", "earnings", "hearing")
+                    ) else "4"
+                    push_ntfy(
+                        title=f"[US Tier1] {ticker}",
+                        body=f"{headline}\n{link}",
+                        link=link,
+                        priority=prio,
+                        tags="chart_with_upwards_trend",
+                        logs=logs,
+                        counter=counter,
+                    )
+            add_seen(seen_list, seen_set, art_id)
+
+
+if __name__ == "__main__":
+    is_test = os.environ.get("TEST_PING", "") == "true"
+    if is_test:
+        push_ntfy(
+            title="[K-Semi Radar] 연결 성공",
+            body="독립 촉매 레이더(DART·KIND·BOK·Warsh·US) 정밀 필터 가동 완료!",
+            link="https://github.com/ks3696/k-semi-radar",
+            priority="5",
+            tags="white_check_mark",
+            record=False,
+        )
+
+    now_kst = datetime.now(KST)
+    seen_list = load_seen()
+    seen_set = set(seen_list)
+    logs_list = load_log()
+    push_counter = [0]
+
+    check_dart(seen_list, seen_set, logs_list, now_kst, push_counter)
+    check_kind(seen_list, seen_set, logs_list, now_kst, push_counter)
+    check_kr_rss(seen_list, seen_set, logs_list, now_kst, push_counter)
+    check_fed_warsh(seen_list, seen_set, logs_list, now_kst, push_counter)
+    check_finnhub(seen_list, seen_set, logs_list, now_kst, push_counter)
+
+    save_seen(seen_list)
+    save_log(logs_list)
