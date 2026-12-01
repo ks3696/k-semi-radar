@@ -2,13 +2,6 @@
   {
     "time_kst": "2026-11-30 12:22:26",
     "source": "[인포스탁]",
-    "headline": "거래소, 시가총액 미달 등 상장폐지 요건 완화 결정 등에 상한가",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-30 12:22:26",
-    "source": "[인포스탁]",
     "headline": "엔젠바이오 (354200)",
     "link": "",
     "priority": 4
@@ -2797,6 +2790,13 @@
     "source": "[촉매 속보] 소부장·증안펀드·수급",
     "headline": "40조 증안펀드 기대감…코스피 5300 탈환 성공",
     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE93WjRBd1JrRUhDMnJ3YjhrSzVLZXFSbHJweGdtdi12YWJRejRMb3JIRUxUQ1l0aEtZREJsdGQ4OHc2QVRwbkRtUXhJbU1CWnU1NmxESV9aUHJlMHZaV014eA?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-01 11:00:46",
+    "source": "[KIND 거래소공시]",
+    "headline": "[코]한컴 자기주식취득 신탁계약 체결 결정",
+    "link": "http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261201000294&docno=",
     "priority": 5
   }
 ]
