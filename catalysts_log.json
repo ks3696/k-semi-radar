@@ -2,41 +2,6 @@
   {
     "time_kst": "2026-11-30 12:22:26",
     "source": "[인포스탁]",
-    "headline": "베트남 CDMO 공장 생산 점안제 국내 품목허가 획득 소식에 강세",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-30 12:22:26",
-    "source": "[인포스탁]",
-    "headline": "종속회사 효성티앤에스, 노트머신 및 테스트링크 영국 ATM 사업 인수 검토 소식에 강세",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-30 12:22:26",
-    "source": "[인포스탁]",
-    "headline": "태광산업 (003240)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-30 12:22:26",
-    "source": "[인포스탁]",
-    "headline": "국내 최초 바이오 원료 기반 나일론 원사 개발 속 에어백 시장 공략 기대감 등에 소폭 상승",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-30 12:22:26",
-    "source": "[인포스탁]",
-    "headline": "NHN (181710)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-30 12:22:26",
-    "source": "[인포스탁]",
     "headline": "네오클라우드 기업으로 사업구조 개편 기대감 등에 소폭 상승",
     "link": "",
     "priority": 4
@@ -2798,5 +2763,40 @@
     "headline": "[증시 프리즘] 코스피, 외국인 6천억 매수에 5,100선 회복…SK하이닉스 8% 급등",
     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9ORXc3dkN4Znl2cV9ESnlfT0cyVlRzaEFzSFdqa3V4X0Fhc3BBMEVyTVVKb01rb2ZiSmEtYlExc041MExNemUyUFZHcDRwOHcxXzNGOUFKdUZHUFVoUG9GSUJHX0x1LXREMHc?oc=5",
     "priority": 4
+  },
+  {
+    "time_kst": "2026-12-01 10:00:45",
+    "source": "[DART Tier1] SK하이닉스",
+    "headline": "조회공시요구(풍문또는보도)",
+    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201800250",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-01 10:00:46",
+    "source": "[KIND 거래소공시]",
+    "headline": "[유]SK하이닉스 조회공시 요구(풍문 또는 보도)",
+    "link": "http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261201000250&docno=",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-01 10:00:50",
+    "source": "[촉매 속보] 반도체·자사주",
+    "headline": "코스피 옵션 501배 폭등…삼성전자 250만주 매수, 도이치 옵션쇼크 재현됐나",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5ISFJQbnpxeDFzMmhVQWRkVS1GUWJiRjMtT2tJeTdxTFNKSVozaFRMSXM3Ym1aMFpBdnNjVDBaeXJuME1aUndjQV9tZDZQSGd2a3hOMVQ2WjZOcVRJdHhSdg?oc=5",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-01 10:00:50",
+    "source": "[촉매 속보] 소부장·증안펀드·수급",
+    "headline": "‘20조 규모’ 증안펀드 기대감에…코스피 6.21% 급등",
+    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBxOVJ6VndJT1ViSTBSRks0Rl9DQzBWeHdER0V4OWdoYjhUanFwODZMczNDaWFhUnNoRmVtMTJMZU8zQ3NvcG9BY0o2S3VNSDR1Z3RIWg?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-01 10:00:50",
+    "source": "[촉매 속보] 소부장·증안펀드·수급",
+    "headline": "'증안펀드 효과'에 코스피 급등…5,200선 탈환",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5Pem5La2hleE96dVFqTlhzX1UzSllPbEZwd2NOTXJOT0xDalhKVWIyLTRHME05TkNMbWZtWjR3MVgwa3J0TERCT2V6S05NZU5DQm5mUGFsY1IzOExhbWlydNIBYEFVX3lxTE5Pem5La2hleE96dVFqTlhzX1UzSllPbEZwd2NOTXJOT0xDalhKVWIyLTRHME05TkNMbWZtWjR3MVgwa3J0TERCT2V6S05NZU5DQm5mUGFsY1IzOExhbWlydA?oc=5",
+    "priority": 5
   }
 ]
