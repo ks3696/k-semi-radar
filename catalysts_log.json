@@ -2,27 +2,6 @@
   {
     "time_kst": "2026-11-30 12:22:26",
     "source": "[인포스탁]",
-    "headline": "이노스페이스 (462350)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-30 12:22:26",
-    "source": "[인포스탁]",
-    "headline": "준궤도 로켓 '세빛' 시험비행 성공 소식에 급등",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-30 12:22:26",
-    "source": "[인포스탁]",
-    "headline": "차이커뮤니케이션 (351870)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-30 12:22:26",
-    "source": "[인포스탁]",
     "headline": "5억원 규모 자사주 취득 신탁계약 체결에 급등",
     "link": "",
     "priority": 4
@@ -2797,6 +2776,27 @@
     "source": "[촉매 속보] 소부장·증안펀드·수급",
     "headline": "증안펀드에 자본시장 개혁까지…채권시장 강세 공식 흔들리나 |",
     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB1VEU5c2xtNWRFSEtweGFoT0lSbVV5WGVBLVVpbVVTNktHYmtFN0lsNnRZYXhwYUE1RTg2TXdOekZyUTlodHMxLUhMbmd0WjJIbnBsLUVlQjBnZVRFMHpZdHVnaUJvaWJyY0VCTXNvZHhCN0FT?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-01 12:00:46",
+    "source": "[KIND 거래소공시]",
+    "headline": "[유]황금에스티 자기주식취득 신탁계약 체결 결정",
+    "link": "http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261201000349&docno=",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-01 12:00:46",
+    "source": "[KIND 거래소공시]",
+    "headline": "[유]신일전자 자기주식 취득 결정",
+    "link": "http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261201000330&docno=",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-01 12:00:50",
+    "source": "[촉매 속보] 소부장·증안펀드·수급",
+    "headline": "증안펀드 확대 기대에 증권주 ‘불기둥’…“반등의 시작은 증권주부터”",
+    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPLU9ndFRkc0FyM3dPZjBOU3IzQWliekpsVnFXLTJrdUZ1NURPNngwZ1lzUHJxSndOeTVsMjJMZ0tpVkJvZDF0QVBoNUhaeW16dWFsMm4tbjRQeEJubVlQajNVbHJwaGZmLUZna182MzBOVF9IVXRmN2FNbm1WTHEwRA?oc=5",
     "priority": 5
   }
 ]
