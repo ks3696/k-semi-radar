@@ -2,20 +2,6 @@
   {
     "time_kst": "2026-11-30 12:22:26",
     "source": "[인포스탁]",
-    "headline": "엔젠바이오 (354200)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-30 12:22:26",
-    "source": "[인포스탁]",
-    "headline": "비만치료제 반응 유전자검사 '지엘핏', 건강검진기관으로 공급 확대 소식에 급등",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-11-30 12:22:26",
-    "source": "[인포스탁]",
     "headline": "이노스페이스 (462350)",
     "link": "",
     "priority": 4
@@ -2797,6 +2783,20 @@
     "source": "[KIND 거래소공시]",
     "headline": "[코]한컴 자기주식취득 신탁계약 체결 결정",
     "link": "http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261201000294&docno=",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-01 11:45:39",
+    "source": "[촉매 속보] 연합경제",
+    "headline": "K-뷰티·푸드 날개 단 역직구 수출…10개월만에 작년 실적 넘어",
+    "link": "https://www.yna.co.kr/view/AKR20261201091100003",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-01 11:45:40",
+    "source": "[촉매 속보] 소부장·증안펀드·수급",
+    "headline": "증안펀드에 자본시장 개혁까지…채권시장 강세 공식 흔들리나 |",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB1VEU5c2xtNWRFSEtweGFoT0lSbVV5WGVBLVVpbVVTNktHYmtFN0lsNnRZYXhwYUE1RTg2TXdOekZyUTlodHMxLUhMbmd0WjJIbnBsLUVlQjBnZVRFMHpZdHVnaUJvaWJyY0VCTXNvZHhCN0FT?oc=5",
     "priority": 5
   }
 ]
