@@ -1426,5 +1426,19 @@
     "headline": "5억원 규모 자사주 취득 결정 등에 급등",
     "link": "",
     "priority": 4
+  },
+  {
+    "time_kst": "2026-12-02 20:15:30",
+    "source": "[KIND 핵심공시]",
+    "headline": "유가증권시장 자기주식매매 신청내역(유가증권시장)",
+    "link": "http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261202000725&docno=",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-02 20:15:30",
+    "source": "[KIND 핵심공시]",
+    "headline": "유가증권시장 자기주식매매 체결내역(유가증권시장)",
+    "link": "http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261202000714&docno=",
+    "priority": 5
   }
 ]
