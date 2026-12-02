@@ -1,6 +1,4 @@
 [
-  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261130000543&docno=",
-  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261130000544&docno=",
   "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261130000545&docno=",
   "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261130000546&docno=",
   "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261130000547&docno=",
@@ -2998,5 +2996,7 @@
   "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261202000664&docno=",
   "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261202000663&docno=",
   "KR:충북 일자리 늘었는데 고용률 하락…30∼40대·여성 이탈",
-  "KR:증안펀드 1차 출자금 1조760억 납입…증안펀드 시동에 코스피 5거래일 째 상승"
+  "KR:증안펀드 1차 출자금 1조760억 납입…증안펀드 시동에 코스피 5거래일 째 상승",
+  "DART:20261202000438",
+  "KR:증안펀드관리위원장에 강면욱 前 국민연금CIO"
 ]
