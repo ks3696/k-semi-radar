@@ -1440,5 +1440,12 @@
     "headline": "유가증권시장 자기주식매매 체결내역(유가증권시장)",
     "link": "http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261202000714&docno=",
     "priority": 5
+  },
+  {
+    "time_kst": "2026-12-02 21:45:34",
+    "source": "[촉매 속보] 반도체·자사주",
+    "headline": "삼성전자 노사, 임단협 잠정 합의안 도출…자사주 30주 지급",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1rTW5jMVZFLWYwMGgyVmd4ZmZaQnpNMkFkckVnX2dxbjNFakV4QVl3akJ4RElITGkxV2hKWFpMSTFuN1VOZVRkRENOX2hSQV9ZVkdHZEdBNFVnbGR3VlY5bDdvWGVGXzNZ?oc=5",
+    "priority": 4
   }
 ]

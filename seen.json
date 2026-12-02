@@ -1,5 +1,4 @@
 [
-  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261130000761&docno=",
   "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261130000764&docno=",
   "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261130000765&docno=",
   "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261130000769&docno=",
@@ -2998,5 +2997,6 @@
   "KR:코스닥社 임원이 PEF 임원에 인수정보 흘려…200억대 부당이득(종합2보)",
   "KR:증안펀드 기대감에 증권주 투자심리 개선…“거래대금 회복 관건”",
   "KR:[인사] 농협중앙회·농협경제지주",
-  "KR:증안펀드 1차 출자금 1조760억원 납입 완료…코스피 5거래일 연속 상승"
+  "KR:증안펀드 1차 출자금 1조760억원 납입 완료…코스피 5거래일 연속 상승",
+  "KR:삼성전자 노사, 임단협 잠정 합의안 도출…자사주 30주 지급"
 ]
