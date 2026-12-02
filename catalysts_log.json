@@ -2175,5 +2175,208 @@
     "headline": "Federal Reserve issues FOMC statement",
     "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260617a.htm",
     "priority": 5
+  },
+  {
+    "time_kst": "2026-12-03 00:45:29",
+    "source": "[시세급변 경보] NVDA",
+    "headline": "엔비디아(프리·본장·애프터) (NVDA) -3.78% 급변 (현재 150.51 / 기준 156.42)",
+    "link": "https://finance.yahoo.com/quote/NVDA",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-03 00:45:30",
+    "source": "[금리경보] US 10Y",
+    "headline": "미 10년물 국채금리 5.07% (+1.2bp) 경계선 도달",
+    "link": "https://finance.yahoo.com/quote/%5ETNX",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-03 00:45:31",
+    "source": "[영문1차속보] US의회·정부원문",
+    "headline": "Protecting America’s AI Advantage: Oversight of U.S. Export Controls",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcWRuZkI1RlVNemtZTjRRcnBWQ3llWnJMWWVUc1dQNU42OEE3SjA1QjlGUWs5MW1lSVBhdnM0Z3pVWGdQOUhNdmxwVnFqSi1NQWJKeXRWVlViUTRLZ2w4Sk1kR1lkdXNzOFRNSGVMb3JsbTVCVTNkSm5leXR4QTB2UWU5dlhpOEZvaE5BQ0g1aWU2dmN0SGRwY1phRTNKeUJzZjhRczh3NA?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-03 00:45:31",
+    "source": "[영문1차속보] US의회·정부원문",
+    "headline": "Initial Contact Form",
+    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE04VHAxUG1jdWhzUDNuaC16NEljR1FzSE40RWt6UHpBV2RmR0JRMkRUbTNLODQ5SnU4RjZHZDQtcjZ4eTVpQXZqOFRIZngzR3l2UHpmSFk5UmxlWjI5?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-03 00:45:31",
+    "source": "[영문1차속보] US반도체·규제속보",
+    "headline": "EA on ANewz and WION: Trump Camp and Nvidia's Jensen Huang - Corruption and a Threat to National Security",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNclVXMmNDQ1ZpS1pSRmk0LUdiNU1GTndjcjZqXzZSeTJWSi04WDhhYkM4bEJFdnNfWkE2ZmdMOTBKZU5JTjd1ZjdlRTdRLTMxdEdLcUFFQXF0dXhPdlEzTHRvU3hWV0NhTDlxazJ0Tlp3SFJDd0xHcjhIUU9KZ3RReTRQMExyWnNKenRXb0ZHRzVwN2M0d3dhUUlGNVBhZ05Da25oaGswNUhGeFItSWRQOV93?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-03 00:45:31",
+    "source": "[영문1차속보] US반도체·규제속보",
+    "headline": "Nvidia CEO Jensen Huang's Faces Contentious Public Senate Hearing",
+    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1XQmpHdGNjVXJMWmdVQnhNbUM5X0gzVVV6YXVfQjV1N1d2UlNtM2ZfNHhydWs2bnZuYnltWHA4NUdNdzI3UXMwRkQ3eE1GNEo2VnFuZzF5dDdHdm9MM1h0TmtxUUJENHRJeFdYeTVhZm4zbnItc1dGMFhsWXI?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-03 00:45:31",
+    "source": "[영문1차속보] US반도체·규제속보",
+    "headline": "Jensen Huang’s Denials About Nvidia Chip Smuggling Come Back to Haunt Him",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMTFqTWJ0T0tWNlFpM1BtQVF3cGlQZFByb2lldG5IMkNBWnhUQmw4RTd4UXZiblM1R2wyeUppbFB4ZFoxQ19TYzZhYWxmSGNOcl8xemMzSUQ5cXk5Z19aR3Bhb0hwZXRDMmQwemtIa2RJYXRxUDVlQlZFYkxoYm9xUVJBVkRpRlVOYkxHbTRoa3Y5QV9Bajc5QzlBQ2VFRTZkVzhvVk5R?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-03 00:45:31",
+    "source": "[영문1차속보] US반도체·규제속보",
+    "headline": "President Trump Wants the Government to Buy Nvidia Stock. Here's What Happened to Intel After It Did.",
+    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNNWx2Zkl4SGlaWkFjVEpmNWlGaDByN013UWE1TFprV1dpMDZ1RXNSSmU4QnhUaTZkZ0xLYmVoUkd1S0NYeWtsYTh6M2ltd1RJOGVrLS1aV2hkNnZ2UXBWSHo5Sm5NVGxWcnZCcHBXX1NxUy1mWncyNDdjYUsyQmZMS0pkRjgwNVFSMmJDTWlqaVJORTIycXJDai1IdmJqTFNiNlRzTWQzUkdRU25KRllfOGVfU21DM1R4b3UyLWp0TWtNSExEOWVUY1VnRjJya1FzYmJEVVR3TFVoUQ?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-03 00:45:38",
+    "source": "[촉매 속보] 미의회·통제·반도체",
+    "headline": "\"젠슨 황, 상원 청문회 하루 앞두고 의사당 재방문\" |",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA2Vi1UU0ppbXM0aFpIbm85Z1pfY2daYXBpSGNCZXJhMEJ2bkdEZlRmdDRSSHl3YkV6ZUJEUGoxZlVndzBYdHRHUjczLTJtOVVXVDlnN1BIT2R0NkhKUFFHVl9OdHo2NnBTYm80Y3FveFlydkhT?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-03 00:45:38",
+    "source": "[촉매 속보] 미의회·통제·반도체",
+    "headline": "\"젠슨황, 엔비디아 칩 中 밀수출 인정\"…내연녀 中 간첩 의혹은 '모르쇠'",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9wV0ZCR01DcUVmVFhKUzJrdm9qeENybk54SmxGWmtXLXJwMzQ1SEdzWHNmNGhBT3cwbkhTRW5XS2dpdnlJeVhnMTZ3UUtWRDZZbW9DajVSVGJsQWViWVFPVXNlVFpwcHlJ0gFuQVVfeXFMTm0wRmtydVZZSUdaRVZqU2l2a25KRVBfSzhhWkpudm5WSmRfMzFNMV80bExqakVWaE9vUDNMWkdFTlRsU2ZZc3BlN0Qza0U3TjVtcWt4dDBUMWFIS19ycXQyTi1IY0lDS25hcmc2UFE?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-03 00:45:38",
+    "source": "[촉매 속보] 미의회·통제·반도체",
+    "headline": "젠슨 황, 미 하원 출석해 기밀 제공 의혹 부인…AI칩 대중 수출통제 쟁점 : 경제 : 미주 종교신문1위",
+    "link": "https://news.google.com/rss/articles/CBMi-gJBVV95cUxNUEg5LUdpNEtvUWE2UVp3SWhmbi1HYU1Oc291LUhXc3dzYTdWZkRJREtvV0dFLUk3NVQ2dEpFeF9tVDlpSFNna1BQb2p5VXQ4UGR2Um91NXVnQ250bzNGaGZuOHRybm9La3plWkt5aE4ySDRjN212dFZkT1dvRlpmTGVlbnF1MGEyMXBxN0hnWlRJOUUwemxHNjVZNVhuNXRrSGNSVldDM1Z1aUdqNEVyQjVySF9NR2tsSmZfSVNJbV85QzhkUzFRVGVDbXpRRTgtOWg0Znk2R3NYYVU1UmZOdU8tbWcwbVlGOWNHOVNEdHQyb1F0OE9oYk00NUROanB4VVAzUWh4VzY1Y211VnZ5VllxSmVYbldKbE03U0ZISFJHakJlNG92QS04MWpjODExY2pMLUJ1Y0k0YlcyY3ZkTnhfemhHTWZGbHVwOG1MSHBLRmluUnZaeWVQZm9KR2lwQmp0OHVyZU5YTm1yWm5PdE1PQnh6ZWozSnc?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-03 00:45:38",
+    "source": "[촉매 속보] 미의회·통제·반도체",
+    "headline": "젠슨황 '12시간 청문회'…\"엔비디아 칩 중국 우회 반출 인정\"",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9BdEdXRUNRQXA2THBTbjk3YkVvYk1vaXVqQm5FSDVJN1kyVEJxUWFRUGFIbklVMkttMDVWeGhueE5rTnlaRTMtY1lDMENGYjZsRFhwRmgyNmQxMVIyLUkzcno4ZDNoa0Jub3c?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-03 00:45:38",
+    "source": "[촉매 속보] 미의회·통제·반도체",
+    "headline": "젠슨황, 청문회서 \"엔비디아 칩 中 우회반출\"...\"기억나지 않아\"",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE02SVZ5d1ljdHQ1T2haYWU4ZWpaN2owZTQtRGgxcmZGRjBCdWt6M2lxTzNkczdkSS1hc2VRVzFudzZVNzJrY05EU2tQVHU5cVN1U2pQT2JqQVVtbEFERHRmeGJkU1I5UQ?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-03 00:45:38",
+    "source": "[케빈 워시 직수신]",
+    "headline": "Warsh, Opening Remarks",
+    "link": "https://www.federalreserve.gov/newsevents/speech/warsh20261116a.htm",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-03 00:45:38",
+    "source": "[Fed 통화정책]",
+    "headline": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
+    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-03 00:45:38",
+    "source": "[Fed 통화정책]",
+    "headline": "Minutes of the Federal Open Market Committee, October 27-28, 2026",
+    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261118a.htm",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-03 00:45:38",
+    "source": "[Fed 통화정책]",
+    "headline": "Federal Reserve announces revised tentative schedule of Federal Open Market Committee meetings in 2027",
+    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-03 00:45:38",
+    "source": "[Fed 통화정책]",
+    "headline": "Federal Reserve issues FOMC statement",
+    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-03 00:45:38",
+    "source": "[Fed 통화정책]",
+    "headline": "Minutes of the Board's discount rate meetings on August 17, September 9, and September 16, 2026",
+    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261013a.htm",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-03 00:45:39",
+    "source": "[Fed 통화정책]",
+    "headline": "Minutes of the Federal Open Market Committee, September 15-16, 2026",
+    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261007a.htm",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-03 00:45:39",
+    "source": "[Fed 통화정책]",
+    "headline": "Federal Reserve issues FOMC statement",
+    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916a.htm",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-03 00:45:39",
+    "source": "[Fed 통화정책]",
+    "headline": "Federal Reserve Board and Federal Open Market Committee release economic projections from the September 15-16 FOMC meeting",
+    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916b.htm",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-03 00:45:39",
+    "source": "[Fed 통화정책]",
+    "headline": "Minutes of the Board's discount rate meetings on July 20 and July 29, 2026",
+    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260825a.htm",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-03 00:45:39",
+    "source": "[Fed 통화정책]",
+    "headline": "Minutes of the Federal Open Market Committee, July 28–29, 2026",
+    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260819a.htm",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-03 00:45:39",
+    "source": "[Fed 통화정책]",
+    "headline": "Federal Reserve issues FOMC statement",
+    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260729a.htm",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-03 00:45:39",
+    "source": "[Fed 통화정책]",
+    "headline": "Minutes of the Board's discount rate meetings on June 8 and June 17, 2026",
+    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260714a.htm",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-03 00:45:39",
+    "source": "[Fed 통화정책]",
+    "headline": "Federal Reserve announces the leadership and objectives of its task forces to advance the conduct of monetary policy",
+    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260709a.htm",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-03 00:45:39",
+    "source": "[Fed 통화정책]",
+    "headline": "Minutes of the Federal Open Market Committee, June 16-17, 2026",
+    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260708a.htm",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-03 00:45:39",
+    "source": "[Fed 통화정책]",
+    "headline": "Federal Reserve issues FOMC statement",
+    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260617a.htm",
+    "priority": 5
   }
 ]
