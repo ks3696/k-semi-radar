@@ -2378,5 +2378,12 @@
     "headline": "Federal Reserve issues FOMC statement",
     "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260617a.htm",
     "priority": 5
+  },
+  {
+    "time_kst": "2026-12-03 01:00:50",
+    "source": "[영문1차속보] US반도체·규제속보",
+    "headline": "House Foreign Affairs panel issues scathing review of Jensen Huang’s testimony",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOeWxJa0dlVWItR2wwTTNFbVVDUWg4TlpRZXpJby1BVUsxaDlKM19TVTFXTlBRYzNNYzE5VzZUX2pmU25HV3JsQ2Z5dXhzVDQxUDBpMEw1Znhqc1FQOE92MjlDYnJXeVZNLUxNNk1vRGFWTDVtT0E1YlFQdElpR1VxUl9Sc0xFaldzdUdkY2VIY09mRS1mMllBOWtrVHFMMDhEb1Z0SnkycnFkMmVQMXM2MDVNcw?oc=5",
+    "priority": 5
   }
 ]
