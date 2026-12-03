@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-02 12:30:38",
-    "source": "[촉매 속보] 거시·정책·수급",
-    "headline": "반도체 수출 630억 달러 돌파···AI 메모리 호황에 한국 수출 성장 견인",
-    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5jbVphaTd0TVBVMGxYZWd1UVlMVjdpX21uX0RYQ0RRWlljaUdfbWJyUlZ1Nm40YmxfN2l3Wi1BMURlZ2NZM0NwcUhFOF9TU1dyTVdfT0txUjNybFZ4Z250MTZVS0tUUTd2bWlPVTVn?oc=5",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-02 13:30:39",
     "source": "[촉매 속보] 거시·정책·수급",
     "headline": "'40조원' 증안펀드 가동되면 어떤 업종이 뜰까…증권사들의 판단은",
@@ -2797,6 +2790,13 @@
     "source": "[시세급변 경보] NVDA",
     "headline": "엔비디아(프리·본장·애프터) (NVDA) -5.16% 급변 (현재 148.34 / 기준 156.42)",
     "link": "https://finance.yahoo.com/quote/NVDA",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-03 20:10:33",
+    "source": "[KIND 핵심공시]",
+    "headline": "유가증권시장 자기주식매매 신청내역(유가증권시장)",
+    "link": "http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261203000838&docno=",
     "priority": 5
   }
 ]
