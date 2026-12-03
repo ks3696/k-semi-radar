@@ -2,13 +2,6 @@
   {
     "time_kst": "2026-12-02 20:04:14",
     "source": "[인포스탁]",
-    "headline": "[증시 주변 자금동향]",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-02 20:04:14",
-    "source": "[인포스탁]",
     "headline": "* 최근(2026/11/30) 기준(거래대금은 당일기준)",
     "link": "",
     "priority": 4
@@ -2797,6 +2790,13 @@
     "source": "[외신1차속보] Senator Jim Banks (.gov)",
     "headline": "THIS MORNING: Sen. Banks to Question NVIDIA CEO Jensen Huang at Senate Banking Committee Hearing on AI Export Controls",
     "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOX3RQcFBtSGlzQWpFaEQtVnBDc3laWC1za3A3azdtLS1MaG1MMUtQY3NRaDZuQlFTYUw1MkNqQURpRklGSjNvalRaSFIweUxxVC1obF9wbTlYNkRGa0lxekJxQnA0dzBaeFpCV0g0LVdobGxBSXVKdjZNVzFWWlR0OWluLTB0ZlNXak9wSWZqQUdJYjhTMVFrRmV4TlBNMHA3VUtWbk1pU19HWlRQbUxOc3I4Ym5id3huaExQdGhTTFViZWFGVWYzSUJpQlFWSnRpN2d1aEd0b08ybjU5U1QweDVCS0N5RWtsdTFjeXdsUjkxRzBwT2ZaQzdn?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-04 01:50:51",
+    "source": "[청문회문답·악재] 연합국제",
+    "headline": "젠슨황, 엔비디아칩 중국 밀반입 공개 인정…의혹 대부분은 부인",
+    "link": "https://www.yna.co.kr/view/AKR20261204002100071",
     "priority": 5
   }
 ]
