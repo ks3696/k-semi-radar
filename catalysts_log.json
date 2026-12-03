@@ -2,13 +2,6 @@
   {
     "time_kst": "2026-12-02 11:24:29",
     "source": "[인포스탁]",
-    "headline": "보통주 770,000주 소각 결정에 소폭 상승",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-02 11:24:29",
-    "source": "[인포스탁]",
     "headline": "포인트모바일 (318020)",
     "link": "",
     "priority": 4
@@ -2798,5 +2791,12 @@
     "headline": "Nvidia CEO Jensen Huang commits to stopping chip smuggling ahead of Senate testimony",
     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNMnBjcDdaS0hZYm1Dc3JoVXU1LWxjY3AtYlNkQU5JZDNWRkV1OFZDejNOMnppWjdoRUlyZGRxZUlxSGFaaXdNS3RSclZRMlpnWUZYdkhwTzA2Vm55WGhKOThGMTNjbDcwU2FZTDR0M2oxclZ3NGhSYlYxWERqYUdqcHpNQkV3OWxUVTZfQThqSmJfSmtYeUpuZlhTQmwxS3BWTkl6Y3BhTFlqMl9Qc3FsRjd4U3RCYUhHME5EVnBIbEh5eE9kSThhNk4wY2JubTFMWjBoOTdfSU5fY3ZS?oc=5",
     "priority": 5
+  },
+  {
+    "time_kst": "2026-12-03 14:15:41",
+    "source": "[조선경제] 주요속보",
+    "headline": "증안펀드 확대에 은행권 자본 부담 가중… 당국, 완화안 고심",
+    "link": "https://www.chosun.com/economy/stock-finance/2026/12/03/MVQTQYJVGFTDGOBYGNSWIYZYMY/",
+    "priority": 3
   }
 ]
