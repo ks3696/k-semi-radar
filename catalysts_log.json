@@ -2,13 +2,6 @@
   {
     "time_kst": "2026-12-02 20:04:14",
     "source": "[인포스탁]",
-    "headline": "2026. 12. 02 18:30",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-02 20:04:14",
-    "source": "[인포스탁]",
     "headline": "수급별로는 외국인이 9,576억 순매수, 개인과 기관은 각각 8,480억, 9,925억 순매도. 선물시장에서는 외국인과 기관이 각각 339계약, 38계약 순매수, 개인은 420계약 순매도.",
     "link": "",
     "priority": 4
@@ -2797,6 +2790,13 @@
     "source": "[외신1차속보] Reuters",
     "headline": "Wall St opens lower as Nvidia CEO Huang's Senate hearing looms",
     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMUdXMmhMdklhMnpqbnM2X0JpRnhmZlVSSmNaczZzUy1Kb1A0Q0FWTFNsbGxaSFMxWk9PcXROV2dyWFQ3Y1NKaEk2akFlWFZXZmN6dTZ0MWw5V19vaEVrSkYwNkFiQnY2LVk4RmNyZE9Od2J2R3ZsZk9MdHA2cDlkcUFWQWd5a2FwS2hJRlU3RHFkVVJfQWN2NDZqYm1fZ0FFOURJVXFB?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-03 23:55:38",
+    "source": "[청문회문답·악재] 연합국제",
+    "headline": "젠슨 황, 불법행위 거듭 부인…\"엔비디아 지정학적 위치 몰랐다\"",
+    "link": "https://www.yna.co.kr/view/AKR20261203199100071",
     "priority": 5
   }
 ]
