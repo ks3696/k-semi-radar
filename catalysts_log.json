@@ -1,19 +1,5 @@
 [
   {
-    "time_kst": "2026-12-02 11:24:29",
-    "source": "[인포스탁]",
-    "headline": "계양전기(012200)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-02 11:24:29",
-    "source": "[인포스탁]",
-    "headline": "우리금융지주(316140)",
-    "link": "",
-    "priority": 4
-  },
-  {
     "time_kst": "2026-12-02 11:30:38",
     "source": "[촉매 속보] 반도체·자사주",
     "headline": "“주가 너무 낮다”…SK하이닉스, 하루 자사주 매입량 70만주로 확대",
@@ -2797,6 +2783,20 @@
     "source": "[한경증권] 주요속보",
     "headline": "턴어라운드 앞둔 주식시장, 바닥 지났나…마이크론 어닝부터 디젤 크랙까지",
     "link": "https://www.hankyung.com/article/202612011915i",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-03 17:00:52",
+    "source": "[연합산업] 주요속보",
+    "headline": "SK하이닉스 김주선 사장, 스톡옵션 행사…자사주 459주 취득",
+    "link": "https://www.yna.co.kr/view/AKR20261203165900003",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-03 17:00:58",
+    "source": "[매일경제] 주요속보",
+    "headline": "[매일경제TV] 젠슨 황 청문회에 쏠린 눈",
+    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA0dTEta3V4THQ5NGJYWnhUREVkUDlxaHNubE5ObGlaQkFwZ1VfUW1IMzB1VjFuQ2djSnhJTi1qektBbGMxYU9ISkRDNEhqODA3Vk81dg?oc=5",
     "priority": 5
   }
 ]
