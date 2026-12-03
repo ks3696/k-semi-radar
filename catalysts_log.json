@@ -2,13 +2,6 @@
   {
     "time_kst": "2026-12-03 00:00:56",
     "source": "[촉매 속보] 수급·판가·매크로",
-    "headline": "[마감시황] 코스피, 외국인 순매수에 5280선 회복...반도체주 강세",
-    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBlVzBFZHNZeTc2eE04N3RIN2dzYTJWcWhxa1EtZWFSbnE0NVk5V25hTjJQdVlJY0s0VXFBcUowVWl1UDg3WF83dTNKRzg0WlN2X2tOaFdaQWQ1ZnMwLWtwVFBaczc2SzFabVJmMUJLVkNuUQ?oc=5",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-03 00:00:56",
-    "source": "[촉매 속보] 수급·판가·매크로",
     "headline": "[마감시황] 반도체 수출 호조에…외국인 1조 순매수",
     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5yX1pNcnNHdUVQN3lUNmtzVzRUWjN1S2RBQ1dJU3FEQkNiakZma0hTMTNKdjQybGl0Tmp0NEtqekpPWDFXREZSXzdFSHNMLURyQjMyMGRDS2Z1VDJSLS14VGs4UktvVjA?oc=5",
     "priority": 4
@@ -2797,6 +2790,13 @@
     "source": "[청문회문답·악재] 연합국제",
     "headline": "젠슨황 '책임회피·의혹부인' 3시간 청문회…美의원들 \"안보위험 초래\"(종합)",
     "link": "https://www.yna.co.kr/view/AKR20261204007400071",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-04 08:10:34",
+    "source": "[청문회문답·악재] Bloomberg.com",
+    "headline": "엔비디아 젠슨 황의 미 상원 청문회에서 공화당과 트럼프 간의 균열이 노출되며 지정학적 리스크가 부각됨.",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMEs5aTFtbUhENWpkUVdoU25wNUlkSUsxbW9Oell0OVpmRWI1QnVPdEptaUM0ak1TRWh3Zzc5V0d6VVhJN212MHAxMVZmcE1ZYS1mUjFuclRBQnJBaE1qTk5ZWVJtSlh0N0FLZDVDN1NRZDEwS3ZQU1pnWTVjT0FpTW5YOS0wNXJNRnc4b3BmV01nM3ZhdXNhS2JiSkxmUWhVWDctbTZIeV9pMm5LNGFudko2bVE?oc=5",
     "priority": 5
   }
 ]
