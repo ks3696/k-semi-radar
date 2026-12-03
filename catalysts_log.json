@@ -2,13 +2,6 @@
   {
     "time_kst": "2026-12-02 20:04:14",
     "source": "[인포스탁]",
-    "headline": "* 최근(2026/11/30) 기준(거래대금은 당일기준)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-02 20:04:14",
-    "source": "[인포스탁]",
     "headline": "[국내펀드 자금 유출입 동향]",
     "link": "",
     "priority": 4
@@ -2797,6 +2790,13 @@
     "source": "[청문회문답·악재] 연합국제",
     "headline": "젠슨황, 엔비디아칩 중국 밀반입 공개 인정…의혹 대부분은 부인",
     "link": "https://www.yna.co.kr/view/AKR20261204002100071",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-04 02:05:40",
+    "source": "[청문회문답·악재] 조선비즈",
+    "headline": "“엔비디아 반도체 中 밀수 실태 유감”… 젠슨 황, 공개 청문회서 첫 인정",
+    "link": "https://biz.chosun.com/international/international_general/2026/12/04/DE22GGJPARF2BL3YDLSAWDCY6U/",
     "priority": 5
   }
 ]
