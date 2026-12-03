@@ -2,13 +2,6 @@
   {
     "time_kst": "2026-12-02 11:24:29",
     "source": "[인포스탁]",
-    "headline": "드림인사이트 (362990)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-02 11:24:29",
-    "source": "[인포스탁]",
     "headline": "최대주주 변경 속 하락",
     "link": "",
     "priority": 4
@@ -2798,5 +2791,12 @@
     "headline": "\"증안펀드 가동 시점 언제? 코스피 4,500 수준으로 예상\"",
     "link": "https://www.yna.co.kr/view/AKR20261203134800008",
     "priority": 3
+  },
+  {
+    "time_kst": "2026-12-03 15:20:33",
+    "source": "[연합마켓] 주요속보",
+    "headline": "中 빅테크 3사, 美 수출통제에 '탈엔비디아 대책' 본격화",
+    "link": "https://www.yna.co.kr/view/AKR20261203133900009",
+    "priority": 5
   }
 ]
