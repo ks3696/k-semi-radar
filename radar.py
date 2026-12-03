@@ -15,6 +15,11 @@ STATE_FILE = "seen.json"
 LOG_FILE = "catalysts_log.json"
 MAX_RSS_AGE_HOURS = 1.5
 
+GEMINI_MODELS = (
+    "gemini-3.5-flash-lite",
+    "gemini-2.5-flash-lite",
+)
+
 TARGET_STOCKS = {
     "000660": "SK하이닉스",
     "005930": "삼성전자",
@@ -87,8 +92,8 @@ KR_DIRECT_FEEDS = [
 
 KR_SUBJECT_KW = TARGET_NAMES + [
     "엔비디아", "젠슨 황", "러트닉", "워런", "마이크론", "브로드컴", "마벨", "TSMC",
-    "상원", "하원", "상무부", "법무부", "국방수권법", "NDAA", "FOMC", "파월",
-    "한국은행", "금통위", "고정거래가격", "HBM", "HBM4",
+    "미 상원", "미 하원", "상무부", "법무부", "국방수권법", "NDAA", "FOMC", "파월",
+    "한국은행", "금통위", "고정거래가격", "HBM4",
 ]
 
 KR_CANDIDATE_KW = [
@@ -98,13 +103,18 @@ KR_CANDIDATE_KW = [
     "주식소각", "잠정실적", "가이던스", "서프라이즈", "쇼크", "기준금리", "고정거래가격",
 ]
 
+KR_FALLBACK_STRICT_KW = [
+    "[속보]", "[단독]", "[긴급]", "공급계약", "단일판매", "주식소각", "자기주식 취득",
+    "잠정실적", "소환장", "수출통제 발표", "관세 부과", "증언", "추궁", "답변",
+]
+
 NOISE_KW = [
     "[시황]", "[마감]", "[출발]", "[특징주]", "[포토]", "[인사]", "[부고]",
     "[날씨]", "[부음]", "[동정]", "[이슈]", "[기획]", "[해설]", "[칼럼]",
     "[사설]", "[기자수첩]", "[데스크]", "[운세]", "[영상]", "뉴스픽",
     "매일경제TV", "한경TV", "서울경제TV", "트럼프 NOW", "스톡옵션",
-    "주식매수선택권", "우리사주", "쏠린 눈", "바닥 지났나", "언제?",
-    "고심", "관심 집중", "전망은", "코스피 출발", "코스피 마감",
+    "주식매수선택권", "우리사주", "쏠린 눈", "앞두고", "선다", "바닥 지났나",
+    "언제?", "고심", "관심 집중", "전망은", "코스피 출발", "코스피 마감",
     "코스닥 출발", "코스닥 마감", "장중 시황", "마감 시황",
 ]
 
@@ -124,7 +134,7 @@ US_PRIMARY_RSS_FEEDS = [
         "https://news.google.com/rss/search?q="
         + urllib.parse.quote(
             "(site:senate.gov OR site:house.gov OR site:bis.gov OR site:commerce.gov OR site:whitehouse.gov) "
-            '(Nvidia OR "Jensen Huang" OR semiconductor OR HBM OR "export control" OR NDAA) when:2h'
+            '(Nvidia OR "Jensen Huang" OR HBM OR "export control" OR NDAA) when:2h'
         )
         + "&hl=en-US&gl=US&ceid=US:en",
     ),
@@ -144,17 +154,22 @@ FED_RSS_FEEDS = [
     ("Fed 통화정책", "https://www.federalreserve.gov/feeds/press_monetary.xml"),
 ]
 
-US_TICKERS = ["NVDA", "MU", "AVGO", "MRVL"]
 US_CANDIDATE_KW = [
     "testif", "hearing", "senate", "warren", "lutnick", "scott", "kennedy",
     "megaspeed", "smuggl", "ndaa", "overwatch", "subpoena", "export control",
     "export ban", "sanction", "entity list", "tariff", "stake", "guidance",
     "beats", "misses", "buyback", "8-k", "fomc",
 ]
+US_FALLBACK_STRICT_KW = [
+    "testifies", "testified", "tells senators", "senate hearing", "warren",
+    "lutnick", "subpoena", "export control", "sanction", "entity list",
+    "guidance", "beats", "misses", "buyback", "ndaa",
+]
 US_NOISE_KW = [
     "why nvidia", "why micron", "why broadcom", "better ai stock", "stocks to buy",
     "motley fool", "zacks", "should you buy", "where will nvidia", "what to watch",
-    "preview:", "here's what to expect", "what i'm doing", "opinion:", "podcast",
+    "ahead of", "awaits", "preview", "here's what", "what i'm doing",
+    "opinion:", "podcast", "export-import bank",
 ]
 
 STOPWORDS = {
@@ -287,61 +302,73 @@ def fetch_text(url, timeout=12):
 
 
 def fetch_xml(url):
-    txt = fetch_text(url)
-    return ET.fromstring(txt)
+    return ET.fromstring(fetch_text(url))
 
 
 def ai_strict_gate(source, headline, snippet="", recent_headlines=None):
     api_key = os.environ.get("GEMINI_API_KEY", "").strip()
     if not api_key:
-        raise RuntimeError("GEMINI_API_KEY 누락: 저질 뉴스 차단을 위해 키가 필수입니다.")
+        return "ERROR", "", "", "GEMINI_API_KEY 비어 있음"
 
     recent_str = "\n".join(f"- {h}" for h in (recent_headlines or [])[-8:]) or "없음"
     prompt = (
-        "당신은 월가 반도체 헤지펀드 데스크의 최고위 속보 게이트키퍼다.\n"
-        "아래 뉴스 후보를 심사해 삼성전자·SK하이닉스·엔비디아 매매에 즉각 유의미한 '신규 팩트'인지 판별하라.\n\n"
-        "[절대 차단 대상 -> pass: false]\n"
-        "1. 단순 예고·관망 기사 ('청문회 앞두고 긴장', '쏠린 눈', '바닥 지났나', '언제쯤')\n"
-        "2. 어제나 몇 시간 전 이미 알려진 내용을 재정리한 해설·기획·칼럼·유튜브 방송 클립\n"
-        "3. 최근 발송 목록과 사실상 같은 사안의 중복 보도\n"
-        "4. 임원 개인 스톡옵션 행사, 소액 지분 변동, 무관한 일반 시황\n\n"
-        "[즉시 통과 대상 -> pass: true]\n"
-        "1. 미 상원/하원 청문회 생중계 중 나온 실제 핵심 발언·충돌·신규 폭로·추가 소환/법안 합의 문답 속보\n"
-        "2. 미 정부·상무부·법무부·의회의 신규 수출통제·관세·소환장·법안(NDAA 등)·지분 관련 공식 조치 및 단독 보도\n"
-        "3. 엔비디아·마이크론·브로드컴·삼성전자·SK하이닉스의 실적·가이던스·대형 공급계약·HBM4·자사주 매입/소각 확정 팩트\n"
-        "4. 연준(FOMC)·한국은행의 금리·통화정책 핵심 결정 및 메모리 고정거래가격 발표\n\n"
-        f"[최근 이미 발송한 제목 목록]\n{recent_str}\n\n"
+        "당신은 월가 반도체 데스크의 속보 게이트키퍼다.\n"
+        "삼성전자·SK하이닉스·엔비디아 매매에 즉각 유의미한 '신규 팩트' 또는 '미 의회 청문회 실시간 문답'인지 판별하라.\n\n"
+        "[차단 -> pass: false]\n"
+        "- 단순 예고·관망('앞두고', '쏠린 눈', '바닥 지났나', '언제?')\n"
+        "- 이미 알려진 사안의 재탕·해설·칼럼·방송 클립·중복 보도\n"
+        "- 임원 스톡옵션 행사, 무관한 일반 시황, 수출입은행(Export-Import Bank) 등 무관 상원 안건\n\n"
+        "[통과 -> pass: true]\n"
+        "- 미 상원/하원 청문회 생중계 실제 발언·질의응답·충돌·신규 폭로·법안(NDAA 등) 합의 속보\n"
+        "- 미 정부·상무부·법무부·의회의 수출통제·관세·소환장·지분 관련 공식 조치 및 단독 보도\n"
+        "- 엔비디아·마이크론·브로드컴·삼성전자·SK하이닉스 실적·가이던스·공급계약·HBM4·자사주 매입/소각 확정 팩트\n"
+        "- 연준(FOMC)·한국은행 통화정책 결정 및 메모리 고정거래가격 발표\n\n"
+        f"[최근 발송 제목]\n{recent_str}\n\n"
         f"[심사 대상]\n출처: {source}\n제목: {headline}\n요약문: {snippet}\n\n"
-        '반드시 아래 JSON 형식으로만 답하라 (ko_summary는 핵심 팩트만 한국어 1~2문장 90자 이내):\n'
+        'JSON 응답 형식(ko_summary는 한국어 핵심 팩트 1~2문장 90자 이내):\n'
         '{"pass": true, "tag": "청문회문답|규제팩트|실적수주|매크로", "impact": "호재|악재|중립팩트", "ko_summary": "..."}'
     )
-    url = "https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent"
-    payload = {
-        "contents": [{"parts": [{"text": prompt}]}],
-        "generationConfig": {"responseMimeType": "application/json", "temperature": 0.0},
-    }
-    req = urllib.request.Request(
-        url,
-        data=json.dumps(payload).encode("utf-8"),
-        headers={"Content-Type": "application/json", "x-goog-api-key": api_key},
-        method="POST",
-    )
-    try:
-        with urllib.request.urlopen(req, timeout=10) as resp:
-            res = json.loads(resp.read().decode("utf-8"))
-        txt = res["candidates"][0]["content"]["parts"][0]["text"]
-        parsed = json.loads(txt)
-        if not parsed.get("pass", False):
-            return False, "", ""
-        tag = parsed.get("tag", "핵심속보").strip()
-        impact = parsed.get("impact", "팩트").strip()
-        ko_sum = parsed.get("ko_summary", "").strip()
-        if not ko_sum:
-            return False, "", ""
-        return True, f"[{tag}·{impact}]", ko_sum
-    except Exception as e:
-        print(f"[AI_GATE_BLOCKED] {e}")
-        return False, "", ""
+    payload_bytes = json.dumps(
+        {
+            "contents": [{"parts": [{"text": prompt}]}],
+            "generationConfig": {"responseMimeType": "application/json", "temperature": 0.0},
+        }
+    ).encode("utf-8")
+
+    last_err = ""
+    for model_name in GEMINI_MODELS:
+        url = f"https://generativelanguage.googleapis.com/v1beta/models/{model_name}:generateContent"
+        req = urllib.request.Request(
+            url,
+            data=payload_bytes,
+            headers={"Content-Type": "application/json", "x-goog-api-key": api_key},
+            method="POST",
+        )
+        try:
+            with urllib.request.urlopen(req, timeout=10) as resp:
+                res = json.loads(resp.read().decode("utf-8"))
+            txt = res["candidates"][0]["content"]["parts"][0]["text"]
+            parsed = json.loads(txt)
+            if not parsed.get("pass", False):
+                return "BLOCK", "", "", model_name
+            tag = parsed.get("tag", "핵심속보").strip()
+            impact = parsed.get("impact", "팩트").strip()
+            ko_sum = parsed.get("ko_summary", "").strip()
+            if not ko_sum:
+                return "BLOCK", "", "", model_name
+            return "PASS", f"[{tag}·{impact}]", ko_sum, model_name
+        except urllib.error.HTTPError as e:
+            err_detail = e.read().decode("utf-8", errors="replace")
+            try:
+                msg = json.loads(err_detail).get("error", {}).get("message", err_detail)
+            except Exception:
+                msg = err_detail
+            last_err = f"{model_name} HTTP {e.code}: {msg[:110]}"
+        except Exception as e:
+            last_err = f"{model_name} 오류: {str(e)[:90]}"
+
+    print(f"[AI_ALL_MODELS_FAILED] {last_err}")
+    return "ERROR", "", "", last_err
 
 
 def push_ntfy(title, body, link="", priority="4", tags="loudspeaker", logs=None, record=True):
@@ -381,7 +408,8 @@ def push_ntfy(title, body, link="", priority="4", tags="loudspeaker", logs=None,
 
 
 def check_senate_banking_direct(seen_list, seen_set, logs):
-    kw_re = re.compile(r"(nvidia|huang|semiconductor|export|chip|lutnick|artificial intelligence)", re.I)
+    kw_re = re.compile(r"(nvidia|jensen huang|export control|chip smuggling|megaspeed)", re.I)
+    block_re = re.compile(r"(export-import bank|resignation|reinstatement)", re.I)
     link_re = re.compile(r'<a[^>]+href=["\']([^"\']+)["\'][^>]*>(.*?)</a>', re.I | re.S)
     recent_hls = [x.get("headline", "") for x in logs[-15:]]
 
@@ -391,20 +419,31 @@ def check_senate_banking_direct(seen_list, seen_set, logs):
         except Exception:
             continue
 
+        unseen_matches = []
         for href, inner in link_re.findall(page_html):
             title = clean_html_text(inner)
-            if len(title) < 15 or not kw_re.search(title):
+            if len(title) < 15 or block_re.search(title) or not kw_re.search(title):
                 continue
             full_url = urllib.parse.urljoin("https://www.banking.senate.gov", href)
             uid = f"SENATE_WEB:{full_url}"
-            if uid in seen_set:
-                continue
-            mark_seen(uid, seen_list, seen_set)
+            if uid not in seen_set:
+                unseen_matches.append((uid, title, full_url))
 
-            ok, badge, ko_sum = ai_strict_gate("미 상원 은행위 공식웹", title, "상원 은행위원회 공식 게재 문건/보도자료", recent_hls)
-            msg = f"{ko_sum}\n원문: {title}" if ok else f"{title} (상원 공식 페이지 신규 게시)"
+        if len(unseen_matches) > 2:
+            for uid, _, _ in unseen_matches:
+                mark_seen(uid, seen_list, seen_set)
+            continue
+
+        for uid, title, full_url in unseen_matches:
+            mark_seen(uid, seen_list, seen_set)
+            status, badge, ko_sum, _ = ai_strict_gate(
+                "미 상원 은행위 공식웹", title, "상원 은행위원회 신규 게시 문건", recent_hls
+            )
+            if status == "BLOCK":
+                continue
+            msg = f"{ko_sum}\n원문: {title}" if status == "PASS" else title
             push_ntfy(
-                title=f"[미상원 공식원문] {badge or '신규문건'}".strip(),
+                title=f"[미상원 공식원문] {badge}".strip(),
                 body=msg,
                 link=full_url,
                 priority="5",
@@ -480,7 +519,7 @@ def check_kind(seen_list, seen_set, logs):
 def check_sec_edgar(seen_list, seen_set, logs, now_kst):
     min_date = (now_kst.astimezone(UTC) - timedelta(days=1)).strftime("%Y-%m-%d")
     headers = {
-        "User-Agent": "KSemiRadar/4.0 (alert@ksemiradar.org)",
+        "User-Agent": "KSemiRadar/4.1 (alert@ksemiradar.org)",
         "Accept": "application/json",
     }
     for ticker, cik in SEC_CIKS.items():
@@ -558,9 +597,22 @@ def check_us_primary_rss(seen_list, seen_set, logs, now_kst):
             ai_calls += 1
             label = src_name or source_name
             recent_hls = [x.get("headline", "") for x in logs[-12:]]
-            ok, badge, ko_sum = ai_strict_gate(label, title, desc, recent_hls)
-            if not ok:
+            status, badge, ko_sum, _ = ai_strict_gate(label, title, desc, recent_hls)
+            if status == "BLOCK":
                 continue
+            if status == "ERROR":
+                if not any(fk in low_t for fk in US_FALLBACK_STRICT_KW):
+                    continue
+                push_ntfy(
+                    title=f"[외신1차속보] {label}",
+                    body=title,
+                    link=link,
+                    priority="5",
+                    tags="rotating_light",
+                    logs=logs,
+                )
+                continue
+
             push_ntfy(
                 title=f"{badge} {label}",
                 body=f"{ko_sum}\n원제: {title}",
@@ -608,9 +660,22 @@ def check_kr_direct(seen_list, seen_set, logs, now_kst):
 
             ai_calls += 1
             recent_hls = [x.get("headline", "") for x in logs[-12:]]
-            ok, badge, ko_sum = ai_strict_gate(press_name, title, desc, recent_hls)
-            if not ok:
+            status, badge, ko_sum, _ = ai_strict_gate(press_name, title, desc, recent_hls)
+            if status == "BLOCK":
                 continue
+            if status == "ERROR":
+                if press_name != "한국은행" and not any(fk in title for fk in KR_FALLBACK_STRICT_KW):
+                    continue
+                push_ntfy(
+                    title=f"[{press_name}] 핵심속보",
+                    body=title,
+                    link=link,
+                    priority="5",
+                    tags="rotating_light",
+                    logs=logs,
+                )
+                continue
+
             push_ntfy(
                 title=f"{badge} {press_name}",
                 body=f"{title}\n핵심: {ko_sum}",
@@ -721,17 +786,20 @@ def check_market_shock(seen_list, seen_set, logs, now_kst):
 if __name__ == "__main__":
     is_test = os.environ.get("TEST_PING", "") == "true"
     if is_test:
-        ok_ai, badge_ai, sum_ai = ai_strict_gate(
+        st, bdg, ko_s, detail = ai_strict_gate(
             "Reuters",
-            "Nvidia CEO Jensen Huang testifies at Senate Banking Committee hearing on export controls and Megaspeed",
-            "Huang faces public questioning from Senators Warren and Scott over China chip smuggling.",
+            "Nvidia CEO Jensen Huang testifies at Senate Banking Committee hearing on export controls",
+            "Huang answers sharp questions from Senators Warren and Scott over China AI chip diversion.",
             [],
         )
-        ai_status = f"AI 게이트 정상 작동 확인 ({badge_ai} {sum_ai})" if ok_ai else "경고: AI 키 응답 실패 — Actions 로그 확인 필요"
+        if st == "PASS":
+            ai_status = f"AI 개통 완료 ({detail})\n테스트 판독: {bdg} {ko_s}"
+        else:
+            ai_status = f"AI 상태: {detail} (청문회 문답 정밀규칙 백업 자동 가동 중)"
         push_ntfy(
-            title="[K-Semi Radar v4.0] AI 의무검문·문답속보 가동",
+            title="[K-Semi Radar v4.1] 최종 점검 완료",
             body=ai_status,
-            link="https://github.com/ks3696/k-semi-radar",
+            link="https://ntfy.sh",
             priority="5",
             tags="white_check_mark",
             record=False,
