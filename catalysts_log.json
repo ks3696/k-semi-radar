@@ -2,13 +2,6 @@
   {
     "time_kst": "2026-12-02 20:04:14",
     "source": "[인포스탁]",
-    "headline": "딥페이크(deepfake)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-02 20:04:14",
-    "source": "[인포스탁]",
     "headline": "카카오뱅크(kakao BANK)",
     "link": "",
     "priority": 4
@@ -2797,6 +2790,13 @@
     "source": "[청문회문답·악재] 연합국제",
     "headline": "\"조국 팔아넘겨\" 젠슨황 십자포화…여당마저 \"당신말 못믿겠다\"",
     "link": "https://www.yna.co.kr/view/AKR20261204006100071",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-04 07:01:06",
+    "source": "[청문회문답·악재] 조선비즈",
+    "headline": "美 여야, 젠슨 황에 한목소리 질타… “당신이 그렇게 순진한가”",
+    "link": "https://biz.chosun.com/international/international_general/2026/12/04/G4KXJBKUBVBBNLGRFDCJD3TTVA/",
     "priority": 5
   }
 ]
