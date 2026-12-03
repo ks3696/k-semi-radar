@@ -2,13 +2,6 @@
   {
     "time_kst": "2026-12-02 20:04:14",
     "source": "[인포스탁]",
-    "headline": "[투자 주체별 매매 동향 - 코스닥]",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-02 20:04:14",
-    "source": "[인포스탁]",
     "headline": "[프로그램 매매 동향]",
     "link": "",
     "priority": 4
@@ -2797,6 +2790,13 @@
     "source": "[미상원 공식원문] [청문회문답·중립팩트]",
     "headline": "미 상원 은행위원회 젠슨 황 청문회에서 엘리자베스 워런 의원의 모두발언이 신규 게시되었습니다.",
     "link": "https://www.banking.senate.gov/newsroom/minority/warren-opening-statement-at-jensen-huang-hearing",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-04 00:50:33",
+    "source": "[외신1차속보] CNBC",
+    "headline": "Sen. Elizabeth Warren: Jensen Huang won’t get away with acting like ‘Bambi’ in Senate hearing",
+    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOQy1JRXAwblA4MkVYMU92ODJ2SDVKZ3FCNVVnbVc3VHpIcWFVNVE5WXZqMjRxUWhYbU5FMXlKZ3F6M1loNFRfYTQ5dEliUF9LLVpUcG50bTlfeG92UXdaWERjR19KbW1laW9pMGEwVDVrTV9pQ3BiWmxFZkRPaVZKU3Byd1p1N1AxV2ZHYV9FeXA3a2VXRU5mMkhGdldmSlNPamQ2UjBxaXBqTkl6VHJnaC1zNGFER0tWREppU1VIVFlicnpZUW5VUlRVOFB1T1U?oc=5",
     "priority": 5
   }
 ]
