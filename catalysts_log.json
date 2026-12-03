@@ -2,13 +2,6 @@
   {
     "time_kst": "2026-12-02 20:04:14",
     "source": "[인포스탁]",
-    "headline": "카카오뱅크(kakao BANK)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-02 20:04:14",
-    "source": "[인포스탁]",
     "headline": "MLCC·기판 가격 인상 효과 본격화 속 4분기 실적 추정치 상향 등에 상승",
     "link": "",
     "priority": 4
@@ -2797,6 +2790,13 @@
     "source": "[청문회문답·악재] 조선비즈",
     "headline": "美 여야, 젠슨 황에 한목소리 질타… “당신이 그렇게 순진한가”",
     "link": "https://biz.chosun.com/international/international_general/2026/12/04/G4KXJBKUBVBBNLGRFDCJD3TTVA/",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-04 07:20:31",
+    "source": "[청문회문답·악재] AP News",
+    "headline": "미 상원 청문회에서 엔비디아 젠슨 황 CEO를 상대로 국가안보 리스크와 밀반입 의혹 등 강도 높은 질의가 이어짐.",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNkNGbHZURU50THJJWkVqM1ZNNUI3c1dGMGFTdEtsSndTSmh5NzgtNlR4LXNBVXlnZWc0Rlpwcko5QkVsaU81MVhLQ1ZNbWdjcXlubDMzdlVVdjdCQmtCU3k4NF9OWkZkTmVIeG02elFBRTZIUEdRSHdreU8zSWlONEhqdHR1d2tmOU8ycEZqTGk?oc=5",
     "priority": 5
   }
 ]
