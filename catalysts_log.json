@@ -2,20 +2,6 @@
   {
     "time_kst": "2026-12-02 11:24:29",
     "source": "[인포스탁]",
-    "headline": "美 AI 데이터센터용 750억원 물량 공급 본격화 소식에 강세",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-02 11:24:29",
-    "source": "[인포스탁]",
-    "headline": "이엘씨 (041520)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-02 11:24:29",
-    "source": "[인포스탁]",
     "headline": "30억원 규모 자사주 취득 신탁계약 체결 결정에 강세",
     "link": "",
     "priority": 4
@@ -2798,5 +2784,19 @@
     "headline": "더코디 (224060)",
     "link": "",
     "priority": 4
+  },
+  {
+    "time_kst": "2026-12-03 12:45:34",
+    "source": "[영문1차속보] US반도체·규제속보",
+    "headline": "Meredith O’Rourke, a top Trump fundraiser, solicited Nvidia’s $25 million White House ballroom donation",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQUG96TjNlVEV3cmpKVFJmclU0aDFfMUhYOHFhemZqdC1ORWNVZU1SNDVya2ZWRFNiay1JMERLVXJjdlZfOEFVMElhTVA5cnZrVWN5cW54TV9YUl9Xb0pCcEhXQklhblJOMjZDV0RLVEk4OElhTDVGaTQ0R3RjRVEwMUZzU056ZHFaa2RodDJWb3JSbFhNT2xDQ1Z3MV9jV0NPYmtneGMwOC1BNEQ4VnRpdFFnbC1mdkFmLWc?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-03 12:45:34",
+    "source": "[영문1차속보] US반도체·규제속보",
+    "headline": "Singapore-Based DayOne Cuts Ties With Megaspeed Unit Following US Chip Curbs",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVDk1RmgxYWtFVHN0RzlMa1VqYTBRbDkydFJ1YTFOVnJuRjFucjBkUHMwWENmX1Fud09xZDkxNXhiMlpHOFIyS0tPX3ZobE54eW5iUVNCcXJsYVJLX2R3ZTZHOEVhZU1FZ2k2RGpYR1A3MnpZVVRUa1hmeGNfR2lLenhOemw5RF9zRlNpX2ZJUVBfeEhpWmpLbVZOZ3dmOVJHeDlsdWg1eHNTbjduWUdoQw?oc=5",
+    "priority": 5
   }
 ]
