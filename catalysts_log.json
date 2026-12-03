@@ -2,34 +2,6 @@
   {
     "time_kst": "2026-12-02 20:04:14",
     "source": "[인포스탁]",
-    "headline": "전기차/ 2차전지/ 자율주행차",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-02 20:04:14",
-    "source": "[인포스탁]",
-    "headline": "정부, 미래차 산업 전방위 지원책 발표 등에 상승",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-02 20:04:14",
-    "source": "[인포스탁]",
-    "headline": "中 원정도박 방지 조례 제정 모멘텀 여파 지속 등에 하락",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-02 20:04:14",
-    "source": "[인포스탁]",
-    "headline": "북중 정상회담 마무리 속 북미 대화 미언급 등에 하락",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-02 20:04:14",
-    "source": "[인포스탁]",
     "headline": "[테마별 등락률 : 상승]",
     "link": "",
     "priority": 4
@@ -2797,6 +2769,34 @@
     "source": "[청문회문답·중립팩트] 한경국제",
     "headline": "\"앨리스 황 취업 요청, 관계 끝난 후였다\" 방어[젠슨 황 청문회]",
     "link": "https://www.hankyung.com/article/202612048571i",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-04 06:00:52",
+    "source": "[청문회문답·악재] Politico",
+    "headline": "젠슨 황 엔비디아 CEO가 상원 청문회에서 부진한 모습을 보이며 의원들로부터 강한 질타를 받았습니다.",
+    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQdnYxcndXRE5Vb29VZXI1cFBGTmZZVWpxY0otQjFJNjZUMUF3UGNqNUk5cHFvUU1fYnlHYmRiRUkydVZFaUdXMGFBUVpwcmFtbE1lVjY5Mm9NWEtBS1g3QzBvZVI3VThfOElyOU90ckhOVEdwaV9PakJ1Q1A0ZXdJYjl5eEdpZw?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-04 06:00:53",
+    "source": "[청문회문답·악재] Financial Times",
+    "headline": "FT 보도: 젠슨 황 엔비디아 CEO가 상원 청문회에서 AI 칩 밀반입 및 국가안보 관련 의원들의 거센 질의와 질타를 받음.",
+    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOT3BhQ09PNzRHdS1zcE9zUGVFZFpOM1VUMGRfY1lqMXNDUnRwOHhQMUZpR2FKeTZjbjE5cmxFaUdFUW9RLUhQTE9qTUJtOGtfQTJuZ2E3WUxzT0xtaW51SENnT1BfdU1UNGdSa056MTJ6bk11amk5RUNWZmJCNm5CT2MyNHc?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-04 06:01:01",
+    "source": "[청문회문답·악재] U.S. Senate (.gov)",
+    "headline": "미 상원 청문회에서 케네디 의원이 엔비디아 젠슨 황 CEO를 상대로 국가안보 리스크와 반도체 밀반입 의혹을 강하게 추궁함.",
+    "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNcE9GY1ZTLTU0eDVGZUE5MktmU2pRNTB2OFBlMDhDOXVfRXhrMk0yanl2akZ6MVJjZW9hUFRoZVZJVVNuUE5QZ1h3c3liMFZ5UVhhN0lvZXJZczNkMGQ5Z2lWd3JVNzJxZEF4ZjExV29BV0xCbHJaWHRfWUlhMDAyUUgyQklYcVJmc251WXVVZS1rM0NndUJoWHdLX21KTzMzWW5YQVZNUW9mVnEwZHFmclliLUVJc1VlbDh6SFc4dzEtNDdqUXRPWTdVUEc2WkJOM24yQmxVTzVvSFM2d1A4X3JDc2lPcTRadHc?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-04 06:01:03",
+    "source": "[청문회문답·악재] Senate Committee on Banking, Housing, and Urban Affairs (.gov)",
+    "headline": "미 상원 은행위원회 청문회에서 엘리자베스 워런 의원이 엔비디아 젠슨 황 CEO를 상대로 질의를 진행함.",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNajZsWXZlS0tSMlFGRkFsbTVOaUxlYU1XcGNnRlIyMXNON2NfcWtfd2Rta2FIX2JmNURzNGV2WmRqcGNickZGVktCYzZtNUxHb2tURWF0RGtLVTByOWlTZkhxMGRZNWRTdDI3R2NzVzVyd1dzZlJFNTFMRkpyLVE5S0pEUWZBWjRDRl8xVm1HUk1iMHduY05CTVB3?oc=5",
     "priority": 5
   }
 ]
