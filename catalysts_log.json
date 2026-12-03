@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-02 18:15:34",
-    "source": "[촉매 속보] 거시·정책·수급",
-    "headline": "18년 만의 증안펀드 가동 눈앞...하락장서 개미가 살아남는 법",
-    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBEejJyQ1hSMzNrMVlhTGJxTUxwcHhKX05fV19XZGtwSGhZZE5VSXhlMF81em5hVXN0OXAwSjVSdmJyQ0lsSkxxUll1OEcxNFRBZVNWM3ItUElHTG12ZXBnQTJVMjBwVlNCOUZiTzMtN0s0aU9BU2g0bw?oc=5",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-02 20:00:54",
     "source": "[촉매 속보] 거시·정책·수급",
     "headline": "美 하원 \"젠슨 황, AI 반도체 중국 우회수출 사실상 시인\"",
@@ -2797,6 +2790,13 @@
     "source": "[미상원 공식원문] 신규문건",
     "headline": "Senators Warren and Coons Direct Lutnick, Rubio and Miller to Preserve NVIDIA Records Following Reports of Foreign Intelligence Operation Targeting CEO Jensen Huang (상원 공식 페이지 신규 게시)",
     "link": "https://www.banking.senate.gov/newsroom/minority/senators-warren-and-coons-direct-lutnick-rubio-and-miller-to-preserve-nvidia-records-following-reports-of-foreign-intelligence-operation-targeting-ceo-jensen-huang",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-03 22:45:54",
+    "source": "[청문회문답·악재] AP News",
+    "headline": "엔비디아 CEO 젠슨 황이 미 의회 자금 및 규제 심화 속에서 공개 청문회에 출석해 증언할 예정입니다.",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQUswS1BlVmI1WnY2UnM4ajY2eFhlZEhNRFliZ21veUc1bGpGcUpCSzRvOUdCcHhfb0VTTlhqQjRfUjZka3N6S3o3Rl9PelgydExLZGROQ19UdlhFWjZWcUphMnU1WU41V1hrUDNObjVmOVpMZFFWNjBpaHY3NUwzUXFMYlRkRVVMazVheWhyYnpLdw?oc=5",
     "priority": 5
   }
 ]
