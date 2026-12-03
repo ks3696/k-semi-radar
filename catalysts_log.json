@@ -2,13 +2,6 @@
   {
     "time_kst": "2026-12-02 11:24:29",
     "source": "[인포스탁]",
-    "headline": "최대주주 변경 속 하락",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-02 11:24:29",
-    "source": "[인포스탁]",
     "headline": "계양전기(012200)",
     "link": "",
     "priority": 4
@@ -2797,6 +2790,13 @@
     "source": "[연합마켓] 주요속보",
     "headline": "中 빅테크 3사, 美 수출통제에 '탈엔비디아 대책' 본격화",
     "link": "https://www.yna.co.kr/view/AKR20261203133900009",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-03 15:40:40",
+    "source": "[한경증권] 주요속보",
+    "headline": "턴어라운드 앞둔 주식시장, 바닥 지났나…마이크론 어닝부터 디젤 크랙까지",
+    "link": "https://www.hankyung.com/article/202612011915i",
     "priority": 5
   }
 ]
