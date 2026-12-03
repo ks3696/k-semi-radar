@@ -2,20 +2,6 @@
   {
     "time_kst": "2026-12-02 20:04:14",
     "source": "[인포스탁]",
-    "headline": "다만, 젠슨 황 엔비디아 CEO의 청문회 발언이 전해지며 증시의 상승폭을 제한.",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-02 20:04:14",
-    "source": "[인포스탁]",
-    "headline": "핵융합에너지/ 초전도체",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-02 20:04:14",
-    "source": "[인포스탁]",
     "headline": "엔비디아, '핵융합 가속 혁명' 청사진 공개 소식 등에 상승",
     "link": "",
     "priority": 4
@@ -2797,6 +2783,20 @@
     "source": "[청문회문답·악재] AP News",
     "headline": "젠슨 황 엔비디아 CEO가 상원 청문회에서 자사 반도체의 중국 밀반입 사실을 공식 시인함.",
     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQUswS1BlVmI1WnY2UnM4ajY2eFhlZEhNRFliZ21veUc1bGpGcUpCSzRvOUdCcHhfb0VTTlhqQjRfUjZka3N6S3o3Rl9PelgydExLZGROQ19UdlhFWjZWcUphMnU1WU41V1hrUDNObjVmOVpMZFFWNjBpaHY3NUwzUXFMYlRkRVVMazVheWhyYnpLdw?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-04 03:10:37",
+    "source": "[청문회문답·악재] AP News",
+    "headline": "젠슨 황 엔비디아 CEO가 상원 청문회에서 사생활 및 반도체 밀반입 의혹으로 거센 질의를 받음.",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQUswS1BlVmI1WnY2UnM4ajY2eFhlZEhNRFliZ21veUc1bGpGcUpCSzRvOUdCcHhfb0VTTlhqQjRfUjZka3N6S3o3Rl9PelgydExLZGROQ19UdlhFWjZWcUphMnU1WU41V1hrUDNObjVmOVpMZFFWNjBpaHY3NUwzUXFMYlRkRVVMazVheWhyYnpLdw?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-04 03:10:41",
+    "source": "[청문회문답·악재] U.S. Senate (.gov)",
+    "headline": "미 상원이 엔비디아 젠슨 황 CEO에게 공식 서한을 발송하여 대중국 반도체 밀반입 관련 압박을 이어감.",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdXpjVi1Ob3ljVE9UMWJHMzg1TEU1V2FocWpOY1dhWjA3V0ZmRDVPSFlacnhZdGdUNDZCbTBQOXJ6OE1TYmQySVk3Z3djUHVGMDN5a0p0SWhSN2VEWEZnTXZncXJrTnd6bEtQMnFzV3pZbnNoenAwOVlST2JMc1ExNnc4WnlpU3pCVmF0LVZiTEgwRVRtQ3RDajB4a3RqQQ?oc=5",
     "priority": 5
   }
 ]
