@@ -1,3 +1,4 @@
+import html
 import json
 import os
 import re
@@ -12,7 +13,7 @@ KST = timezone(timedelta(hours=9))
 UTC = timezone.utc
 STATE_FILE = "seen.json"
 LOG_FILE = "catalysts_log.json"
-MAX_RSS_AGE_HOURS = 1.0
+MAX_RSS_AGE_HOURS = 1.5
 
 TARGET_STOCKS = {
     "000660": "SK하이닉스",
@@ -39,10 +40,10 @@ SEC_CIKS = {
 }
 
 US_TRUSTED_DOMAINS = (
-    "house.gov", "senate.gov", "bis.gov", "commerce.gov",
+    "senate.gov", "house.gov", "bis.gov", "commerce.gov",
     "whitehouse.gov", "sec.gov", "federalreserve.gov",
     "reuters.com", "bloomberg.com", "cnbc.com", "wsj.com",
-    "ft.com", "apnews.com", "semafor.com",
+    "ft.com", "apnews.com", "semafor.com", "politico.com",
 )
 
 DART_TIER1_KW = [
@@ -65,63 +66,75 @@ KIND_STOCK_KW = [
     "단일판매", "공급계약", "자기주식", "주식소각", "잠정실적", "신규시설",
 ]
 
+SENATE_BANKING_URLS = [
+    "https://www.banking.senate.gov/hearings",
+    "https://www.banking.senate.gov/newsroom/majority-press-releases",
+    "https://www.banking.senate.gov/newsroom/minority-press-releases",
+]
+
 KR_DIRECT_FEEDS = [
     ("한국은행", "https://www.bok.or.kr/portal/bbs/P0000559/news.rss?menuNo=200690"),
     ("연합마켓", "https://www.yna.co.kr/rss/market.xml"),
     ("연합경제", "https://www.yna.co.kr/rss/economy.xml"),
-    ("연합산업", "https://www.yna.co.kr/rss/industry.xml"),
+    ("연합국제", "https://www.yna.co.kr/rss/international.xml"),
     ("매경속보", "https://www.mk.co.kr/rss/40300001/"),
     ("매경증권", "https://www.mk.co.kr/rss/50200011/"),
     ("한경증권", "https://www.hankyung.com/feed/finance"),
-    ("한경경제", "https://www.hankyung.com/feed/economy"),
+    ("한경국제", "https://www.hankyung.com/feed/international"),
     ("조선비즈", "https://biz.chosun.com/arc/outboundfeeds/rss/?outputType=xml"),
     ("동아경제", "https://rss.donga.com/economy.xml"),
 ]
 
 KR_SUBJECT_KW = TARGET_NAMES + [
-    "엔비디아", "젠슨 황", "마이크론", "브로드컴", "마벨", "TSMC",
-    "미 하원", "미 상원", "상무부", "법무부", "FOMC", "파월",
-    "한국은행", "금통위", "증안펀드", "증시안정펀드", "HBM4",
+    "엔비디아", "젠슨 황", "러트닉", "워런", "마이크론", "브로드컴", "마벨", "TSMC",
+    "상원", "하원", "상무부", "법무부", "국방수권법", "NDAA", "FOMC", "파월",
+    "한국은행", "금통위", "고정거래가격", "HBM", "HBM4",
 ]
 
-KR_BREAKING_TAG_KW = ["[속보]", "[단독]", "[긴급]", "(속보)", "(단독)"]
-
-KR_HARD_EVENT_KW = [
-    "공급계약", "단일판매", "주식소각", "자사주 소각", "자기주식 취득",
-    "잠정실적", "어닝 서프라이즈", "어닝 쇼크", "가이던스 상향", "가이던스 하향",
-    "수출통제 발표", "제재 발표", "소환장", "성명 발표", "지분 인수",
-    "관세 부과", "사이드카 발동", "서킷브레이커", "기준금리", "고정거래가격",
-    "증안펀드 투입", "증안펀드 가동",
+KR_CANDIDATE_KW = [
+    "[속보]", "[단독]", "[긴급]", "청문회", "증언", "답변", "추궁", "질타", "반박",
+    "사과", "서면", "소환장", "수출통제", "제재", "밀수", "우회", "위치추적",
+    "국방수권법", "NDAA", "지분", "관세", "공급계약", "단일판매", "자사주",
+    "주식소각", "잠정실적", "가이던스", "서프라이즈", "쇼크", "기준금리", "고정거래가격",
 ]
 
 NOISE_KW = [
     "[시황]", "[마감]", "[출발]", "[특징주]", "[포토]", "[인사]", "[부고]",
-    "[날씨]", "[부음]", "[동정]", "[이슈]", "[기획]", "[해설]", "[분석]",
-    "[칼럼]", "[사설]", "[기자수첩]", "[데스크]", "[운세]", "[영상]",
-    "뉴스픽", "매일경제TV", "한경TV", "서울경제TV", "트럼프 NOW",
-    "스톡옵션", "주식매수선택권", "우리사주", "쏠린 눈", "앞두고", "선다",
-    "바닥 지났나", "언제?", "고심", "관심 집중", "주목", "전망은",
-    "코스피 출발", "코스피 마감", "코스닥 출발", "코스닥 마감",
-    "장중 시황", "마감 시황", "출발 시황",
+    "[날씨]", "[부음]", "[동정]", "[이슈]", "[기획]", "[해설]", "[칼럼]",
+    "[사설]", "[기자수첩]", "[데스크]", "[운세]", "[영상]", "뉴스픽",
+    "매일경제TV", "한경TV", "서울경제TV", "트럼프 NOW", "스톡옵션",
+    "주식매수선택권", "우리사주", "쏠린 눈", "바닥 지났나", "언제?",
+    "고심", "관심 집중", "전망은", "코스피 출발", "코스피 마감",
+    "코스닥 출발", "코스닥 마감", "장중 시황", "마감 시황",
 ]
 
 US_PRIMARY_RSS_FEEDS = [
     (
-        "US의회·정부원문",
+        "청문회실시간문답",
         "https://news.google.com/rss/search?q="
         + urllib.parse.quote(
-            "(site:house.gov OR site:senate.gov OR site:bis.gov OR site:commerce.gov OR site:whitehouse.gov) "
-            '(Nvidia OR "Jensen Huang" OR HBM OR "export control") when:1h'
+            "(site:reuters.com OR site:bloomberg.com OR site:cnbc.com OR site:apnews.com OR site:wsj.com OR site:ft.com OR site:semafor.com OR site:politico.com) "
+            '("Jensen Huang" OR Nvidia OR Lutnick) '
+            '(Senate OR hearing OR testifies OR testimony OR Warren OR Scott OR Kennedy OR smuggling OR Megaspeed OR NDAA OR "export control") when:1h'
         )
         + "&hl=en-US&gl=US&ceid=US:en",
     ),
     (
-        "US1군외신속보",
+        "US정부·의회원문",
         "https://news.google.com/rss/search?q="
         + urllib.parse.quote(
-            "(site:reuters.com OR site:bloomberg.com OR site:cnbc.com OR site:wsj.com OR site:ft.com OR site:semafor.com) "
-            '(Nvidia OR "Jensen Huang" OR Micron OR Broadcom) '
-            '(subpoena OR "export control" OR sanction OR tariff OR stake OR guidance OR buyback) when:1h'
+            "(site:senate.gov OR site:house.gov OR site:bis.gov OR site:commerce.gov OR site:whitehouse.gov) "
+            '(Nvidia OR "Jensen Huang" OR semiconductor OR HBM OR "export control" OR NDAA) when:2h'
+        )
+        + "&hl=en-US&gl=US&ceid=US:en",
+    ),
+    (
+        "US반도체1급촉매",
+        "https://news.google.com/rss/search?q="
+        + urllib.parse.quote(
+            "(site:reuters.com OR site:bloomberg.com OR site:cnbc.com OR site:wsj.com) "
+            "(Nvidia OR Micron OR Broadcom OR Marvell) "
+            '(subpoena OR sanction OR "entity list" OR tariff OR stake OR guidance OR buyback OR "8-K") when:1h'
         )
         + "&hl=en-US&gl=US&ceid=US:en",
     ),
@@ -132,22 +145,22 @@ FED_RSS_FEEDS = [
 ]
 
 US_TICKERS = ["NVDA", "MU", "AVGO", "MRVL"]
-US_URGENT_KW = [
-    "subpoena", "export control", "export ban", "sanction", "entity list",
-    "tariff", "equity stake", "guidance", "beats", "misses",
-    "buyback", "acquisition", "8-k", "fomc",
+US_CANDIDATE_KW = [
+    "testif", "hearing", "senate", "warren", "lutnick", "scott", "kennedy",
+    "megaspeed", "smuggl", "ndaa", "overwatch", "subpoena", "export control",
+    "export ban", "sanction", "entity list", "tariff", "stake", "guidance",
+    "beats", "misses", "buyback", "8-k", "fomc",
 ]
 US_NOISE_KW = [
     "why nvidia", "why micron", "why broadcom", "better ai stock", "stocks to buy",
     "motley fool", "zacks", "should you buy", "where will nvidia", "what to watch",
-    "ahead of", "awaits", "await", "preview", "here's what", "what i'm doing",
-    "opinion:", "commentary:", "podcast", "video:",
+    "preview:", "here's what to expect", "what i'm doing", "opinion:", "podcast",
 ]
 
 STOPWORDS = {
     "속보", "단독", "종합", "반도체", "코스피", "코스닥", "삼성전자", "sk하이닉스",
-    "엔비디아", "젠슨", "주가", "장중", "오늘", "상승", "하락", "시장",
-    "stock", "shares", "nvidia", "chip", "chips", "market", "update", "news",
+    "엔비디아", "젠슨", "청문회", "상원", "주가", "장중", "오늘", "시장",
+    "stock", "shares", "nvidia", "jensen", "huang", "senate", "hearing", "market", "news",
 }
 
 
@@ -170,7 +183,7 @@ def mark_seen(uid, seen_list, seen_set):
 
 
 def save_seen(seen_list):
-    trimmed = seen_list[-4000:]
+    trimmed = seen_list[-4500:]
     with open(STATE_FILE, "w", encoding="utf-8") as f:
         json.dump(trimmed, f, ensure_ascii=False, indent=2)
 
@@ -193,12 +206,20 @@ def save_log(logs):
         json.dump(trimmed, f, ensure_ascii=False, indent=2)
 
 
+def clean_html_text(raw):
+    if not raw:
+        return ""
+    no_tags = re.sub(r"<[^>]+>", " ", raw)
+    unescaped = html.unescape(no_tags)
+    return re.sub(r"\s+", " ", unescaped).strip()[:350]
+
+
 def tokenize_headline(text):
     words = re.findall(r"[가-힣a-zA-Z0-9]{2,}", text.lower())
     return {w for w in words if w not in STOPWORDS}
 
 
-def is_duplicate_recent(headline, logs, now_kst, hours=8.0):
+def is_duplicate_recent(headline, logs, now_kst, hours=6.0):
     tokens_new = tokenize_headline(headline)
     if len(tokens_new) < 3:
         return False
@@ -215,7 +236,7 @@ def is_duplicate_recent(headline, logs, now_kst, hours=8.0):
         if len(tokens_old) < 3:
             continue
         overlap = len(tokens_new & tokens_old) / float(min(len(tokens_new), len(tokens_old)))
-        if overlap >= 0.45:
+        if overlap >= 0.50:
             return True
     return False
 
@@ -250,34 +271,51 @@ def is_trusted_google_item(item, allowed_domains):
     return False, src_name
 
 
-def fetch_xml(url):
+def fetch_text(url, timeout=12):
     req = urllib.request.Request(
         url,
         headers={"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"},
     )
-    with urllib.request.urlopen(req, timeout=12) as resp:
+    with urllib.request.urlopen(req, timeout=timeout) as resp:
         raw = resp.read()
     for enc in ("utf-8", "euc-kr", "cp949"):
         try:
-            return ET.fromstring(raw.decode(enc))
+            return raw.decode(enc)
         except Exception:
             continue
-    return ET.fromstring(raw)
+    return raw.decode("utf-8", errors="replace")
 
 
-def ai_triage_headline(source, headline):
+def fetch_xml(url):
+    txt = fetch_text(url)
+    return ET.fromstring(txt)
+
+
+def ai_strict_gate(source, headline, snippet="", recent_headlines=None):
     api_key = os.environ.get("GEMINI_API_KEY", "").strip()
     if not api_key:
-        return True, ""
-    url = "https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent"
+        raise RuntimeError("GEMINI_API_KEY 누락: 저질 뉴스 차단을 위해 키가 필수입니다.")
+
+    recent_str = "\n".join(f"- {h}" for h in (recent_headlines or [])[-8:]) or "없음"
     prompt = (
-        "한국 반도체(삼성전자·SK하이닉스) 스윙 트레이더용 필터다. "
-        "예고 기사, 시황 해설, 의견 칼럼, 재탕 뉴스면 무조건 pass=false로 답하라. "
-        "방금 발생한 신규 1차 팩트(공식 성명, 청문회 돌발 발언, 수출통제, 소환장, 실적, 대형수주, 자사주 소각·취득 결정, 금리 결정)일 때만 "
-        "pass=true와 한국어 1줄 핵심 요약을 JSON으로 반환하라.\n"
-        f"출처: {source}\n제목: {headline}\n"
-        '형식: {"pass": true, "type": "핵심팩트", "ko_summary": "..."}'
+        "당신은 월가 반도체 헤지펀드 데스크의 최고위 속보 게이트키퍼다.\n"
+        "아래 뉴스 후보를 심사해 삼성전자·SK하이닉스·엔비디아 매매에 즉각 유의미한 '신규 팩트'인지 판별하라.\n\n"
+        "[절대 차단 대상 -> pass: false]\n"
+        "1. 단순 예고·관망 기사 ('청문회 앞두고 긴장', '쏠린 눈', '바닥 지났나', '언제쯤')\n"
+        "2. 어제나 몇 시간 전 이미 알려진 내용을 재정리한 해설·기획·칼럼·유튜브 방송 클립\n"
+        "3. 최근 발송 목록과 사실상 같은 사안의 중복 보도\n"
+        "4. 임원 개인 스톡옵션 행사, 소액 지분 변동, 무관한 일반 시황\n\n"
+        "[즉시 통과 대상 -> pass: true]\n"
+        "1. 미 상원/하원 청문회 생중계 중 나온 실제 핵심 발언·충돌·신규 폭로·추가 소환/법안 합의 문답 속보\n"
+        "2. 미 정부·상무부·법무부·의회의 신규 수출통제·관세·소환장·법안(NDAA 등)·지분 관련 공식 조치 및 단독 보도\n"
+        "3. 엔비디아·마이크론·브로드컴·삼성전자·SK하이닉스의 실적·가이던스·대형 공급계약·HBM4·자사주 매입/소각 확정 팩트\n"
+        "4. 연준(FOMC)·한국은행의 금리·통화정책 핵심 결정 및 메모리 고정거래가격 발표\n\n"
+        f"[최근 이미 발송한 제목 목록]\n{recent_str}\n\n"
+        f"[심사 대상]\n출처: {source}\n제목: {headline}\n요약문: {snippet}\n\n"
+        '반드시 아래 JSON 형식으로만 답하라 (ko_summary는 핵심 팩트만 한국어 1~2문장 90자 이내):\n'
+        '{"pass": true, "tag": "청문회문답|규제팩트|실적수주|매크로", "impact": "호재|악재|중립팩트", "ko_summary": "..."}'
     )
+    url = "https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent"
     payload = {
         "contents": [{"parts": [{"text": prompt}]}],
         "generationConfig": {"responseMimeType": "application/json", "temperature": 0.0},
@@ -289,19 +327,21 @@ def ai_triage_headline(source, headline):
         method="POST",
     )
     try:
-        with urllib.request.urlopen(req, timeout=8) as resp:
+        with urllib.request.urlopen(req, timeout=10) as resp:
             res = json.loads(resp.read().decode("utf-8"))
         txt = res["candidates"][0]["content"]["parts"][0]["text"]
         parsed = json.loads(txt)
-        if not parsed.get("pass", True):
-            return False, ""
-        tag_type = parsed.get("type", "").strip()
+        if not parsed.get("pass", False):
+            return False, "", ""
+        tag = parsed.get("tag", "핵심속보").strip()
+        impact = parsed.get("impact", "팩트").strip()
         ko_sum = parsed.get("ko_summary", "").strip()
-        note = f"[{tag_type}] {ko_sum}" if (tag_type or ko_sum) else ""
-        return True, note
+        if not ko_sum:
+            return False, "", ""
+        return True, f"[{tag}·{impact}]", ko_sum
     except Exception as e:
-        print(f"[AI_TRIAGE_WARN] {e}")
-        return True, ""
+        print(f"[AI_GATE_BLOCKED] {e}")
+        return False, "", ""
 
 
 def push_ntfy(title, body, link="", priority="4", tags="loudspeaker", logs=None, record=True):
@@ -340,6 +380,39 @@ def push_ntfy(title, body, link="", priority="4", tags="loudspeaker", logs=None,
         })
 
 
+def check_senate_banking_direct(seen_list, seen_set, logs):
+    kw_re = re.compile(r"(nvidia|huang|semiconductor|export|chip|lutnick|artificial intelligence)", re.I)
+    link_re = re.compile(r'<a[^>]+href=["\']([^"\']+)["\'][^>]*>(.*?)</a>', re.I | re.S)
+    recent_hls = [x.get("headline", "") for x in logs[-15:]]
+
+    for page_url in SENATE_BANKING_URLS:
+        try:
+            page_html = fetch_text(page_url, timeout=12)
+        except Exception:
+            continue
+
+        for href, inner in link_re.findall(page_html):
+            title = clean_html_text(inner)
+            if len(title) < 15 or not kw_re.search(title):
+                continue
+            full_url = urllib.parse.urljoin("https://www.banking.senate.gov", href)
+            uid = f"SENATE_WEB:{full_url}"
+            if uid in seen_set:
+                continue
+            mark_seen(uid, seen_list, seen_set)
+
+            ok, badge, ko_sum = ai_strict_gate("미 상원 은행위 공식웹", title, "상원 은행위원회 공식 게재 문건/보도자료", recent_hls)
+            msg = f"{ko_sum}\n원문: {title}" if ok else f"{title} (상원 공식 페이지 신규 게시)"
+            push_ntfy(
+                title=f"[미상원 공식원문] {badge or '신규문건'}".strip(),
+                body=msg,
+                link=full_url,
+                priority="5",
+                tags="rotating_light",
+                logs=logs,
+            )
+
+
 def check_dart(seen_list, seen_set, logs, now_kst):
     api_key = os.environ.get("DART_API_KEY", "").strip()
     if not api_key:
@@ -347,8 +420,7 @@ def check_dart(seen_list, seen_set, logs, now_kst):
     bgn_de = (now_kst - timedelta(days=1)).strftime("%Y%m%d")
     url = f"https://opendart.fss.or.kr/api/list.json?crtfc_key={api_key}&bgn_de={bgn_de}&page_count=100"
     try:
-        with urllib.request.urlopen(url, timeout=15) as resp:
-            data = json.loads(resp.read().decode("utf-8"))
+        data = json.loads(fetch_text(url, timeout=15))
     except Exception:
         return
 
@@ -369,8 +441,8 @@ def check_dart(seen_list, seen_set, logs, now_kst):
             corp = TARGET_STOCKS[stock_code]
             link = f"https://dart.fss.or.kr/dsaf001/main.do?rcpNo={rcept_no}"
             push_ntfy(
-                title=f"[DART 공시] {corp}",
-                body=f"{report_nm} (터치 시 원문 이동)",
+                title=f"[DART 1급공시] {corp}",
+                body=f"{report_nm} (터치 시 공시 원문)",
                 link=link,
                 priority="5",
                 tags="rotating_light",
@@ -394,23 +466,10 @@ def check_kind(seen_list, seen_set, logs):
 
         if any(b in title for b in ("스톡옵션", "주식매수선택권")):
             continue
-        is_kospi_buyback_sheet = "유가증권시장 자기주식매매 신청내역" in title
-        is_target_stock = any(name in title for name in TARGET_NAMES) and any(
-            sk in title for sk in KIND_STOCK_KW
-        )
-        if is_kospi_buyback_sheet:
-            push_ntfy(
-                title="[KIND 자사주내역]",
-                body=f"{title} (터치해 신청 수량 확인)",
-                link=link,
-                priority="3",
-                tags="clipboard",
-                logs=logs,
-            )
-        elif is_target_stock:
+        if any(name in title for name in TARGET_NAMES) and any(sk in title for sk in KIND_STOCK_KW):
             push_ntfy(
                 title="[KIND 반도체공시]",
-                body=f"{title} (터치 시 공시 이동)",
+                body=f"{title} (터치 시 원문)",
                 link=link,
                 priority="5",
                 tags="rotating_light",
@@ -421,7 +480,7 @@ def check_kind(seen_list, seen_set, logs):
 def check_sec_edgar(seen_list, seen_set, logs, now_kst):
     min_date = (now_kst.astimezone(UTC) - timedelta(days=1)).strftime("%Y-%m-%d")
     headers = {
-        "User-Agent": "KSemiRadar/3.0 (alert@ksemiradar.org)",
+        "User-Agent": "KSemiRadar/4.0 (alert@ksemiradar.org)",
         "Accept": "application/json",
     }
     for ticker, cik in SEC_CIKS.items():
@@ -454,8 +513,8 @@ def check_sec_edgar(seen_list, seen_set, logs, now_kst):
             )
             item_codes = ",".join(items_arr[i]) if i < len(items_arr) and isinstance(items_arr[i], list) else ""
             push_ntfy(
-                title=f"[SEC 8-K 공시] {ticker}",
-                body=f"{ticker} 8-K 제출 (항목: {item_codes or '원문확인'} / 공시일 {dates[i]})",
+                title=f"[SEC 8-K 직통] {ticker}",
+                body=f"{ticker} 8-K 긴급공시 (항목: {item_codes or '원문확인'} / {dates[i]})",
                 link=doc_url,
                 priority="5",
                 tags="rotating_light",
@@ -463,55 +522,8 @@ def check_sec_edgar(seen_list, seen_set, logs, now_kst):
             )
 
 
-def check_kr_direct(seen_list, seen_set, logs, now_kst):
-    for press_name, feed_url in KR_DIRECT_FEEDS:
-        try:
-            root = fetch_xml(feed_url)
-        except Exception:
-            continue
-
-        for item in root.findall(".//item")[:25]:
-            title = (item.findtext("title") or "").strip()
-            link = (item.findtext("link") or "").strip()
-            if not title:
-                continue
-            uid = f"KR:{title}"
-            if uid in seen_set:
-                continue
-            mark_seen(uid, seen_list, seen_set)
-
-            if not parse_item_age_ok(item, now_kst):
-                continue
-            if any(n in title for n in NOISE_KW):
-                continue
-
-            has_subj = any(s in title for s in KR_SUBJECT_KW)
-            if not has_subj and press_name != "한국은행":
-                continue
-
-            has_breaking_tag = any(bt in title for bt in KR_BREAKING_TAG_KW)
-            has_hard_event = any(he in title for he in KR_HARD_EVENT_KW)
-            if not (press_name == "한국은행" or has_breaking_tag or has_hard_event):
-                continue
-            if is_duplicate_recent(title, logs, now_kst):
-                continue
-
-            ok, ai_note = ai_triage_headline(press_name, title)
-            if not ok:
-                continue
-            prio = "5" if (has_breaking_tag or press_name == "한국은행") else "4"
-            msg_body = f"{title}\n{ai_note}" if ai_note else title
-            push_ntfy(
-                title=f"[{press_name}] 핵심속보",
-                body=msg_body,
-                link=link,
-                priority=prio,
-                tags="rotating_light" if prio == "5" else "newspaper",
-                logs=logs,
-            )
-
-
 def check_us_primary_rss(seen_list, seen_set, logs, now_kst):
+    ai_calls = 0
     for source_name, feed_url in US_PRIMARY_RSS_FEEDS:
         try:
             root = fetch_xml(feed_url)
@@ -519,11 +531,14 @@ def check_us_primary_rss(seen_list, seen_set, logs, now_kst):
             continue
 
         for item in root.findall(".//item")[:20]:
+            if ai_calls >= 8:
+                return
             trusted, src_name = is_trusted_google_item(item, US_TRUSTED_DOMAINS)
             if not trusted:
                 continue
             raw_title = (item.findtext("title") or "").strip()
             title = raw_title.rsplit(" - ", 1)[0].strip() if " - " in raw_title else raw_title
+            desc = clean_html_text(item.findtext("description") or "")
             link = (item.findtext("link") or "").strip()
             uid = f"USRSS:{title}"
             if uid in seen_set:
@@ -532,22 +547,23 @@ def check_us_primary_rss(seen_list, seen_set, logs, now_kst):
 
             if not parse_item_age_ok(item, now_kst, max_hours=1.5):
                 continue
-            low_t = title.lower()
+            low_t = f"{title} {desc}".lower()
             if any(nk in low_t for nk in US_NOISE_KW):
                 continue
-            if source_name != "US의회·정부원문" and not any(uk in low_t for uk in US_URGENT_KW):
+            if not any(ck in low_t for ck in US_CANDIDATE_KW):
                 continue
             if is_duplicate_recent(title, logs, now_kst):
                 continue
 
+            ai_calls += 1
             label = src_name or source_name
-            ok, ai_note = ai_triage_headline(label, title)
+            recent_hls = [x.get("headline", "") for x in logs[-12:]]
+            ok, badge, ko_sum = ai_strict_gate(label, title, desc, recent_hls)
             if not ok:
                 continue
-            msg_body = f"{title}\n{ai_note}" if ai_note else title
             push_ntfy(
-                title=f"[외신1차] {label}",
-                body=msg_body,
+                title=f"{badge} {label}",
+                body=f"{ko_sum}\n원제: {title}",
                 link=link,
                 priority="5",
                 tags="rotating_light",
@@ -555,14 +571,63 @@ def check_us_primary_rss(seen_list, seen_set, logs, now_kst):
             )
 
 
-def check_fed_warsh(seen_list, seen_set, logs):
-    for source_name, feed_url in FED_RSS_FEEDS:
+def check_kr_direct(seen_list, seen_set, logs, now_kst):
+    ai_calls = 0
+    for press_name, feed_url in KR_DIRECT_FEEDS:
         try:
             root = fetch_xml(feed_url)
         except Exception:
             continue
 
-        for item in root.findall(".//item")[:15]:
+        for item in root.findall(".//item")[:25]:
+            if ai_calls >= 8:
+                return
+            title = (item.findtext("title") or "").strip()
+            desc = clean_html_text(item.findtext("description") or "")
+            link = (item.findtext("link") or "").strip()
+            if not title:
+                continue
+            uid = f"KR:{title}"
+            if uid in seen_set:
+                continue
+            mark_seen(uid, seen_list, seen_set)
+
+            if not parse_item_age_ok(item, now_kst, max_hours=1.0):
+                continue
+            if any(n in title for n in NOISE_KW):
+                continue
+
+            combined = f"{title} {desc}"
+            has_subj = any(s in combined for s in KR_SUBJECT_KW)
+            if not has_subj and press_name != "한국은행":
+                continue
+            if press_name != "한국은행" and not any(ck in combined for ck in KR_CANDIDATE_KW):
+                continue
+            if is_duplicate_recent(title, logs, now_kst):
+                continue
+
+            ai_calls += 1
+            recent_hls = [x.get("headline", "") for x in logs[-12:]]
+            ok, badge, ko_sum = ai_strict_gate(press_name, title, desc, recent_hls)
+            if not ok:
+                continue
+            push_ntfy(
+                title=f"{badge} {press_name}",
+                body=f"{title}\n핵심: {ko_sum}",
+                link=link,
+                priority="5",
+                tags="rotating_light",
+                logs=logs,
+            )
+
+
+def check_fed_monetary(seen_list, seen_set, logs):
+    for source_name, feed_url in FED_RSS_FEEDS:
+        try:
+            root = fetch_xml(feed_url)
+        except Exception:
+            continue
+        for item in root.findall(".//item")[:10]:
             title = (item.findtext("title") or "").strip()
             link = (item.findtext("link") or "").strip()
             uid = f"FED:{link or title}"
@@ -575,63 +640,6 @@ def check_fed_warsh(seen_list, seen_set, logs):
                 link=link,
                 priority="5",
                 tags="bank",
-                logs=logs,
-            )
-
-
-def check_finnhub(seen_list, seen_set, logs, now_kst):
-    api_key = os.environ.get("FINNHUB_API_KEY", "").strip()
-    if not api_key:
-        return
-    now_utc = now_kst.astimezone(UTC)
-    date_from = (now_utc - timedelta(days=1)).strftime("%Y-%m-%d")
-    date_to = now_utc.strftime("%Y-%m-%d")
-    cutoff_ts = (now_utc - timedelta(hours=1.5)).timestamp()
-    allowed_sources = {"reuters", "bloomberg", "cnbc", "dowjones", "marketwatch", "wsj"}
-
-    for ticker in US_TICKERS:
-        url = (
-            f"https://finnhub.io/api/v1/company-news?symbol={ticker}"
-            f"&from={date_from}&to={date_to}&token={api_key}"
-        )
-        try:
-            with urllib.request.urlopen(url, timeout=12) as resp:
-                articles = json.loads(resp.read().decode("utf-8"))
-        except Exception:
-            continue
-
-        for art in articles[:15]:
-            art_id = f"US:{art.get('id')}"
-            if art_id in seen_set:
-                continue
-            mark_seen(art_id, seen_list, seen_set)
-
-            art_ts = art.get("datetime", 0)
-            if art_ts and art_ts < cutoff_ts:
-                continue
-            src_name = (art.get("source") or "").strip()
-            if src_name.lower() not in allowed_sources:
-                continue
-            headline = (art.get("headline") or "").strip()
-            link = art.get("url", "")
-            low_h = headline.lower()
-            if any(nk in low_h for nk in US_NOISE_KW):
-                continue
-            if not any(uk in low_h for uk in US_URGENT_KW):
-                continue
-            if is_duplicate_recent(headline, logs, now_kst):
-                continue
-
-            ok, ai_note = ai_triage_headline(f"{src_name} {ticker}", headline)
-            if not ok:
-                continue
-            msg_body = f"{headline}\n{ai_note}" if ai_note else headline
-            push_ntfy(
-                title=f"[US속보] {ticker} ({src_name})",
-                body=msg_body,
-                link=link,
-                priority="5",
-                tags="rotating_light",
                 logs=logs,
             )
 
@@ -713,26 +721,34 @@ def check_market_shock(seen_list, seen_set, logs, now_kst):
 if __name__ == "__main__":
     is_test = os.environ.get("TEST_PING", "") == "true"
     if is_test:
+        ok_ai, badge_ai, sum_ai = ai_strict_gate(
+            "Reuters",
+            "Nvidia CEO Jensen Huang testifies at Senate Banking Committee hearing on export controls and Megaspeed",
+            "Huang faces public questioning from Senators Warren and Scott over China chip smuggling.",
+            [],
+        )
+        ai_status = f"AI 게이트 정상 작동 확인 ({badge_ai} {sum_ai})" if ok_ai else "경고: AI 키 응답 실패 — Actions 로그 확인 필요"
         push_ntfy(
-            title="[K-Semi Radar v3.0] 스나이퍼 모드 가동",
-            body="타종목 공시·예고성 시황·긴 링크 제거 및 직전종가 기준 교정 완료",
+            title="[K-Semi Radar v4.0] AI 의무검문·문답속보 가동",
+            body=ai_status,
             link="https://github.com/ks3696/k-semi-radar",
             priority="5",
             tags="white_check_mark",
             record=False,
         )
+
     now_kst = datetime.now(KST)
     seen_list, seen_set = load_seen()
     logs_list = load_log()
 
     check_market_shock(seen_list, seen_set, logs_list, now_kst)
     check_sec_edgar(seen_list, seen_set, logs_list, now_kst)
+    check_senate_banking_direct(seen_list, seen_set, logs_list)
     check_us_primary_rss(seen_list, seen_set, logs_list, now_kst)
     check_dart(seen_list, seen_set, logs_list, now_kst)
     check_kind(seen_list, seen_set, logs_list)
     check_kr_direct(seen_list, seen_set, logs_list, now_kst)
-    check_fed_warsh(seen_list, seen_set, logs_list)
-    check_finnhub(seen_list, seen_set, logs_list, now_kst)
+    check_fed_monetary(seen_list, seen_set, logs_list)
 
     save_seen(seen_list)
     save_log(logs_list)
