@@ -2,13 +2,6 @@
   {
     "time_kst": "2026-12-02 11:24:29",
     "source": "[인포스탁]",
-    "headline": "포인트모바일 (318020)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-02 11:24:29",
-    "source": "[인포스탁]",
     "headline": "10억원 규모 자사주 취득 신탁계약 체결에 소폭 상승",
     "link": "",
     "priority": 4
@@ -2798,5 +2791,12 @@
     "headline": "증안펀드 확대에 은행권 자본 부담 가중… 당국, 완화안 고심",
     "link": "https://www.chosun.com/economy/stock-finance/2026/12/03/MVQTQYJVGFTDGOBYGNSWIYZYMY/",
     "priority": 3
+  },
+  {
+    "time_kst": "2026-12-03 14:35:41",
+    "source": "[SBS Biz] 주요속보",
+    "headline": "젠슨 황, 12시간 청문회서 쏟아진 '모른다'…중국행 엔비디아 칩 논란 안고 美 상원 선다",
+    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB2MXJIeEV6Q0pWbjM5ZlNWMkdJM2JEWVVRX2dOVXRlRmw2VFJvM3lDejZEYlhoWXBwcmFtSkxudnhSd0RpXzVfbHRlTnhOTkJ3TzJF?oc=5",
+    "priority": 5
   }
 ]
