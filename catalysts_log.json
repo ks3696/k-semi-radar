@@ -1,19 +1,5 @@
 [
   {
-    "time_kst": "2026-12-02 13:30:39",
-    "source": "[촉매 속보] 거시·정책·수급",
-    "headline": "'40조원' 증안펀드 가동되면 어떤 업종이 뜰까…증권사들의 판단은",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBDakxQemZ2RjN2TTBlX3JuWTFkTFR1bkhwTmtXNGx2X0RsTG1qaHNnM0w3MGNBQ3pqNU5yQTV1STlwbDR3YmJMc1AzX1Z5a200SG1DM1BnSHMwdw?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-02 13:45:33",
-    "source": "[촉매 속보] 반도체·자사주",
-    "headline": "삼성전기 장중 100만원 돌파…자사주 소각 예정일에 6.59% 상승",
-    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBsSmVTNll2QVVISURWNFBMZ1pwd2FXS2FkaThoTWFWbm1LUURTTWNqbnpfU0s3OWdSNGpuOFAyZlFHQUtQOHYtUE9NVWpmMkJpc2NzUE56QmtkRWxvRW9WUUlnbUlSYlZ5bklEZkJ30gFyQVVfeXFMTW1MOGVtclFlSEt3ZWZscHczLTUxOVVNT2ZDak5xN2k1eHczM0NHVnZ3ZjNjXzdEMGRWQ2lHeVE3WlQwQlBNUEhJaGdPQjlLNEpFYWdpcFY2WUFYYU5Vd3BnaVJwLWwwVzVXNldoNElHeXd3?oc=5",
-    "priority": 4
-  },
-  {
     "time_kst": "2026-12-02 15:00:47",
     "source": "[촉매 속보] 거시·정책·수급",
     "headline": "증안펀드 가동 분주한 운용업계···자금 집행 채비 '속도'",
@@ -2797,6 +2783,20 @@
     "source": "[KIND 핵심공시]",
     "headline": "유가증권시장 자기주식매매 신청내역(유가증권시장)",
     "link": "http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261203000838&docno=",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-03 20:15:33",
+    "source": "[KIND 핵심공시]",
+    "headline": "[코]쿠콘 공매도 과열종목 지정(공매도 거래 금지 적용)",
+    "link": "http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261203000841&docno=",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-03 20:15:33",
+    "source": "[KIND 핵심공시]",
+    "headline": "[코]석경에이티 공매도 과열종목 지정(공매도 거래 금지 적용)",
+    "link": "http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261203000840&docno=",
     "priority": 5
   }
 ]
