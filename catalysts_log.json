@@ -2,34 +2,6 @@
   {
     "time_kst": "2026-12-02 11:24:29",
     "source": "[인포스탁]",
-    "headline": "주당 900원(시가배당율 8.77%) 현금배당 결정에 강세",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-02 11:24:29",
-    "source": "[인포스탁]",
-    "headline": "케이엔제이 (272110)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-02 11:24:29",
-    "source": "[인포스탁]",
-    "headline": "보통주 116,376주 소각 결정 및 기업가치 제고 계획 발표 속 상승",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-02 11:24:29",
-    "source": "[인포스탁]",
-    "headline": "온코닉테라퓨틱스 (476060)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-02 11:24:29",
-    "source": "[인포스탁]",
     "headline": "자큐보 中 품목허가에 따른 마일스톤 청구 및 누적 기술료 467억원 확보 소식 등에 상승",
     "link": "",
     "priority": 4
@@ -2797,6 +2769,34 @@
     "source": "[촉매 속보] 미의회·통제·반도체",
     "headline": "\"앨리스 황, 젠슨 황에 취업 요청\" 엔비디아 법무총괄, 청문회서 증언",
     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE94aE5iempaM0NIVE4yVzQwTWJtSktOVUZmWWtjSnZGQkNxbC13TDE3eTZjcEJUblNzSjRBMndLb2dNbG9ZdWlZdGFpbUd6ZUpCUlNYZzNkVVEzRTBTakE?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-03 13:15:29",
+    "source": "[영문1차속보] US반도체·규제속보",
+    "headline": "Rubio Sounded Alarms on Nvidia, but Trump and Huang Persisted",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUHFZTWpGSktsNlhzdy0zNG1YT2Z6WU1WcFFpcWQ1SG1JM3hNVUdfa2RhdDFMcEZpVzBvNm5HQnpRRGRWUk9DS1M0Uk1ua1Q0ODNqTFBIblNHb1FCdlFHWlRBV1hhdXNZN015QlppRUNHSEhTM1VNQWYtZVpQcXU1WjM0dnN3ZmUxSXp2SDUxS0oweEMyMC1WZ1I3ZUI3V25sd0ZGc1RURHE?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-03 13:15:34",
+    "source": "[촉매 속보] 미의회·통제·반도체",
+    "headline": "‘中 스파이 불륜’ 젠슨 황, 청문회서 ‘모르쇠’ 일관",
+    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5ock5neVZGMTNmbkl6NV85X3ByMWhoYU1uRkttOVBhWlo0S2txQ3pXU0JjX0hSMjhqSHZRaE1JajJ6UHlrM2FzMGZTdmZaS2lx?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-03 13:15:35",
+    "source": "[촉매 속보] 미의회·통제·반도체",
+    "headline": "[거시경제] '빅데이' 12월 4일 젠슨 황 청문회·美 고용보고서",
+    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1HWHljUDNPSVZ2RjBCcnFJU3lITWpMdlNtUDllYlRyN1hJcEs1NHRXdTJfQTlZeXRGYlFQc3hCNG1Md3FNZDdMTEFyU3dJQWI1V0phbkhWYnJhM0t1X0VaNTh2NHpwUjJ0SDl5RG8tdkNKQQ?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-03 13:15:35",
+    "source": "[촉매 속보] 미의회·통제·반도체",
+    "headline": "엔비디아 청문회·호르무즈 해역 사건 등 체크",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVExrazdSZTRFMVhTSnVnREFFQzZVeUlHRFVXMkNIU3phcjlKbHJpRUdLeVJhQ2xScWIxb1p1S3FRU1JTbmVkcmI3NnFIaDF2YkszbUFWdV91d2l2NE9oX3hoMV9ZbThiM3JKWDVuZC1rZGhOSnRBc0dWVnhnam9SaWFxcHJ1b3VaaUNYRnowZC0?oc=5",
     "priority": 5
   }
 ]
