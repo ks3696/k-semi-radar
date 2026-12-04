@@ -1,20 +1,6 @@
 [
   {
     "time_kst": "2026-12-03 00:15:38",
-    "source": "[케빈 워시 직수신]",
-    "headline": "Warsh, Opening Remarks",
-    "link": "https://www.federalreserve.gov/newsevents/speech/warsh20261116a.htm",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-03 00:15:38",
-    "source": "[Fed 통화정책]",
-    "headline": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
-    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-03 00:15:38",
     "source": "[Fed 통화정책]",
     "headline": "Minutes of the Federal Open Market Committee, October 27-28, 2026",
     "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261118a.htm",
@@ -2797,6 +2783,20 @@
     "source": "[수급시장·호재] CNBC",
     "headline": "한국 코스피가 11월 저점 대비 20% 이상 상승하며 강세장 진입을 목전에 두고 있음.",
     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE83UW9JT0ZNdkNKRzYxTXFsTFMyanU1UGtvTHBjVUpyYXFqM0J6ZzAtRWtoangtcDlvTGo3Zm14dlVtXzd0OFBRdmRVSENQV0k5a2JROW82azB3elBFbnZHVlVOZEtoS3ZwUUhyMWU1RWtEY09Uc1HSAXtBVV95cUxNbFJxVUMxNXZlWDhuZDdjUHR0b2dFYTNUc3BURms0RmZON1FJNkRqYmx4WHk0OGZMT2VtUXVKeFNpdDFrQ3B0Y2FwUkdaTHVyeTVFd2d4a0F0NnlRaGVKMVB1QVN0VTN3aFQ0VnFuU2g1b0ltMDVJY1p5dFE?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-04 10:30:42",
+    "source": "[매크로통상·악재] SBS Biz",
+    "headline": "[숏폼] 젠슨 황 도미노 美, 반도체 장비도 통제 강화 모닝벨",
+    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1Dd09wY2NtNEZPMXZoNERwOGRYa1VCOEdXN0dOci1zc0owX1hJVzR0ckQ2RldnZjE4MHdLWHUxLXFncVh4ZVNPWFUweDdkLWJUbTlR?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-04 10:30:43",
+    "source": "[업황기업·악재] SBS Biz",
+    "headline": "[숏폼] 엔비디아 쪼개기? 엘리자베스 워런, 분할론 제기 모닝벨",
+    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1TOGJKYTV2akYxakI5NWJ3TmFiSlJMdnRCUXY2ZU90OWRTSFNObnJsRVJPUkwtdVU1YV9FanVlN1gyNG4xWXBtaXpsWUpadmNqaEEw?oc=5",
     "priority": 5
   }
 ]
