@@ -1,19 +1,5 @@
 [
   {
-    "time_kst": "2026-12-03 00:15:38",
-    "source": "[Fed 통화정책]",
-    "headline": "Federal Reserve issues FOMC statement",
-    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260617a.htm",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-03 00:30:45",
-    "source": "[촉매 속보] 반도체·자사주",
-    "headline": "한컴, 200억원 자사주 전량 소각…배당도 50% 확대",
-    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5xU3lRVjNELTl1VWt5Rkd4WENiU3liMG1RSXNVdVJCUGVsVzJQYmUtUy1YUDhpdk04MEdIR0F1a3FqSlliM3JZMHpybWZpNkRuOUNFaVFGcVd4TFVia0w4M2Y5ZW4?oc=5",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-03 00:30:45",
     "source": "[촉매 속보] 반도체·자사주",
     "headline": "케이엔제이, 30억 자사주 소각 및 주주환원 확대",
@@ -2797,6 +2783,20 @@
     "source": "[업황기업·호재] IT조선",
     "headline": "AI 낸드 수요 폭증…2028년 물량까지 선점",
     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5KREc5Sk81UUVzbVEwellOTk1oS1NvampxdHk3YkRfNm5MZTRRZ1M3a0ltNWNWVS1WLWhaQ2ROdTZ2cWZ0M2pZQ0pQNzQzOUdiV0x2M0pLT3VtajlHNXVMc20xc2FJUUNrUW51V0dsNFfSAXRBVV95cUxOVlpUSUJwZEphZUF3TkhKZHRIaEZXRXN2YmhKSFE3VlNyZWZ2ZGRVdTFlQ2xqZ2VZYkVTQVdtTkNpdEVwQ3QwRGpBXzhMVS03UnFpVnJuMklLRHdVWU0xTU0wbjBmc05weDNKT3loRmNoajFMaQ?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-04 11:15:34",
+    "source": "[수급시장·중립팩트] 매일경제",
+    "headline": "반도체 대장 두고 엇갈린 투심…SK하이닉스 담고 삼성전자 팔았다 [주식 초고수는 지금]",
+    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9WTkM4NUQ4Z1lRTC1hNUM0UURsMDhRX0dqYUpUZ293X09hUDVXQlZrQUVLTXl4V1FoRWN0OURCWDh1U1prdmpRNW9SOXR1a3kwOFE?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-04 11:15:51",
+    "source": "[업황기업·중립팩트] WSJ",
+    "headline": "OpenAI가 연말 매출 증가 목표 달성에 차질을 빚고 있으며 내부 목표치에 미달한 것으로 나타났다.",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9qM2NXM2ZHTTNuN0c1cmdLMkxSN3JuZF9IX2hUc0dZNTgyNFhUSFFDRDhzdG1UVEFyQTV5TlkxMVNQdlJsN2JkdjdSaFpycVQwckFmbkdRQlQ5eGZvcGtwU1Q1N2ZrVzczRENFYV9MSGxRZE0?oc=5",
     "priority": 5
   }
 ]
