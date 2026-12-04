@@ -14,6 +14,7 @@ KST = timezone(timedelta(hours=9))
 UTC = timezone.utc
 STATE_FILE = "seen.json"
 LOG_FILE = "catalysts_log.json"
+SNAP_FILE = "price_snapshots.json"
 MAX_RSS_AGE_HOURS = 1.8
 
 GEMINI_MODELS = (
@@ -245,6 +246,23 @@ def save_log(logs):
         json.dump(logs[-400:], f, ensure_ascii=False, indent=2)
 
 
+def load_snapshots():
+    if os.path.exists(SNAP_FILE):
+        try:
+            with open(SNAP_FILE, "r", encoding="utf-8") as f:
+                data = json.load(f)
+                if isinstance(data, dict):
+                    return data
+        except Exception:
+            pass
+    return {}
+
+
+def save_snapshots(snaps):
+    with open(SNAP_FILE, "w", encoding="utf-8") as f:
+        json.dump(snaps, f, ensure_ascii=False, indent=2)
+
+
 def clean_html_text(raw):
     if not raw:
         return ""
@@ -340,7 +358,7 @@ def is_trusted_google_item(item, allowed_domains):
     return False, src_name
 
 
-def fetch_text(url, timeout=12):
+def fetch_text(url, timeout=10):
     req = urllib.request.Request(
         url,
         headers={"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"},
@@ -391,10 +409,7 @@ def ai_strict_gate(source, headline, snippet="", recent_headlines=None, now_kst=
 
     last_err = ""
     for idx, model_name in enumerate(GEMINI_MODELS):
-        if idx > 0:
-            time.sleep(0.7)
-        else:
-            time.sleep(0.3)
+        time.sleep(0.7 if idx > 0 else 0.3)
         url = f"https://generativelanguage.googleapis.com/v1beta/models/{model_name}:generateContent"
         req = urllib.request.Request(
             url,
@@ -469,29 +484,35 @@ def parse_naver_float(val):
         return None
 
 
-def check_krx_intraday_drawdown(seen_list, seen_set, logs, now_kst):
+def check_krx_algo_and_drawdown(seen_list, seen_set, logs, snaps, now_kst):
     if now_kst.weekday() >= 5:
         return
     hhmm = now_kst.hour * 100 + now_kst.minute
-    if not (905 <= hhmm <= 1535):
+    if not (905 <= hhmm <= 1532):
         return
 
+    now_ts = now_kst.timestamp()
     day_key = now_kst.strftime("%Y%m%d")
+    bucket_15m = int(now_ts // 900)
+
     targets = [
-        ("INDEX", "KOSPI", "코스피", 1.2, 0.8, "https://m.stock.naver.com/domestic/index/KOSPI/total"),
-        ("STOCK", "000660", "SK하이닉스", 2.5, 1.5, "https://m.stock.naver.com/domestic/stock/000660/total"),
-        ("STOCK", "005930", "삼성전자", 2.5, 1.5, "https://m.stock.naver.com/domestic/stock/005930/total"),
-        ("STOCK", "0193T0", "KODEX 하이닉스2배(0193T0)", 4.5, 2.5, "https://m.stock.naver.com/domestic/stock/0193T0/total"),
-        ("STOCK", "488080", "TIGER 반도체TOP10레버(488080)", 4.5, 2.5, "https://m.stock.naver.com/domestic/stock/488080/total"),
+        ("INDEX", "KOSPI", "코스피", 0.55, 1.2, 0.8, "https://m.stock.naver.com/domestic/index/KOSPI/total"),
+        ("STOCK", "000660", "SK하이닉스", 1.40, 2.5, 1.5, "https://m.stock.naver.com/domestic/stock/000660/total"),
+        ("STOCK", "005930", "삼성전자", 1.40, 2.5, 1.5, "https://m.stock.naver.com/domestic/stock/005930/total"),
+        ("STOCK", "0193T0", "KODEX 하이닉스2배(0193T0)", 2.80, 4.5, 2.5, "https://m.stock.naver.com/domestic/stock/0193T0/total"),
+        ("STOCK", "488080", "TIGER 반도체TOP10레버(488080)", 2.80, 4.5, 2.5, "https://m.stock.naver.com/domestic/stock/488080/total"),
     ]
-    for kind, code, label, base_drop, step_drop, page_url in targets:
+
+    vel_hits = []
+
+    for kind, code, label, vel_drop_th, base_drop, step_drop, page_url in targets:
         api_url = (
             f"https://polling.finance.naver.com/api/realtime/domestic/index/{code}"
             if kind == "INDEX"
             else f"https://polling.finance.naver.com/api/realtime/domestic/stock/{code}"
         )
         try:
-            data = json.loads(fetch_text(api_url, timeout=8))
+            data = json.loads(fetch_text(api_url, timeout=7))
             row = (data.get("datas") or [None])[0]
             if not row:
                 continue
@@ -500,32 +521,76 @@ def check_krx_intraday_drawdown(seen_list, seen_set, logs, now_kst):
             chg_pct = parse_naver_float(row.get("fluctuationsRatio")) or 0.0
             if not cur_p or not high_p or high_p <= 0:
                 continue
+
+            hist = snaps.get(code, [])
+            hist = [pt for pt in hist if 0 <= (now_ts - pt.get("ts", 0)) <= 720 and pt.get("day") == day_key]
+
+            window_pts = [pt for pt in hist if 40 <= (now_ts - pt["ts"]) <= 420]
+            if window_pts:
+                ref_pt = max(window_pts, key=lambda x: x["p"])
+                ref_p = ref_pt["p"]
+                elapsed_min = max(1, round((now_ts - ref_pt["ts"]) / 60.0))
+                vel_pct = ((cur_p - ref_p) / ref_p) * 100.0
+                if vel_pct <= -vel_drop_th:
+                    uid_vel = f"KRX_VEL:{day_key}:{code}:{bucket_15m}"
+                    if uid_vel not in seen_set:
+                        mark_seen(uid_vel, seen_list, seen_set)
+                        fmt = ",.2f" if kind == "INDEX" else ",.0f"
+                        vel_hits.append((
+                            label,
+                            page_url,
+                            f"{label} {elapsed_min}분 만에 {vel_pct:.2f}% 수직낙하 "
+                            f"({format(ref_p, fmt)} → {format(cur_p, fmt)} / 전일대비 {chg_pct:+.2f}%)",
+                        ))
+
+            hist.append({"ts": now_ts, "p": cur_p, "day": day_key})
+            snaps[code] = hist[-20:]
+
             drop_from_high = ((cur_p - high_p) / high_p) * 100.0
-            if drop_from_high > -base_drop:
-                continue
-            tier = int((abs(drop_from_high) - base_drop) // step_drop) + 1
-            uid = f"KRX_PEAKDN:{day_key}:{code}:{tier}"
-            if uid in seen_set:
-                continue
-            mark_seen(uid, seen_list, seen_set)
-            fmt = ",.2f" if kind == "INDEX" else ",.0f"
-            msg = (
-                f"{label} 당일고점 대비 {drop_from_high:.2f}% 급전직하 "
-                f"(현재 {format(cur_p, fmt)} / 장중고점 {format(high_p, fmt)} / 전일대비 {chg_pct:+.2f}%)"
-            )
-            push_ntfy(
-                title=f"[장중급락 경보] {label}",
-                body=msg,
-                link=page_url,
-                priority="5",
-                tags="warning",
-                logs=logs,
-            )
+            if drop_from_high <= -base_drop:
+                tier = int((abs(drop_from_high) - base_drop) // step_drop) + 1
+                uid_pk = f"KRX_PEAKDN:{day_key}:{code}:{tier}"
+                if uid_pk not in seen_set:
+                    mark_seen(uid_pk, seen_list, seen_set)
+                    fmt = ",.2f" if kind == "INDEX" else ",.0f"
+                    msg = (
+                        f"{label} 당일고점 대비 {drop_from_high:.2f}% 이탈 "
+                        f"(현재 {format(cur_p, fmt)} / 장중고점 {format(high_p, fmt)} / 전일대비 {chg_pct:+.2f}%)"
+                    )
+                    push_ntfy(
+                        title=f"[장중고점붕괴] {label}",
+                        body=msg,
+                        link=page_url,
+                        priority="5",
+                        tags="warning",
+                        logs=logs,
+                    )
         except Exception:
             continue
 
+    if len(vel_hits) >= 2:
+        joined = "\n".join(f"• {h[2]}" for h in vel_hits)
+        push_ntfy(
+            title="[알고리즘 바스켓 투매 경보] 동시다발 수직낙하",
+            body=f"프로그램 투매 시작 징후 포착 (즉시 호가·스탑 점검):\n{joined}",
+            link=vel_hits[0][1],
+            priority="5",
+            tags="rotating_light,warning",
+            logs=logs,
+        )
+    elif len(vel_hits) == 1:
+        lbl, purl, txt = vel_hits[0]
+        push_ntfy(
+            title=f"[순간급락 트리거] {lbl}",
+            body=txt,
+            link=purl,
+            priority="5",
+            tags="rotating_light",
+            logs=logs,
+        )
 
-def fetch_yahoo_quote_with_peak(symbol, lookback_bars=36):
+
+def fetch_yahoo_quote_with_velocity(symbol, lookback_bars=36):
     enc_sym = urllib.parse.quote(symbol)
     headers = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"}
 
@@ -539,6 +604,7 @@ def fetch_yahoo_quote_with_peak(symbol, lookback_bars=36):
     highs_in = [h for h in q_obj.get("high", []) if h is not None]
     live_price = closes_in[-1] if closes_in else meta_in.get("regularMarketPrice")
     recent_peak = max(highs_in[-lookback_bars:]) if highs_in else live_price
+    recent_10m_high = max(highs_in[-3:]) if len(highs_in) >= 2 else live_price
 
     url_d = f"https://query1.finance.yahoo.com/v8/finance/chart/{enc_sym}?interval=1d&range=5d"
     req_d = urllib.request.Request(url_d, headers=headers)
@@ -557,25 +623,42 @@ def fetch_yahoo_quote_with_peak(symbol, lookback_bars=36):
         prev_close = meta_in.get("previousClose") or meta_in.get("chartPreviousClose")
 
     if not live_price or not prev_close:
-        return None, None, None
-    return float(live_price), float(prev_close), float(recent_peak or live_price)
+        return None, None, None, None
+    return float(live_price), float(prev_close), float(recent_peak or live_price), float(recent_10m_high or live_price)
 
 
 def check_global_market_shock(seen_list, seen_set, logs, now_kst):
     day_key = now_kst.strftime("%Y%m%d")
+    bucket_15m = int(now_kst.timestamp() // 900)
     watch_targets = [
-        ("NQ=F", "나스닥100선물", 1.1, 0.7, 0.8),
-        ("NVDA", "엔비디아", 2.8, 1.8, 2.5),
-        ("MU", "마이크론", 3.2, 2.0, 3.0),
-        ("AVGO", "브로드컴", 3.2, 2.0, 3.0),
-        ("9984.T", "소프트뱅크(OpenAI풍향)", 4.0, 2.5, 3.5),
-        ("KRW=X", "원/달러환율", 0.7, 0.5, 99.0),
+        ("NQ=F", "나스닥100선물", 1.1, 0.7, 0.8, 0.45),
+        ("NVDA", "엔비디아", 2.8, 1.8, 2.5, 1.50),
+        ("MU", "마이크론", 3.2, 2.0, 3.0, 1.80),
+        ("AVGO", "브로드컴", 3.2, 2.0, 3.0, 1.80),
+        ("9984.T", "소프트뱅크(OpenAI풍향)", 4.0, 2.5, 3.5, 2.20),
+        ("KRW=X", "원/달러환율", 0.7, 0.5, 99.0, 99.0),
     ]
-    for sym, label, base_th, step, peak_drop_th in watch_targets:
+    for sym, label, base_th, step, peak_drop_th, vel_10m_th in watch_targets:
         try:
-            last_p, prev_p, peak_p = fetch_yahoo_quote_with_peak(sym)
+            last_p, prev_p, peak_p, hi_10m = fetch_yahoo_quote_with_velocity(sym)
             if last_p is None:
                 continue
+
+            if hi_10m and hi_10m > 0:
+                vel_10m = ((last_p - hi_10m) / hi_10m) * 100.0
+                if vel_10m <= -vel_10m_th:
+                    uid_v = f"GLB_VEL:{day_key}:{sym}:{bucket_15m}"
+                    if uid_v not in seen_set:
+                        mark_seen(uid_v, seen_list, seen_set)
+                        push_ntfy(
+                            title=f"[글로벌 순간투매] {label}",
+                            body=f"{label} ({sym}) 10분 내 {vel_10m:.2f}% 수직급락 ({hi_10m:,.2f} → {last_p:,.2f})",
+                            link=f"https://finance.yahoo.com/quote/{urllib.parse.quote(sym)}",
+                            priority="5",
+                            tags="rotating_light",
+                            logs=logs,
+                        )
+
             pct = ((last_p - prev_p) / prev_p) * 100.0
             if abs(pct) >= base_th:
                 tier = int((abs(pct) - base_th) // step) + 1
@@ -600,7 +683,7 @@ def check_global_market_shock(seen_list, seen_set, logs, now_kst):
                     if uid_pk not in seen_set:
                         mark_seen(uid_pk, seen_list, seen_set)
                         push_ntfy(
-                            title=f"[선물·피어 급전직하] {label}",
+                            title=f"[선물·피어 고점이탈] {label}",
                             body=f"{label} 최근고점 대비 {drop_pk:.2f}% 급락 (현재 {last_p:,.2f} / 고점 {peak_p:,.2f})",
                             link=f"https://finance.yahoo.com/quote/{urllib.parse.quote(sym)}",
                             priority="5",
@@ -691,7 +774,7 @@ def check_kind(seen_list, seen_set, logs, now_kst):
 def check_sec_edgar(seen_list, seen_set, logs, now_kst):
     min_date = (now_kst.astimezone(UTC) - timedelta(days=1)).strftime("%Y-%m-%d")
     headers = {
-        "User-Agent": "KSemiRadar/6.2 (alert@ksemiradar.org)",
+        "User-Agent": "KSemiRadar/6.3 (alert@ksemiradar.org)",
         "Accept": "application/json",
     }
     for ticker, cik in SEC_CIKS.items():
@@ -911,9 +994,10 @@ if __name__ == "__main__":
     now_kst = datetime.now(KST)
     seen_list, seen_set = load_seen()
     logs_list = load_log()
+    snaps = load_snapshots()
     stats = {"scanned": 0, "ai_calls": 0, "pushed": 0, "last_err": ""}
 
-    check_krx_intraday_drawdown(seen_list, seen_set, logs_list, now_kst)
+    check_krx_algo_and_drawdown(seen_list, seen_set, logs_list, snaps, now_kst)
     check_global_market_shock(seen_list, seen_set, logs_list, now_kst)
     check_sec_edgar(seen_list, seen_set, logs_list, now_kst)
     check_dart(seen_list, seen_set, logs_list, now_kst)
@@ -922,16 +1006,25 @@ if __name__ == "__main__":
     check_kr_all_majors(seen_list, seen_set, logs_list, now_kst, stats)
     check_fed_monetary(seen_list, seen_set, logs_list)
 
+    hhmm = now_kst.hour * 100 + now_kst.minute
+    if not is_test and (now_kst.weekday() < 5) and (905 <= hhmm <= 1528):
+        for _ in range(3):
+            time.sleep(45)
+            pulse_now = datetime.now(KST)
+            check_krx_algo_and_drawdown(seen_list, seen_set, logs_list, snaps, pulse_now)
+
+    save_snapshots(snaps)
     save_seen(seen_list)
     save_log(logs_list)
 
     if is_test:
-        err_note = f"\n오류참고: {stats['last_err']}" if stats["last_err"] else "\nAI 3중 엔진 오류 0건 · 0193T0/488080 장중감시 탑재"
+        err_note = f"\n오류참고: {stats['last_err']}" if stats["last_err"] else "\n45초 고속펄스 · 5분 순간투매 가속도 감지기 정상 가동"
         push_ntfy(
-            title="[K-Semi Radar v6.2] 레버리지2종·고점급락 감시 완료",
+            title="[K-Semi Radar v6.3] 알고리즘 투매 트리거 감지기 개통",
             body=f"스캔 {stats['scanned']}건 → AI심사 {stats['ai_calls']}건 → 발송 {stats['pushed']}건{err_note}",
             link="https://ntfy.sh",
             priority="5",
             tags="white_check_mark",
             record=False,
         )
+
