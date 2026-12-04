@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-03 04:04:40",
-    "source": "[영문1차속보] US반도체·규제속보",
-    "headline": "‘I missed Nvidia for like two weeks’: Jensen Huang jokes about getting fired and reinstated by Trump a day after 11-hour grilling in Congress",
-    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZ3A5SlN3SW5XQV8xbDR1cXZvVVlUdTNzUmVYQ3RwbVFwQjFSeVQ0M1NWV3JHVzEwWVZKOXZ6OHZyOVBjNW1MVjIwcExpYVpxVkxrT1czSXVYdDFiZUdrU21zLVhEYlQ4UEVpSHRpdlVZTjlURFBpNHFDWDhmUmFsOC1nZ1pGX095SXkydzZaRGRwT1hTdDRvV0dlZl80M0ozdHhVVnJQbDg?oc=5",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-03 04:04:48",
     "source": "[촉매 속보] 미의회·통제·반도체",
     "headline": "트럼프-젠슨 황, 4일 TSMC 착공식 동반 참석 검토…상원 청문회가 변수",
@@ -2797,6 +2790,13 @@
     "source": "[업황기업·호재] 동아경제",
     "headline": "수출 1조달러 시대…삼성전자, 첫 ‘2000억불 수출의 탑’",
     "link": "https://www.donga.com/news/Economy/article/all/20261204/135144425/1",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-04 16:50:42",
+    "source": "[수급시장·악재] WSJ",
+    "headline": "한국 증시가 급락하며 프로그램 매도 호가 일시효력정지(사이드카)가 발동되는 등 투자 심리가 악화되었습니다.",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNTFoUVIwTVJRc3VYS1N1aVBMUXVmREp4cXFSN0Z5bXBRSU9BeFdJTG1CdG9fZDdkWlVYakxvSDJGZ1VWYkwya3NUdjVkRDJaci1CejBISnV0YVNxU3ktZE1RRmZZbVFmcXZPdTE3ZHhRNU5SNHJxQm1JXzk0aF9fVUJEX0lxS1F4SzRoOFZEYzN4Nkd3TzBlNFpOaThXY0J3R1ZVOUI1TEVvV0FjWnBFeC12bw?oc=5",
     "priority": 5
   }
 ]
