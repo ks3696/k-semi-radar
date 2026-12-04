@@ -1,26 +1,5 @@
 [
   {
-    "time_kst": "2026-12-03 04:45:33",
-    "source": "[영문1차속보] US반도체·규제속보",
-    "headline": "Nvidia CEO Jensen Huang Acknowledges AI Chip Smuggling to China",
-    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQYlU3VVUyalN0Z2pqR183c19JTUkyeEFqLV9rOTlaQTl4UlJzMmVxanJwY2tfQ1hJZGQyVzFsMkFOckxPMkFySnNCRmJBOTRtZmdTODZ0U0pZX3pKcXlFejMxbXRLNmRDMVJkUWRsZTVsSExqRXpyMmZjcF9hTzc0X0JlNzRXRHduelEyNllqMEF6dUViRGJF?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-03 05:00:52",
-    "source": "[영문1차속보] US의회·정부원문",
-    "headline": "PREPARED REMARKS: Sanders Declares a National Emergency on AI",
-    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMFltWWJEdWZCWXdMaHJYRnRPR1FOeFVkc0dHdDlURWxEbllrZW5EZHF4aFJfU0otdG10NGZDUU1aQVRJc1phaFE2T1JRUXBPUmFIS1RwTVgxTUFwOTF2ajFEWldhVFd6ODczcUNZLTlvMEZZaGdJaGwySHVFenhaUGNJZU5OUXNKa3ZOaDU4Z1dPYkxWdE1Rc3VwTlphc25wYkVoTEd3NUhOdzQ?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-03 05:15:34",
-    "source": "[영문1차속보] US반도체·규제속보",
-    "headline": "Gavin Newsom: Trump's Role in Huang's NVIDIA Return 'Doesn't Look Good'",
-    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTGpxWEpBQVU3YWU2QjdBeTFUZkR5WkhZeVhNS1NSOUdXNkFlQjFuek9IMEJ3aVZGd3FWaGlMQmtGaS1WTk1YREJxaHJZZGxUdUFZY2txdVpWQnB6amNqdlhZdmJBSm83MDdxREZTazhia1BMajhDcWhUdlQ3SnlEVE9hQWdTMnQw?oc=5",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-03 05:15:40",
     "source": "[촉매 속보] 미의회·통제·반도체",
     "headline": "청문회 마친 젠슨 황, 엔비디아 행사장서 국가안보 역설",
@@ -2797,6 +2776,27 @@
     "source": "[업황기업·호재] WSJ",
     "headline": "마이크론 CEO가 메모리 공급 부족 현상이 2028년까지 지속될 것이라고 전망했습니다.",
     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNaFJxNkVKNTZPWUpoSmlsam9jTDFrX184M3lsQTlJZGNmck9aYXZ1MkVwVTYzRXN4R010b1I5amRTdUlmaGRVa19xaU9oVEtPYmJDNng5ZDc1MEE3MlN2b3ZhMEJ2LU5pVTY0VXB6dk15RkZRc1BRUjRnWlFPTnQyZ25OOW0wZGViMHRsZERUN0dyZjhF?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-04 17:40:53",
+    "source": "[수급시장·중립팩트] 매경속보",
+    "headline": "삼전닉스 ETF, 해외서 쏟아지지만 … 韓 증시엔 '양날의 검'",
+    "link": "https://www.mk.co.kr/news/stock/12226400",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-04 17:40:56",
+    "source": "[업황기업·호재] 매경속보",
+    "headline": "노동부, 특별연장근로 운영개선 검토...노사정은 사회적대화",
+    "link": "https://www.mk.co.kr/news/economy/12226392",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-04 17:40:58",
+    "source": "[업황기업·악재] 매경증권",
+    "headline": "“제가 오전에 꿈을 꿨던건가요”…코스피, 오픈AI발 충격에 5.01% 하락",
+    "link": "https://www.mk.co.kr/news/stock/12226247",
     "priority": 5
   }
 ]
