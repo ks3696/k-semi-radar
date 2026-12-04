@@ -1,13 +1,6 @@
 [
   {
     "time_kst": "2026-12-03 00:45:38",
-    "source": "[케빈 워시 직수신]",
-    "headline": "Warsh, Opening Remarks",
-    "link": "https://www.federalreserve.gov/newsevents/speech/warsh20261116a.htm",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-03 00:45:38",
     "source": "[Fed 통화정책]",
     "headline": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
     "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
@@ -2797,6 +2790,13 @@
     "source": "[매크로통상·중립팩트] CNBC",
     "headline": "전 미국 상공회의소 간부는 중국이 미국과의 관계 강도를 과대평가하고 있을 수 있다고 진단했습니다.",
     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeXN3eTJ2dEJMZXViWmtDd0I1aHRVU1lOSm94US1fWUlVNV9jNVczc1hDSFYxbllUY04zeUVOQWRJR2U2LUNmLXNYUWRydzlYcEJ1ZENzWU54akExUlJrOUpNZjU0N3prRkFmVU13bHhEQ19OZjIwcEZIWUJLdGdlNW9GdlRSQ0dZQ3NOcEFSYV9ZLUphZHpDSVZhYWJNSWpyeTQ1WTNYZlNKR2hIWWxpaHRlRXNNejMt?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-04 14:35:27",
+    "source": "[매크로통상·악재] SBS Biz",
+    "headline": "돌아온 젠슨 황, 다시 위기 맞았다…中 반도체 밀반입 인정에 엔비디아 '술렁'",
+    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9lU0I2TWNUcHdINzBEUnprN3FvNVR4aVhvUDZLYUd5dksxNmJOUWdsZW1nRHlPaFdsNWtiS0JqR1JldEJhTURvbV9pUXJGaG01Nm5R0gFYQVVfeXFMTlJkcGhQeXRxU0laZXFGd2YySXFHSkZkTk5oRWVfQ28zRDEyZEdWSjY4a1k2dVJCbzVJdEt4QWRxZGFMNllJcGh3MS1DOWV5QzRPSTB6YlEtQQ?oc=5",
     "priority": 5
   }
 ]
