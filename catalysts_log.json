@@ -2,13 +2,6 @@
   {
     "time_kst": "2026-12-03 00:45:39",
     "source": "[Fed 통화정책]",
-    "headline": "Minutes of the Federal Open Market Committee, September 15-16, 2026",
-    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261007a.htm",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-03 00:45:39",
-    "source": "[Fed 통화정책]",
     "headline": "Federal Reserve issues FOMC statement",
     "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916a.htm",
     "priority": 5
@@ -2797,6 +2790,13 @@
     "source": "[매크로통상·중립팩트] 연합산업",
     "headline": "수출 1조달러 유공자에 628점 포상…삼전닉스 부사장 금탑훈장(종합)",
     "link": "https://www.yna.co.kr/view/AKR20261204040651003",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-04 14:55:42",
+    "source": "[매크로통상·악재] Bloomberg.com",
+    "headline": "중국이 미국의 대중 반도체 기술 압박 속에서 2027년 경제 계획 수립에 착수하며 미·중 기술 패권 갈등이 심화될 전망입니다.",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPX1R2RUdMM1ZkT19nRWlucnBKZFJfdF83bE5KOEVpSmpFSGl0d3l1aVlCS3kzUmxkeWdDVTllRWJINlg1bU9NRkVJRW04dlVtN0Z4Zm1wVlFvakptTGVjeHVKTlFKbXh4ZGhqZ2lkbjFPTVBIWTBFd0NDbUJQMlVpRnpBQ2M3X3VxYU95ejlfLWpEdkMzUVk2b19YQzlRS2o0R1NDamhycXNkZHdtb2pfTDJnZzE?oc=5",
     "priority": 5
   }
 ]
