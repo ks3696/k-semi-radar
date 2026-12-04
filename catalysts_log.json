@@ -1,19 +1,5 @@
 [
   {
-    "time_kst": "2026-12-03 06:00:54",
-    "source": "[촉매 속보] 미의회·통제·반도체",
-    "headline": "WSJ, 트럼프 ’엔비디아 지분 인수’ 구상 비판…“美혁신 저해“",
-    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAzM3dIQ0EtY3JXWEpMdXcxckpvZmhCWWNvcUF3aTlLSmhrVXVSak1Mc2xGeXFqRkpwNV96ZjdJSXRIRjQtUVhIa3pIRkg1al9DUzBPTlJUSE0zOVI2cEwyQ0VLUDVpV1U?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-03 06:15:29",
-    "source": "[영문1차속보] US반도체·규제속보",
-    "headline": "Nvidia CEO was ‘willfully blind’ to chip smuggling, biographer says : Here & Now Anytime",
-    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdC1ubXNDc2UxWTh5QjBUT1hCT1Q1eThrTWEza1FVQ2lUVjZsNVIyVGlWazNkRWstNDNqWnZjWW81X3AzeWZ1c2cwOU53ZThxUVpOV19mM2tiVzhEeXpyT2txOW1HWUdRXzJSV2dIeEVyY296Y2ZTNVphREh3bTdDeWZmUEdhNzFoUE9URC0xTWtyQTNuOV9Ld0d1OV90d2dSemczTmxmTWY1Tm5remc?oc=5",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-03 06:15:35",
     "source": "[촉매 속보] 미의회·통제·반도체",
     "headline": "[1203주요일정] 젠슨 황 엔비디아 CEO, 美 상원 청문회 출석 예정 등",
@@ -2797,6 +2783,20 @@
     "source": "[수급시장·악재] SBS Biz",
     "headline": "'검은 금요일' 5200선 추락…'오픈AI 쇼크' 반도체 와르르",
     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1uT3BCd3BBWVNwLS04QUt5aWt6Mm1JWDI3cnItTFlYaTlJTnNTRXJOZnpqQ1ZRMFZTdnNDdUlDcVhEZWcyZHp5ckxZZFJTMVpkZ1BV?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-04 19:01:01",
+    "source": "[매크로통상·호재] 매경속보",
+    "headline": "\"내년 韓 경제성장률 3.1%\"… OECD,전망치 0.5%P 상향",
+    "link": "https://www.mk.co.kr/news/economy/12226479",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-04 19:01:07",
+    "source": "[매크로통상·호재] 동아경제",
+    "headline": "OECD, 내년 韓 경제 성장률, 3.1%로 전망…2년 연속 3%대 예측",
+    "link": "https://www.donga.com/news/Economy/article/all/20261204/135143879/1",
     "priority": 5
   }
 ]
