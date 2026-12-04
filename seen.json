@@ -1,10 +1,4 @@
 [
-  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261203000614&docno=",
-  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261203000613&docno=",
-  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261203000535&docno=",
-  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261203000612&docno=",
-  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261203000610&docno=",
-  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261203000609&docno=",
   "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261203000606&docno=",
   "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261203000605&docno=",
   "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261203000604&docno=",
@@ -5498,5 +5492,11 @@
   "US62:New York Times to shut down APIs to protect content from unauthorized use",
   "KR62:러시아 핵도시 연구소 사고로 5명 사망",
   "KR62:류효영 결국 눈물..'싱글대디' 이태성과 집안 '반대' 부딪혔나 \"넘어야할 산 많아\" ('신랑수업2')",
-  "KR62:헤드셋이 초대형으로 보이네…장원영, 얼굴이 얼마나 작길래 '소멸 직전' 인형 비주얼"
+  "KR62:헤드셋이 초대형으로 보이네…장원영, 얼굴이 얼마나 작길래 '소멸 직전' 인형 비주얼",
+  "GLB_VEL:20261205:NVDA:1996025",
+  "US62:U.S. Stocks Slide as OpenAI Revenue, Nvidia Controversy Weigh",
+  "KR62:WEC 에너지, 5개년 투자 475억 달러로 100억 증액",
+  "KR62:\"삼성전자, 美 냉각업체 모덱서스 20조원 인수 막바지\"",
+  "KR62:쿠바 수도 상공서 소형비행기 '자유선거 촉구' 전단 살포",
+  "KR62:반도체가 벌어온 달러에 원화값 1320원대로…내년 1200원대 전망도"
 ]
