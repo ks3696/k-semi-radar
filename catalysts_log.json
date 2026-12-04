@@ -1,26 +1,5 @@
 [
   {
-    "time_kst": "2026-12-03 03:08:44",
-    "source": "[영문1차속보] US반도체·규제속보",
-    "headline": "Republicans are owning a rare break with Trump on Nvidia scandal",
-    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1DR2FJTTd1M0lnSEdiV25RcE1kbVp1V3JWck9ud3Z2SHotRlFGYVpJSENIekFRTmZDTWZsT1FxTjQwQ3htRXRJZGR6dnJxQTVJdllmeXIzdnRsU0IzcXM4RFNKRjVZYnZEOXlpTF96Mk5DOWV4THBzS0xGeDE?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-03 03:08:44",
-    "source": "[영문1차속보] US반도체·규제속보",
-    "headline": "President Trump Held Up to $58 Million of Nvidia Stock. Now He Has Floated a Government Stake.",
-    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOem91QWd1SDB1YmZubUVXa2g2Q1ZRZmVxN1p1eDNZbFJVNGJZak5SdFFTT2lkZzBVZnRQQU9idUxDVmlwSFg0YXpGNW9kbU1vSkdsZWtLUU5JbGJPSjZIRHh6TjNnQS00bU9uOXFwbWpRZDUtZjVROU01OVlKYzFpQW5nSk1HSGYweGltNzIwTktEdXdtMVotbHRibGNkU2ZtTXVLakVPNVZjT20yLVY3SHVQSUNRck9IbUQzZER5eThNVkRudmFsclljcUV6ZTJyUzJr?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-03 03:08:52",
-    "source": "[촉매 속보] 미의회·통제·반도체",
-    "headline": "젠슨 황, 첫 청문회 ‘모르쇠’…미국 의회 초당적 비난",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5Xa1dTZUtndTNfdkplMlVxd0ZlbXlmaGJUakJvQVAwLUlnUlpBWWZUQTQzU184cjhKS0F3MHBuMUJlbnlGTGFGZHZvcllacHc4T3Q1YUs5RjBQZmc?oc=5",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-03 03:08:52",
     "source": "[촉매 속보] 미의회·통제·반도체",
     "headline": "트럼프의 엔비디아 지분 검토에 ‘국가자본주의’ 비판 : 정치",
@@ -2797,6 +2776,27 @@
     "source": "[매크로통상·악재] WSJ",
     "headline": "암호화폐 폭락과 맞물려 AI 관련 우려가 재부각되면서 아시아 증시가 하락세를 보였다.",
     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNWNObzZJMTluRTBqM0hueUNScWRfaWxxY2VTeWhvWFNGcTJ6NEZEN25Qc2Vvd0x1S012QXBwM3liaENEWnd0VEhKal9NUGxjWlUwTHVuQUVtZWlRQ0E4OVB0Rk8wS2VFcFY1dUczOW9sMXNEY25oZHZLZXIySDNZV05jZUtzOE54eFpIWU16cmVaTl9fQ19ENWdCSENuUQ?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-04 16:05:32",
+    "source": "[업황기업·악재] 연합마켓",
+    "headline": "삼전닉스, 4~7%대 급등하다 6% 급락…7일만 상승세 꺾여(종합)",
+    "link": "https://www.yna.co.kr/view/AKR20261204041351008",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-04 16:05:47",
+    "source": "[업황기업·악재] WSJ",
+    "headline": "엔비디아 젠슨 황 CEO의 미 의회 마라톤 청문회 결과, 대중국 반도체 규제 및 기업 조사 확대에 대한 우려가 부각되었습니다.",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMVNmTTY4Q3NIbk5mVFFuV2FMQlg3N2ZNaHlEMG40X1RBTUQtNTVVMklHZkpRR2Z5SGxSLXQ0SmVjTkw2SEhPWXdVc0NBZ2xrcHJ1a0IyYnBiek5yWjZieWc0RmZYR1hVelVkbklwa1BDZHRBQzg0YzQ0ajVoUnZBN18wSmFnOTdhQTFFdGNHUkhLa00wbldjQWt4ZGhBNkxGQmwyMVJxXzFoWEVFdjdYOVJ3?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-04 16:05:48",
+    "source": "[매크로통상·악재] Bloomberg.com",
+    "headline": "미국 경제지표 발표를 앞두고 AI 관련 우려가 커지며 신흥국 증시가 하락세를 보였습니다.",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNc041NElsdWlFRWNOUE4wZV9Fb0piZWFaUC1rUXVLYm4yWXE0YTV4ZVpFbGRUc2dSTTNDWkgwcjZJTmRlVFRQV1hGVnJTZ3pSczhRWUw3dXdvTGI0Q21XaE9TV1htcy0xWTJYMkV3d1lWQkhyb09lWXU4aDJsNkxyT0pGbEZOMElvREw3UUJRNm1jWXhibjR0bllkNVRBamlmWS1nUGxSRm1RYzdVTjJvaUczV0c?oc=5",
     "priority": 5
   }
 ]
