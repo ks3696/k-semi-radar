@@ -1,19 +1,5 @@
 [
   {
-    "time_kst": "2026-12-03 00:30:45",
-    "source": "[촉매 속보] 반도체·자사주",
-    "headline": "케이엔제이, 30억 자사주 소각 및 주주환원 확대",
-    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSG5DRm1ubGE4UVRyQnBWRWlqLXJ6OTVsX0lkSGxaei1sbFBmazNuVEJYME96Y0VWYThaYVBPLXo3ZzNBdnlqY1lyUWxxRXM0Zm1yTUU4eUtkVmc0Vk43Vm1OX3hMVHFvTTJBQ1ctS0VtZHBJMTgzNW43eGdpZFFaYW1pU1gyRGp1R2FnOWZYZUZTSzJHZFE?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-03 00:30:45",
-    "source": "[촉매 속보] 반도체·자사주",
-    "headline": "[모닝 리포트] \"제일기획, 자사주 소각에 주주환원 확대\"",
-    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBRbEQ0N3gzMmhWSTdlY0NxbmtRdmJBNlR0MWZkSFd4ZEJJcFVqUnlBaDJoUUxhTW5tQjBqUlEzMUxKYVo1RTNpRUl4VDlpdDdvTldqZzc2Umtremo4?oc=5",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-03 00:30:47",
     "source": "[케빈 워시 직수신]",
     "headline": "Warsh, Opening Remarks",
@@ -2797,6 +2783,20 @@
     "source": "[업황기업·중립팩트] WSJ",
     "headline": "OpenAI가 연말 매출 증가 목표 달성에 차질을 빚고 있으며 내부 목표치에 미달한 것으로 나타났다.",
     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9qM2NXM2ZHTTNuN0c1cmdLMkxSN3JuZF9IX2hUc0dZNTgyNFhUSFFDRDhzdG1UVEFyQTV5TlkxMVNQdlJsN2JkdjdSaFpycVQwckFmbkdRQlQ5eGZvcGtwU1Q1N2ZrVzczRENFYV9MSGxRZE0?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-04 11:35:27",
+    "source": "[월가IB·호재] SBS Biz",
+    "headline": "[숏폼] 메모리 공급난 2028년까지 월가, 마이크론 '픽'",
+    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9KaTRNZ2xuenJmTW5BTHkxTF9jZVAyMlVkTTVEWFVacHhoY2YtdkNKM0pTcUZHVDlibFptMGtxT2FIU21vbE5fSkIxeGt3Q016T19YdUUtOXXSAVhBVV95cUxPSmk0TWdsbnpyZk1uQUx5MUxfY2VQMjJVZE01RFhVWnB4aGNmLXZDSjNKU3FGR1Q5YmxabTBrcU9hSFNtb2xOX0pCMXhrd0NNek9fWHVFLTl1?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-04 11:35:32",
+    "source": "[매크로통상·악재] 연합마켓",
+    "headline": "中 AI 업계, 모델공개 제한·칩 자립 '투트랙'",
+    "link": "https://www.yna.co.kr/view/AKR20261204074100009",
     "priority": 5
   }
 ]
