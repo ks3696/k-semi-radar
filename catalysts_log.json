@@ -1,26 +1,5 @@
 [
   {
-    "time_kst": "2026-12-03 05:30:44",
-    "source": "[촉매 속보] 미의회·통제·반도체",
-    "headline": "엔비디아, 美 소환장 보도 속 장중 3% 하락",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE02UENINDBZQ1ZYMnFlRnpQRzBBMXlvRUZQRks0ZUZ2N0U4V2szZ1NnTmdCSzB3SS1UdU8yaDY2TEJlTVpPdEcyMm1rclMxbHpoWEM4LXNDQzc5b1HSAVtBVV95cUxNNlBDSDQwWUNWWDJxZUZ6UEcwQTF5b0VGUEZLNGVGdjdFOFdrM2dTZ05nQkswd0ktVHVPMmg2NkxCZU1aT3RHMjJta3JTMWx6aFhDOC1zQ0M3OW9R?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-03 05:45:32",
-    "source": "[영문1차속보] US의회·정부원문",
-    "headline": "Wyden, Warren Question Nvidia Over Financial Reporting Changes that Obscured Sales to Singapore and China",
-    "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxON2Nkcld1SHJQTUE1dXRqMzluOVlyZ0lYcldTajRhWWhTZUpUYWRxWWlPZG9idjU2Y3pnNUI0ckJoU2NYX252a0hFLUs1TkY0NjFZOGR0Umdwb1BwWlVrV2EzLV9ISU1yd2J0YXVVbXNnYnJNblNwR2JxNG9XajZla1A5OG1uanJSYTF3elExazBVRWJWdjItdm5TcG1pcVltR3ZOMHhBZ0l5akY1NVJjbkkyb090QjZwN20tQXRDdUs0LTBoZncxZEVWZmVQQzFzY3Jfd19QRTN0UzctdXFDQ3ZfY0U5MnNyS1V3WXd3?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-03 05:45:32",
-    "source": "[영문1차속보] US의회·정부원문",
-    "headline": "Escalation and Looming Threats: Immediate Security Challenges in the Baltic States",
-    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPdjk4NXFOSko4bGszZ3RlOUQ0QTZzTWxyQnRjZ28tSkpBTnlXcV9NbjBHcWk2WWR3MEhQRGJxUV8zaVN5X2l3R0huRXRDV1hTSDBkTXdSbE5uOTVLOHhCcy16cTh0ZUNzNVRxalVWZkRFS0NxNGRrdmtpWWh0STdYel80SWE1N21vODY0ZWpVTW16ZGRramhDRi1lR1JEb3RRaXNwN1FEQnEyb0s4ZW9IUkpna1lIMUlMWXJCN3dDcDhyRXNuMDEyVThYMVFqUQ?oc=5",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-03 05:45:32",
     "source": "[영문1차속보] US의회·정부원문",
     "headline": "The Rise of Robotics: The Next Front in the AI Arms Race",
@@ -2797,6 +2776,27 @@
     "source": "[업황기업·호재] Bloomberg.com",
     "headline": "일본 낸드플래시 기업 키옥시아가 최대 2조 2000억 엔 규모의 자사주 매입을 추진합니다.",
     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWUY0a1dsOUx5eGRCQkduRGpNa2ZST0JHMldFVnYwQnQ2eVNNYy1ZdllibGZ5MXlPanU0eFNqcThITERKMDV1QjZ3NTZMVzlyVWhxN0pMb1hHOW5xV2hxTXgzLXdlUVlnTTNHdDNYOGUyeUNqQjN3T2lrX1ljckVuc3M3ZTVQRW5IT2dMMjhlNVloLXdhZ05IdjRrZ2dSeDlnRWlmQlRVYUZ3dw?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-04 18:00:44",
+    "source": "[시세급변] NVDA",
+    "headline": "엔비디아 (NVDA) -4.14% 급변 (현재 144.33 / 직전종가 150.57)",
+    "link": "https://finance.yahoo.com/quote/NVDA",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-04 18:00:44",
+    "source": "[시세급변] MU",
+    "headline": "마이크론 (MU) -4.30% 급변 (현재 728.39 / 직전종가 761.10)",
+    "link": "https://finance.yahoo.com/quote/MU",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-04 18:00:45",
+    "source": "[시세급변] AVGO",
+    "headline": "브로드컴 (AVGO) -3.91% 급변 (현재 330.61 / 직전종가 344.08)",
+    "link": "https://finance.yahoo.com/quote/AVGO",
     "priority": 5
   }
 ]
