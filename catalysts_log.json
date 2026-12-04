@@ -1,26 +1,5 @@
 [
   {
-    "time_kst": "2026-12-03 00:45:31",
-    "source": "[영문1차속보] US반도체·규제속보",
-    "headline": "President Trump Wants the Government to Buy Nvidia Stock. Here's What Happened to Intel After It Did.",
-    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNNWx2Zkl4SGlaWkFjVEpmNWlGaDByN013UWE1TFprV1dpMDZ1RXNSSmU4QnhUaTZkZ0xLYmVoUkd1S0NYeWtsYTh6M2ltd1RJOGVrLS1aV2hkNnZ2UXBWSHo5Sm5NVGxWcnZCcHBXX1NxUy1mWncyNDdjYUsyQmZMS0pkRjgwNVFSMmJDTWlqaVJORTIycXJDai1IdmJqTFNiNlRzTWQzUkdRU25KRllfOGVfU21DM1R4b3UyLWp0TWtNSExEOWVUY1VnRjJya1FzYmJEVVR3TFVoUQ?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-03 00:45:38",
-    "source": "[촉매 속보] 미의회·통제·반도체",
-    "headline": "\"젠슨 황, 상원 청문회 하루 앞두고 의사당 재방문\" |",
-    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA2Vi1UU0ppbXM0aFpIbm85Z1pfY2daYXBpSGNCZXJhMEJ2bkdEZlRmdDRSSHl3YkV6ZUJEUGoxZlVndzBYdHRHUjczLTJtOVVXVDlnN1BIT2R0NkhKUFFHVl9OdHo2NnBTYm80Y3FveFlydkhT?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-03 00:45:38",
-    "source": "[촉매 속보] 미의회·통제·반도체",
-    "headline": "\"젠슨황, 엔비디아 칩 中 밀수출 인정\"…내연녀 中 간첩 의혹은 '모르쇠'",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9wV0ZCR01DcUVmVFhKUzJrdm9qeENybk54SmxGWmtXLXJwMzQ1SEdzWHNmNGhBT3cwbkhTRW5XS2dpdnlJeVhnMTZ3UUtWRDZZbW9DajVSVGJsQWViWVFPVXNlVFpwcHlJ0gFuQVVfeXFMTm0wRmtydVZZSUdaRVZqU2l2a25KRVBfSzhhWkpudm5WSmRfMzFNMV80bExqakVWaE9vUDNMWkdFTlRsU2ZZc3BlN0Qza0U3TjVtcWt4dDBUMWFIS19ycXQyTi1IY0lDS25hcmc2UFE?oc=5",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-03 00:45:38",
     "source": "[촉매 속보] 미의회·통제·반도체",
     "headline": "젠슨 황, 미 하원 출석해 기밀 제공 의혹 부인…AI칩 대중 수출통제 쟁점 : 경제 : 미주 종교신문1위",
@@ -2797,6 +2776,27 @@
     "source": "[업황기업·중립팩트] CNBC",
     "headline": "중국산 자체 칩이 차세대 AI 물결을 주도하기에는 기술적 한계로 어려움을 겪을 수 있다는 분석이 제기되었습니다.",
     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZGZmQTlsUVU4LUl4dE01UWN0TS03dEhrZzhtTEc4QmV2RWlfM1djLXJlNnBzeS0ya2ZMUUJKV1EyNU5CX2tLMDRQTW9xWXRiMndDVW1KNklpalZTRk0yVGwxWnFBSjdualJBQTRqbG5GTEw5SEVVcERlWFN3Tm1VTHpSMmxYUXFQcmVwZGtjaW94MWJQMHRuV2d4SGJNU3dUbFdmU3I5OU9RS0RMazZvZA?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-04 14:20:35",
+    "source": "[업황기업·중립팩트] SBS Biz",
+    "headline": "'주식 더 줄게' 엔비디아, 핵심 인력 이탈 우려 대책",
+    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBqQTlaWEFzUmxGRmF6SnZaX2lWa05qVDJGRzFiNUQ4VUNIeHBDek93UU5SMkdBN0tUWkNHN05SbmxyamhzRXRSUEFiSTh4b0dBUHM40gFYQVVfeXFMT01IZ0VSMXFqUl9zTmpXUzlQWkR6OWtMbC12SlJBenJGUTFzeS1FVHVnOTl0dWI4elJEVkFubGxzWmlneWRyQmQ2Q2F0NEpqaDZ3eC1UeTBvWA?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-04 14:20:52",
+    "source": "[매크로통상·중립팩트] 동아경제",
+    "headline": "신현송 “기후 위험, 지평선 너머 일 아냐…통화정책에도 영향”",
+    "link": "https://www.donga.com/news/Economy/article/all/20261204/135143762/1",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-04 14:20:55",
+    "source": "[업황기업·악재] Bloomberg.com",
+    "headline": "오픈에이아이(OpenAI)가 내부 매출 목표 달성에 차질을 빚고 있다는 WSJ 보도로 인해 AI 수익성 우려가 커질 수 있습니다.",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMUxwTFc1UjdOb1B1VUM2c2lpT3BRSjFhRHo0RDNyLVFhbml1bnMwc01oNTVQdUhSeGNqUWlXbFdGbnJEZWtrMWNwak02ZUVybUY2UDJqN3Bya2dGN0NETE5mOXc4Rzc4MWIxaVliSzViWHVCQnZ2UmN6eEN2OUFzNUdsbWRwNEw1b1p5SWFyNDd1V3FfS0ZXLWRrZVkzZnZ6VXd5VFVCZDJnWlF4?oc=5",
     "priority": 5
   }
 ]
