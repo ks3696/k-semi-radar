@@ -1,10 +1,4 @@
 [
-  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261203000574&docno=",
-  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261203000160&docno=",
-  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261203000580&docno=",
-  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261203000561&docno=",
-  "KR:[2보] 차기 신한은행장에 김정남 신한펀드파트너스 대표",
-  "KR:SK 회사채 수요예측에 1조6천억…모집예정액 10배 넘어",
   "KR:[속보] 차기 신한은행장에 김정남 신한펀드파트너스 대표 내정",
   "KR:‘20만 전자’ 고지 일단 탈환…코스피, 3%대 급등해 5500선 회복",
   "KR:대한항공, 사장에 송보영 아시아나 대표… 통합 앞두고 임원 25명 승진",
@@ -5498,5 +5492,11 @@
   "KR62:[사이테크+] \"나무 압축하지 않고도 강하고 투명한 셀룰로스 필름 제작\"",
   "KR62:트럼프, TSMC 美공장 기공식서 \"반도체 지배해야 미래 지배\"",
   "KR62:韓国全土で雷伴う大雨の見通し、多い所で120ミリ以上",
-  "KR62:전국 천둥·번개 동반 강한 비… 많은 곳 120㎜ 이상"
+  "KR62:전국 천둥·번개 동반 강한 비… 많은 곳 120㎜ 이상",
+  "US62:Nvidia says quarterly earnings filing will be delayed",
+  "US62:Wall St Week Ahead Fed interest rate outlook set to test US stocks' fragile rebound",
+  "US62:Roche activates security measures after possible cyber attack",
+  "KR62:美민주당 고강도 조사 앞두고…루비오 장관 오른팔 국무부 떠나",
+  "KR62:주말 나들이 어쩌나…전국에 비바람, 일부 지역 120㎜ 이상",
+  "KR62:\"어차피 인터넷서 살 텐데\"…가전 빼버린 매장의 반전 결과"
 ]
