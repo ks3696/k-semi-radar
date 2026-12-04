@@ -1,26 +1,5 @@
 [
   {
-    "time_kst": "2026-12-03 00:45:30",
-    "source": "[금리경보] US 10Y",
-    "headline": "미 10년물 국채금리 5.07% (+1.2bp) 경계선 도달",
-    "link": "https://finance.yahoo.com/quote/%5ETNX",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-03 00:45:31",
-    "source": "[영문1차속보] US의회·정부원문",
-    "headline": "Protecting America’s AI Advantage: Oversight of U.S. Export Controls",
-    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcWRuZkI1RlVNemtZTjRRcnBWQ3llWnJMWWVUc1dQNU42OEE3SjA1QjlGUWs5MW1lSVBhdnM0Z3pVWGdQOUhNdmxwVnFqSi1NQWJKeXRWVlViUTRLZ2w4Sk1kR1lkdXNzOFRNSGVMb3JsbTVCVTNkSm5leXR4QTB2UWU5dlhpOEZvaE5BQ0g1aWU2dmN0SGRwY1phRTNKeUJzZjhRczh3NA?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-03 00:45:31",
-    "source": "[영문1차속보] US의회·정부원문",
-    "headline": "Initial Contact Form",
-    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE04VHAxUG1jdWhzUDNuaC16NEljR1FzSE40RWt6UHpBV2RmR0JRMkRUbTNLODQ5SnU4RjZHZDQtcjZ4eTVpQXZqOFRIZngzR3l2UHpmSFk5UmxlWjI5?oc=5",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-03 00:45:31",
     "source": "[영문1차속보] US반도체·규제속보",
     "headline": "EA on ANewz and WION: Trump Camp and Nvidia's Jensen Huang - Corruption and a Threat to National Security",
@@ -2797,6 +2776,27 @@
     "source": "[업황기업·악재] WSJ",
     "headline": "엔비디아의 미 의회 증언 여파로 아시아 증시가 하락세를 보이며 투자 심리가 위축되었습니다.",
     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNWNObzZJMTluRTBqM0hueUNScWRfaWxxY2VTeWhvWFNGcTJ6NEZEN25Qc2Vvd0x1S012QXBwM3liaENEWnd0VEhKal9NUGxjWlUwTHVuQUVtZWlRQ0E4OVB0Rk8wS2VFcFY1dUczOW9sMXNEY25oZHZLZXIySDNZV05jZUtzOE54eFpIWU16cmVaTl9fQ19ENWdCSENuUQ?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-04 14:10:27",
+    "source": "[시세급변] NQ=F",
+    "headline": "나스닥100선물 (NQ=F) -2.06% 급변 (현재 27,086.50 / 직전종가 27,656.50)",
+    "link": "https://finance.yahoo.com/quote/NQ%3DF",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-04 14:10:48",
+    "source": "[업황기업·중립팩트] WSJ",
+    "headline": "엔비디아가 국가 안보 및 수출 통제 준수 프로그램을 확대 강화하고 있습니다.",
+    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOd0RFMEdHSlIxbFQ1RE5rQThCVkZTY3gtenkwbEZnQnZlZ2Q5Z0laZl9JZFBiTWNjem50RUxVTDNsQXlGUFhJa0FpZVRwZE1GWFlsa2tqbjRyRzlRSkJxSWplUHBpVm1tbjZqMVkzbUN3NHZiVDhQTXBBX0NsZ2E4S1ZvQXI2UmYzT2tIbHp6V09odWZtMTBiTmQ4U01fSHpkaUswSzhrdnI1VlU1MGl0Z0hkQ0hiZ0xYOEY5emZxM0o2dnBsYUVkNUt0YkctdmRvMFVnTl9hRGZ4MlFpaXc?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-04 14:10:50",
+    "source": "[매크로통상·호재] Bloomberg.com",
+    "headline": "중국 인민은행(PBOC)이 경기 부양과 위험 완화를 위해 연말 유동성 지원을 대폭 확대했습니다.",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNLXZGVmM5N3ppWXZSNGVHQVZFSTRZanRCMWxmM3owZUcyR3ZTZHJlLXNTaFpGVEhaMUNOTEhaZmo0STNFMXdxUzVuZUIwbVFDMW40c2hhUDRaSVVBLXpncEF5NHRLb1pJUDdvTlVxTXdsR2hWS0REZXhHaFNNeXVkSU13VERLeG1MSzNaU1ZacU4zdENzTF9HMHRwbVk2dk55c01Ub3hBSUpyUEdveHA4NG93Skg?oc=5",
     "priority": 5
   }
 ]
