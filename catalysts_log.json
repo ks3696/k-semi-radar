@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-03 03:30:49",
-    "source": "[촉매 속보] 미의회·통제·반도체",
-    "headline": "美법무부, 엔비디아에 소환장…'中스파이 의혹' 메가스피드 수사",
-    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1kUlNiUmJTNzhDMmtRMlRkOUo1Q3JQQ2h5aGJjanVmcjBIajBNb01FX0x2bDh3UzZDZXJRY0NnR09rSGM4djBrZW10dk9RaVVIR29JSUhjMVE?oc=5",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-03 04:04:39",
     "source": "[영문1차속보] US의회·정부원문",
     "headline": "Barrasso Urges Stronger Safeguards to Protect America’s AI Advantage",
@@ -2797,6 +2790,13 @@
     "source": "[업황기업·악재] 매경속보",
     "headline": "트럼프, 젠슨황 지지 거두나...“공화, 원하는대로 조사해야”",
     "link": "https://www.mk.co.kr/news/world/12226266",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-04 16:30:55",
+    "source": "[업황기업·악재] CNBC",
+    "headline": "IDCA CEO는 데이터센터의 가장 큰 위험이 짧은 수명이라고 진단했으며, 이는 관련 인프라 및 반도체 수요에 변동성을 줄 수 있습니다.",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPOG5fNHBGYTYzYU5JS3JoTlYtbEtrNlp5LUgyWnF2cnloaDhJWVdBeXVWWWJvTnNIRTRxTmtpNm9GTnBwbFhOclltdExkRG5wUGdfYjg4RkdnZmY5aHVFTWtlZVRpa2VHb1Jkd1hqRF9XaXdqMnFGZkZjcWJSbzA2b05vMVdFTWVZUVlEVmdtbGdfcld5R3JPTlBUcmhQZlpIYlEzTmZXLTRxNWlTbXdwNA?oc=5",
     "priority": 5
   }
 ]
