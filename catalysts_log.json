@@ -2,27 +2,6 @@
   {
     "time_kst": "2026-12-03 00:15:38",
     "source": "[Fed 통화정책]",
-    "headline": "Federal Reserve Board and Federal Open Market Committee release economic projections from the September 15-16 FOMC meeting",
-    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916b.htm",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-03 00:15:38",
-    "source": "[Fed 통화정책]",
-    "headline": "Minutes of the Board's discount rate meetings on July 20 and July 29, 2026",
-    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260825a.htm",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-03 00:15:38",
-    "source": "[Fed 통화정책]",
-    "headline": "Minutes of the Federal Open Market Committee, July 28–29, 2026",
-    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260819a.htm",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-03 00:15:38",
-    "source": "[Fed 통화정책]",
     "headline": "Federal Reserve issues FOMC statement",
     "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260729a.htm",
     "priority": 5
@@ -2797,6 +2776,27 @@
     "source": "[매크로통상·중립팩트] Bloomberg",
     "headline": "일본 가계가 금리 상승에 따라 일본 국채 매입을 확대하고 있습니다.",
     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZHc3NUstb3FIaGFHb2xBcVJYNVlJTFhpSDdMZi1fUnJGSHdReUljLWZfal81VUF0NnpwZEo2d1ltQVJucGxjSDhveE56YjFfdHNPME5QcjB5SlMyei0xUG9GbzZMSTgySHlDaHBfUG1fSFlMTVpDaF9KWEh1NEZzY0RuU29mamxhc3hhR0dPM00wRWpIMU9aNXpvazZ6MGNiWlpDNHBWZ1JIS0kyenM0?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-04 11:00:52",
+    "source": "[수급시장·호재] 한국경제",
+    "headline": "코스피, 외국인 매수에 2%대 상승…SK하이닉스 5%대↑",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE44LWRtTm5kbU1QV0FOSERlSTdmN0lNZkp5aVpON0JDQzJaV2Jyc2ItcncxbkUxaWg1MGxKdUUwMlZmSDRMNXFGQTdfM1RiTUxFcnZmdkFsMkZtUQ?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-04 11:01:15",
+    "source": "[매크로통상·악재] 조선비즈",
+    "headline": "對中 AI칩 수출 규제한다더니… 알리바바·바이트댄스 수정 의견까지 전달받은 美 정부",
+    "link": "https://biz.chosun.com/international/international_general/2026/12/04/EVZFY5DSMJGLPLHQQ3ZVJOUQPU/",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-04 11:01:18",
+    "source": "[업황기업·악재] Bloomberg",
+    "headline": "중국 AI 스타트업 미니맥스가 중국산 칩 구동에 특화된 신규 AI 모델을 공개하며 미국 제재 속 자립화 시도를 가속화함.",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQLV91MkUweTlUbW9OVTB4em1HTTBJdFJ1R1paaFlrS05vd2VaektBd1ZJMG4wanl0Sk4yV0dOdDZCaHA0T2VIWmh4eERVTmpqVG9OdWJBaGVUN3oyMWhxWTVsUV9pUUhnNk5CTFQ0SnJiMjVYRHRqTVBOcnM5SlFpYWJsckIwTUpaTFFDcDVqdjhCN1pVTjVISkFkd2x1cFZ5NEQ3Z2lxaXJhQUx6c0E?oc=5",
     "priority": 5
   }
 ]
