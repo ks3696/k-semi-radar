@@ -2301,5 +2301,12 @@
     "headline": "엔비디아 (NVDA) 전일대비 -3.29% (현재 134.25 / 기준 138.81)",
     "link": "https://finance.yahoo.com/quote/NVDA",
     "priority": 5
+  },
+  {
+    "time_kst": "2026-12-05 08:25:28",
+    "source": "[업황실적·긴급악재] 한국경제",
+    "headline": "美 공장 지으려다 中 허가에 막혀…SK하이닉스, 뉴욕 투자 철회 보도",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5uMllmZ203TzBxRzlxbEdKdTB5OFdrQUpqQm1LdWdWenhfYkxGYXZ2VzNUdnR1SVpWMkFUcGxLNnZLT0ZjN0ZQWlBTMURhSmRjUWZ3RWVwYXh6Zw?oc=5",
+    "priority": 5
   }
 ]
