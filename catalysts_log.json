@@ -1,26 +1,5 @@
 [
   {
-    "time_kst": "2026-12-03 00:00:56",
-    "source": "[Fed 통화정책]",
-    "headline": "Federal Reserve issues FOMC statement",
-    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916a.htm",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-03 00:00:56",
-    "source": "[Fed 통화정책]",
-    "headline": "Federal Reserve Board and Federal Open Market Committee release economic projections from the September 15-16 FOMC meeting",
-    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916b.htm",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-03 00:00:57",
-    "source": "[Fed 통화정책]",
-    "headline": "Minutes of the Board's discount rate meetings on July 20 and July 29, 2026",
-    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260825a.htm",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-03 00:00:57",
     "source": "[Fed 통화정책]",
     "headline": "Minutes of the Federal Open Market Committee, July 28–29, 2026",
@@ -2797,6 +2776,27 @@
     "source": "[월가IB·호재] 한국경제",
     "headline": "골드만삭스가 마이크론 찍자 '훨훨'…21만전자·140만닉스 눈앞",
     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9YOEI5NEFDNEt3UFpYNVpQZnZNa0ZuUjU3R0RFV0hfWGhUemV5MnFMel9zWWExc2twS1hYaHJrT1NZOGNHTUVoWVZaT2YwdzRxemJoUjdQc1RlZw?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-04 10:09:12",
+    "source": "[월가IB·호재] 한국경제",
+    "headline": "SK하이닉스 바닥 쳤나…컨센서스 변화 살펴보니",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9pVFZ2TkZ5d3dUR2k3OXg2NkZEMnFybXo4aThQNFVocXdYd2xJYWcyMDh6Y3NmWWJHY0VYVGNuUERGT05ZaFU2LU5nRjFEbTY3Qk1WREVveHI3QQ?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-04 10:09:18",
+    "source": "[월가IB·호재] 한국경제",
+    "headline": "'젠슨 황 악재' 끝났나…\"정책發 업종 순환매 주목\" [분석+]",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA2UWdyTHF6UzVrN2ZudWRUc0pOa1NJNXkwdjdfWkZFS1J3Y3VYUUVKUTdpTVk1d2JqM1dxOHNjUTVPTV9XRmN5Sy1ReHV6MTNzaU5UOFR6Nmt0QQ?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-04 10:09:23",
+    "source": "[업황기업·호재] 한국경제",
+    "headline": "코스피, 美훈풍에 1%대 상승…\"메모리업황 둔화 우려 과도\"",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1JZVBRRklTa0tGM1BoUUxkczhXMVc1emhwZkZPMVFsTENGUklIMzZyMm5NSEVFakw2dDRydDZVWWF6VDVrU3FfWUN2S1pvRFhDbF9TT0NsQ0E0Zw?oc=5",
     "priority": 5
   }
 ]
