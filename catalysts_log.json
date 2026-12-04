@@ -2,13 +2,6 @@
   {
     "time_kst": "2026-12-03 00:15:38",
     "source": "[Fed 통화정책]",
-    "headline": "Minutes of the Board's discount rate meetings on August 17, September 9, and September 16, 2026",
-    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261013a.htm",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-03 00:15:38",
-    "source": "[Fed 통화정책]",
     "headline": "Minutes of the Federal Open Market Committee, September 15-16, 2026",
     "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261007a.htm",
     "priority": 5
@@ -2797,6 +2790,13 @@
     "source": "[매크로통상·호재] Bloomberg",
     "headline": "미국 반도체 주가 강세의 영향으로 아시아 증시가 반도체 중심의 상승세를 기록할 것으로 전망됩니다.",
     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWWNya1Q2QnhYYTBSbXZDYzgwQzA4YktTaktBSEQ2WEhsUEFMRGs0ZGcxRWhudzVvZ0NBeE1Pa1hhMnNlMzBUXzdVQUJFRXBab1E5TU1XSHVmVDdPRFFtSFdOUzhBaXotQ2lEVUJKZ1E1Mm04WkF0bnR1SC1WMURkZ3RVT0U2Q2NmYURIVjJSQU50Tm9Z?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-04 10:40:48",
+    "source": "[매크로통상·악재] 매경속보",
+    "headline": "젠슨 황, 中 공산당과 비공개 합의 인정…“핵심기술 美로 안 가져오겠다”",
+    "link": "https://www.mk.co.kr/news/world/12226018",
     "priority": 5
   }
 ]
