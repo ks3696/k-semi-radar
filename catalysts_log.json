@@ -1,19 +1,5 @@
 [
   {
-    "time_kst": "2026-12-03 07:00:49",
-    "source": "[촉매 속보] 미의회·통제·반도체",
-    "headline": "'젠슨황 비호' 의혹 러트닉, 상원 청문회 \"안 간다\"→\"출석\" 번복",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9tc0p2dXN0TkctemlRTk5qaENjWkRYRXJMNGZvaGx5LWY1WTh4QTlYSktWMmpuV0t0aF9JRElOWUdNT3V0cVFON0lHUmJaYjNpMGVwQVJWTUtLZDRkaXVZcmxiU1E0cks30gFuQVVfeXFMTWttLXBNOTFfMEh1Y215a0E1M0ZEWkV5M18yWVl1ZWNRbm9oWHJmcEpTYXpUTjJOWGdVZFk3ZWM3eHNFdXlwYUlXS1RVY3ZKTm5fNm1TZGM5R3FPeWlCWEpqT0luVDc0MWhUWGNkRnc?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-03 07:24:29",
-    "source": "[인포스탁]",
-    "headline": "[준회원 가입 바로가기(클릭)]",
-    "link": "",
-    "priority": 4
-  },
-  {
     "time_kst": "2026-12-03 07:24:29",
     "source": "[인포스탁]",
     "headline": "KOSPI 종합",
@@ -2797,6 +2783,20 @@
     "source": "[업황실적·긴급악재] 매일경제 마켓",
     "headline": "유나이티드마이크로, 매출 성장에도 설비투자 부담 부각",
     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9vbXdJYi1FbnliWkEtUGp3SVI4UEV0MXRuSEpxLVB3akNoX3p1WGtKeFNsM3k3X3c1T01XTGxCLVpPU09wYkFoY1RDVXMwdnFrcGc?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-04 20:40:47",
+    "source": "[매크로규제·긴급악재] Reuters",
+    "headline": "새로운 대미 반도체 수출 통제로 인해 아시아 지역 AI 데이터센터 자금 조달에 대한 은행권의 심사가 대폭 강화되었습니다.",
+    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOMUI3WHFYX0pvTFJkaC1pcmkwSF9Kd25LX09DdVdlb2tCMG5abjhKYnFHbUJaS3pRSnJoejVxUi0xM3lMU3c0VzFmbW5tZnlhQVpyMFFDVllVdFlfUUxoM25ycnVUWU11djRoWVJXWjRLNTVQOHpfOEcyVnZvcC1MNjE4bGtUZXZ1cm9pdnZ3WkxzOW43TlpQSjFwNk1iY19PWjdZWTUxWlp4WVh0TV8tLVdJbGpSWXZJTDMwYm5lZ0dUdENqNFpEVg?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-04 20:40:48",
+    "source": "[업황실적·긴급악재] WSJ",
+    "headline": "월스트리트저널이 엔비디아 이사회 운영의 구조적 리스크를 지적하며 글로벌 AI 반도체 투자 심리에 부정적 영향을 미치고 있습니다.",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZWtUbnpscFU5UUthZEZiR2NJS3NiUUlEYmo0Rk82WTk5cmRNTktrUHFVRWhwSXFod3k0RGJBTjF6X1dLS2V6ekhuZlYycHBpT2h0TUptOVc4akpRanRTRXNOYndGV3hLNkVoRVF4a0gzX3dScDBCd2VmcDhHRGdXbktOOWNVajhqSVA3WXZSX0diOTVrS3RLXw?oc=5",
     "priority": 5
   }
 ]
