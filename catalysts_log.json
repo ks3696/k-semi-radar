@@ -2,13 +2,6 @@
   {
     "time_kst": "2026-12-03 00:15:38",
     "source": "[Fed 통화정책]",
-    "headline": "Federal Reserve issues FOMC statement",
-    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916a.htm",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-03 00:15:38",
-    "source": "[Fed 통화정책]",
     "headline": "Federal Reserve Board and Federal Open Market Committee release economic projections from the September 15-16 FOMC meeting",
     "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916b.htm",
     "priority": 5
@@ -2797,6 +2790,13 @@
     "source": "[매크로통상·호재] CNBC",
     "headline": "한국 코스피가 AI 관련주 중심의 극심한 변동성 속에서도 올해 세 번째 강세장 진입을 목전에 두고 있다.",
     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE83UW9JT0ZNdkNKRzYxTXFsTFMyanU1UGtvTHBjVUpyYXFqM0J6ZzAtRWtoangtcDlvTGo3Zm14dlVtXzd0OFBRdmRVSENQV0k5a2JROW82azB3elBFbnZHVlVOZEtoS3ZwUUhyMWU1RWtEY09Uc1HSAXtBVV95cUxNbFJxVUMxNXZlWDhuZDdjUHR0b2dFYTNUc3BURms0RmZON1FJNkRqYmx4WHk0OGZMT2VtUXVKeFNpdDFrQ3B0Y2FwUkdaTHVyeTVFd2d4a0F0NnlRaGVKMVB1QVN0VTN3aFQ0VnFuU2g1b0ltMDVJY1p5dFE?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-04 10:55:46",
+    "source": "[매크로통상·중립팩트] Bloomberg",
+    "headline": "일본 가계가 금리 상승에 따라 일본 국채 매입을 확대하고 있습니다.",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZHc3NUstb3FIaGFHb2xBcVJYNVlJTFhpSDdMZi1fUnJGSHdReUljLWZfal81VUF0NnpwZEo2d1ltQVJucGxjSDhveE56YjFfdHNPME5QcjB5SlMyei0xUG9GbzZMSTgySHlDaHBfUG1fSFlMTVpDaF9KWEh1NEZzY0RuU29mamxhc3hhR0dPM00wRWpIMU9aNXpvazZ6MGNiWlpDNHBWZ1JIS0kyenM0?oc=5",
     "priority": 5
   }
 ]
