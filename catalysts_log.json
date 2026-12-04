@@ -2,34 +2,6 @@
   {
     "time_kst": "2026-12-03 00:00:56",
     "source": "[Fed 통화정책]",
-    "headline": "Federal Reserve announces revised tentative schedule of Federal Open Market Committee meetings in 2027",
-    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-03 00:00:56",
-    "source": "[Fed 통화정책]",
-    "headline": "Federal Reserve issues FOMC statement",
-    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-03 00:00:56",
-    "source": "[Fed 통화정책]",
-    "headline": "Minutes of the Board's discount rate meetings on August 17, September 9, and September 16, 2026",
-    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261013a.htm",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-03 00:00:56",
-    "source": "[Fed 통화정책]",
-    "headline": "Minutes of the Federal Open Market Committee, September 15-16, 2026",
-    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261007a.htm",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-03 00:00:56",
-    "source": "[Fed 통화정책]",
     "headline": "Federal Reserve issues FOMC statement",
     "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916a.htm",
     "priority": 5
@@ -2797,6 +2769,34 @@
     "source": "[업황기업·호재] 연합뉴스",
     "headline": "\"글로벌 낸드 3분기 매출 23% 증가, 역대 최고…삼성전자 1위\"",
     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0yRkM4MDY3ZG9panhUb1A2bTBVMnZhelNYSVZaUEJjbmZGSVBrSVBJS3hpdUkzMTQzTmhnTWlJdFZlME50dm5NeXdkNm81bWlrVzhxc0NoYU9LTk3SAWBBVV95cUxQMUhfTHJHN2lOcDZwRmhZQXRESWhoRlhqWDFZVUZ4eTRXWnlzWnFuek9KZ3RrUzJEQzl1aGhJM3RWWkYtaUpUZ210Z2RLa0FPdlJKbFJtLUVMdFN3MFAzQnc?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-04 10:00:50",
+    "source": "[시세급변] MU",
+    "headline": "마이크론 (MU) +7.96% 급변 (현재 776.76 / 직전종가 719.51)",
+    "link": "https://finance.yahoo.com/quote/MU",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-04 10:01:09",
+    "source": "[매크로통상·악재] 연합뉴스",
+    "headline": "\"美상무, 엔비디아 밀수 수사 방해…부하들은 FBI에 사건 이첩\"",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9RMmJzV1k2RkxyNU5QYUpEazFPS1RkNUZwc1ZVZjhLTy1tMmcwaXlWTVNDYmk5MFN0ZzdtcFU5d0xnN1AtbzZQUEIyaGk3WDhfWFNnZFRMdXpXYVnSAWBBVV95cUxNZTFyRDdma2NJM2dxTGZteTNlR1N0cGQ3Vmg1ZURMNURlU0NlNUdxTXJsRzJkaWVUWnJoM19WWTRFX2RUX05QNHhqUThHVDBFOFRUbjlidWk4S2dHejlYT1A?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-04 10:01:23",
+    "source": "[수급시장·호재] Chosunbiz",
+    "headline": "美 반도체주 훈풍에…코스피, 1% 상승한 5500선",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOME82X3Q4TDJIVWdicUpmZ0lONV9oU3NwX21BSFdyQ2VwWmFxZ3ppajFPRzF2enlxcXZ5VVROMXpmUVpWeWNaT3JkOEJHSElXR0F1WktaVnNhTE1jaGZFSlctNXVsMkg5Y1BWRzB4ZUdTYTNpSEdYMl94NHNEeUtkSXRHZDVBY0hL0gGcAUFVX3lxTFBUS1cxYUMzRW8zYzdETlVra1h3X0Uta0twYkxfNDZ3NFpvY3dhcEpCc25RejZqaHVXdjJUOUtydm9kUm9QU0JIZmRkcW1EVnc1R045ZVpyRDBjTW9aUEtlck1uN0ZnbkdtdkJ6Q1dESnA0anhBN1UwNE5CZk9lYm9IYnpwVElZcWpPczBoWDgzamhIY1JhZmk5UmFXaw?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-04 10:01:28",
+    "source": "[월가IB·호재] 한국경제",
+    "headline": "골드만삭스가 마이크론 찍자 '훨훨'…21만전자·140만닉스 눈앞",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9YOEI5NEFDNEt3UFpYNVpQZnZNa0ZuUjU3R0RFV0hfWGhUemV5MnFMel9zWWExc2twS1hYaHJrT1NZOGNHTUVoWVZaT2YwdzRxemJoUjdQc1RlZw?oc=5",
     "priority": 5
   }
 ]
