@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-03 05:45:32",
-    "source": "[영문1차속보] US의회·정부원문",
-    "headline": "The Rise of Robotics: The Next Front in the AI Arms Race",
-    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYTdQLVNFcXl3UGJjdVZTZUZmaFphczRLUnhGZUQ3U1B0Njc4b2I4TGg1UUlzZ3hlNzZoNkJ1N21zVng0RTBsbWJORi0taGRhWnFIaHZ5dUFHQk5GdFJrZmRXMUthazRON09FN3ZLWm1DTW51VVBTUFRsbUxUQ2M1UFhXa1ppSUV1SHF3bmQtdmpJLS1TV1hnMU1pdm45RmJYOEd2RDJ0ZFZpN2s?oc=5",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-03 06:00:50",
     "source": "[영문1차속보] US반도체·규제속보",
     "headline": "After evasive House hearing, here's what Jensen Huang previously said about China and chip smuggling",
@@ -2797,6 +2790,13 @@
     "source": "[시세급변] AVGO",
     "headline": "브로드컴 (AVGO) -3.91% 급변 (현재 330.61 / 직전종가 344.08)",
     "link": "https://finance.yahoo.com/quote/AVGO",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-04 18:10:59",
+    "source": "[매크로통상·중립팩트] Bloomberg.com",
+    "headline": "중동 불안에도 불구하고 원유 공급 과잉 우려가 부각되며 국제유가가 하락세를 지속하고 있습니다.",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPN1pVeHJOdF91ZHNxYmNtNTkxbm1TckozNndGTVBuSWtsOTNiYWowLXJ5cE9OMlJRV0JTNEJHQWJ6a0c1eWhpaHZtUzZsYlAzU3d4MGtoN3FleFQ0aU9QbWZpdHFiUHpWZHJiOHhuR0hEcm96SGFZV3FRZ29QOW5JSWZFWm13U0ZaQWRYNkpJT0IyQUFHUjBTdHM4R0Q?oc=5",
     "priority": 5
   }
 ]
