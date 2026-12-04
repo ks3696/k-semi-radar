@@ -2,20 +2,6 @@
   {
     "time_kst": "2026-12-03 00:30:47",
     "source": "[Fed 통화정책]",
-    "headline": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
-    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-03 00:30:47",
-    "source": "[Fed 통화정책]",
-    "headline": "Minutes of the Federal Open Market Committee, October 27-28, 2026",
-    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261118a.htm",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-03 00:30:47",
-    "source": "[Fed 통화정책]",
     "headline": "Federal Reserve announces revised tentative schedule of Federal Open Market Committee meetings in 2027",
     "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm",
     "priority": 5
@@ -2797,6 +2783,20 @@
     "source": "[업황기업·호재] Chosunbiz",
     "headline": "주가 급락에 인재 유출 우려… 엔비디아, 특별 주식 보상 지급",
     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRFJzUTI2RzVjOGlFeEJab3owcEFNaU13a0dtME1pbURjeFNpTll6S0JMMUpTeGNXUVFuOHEzZEwyY2NxZWh0aHBWRXl0TlZTQWhKSGlKSV82ZzBUa1ltOS1EQjMwRGtSM1lCVllWZEo3MnlmYV9BR2p6bzJENkdXUjl0bHpmQ013RGRWc2lsRlJ6N3dWUWl2aERmVHNuUQ?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-04 11:45:35",
+    "source": "[수급시장·호재] 한국경제",
+    "headline": "[오전시황] 코스피 2%대 상승… SK하이닉스 시총 1000조 탈환",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9pd1Z0U01CREpEdnlfUlVWNDFaRlhIX0x2eFJjbzBzZkdYSlV6TGF4dXpoM2dFSHpLeGh6WEdzNUpoRHVkclRNRGJHUEJ2MENSTF9ZQmkyeE0zUQ?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-04 11:46:04",
+    "source": "[업황기업·호재] Bloomberg",
+    "headline": "엔비디아 투자자들은 실적 호조를 바탕으로 CEO 관련 정치적 이슈를 무시하며 주가 상승세를 이어가고 있다.",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdjdpMGtzYzQzZzJRR2lYa0hGNHpwRGktN2hkZElXVTU5WVBsWWdzOVc2N3M0M2J2WmgzbDRzS3lKOG40MEFGb2x5UzRDek1idUZfSjVmYmxGcldnYUVMMjh4eTd1Qnl6ZDRPX3dwNkd0LU42aTJvN0RacTlyNmdDNDBTN19Mc1JwaWZacWpZUzZrMTVCdnlPMUlWcExnZllpb0lNcGpYc1lGMTJEY0hDXzctSG5Pdw?oc=5",
     "priority": 5
   }
 ]
