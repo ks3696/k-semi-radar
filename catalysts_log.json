@@ -2,27 +2,6 @@
   {
     "time_kst": "2026-12-03 00:00:57",
     "source": "[Fed 통화정책]",
-    "headline": "Minutes of the Federal Open Market Committee, July 28–29, 2026",
-    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260819a.htm",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-03 00:00:57",
-    "source": "[Fed 통화정책]",
-    "headline": "Federal Reserve issues FOMC statement",
-    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260729a.htm",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-03 00:00:57",
-    "source": "[Fed 통화정책]",
-    "headline": "Minutes of the Board's discount rate meetings on June 8 and June 17, 2026",
-    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260714a.htm",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-03 00:00:57",
-    "source": "[Fed 통화정책]",
     "headline": "Federal Reserve announces the leadership and objectives of its task forces to advance the conduct of monetary policy",
     "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260709a.htm",
     "priority": 5
@@ -2797,6 +2776,27 @@
     "source": "[업황기업·호재] 한국경제",
     "headline": "코스피, 美훈풍에 1%대 상승…\"메모리업황 둔화 우려 과도\"",
     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1JZVBRRklTa0tGM1BoUUxkczhXMVc1emhwZkZPMVFsTENGUklIMzZyMm5NSEVFakw2dDRydDZVWWF6VDVrU3FfWUN2S1pvRFhDbF9TT0NsQ0E0Zw?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-04 10:17:49",
+    "source": "[매크로통상·악재] 연합산업",
+    "headline": "\"한국 수출경쟁력 1→8위로 하락…디지털 서비스 분야가 돌파구\"",
+    "link": "https://www.yna.co.kr/view/AKR20261204032300003",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-04 10:18:08",
+    "source": "[매크로통상·중립팩트] 한경증권",
+    "headline": "\"FOMC 금리 인상은 선반영…관건은 내년 점도표\"-IBK",
+    "link": "https://www.hankyung.com/article/2026120487976",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-04 10:18:14",
+    "source": "[업황기업·악재] Bloomberg",
+    "headline": "엔비디아의 지원에도 불구하고 31억 달러 규모의 AI 칩 대출이 중단되면서 자금 조달에 차질이 발생했습니다.",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdDVYbTJnTVQtaDVFRmNmX0c5blBQR2VxQlpYRGJISE94clhObUNtQWJtclNNNG1WQTg2NG1xejR6Qm9iTjlQUmVfcFNWRER5Zk02dG96UzVqYzV6ZDViejZCY2ZFbVAtcGJDcDV3eDltdEFDV0xRNmJBZzB2NGduSk9penB5aUlzMlU0dTFTSUIzN1dYb1hERG40UE9POFhhTU1CNU1mZTdkVUNQZWpBRGNn?oc=5",
     "priority": 5
   }
 ]
