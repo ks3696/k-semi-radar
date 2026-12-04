@@ -8,29 +8,31 @@ on:
   workflow_dispatch:
     inputs:
       test_ping:
-        description: "Send test notification (true/false)"
+        description: 'Send test ping notification'
         required: false
-        default: "true"
-  repository_dispatch:
-    types: [ping-radar]
+        default: 'true'
+
+concurrency:
+  group: k-semi-radar-run
+  cancel-in-progress: false
 
 permissions:
   contents: write
 
-concurrency:
-  group: k-semi-radar-main
-  cancel-in-progress: false
-
 jobs:
-  scan:
+  radar:
     runs-on: ubuntu-latest
-    env:
-      FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: "true"
+    timeout-minutes: 5
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Run Catalyst Radar
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Run Radar
         env:
           DART_API_KEY: ${{ secrets.DART_API_KEY }}
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
@@ -43,8 +45,8 @@ jobs:
         run: |
           git config user.name "radar-bot"
           git config user.email "radar-bot@users.noreply.github.com"
-          touch seen.json catalysts_log.json
-          git add seen.json catalysts_log.json
+          touch seen.json catalysts_log.json price_snapshots.json
+          git add seen.json catalysts_log.json price_snapshots.json
           if git diff --staged --quiet; then
             echo "No cache updates to commit"
             exit 0
