@@ -2126,5 +2126,75 @@
     "headline": "엔비디아 (NVDA) 전일대비 -4.83% (현재 143.30 / 기준 150.57)",
     "link": "https://finance.yahoo.com/quote/NVDA",
     "priority": 5
+  },
+  {
+    "time_kst": "2026-12-05 00:35:53",
+    "source": "[선물·피어 고점이탈] 나스닥100선물",
+    "headline": "나스닥100선물 최근고점 대비 -1.51% 급락 (현재 26,919.25 / 고점 27,333.00)",
+    "link": "https://finance.yahoo.com/quote/NQ%3DF",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-05 00:35:54",
+    "source": "[선물·피어 고점이탈] 엔비디아",
+    "headline": "엔비디아 최근고점 대비 -5.01% 급락 (현재 137.25 / 고점 144.48)",
+    "link": "https://finance.yahoo.com/quote/NVDA",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-05 00:35:54",
+    "source": "[선물·피어 고점이탈] 마이크론",
+    "headline": "마이크론 최근고점 대비 -3.48% 급락 (현재 714.17 / 고점 739.90)",
+    "link": "https://finance.yahoo.com/quote/MU",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-05 00:35:55",
+    "source": "[선물·피어 고점이탈] 브로드컴",
+    "headline": "브로드컴 최근고점 대비 -8.65% 급락 (현재 313.54 / 고점 343.22)",
+    "link": "https://finance.yahoo.com/quote/AVGO",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-05 00:35:55",
+    "source": "[글로벌급변] 소프트뱅크(OpenAI풍향)",
+    "headline": "소프트뱅크(OpenAI풍향) (9984.T) 전일대비 -7.04% (현재 3,169.00 / 기준 3,409.00)",
+    "link": "https://finance.yahoo.com/quote/9984.T",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-05 00:35:55",
+    "source": "[선물·피어 고점이탈] 소프트뱅크(OpenAI풍향)",
+    "headline": "소프트뱅크(OpenAI풍향) 최근고점 대비 -9.64% 급락 (현재 3,169.00 / 고점 3,507.00)",
+    "link": "https://finance.yahoo.com/quote/9984.T",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-05 00:36:38",
+    "source": "[매크로규제·긴급호재] WSJ",
+    "headline": "미국 고용지표(비농업 고용)가 부진을 기록하며 국채 금리가 하락세를 보여 연준의 금리 인하 기대감이 자극됨.",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQNUlmeUpQVndWQV9wTzV3OENoVlJzMVdpRzNnNW56eW5Vdmx4U3ZhSU00aWlHSFJPa0pQYktlYS1NWVN5dU8tcU9RVUZGSXFXYXBQSXZtZjdwb25aRERhbTMxMHY3a0xRa3FobE5xMDZ4RXpVRmJTb0J3dEpSSG9jNjVQWC0wblh2Q28tZHpIUzNiSDlNYWdGQTdyZ0tDMGt6a2ZQc0RoVTRoZWZnUEg3SW1zUXZ4MDlObUlDNjJPZDlpYVQ0bENjby1n?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-05 00:37:01",
+    "source": "[매크로규제·핵심팩트] Reuters",
+    "headline": "미국 11월 비농업 고용이 예상밖의 감소세를 기록하며 연준의 금리 인하 기대를 자극했습니다.",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNejN1dEFoWUNaY1BhWFBsMEluWEowUXI5STZYYnFwblU3TlpHR0pXWnBxSEpWT0xhNXNqam1IMEZvZ0RYSmFtRlpCcWI5Z0RVNTdlNEFJMVR4dnQzTnZnb3RYdzZ6dkkwdHBLTkNpTXVlVm1OSGRrbDdaVFdYMW1HVlB2Z2RoRHNCdTIxQkRmbmNoTW5ycmRtb18xOFp6RGlGRVVIX1hZUkROUUJCTFZQRzZacXQ?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-05 00:37:21",
+    "source": "[업황실적·긴급악재] 한국경제",
+    "headline": "SK하이닉스 美 뉴욕주 공장 철회 왜?…ADR 주가 5%대 하락",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0zRWpYakZtOWZLeVoxOFE0S09fbm1LdkRUMHFsODFwWVNIaFZadGlKNkhxcnNUT2Z4VEcySDVaWEFUQlFfS0stYjU0aFlGUW5xWUFxVzcxQjVJdw?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-05 00:37:37",
+    "source": "[업황실적·긴급악재] 매일경제 마켓",
+    "headline": "엔비디아, H200 중국 수출조건 의회 조사 논란에 투자심리 위축",
+    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5WMUhRTTdvVlhwM1pUZXFOWUVvZkZIWWI3SjJtNWh3bi1OdjR1a0VVY1FRVi1yN0d0ZjJQNzIzN2kyYlVsYklyWnB0c3Y2aVpMbGc?oc=5",
+    "priority": 5
   }
 ]
