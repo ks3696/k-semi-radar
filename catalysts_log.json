@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-03 04:04:48",
-    "source": "[촉매 속보] 미의회·통제·반도체",
-    "headline": "미 행정부 엔비디아 지분 검토에 WSJ '혁신 해치는 국가자본주의'",
-    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1KZU5LVmpxQ0pXWklUcUExenpvcDBEcmRjVlpfd3c3OVh1a0tmZG1SY2U0UTNETU0xQ1lxUmhRMnhkZVA3VE1Td0dKWGFtQTFlUFFMSTl1aExRZFJxQU9ldUN1NEQ?oc=5",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-03 04:10:54",
     "source": "[촉매 속보] 미의회·통제·반도체",
     "headline": "러트닉 미 상무장관, 17일 상원서 수출통제 의혹 증언 : 정치",
@@ -2797,6 +2790,13 @@
     "source": "[업황기업·호재] 조선비즈",
     "headline": "인텔, HBM 3사 인증 마쳤다… ‘EMIB-T’로 AI 반도체 파운드리 침투 가속",
     "link": "https://biz.chosun.com/it-science/ict/2026/12/04/HTQAAULLPNHG5JKRN23EWSB5FI/",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-04 17:15:41",
+    "source": "[업황기업·악재] Bloomberg.com",
+    "headline": "오픈에이아이의 매출 성장 둔화 우려가 글로벌 AI 관련주 매도세를 촉발하며 반도체 업종 전반에 하방 압력으로 작용했습니다.",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMUxwTFc1UjdOb1B1VUM2c2lpT3BRSjFhRHo0RDNyLVFhbml1bnMwc01oNTVQdUhSeGNqUWlXbFdGbnJEZWtrMWNwak02ZUVybUY2UDJqN3Bya2dGN0NETE5mOXc4Rzc4MWIxaVliSzViWHVCQnZ2UmN6eEN2OUFzNUdsbWRwNEw1b1p5SWFyNDd1V3FfS0ZXLWRrZVkzZnZ6VXd5VFVCZDJnWlF4?oc=5",
     "priority": 5
   }
 ]
