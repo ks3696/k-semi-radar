@@ -14,13 +14,9 @@ KST = timezone(timedelta(hours=9))
 UTC = timezone.utc
 STATE_FILE = "seen.json"
 LOG_FILE = "catalysts_log.json"
-MAX_RSS_AGE_HOURS = 2.5
-MAX_NEWS_PUSH_PER_RUN = 3
+MAX_RSS_AGE_HOURS = 2.0
 
-GEMINI_MODELS = (
-    "gemini-3.5-flash-lite",
-    "gemini-2.5-flash-lite",
-)
+GEMINI_MODEL = "gemini-3.5-flash-lite"
 
 TARGET_STOCKS = {
     "000660": "SK하이닉스",
@@ -44,18 +40,26 @@ SEC_CIKS = {
     "MU": "0000723125",
     "AVGO": "0001730168",
     "MRVL": "0001058057",
+    "MSFT": "0000789019",
+    "META": "0001326801",
+    "ORCL": "0001341439",
 }
 
 KR_TRUSTED_DOMAINS = (
     "yna.co.kr", "yonhapnews.co.kr",
-    "chosun.com", "joongang.co.kr", "donga.com",
+    "biz.chosun.com", "www.chosun.com",
+    "joongang.co.kr", "donga.com",
     "mk.co.kr", "hankyung.com",
-    "biz.sbs.co.kr", "sbs.co.kr", "bok.or.kr",
+    "biz.sbs.co.kr", "news.sbs.co.kr", "bok.or.kr",
+)
+BLOCKED_DOMAINS = (
+    "it.chosun.com", "health.chosun.com", "weekly.chosun.com",
+    "topclass.chosun.com", "san.chosun.com",
 )
 
 US_TRUSTED_DOMAINS = (
-    "reuters.com", "bloomberg.com", "cnbc.com", "wsj.com",
-    "ft.com", "apnews.com", "barrons.com", "semafor.com",
+    "wsj.com", "reuters.com", "bloomberg.com", "ft.com",
+    "cnbc.com", "barrons.com", "apnews.com", "theinformation.com",
     "bis.gov", "commerce.gov", "whitehouse.gov", "sec.gov", "federalreserve.gov",
 )
 
@@ -74,76 +78,85 @@ KIND_RSS_URL = (
     "?method=searchRssTodayDistribute&repIsuSrtCd=&mktTpCd=0"
     "&searchCorpName=&currentPageSize=50"
 )
+KIND_MARKET_KW = ["사이드카", "매매거래중단", "서킷브레이커"]
 KIND_STOCK_KW = [
     "공매도 과열", "시장경보", "투자경고", "조회공시", "풍문",
     "단일판매", "공급계약", "자기주식", "주식소각", "잠정실적", "신규시설",
+]
+
+US_PRIMARY_RSS_FEEDS = [
+    (
+        "US_AI수요·CAPEX",
+        "https://news.google.com/rss/search?q="
+        + urllib.parse.quote(
+            "(site:wsj.com OR site:reuters.com OR site:bloomberg.com OR site:ft.com OR site:cnbc.com) "
+            "(OpenAI OR Anthropic OR Microsoft OR Meta OR Google OR Oracle OR SoftBank OR CoreWeave) "
+            "(revenue OR capex OR spending OR stalls OR short OR datacenter OR delay) when:2h"
+        )
+        + "&hl=en-US&gl=US&ceid=US:en",
+    ),
+    (
+        "US_반도체·실적·IB",
+        "https://news.google.com/rss/search?q="
+        + urllib.parse.quote(
+            "(site:wsj.com OR site:reuters.com OR site:bloomberg.com OR site:cnbc.com OR site:barrons.com) "
+            "(Nvidia OR Micron OR Broadcom OR TSMC OR HBM OR DRAM) "
+            "(guidance OR upgrade OR downgrade OR shortage OR cut OR beats OR misses) when:2h"
+        )
+        + "&hl=en-US&gl=US&ceid=US:en",
+    ),
+    (
+        "US_통상·매크로",
+        "https://news.google.com/rss/search?q="
+        + urllib.parse.quote(
+            "(site:wsj.com OR site:reuters.com OR site:bloomberg.com OR site:cnbc.com OR site:apnews.com) "
+            '(Nvidia OR semiconductor OR tariff OR "export control" OR payrolls OR CPI OR FOMC) when:2h'
+        )
+        + "&hl=en-US&gl=US&ceid=US:en",
+    ),
+]
+
+KR_DOMAIN_GOOGLE_FEEDS = [
+    (
+        "KR_AI충격·긴급속보",
+        "https://news.google.com/rss/search?q="
+        + urllib.parse.quote(
+            "(site:yna.co.kr OR site:mk.co.kr OR site:hankyung.com OR site:chosun.com OR site:joongang.co.kr OR site:donga.com OR site:biz.sbs.co.kr) "
+            "(오픈AI OR 앤트로픽 OR 소프트뱅크 OR 사이드카 OR 데이터센터) when:2h"
+        )
+        + "&hl=ko&gl=KR&ceid=KR:ko",
+    ),
+    (
+        "KR_조중동·SBS비즈",
+        "https://news.google.com/rss/search?q="
+        + urllib.parse.quote(
+            "(site:biz.sbs.co.kr OR site:joongang.co.kr OR site:biz.chosun.com OR site:donga.com) "
+            "(삼성전자 OR SK하이닉스 OR 엔비디아 OR 마이크론 OR 브로드컴 OR HBM) when:2h"
+        )
+        + "&hl=ko&gl=KR&ceid=KR:ko",
+    ),
+    (
+        "KR_연합·매경·한경",
+        "https://news.google.com/rss/search?q="
+        + urllib.parse.quote(
+            "(site:yna.co.kr OR site:mk.co.kr OR site:hankyung.com) "
+            "(삼성전자 OR SK하이닉스 OR 엔비디아 OR 마이크론 OR 브로드컴 OR HBM) when:2h"
+        )
+        + "&hl=ko&gl=KR&ceid=KR:ko",
+    ),
 ]
 
 KR_DIRECT_FEEDS = [
     ("한국은행", "https://www.bok.or.kr/portal/bbs/P0000559/news.rss?menuNo=200690"),
     ("연합마켓", "https://www.yna.co.kr/rss/market.xml"),
     ("연합산업", "https://www.yna.co.kr/rss/industry.xml"),
-    ("연합경제", "https://www.yna.co.kr/rss/economy.xml"),
     ("연합국제", "https://www.yna.co.kr/rss/international.xml"),
     ("매경속보", "https://www.mk.co.kr/rss/40300001/"),
     ("매경증권", "https://www.mk.co.kr/rss/50200011/"),
-    ("매경경제", "https://www.mk.co.kr/rss/30100041/"),
     ("한경증권", "https://www.hankyung.com/feed/finance"),
-    ("한경경제", "https://www.hankyung.com/feed/economy"),
-    ("한경IT", "https://www.hankyung.com/feed/it"),
+    ("한경국제", "https://www.hankyung.com/feed/international"),
     ("조선비즈", "https://biz.chosun.com/arc/outboundfeeds/rss/?outputType=xml"),
     ("동아경제", "https://rss.donga.com/economy.xml"),
-]
-
-KR_DOMAIN_GOOGLE_FEEDS = [
-    (
-        "SBS비즈·중앙",
-        "https://news.google.com/rss/search?q="
-        + urllib.parse.quote(
-            "(site:biz.sbs.co.kr OR site:joongang.co.kr OR site:sbs.co.kr) "
-            "(삼성전자 OR SK하이닉스 OR 반도체 OR 엔비디아 OR 마이크론 OR 환율) when:2h"
-        )
-        + "&hl=ko&gl=KR&ceid=KR:ko",
-    ),
-    (
-        "조중동·연합",
-        "https://news.google.com/rss/search?q="
-        + urllib.parse.quote(
-            "(site:chosun.com OR site:donga.com OR site:yna.co.kr) "
-            "(삼성전자 OR SK하이닉스 OR 엔비디아 OR 마이크론 OR HBM OR 관세) when:2h"
-        )
-        + "&hl=ko&gl=KR&ceid=KR:ko",
-    ),
-    (
-        "매경·한경",
-        "https://news.google.com/rss/search?q="
-        + urllib.parse.quote(
-            "(site:mk.co.kr OR site:hankyung.com) "
-            "(삼성전자 OR SK하이닉스 OR 마이크론 OR 엔비디아 OR HBM OR 목표주가) when:2h"
-        )
-        + "&hl=ko&gl=KR&ceid=KR:ko",
-    ),
-]
-
-US_PRIMARY_RSS_FEEDS = [
-    (
-        "US반도체·IB",
-        "https://news.google.com/rss/search?q="
-        + urllib.parse.quote(
-            "(site:reuters.com OR site:bloomberg.com OR site:cnbc.com OR site:wsj.com) "
-            "(Nvidia OR Micron OR Broadcom OR HBM OR DRAM) when:2h"
-        )
-        + "&hl=en-US&gl=US&ceid=US:en",
-    ),
-    (
-        "US정책·매크로",
-        "https://news.google.com/rss/search?q="
-        + urllib.parse.quote(
-            "(site:reuters.com OR site:bloomberg.com OR site:cnbc.com OR site:apnews.com) "
-            '(Nvidia OR semiconductor OR tariff OR payrolls OR FOMC) when:2h'
-        )
-        + "&hl=en-US&gl=US&ceid=US:en",
-    ),
 ]
 
 FED_RSS_FEEDS = [
@@ -151,30 +164,40 @@ FED_RSS_FEEDS = [
 ]
 
 KR_SUBJECT_KW = TARGET_NAMES + [
-    "반도체", "메모리", "D램", "낸드", "HBM", "파운드리", "소부장",
-    "엔비디아", "젠슨 황", "마이크론", "브로드컴", "마벨", "AMD", "TSMC", "ASML",
-    "골드만삭스", "모건스탠리", "JP모건", "씨티", "필라델피아",
-    "FOMC", "연준", "파월", "한국은행", "금통위", "기준금리",
-    "관세", "수출통제", "수출", "비농업", "고용", "환율", "국채금리",
+    "오픈AI", "OpenAI", "앤트로픽", "소프트뱅크", "마이크로소프트", "오라클", "코어위브",
+    "데이터센터", "하이퍼스케일러", "설비투자", "CAPEX", "사이드카", "서킷브레이커",
+    "엔비디아", "마이크론", "브로드컴", "마벨", "AMD", "TSMC", "ASML",
+    "HBM", "HBM4", "D램", "낸드", "파운드리",
+    "골드만삭스", "모건스탠리", "JP모건",
+    "FOMC", "연준", "파월", "한국은행", "금통위", "비농업", "CPI", "수출통제", "관세",
 ]
 
 NOISE_KW = [
-    "[포토]", "[인사]", "[부고]", "[날씨]", "[부음]", "[동정]",
-    "[칼럼]", "[사설]", "[기자수첩]", "[데스크]", "[운세]", "[영상]",
+    "[숏폼]", "숏폼", "[영상]", "[포토]", "[인사]", "[부고]", "[날씨]", "[부음]", "[동정]",
+    "[칼럼]", "[사설]", "[기자수첩]", "[데스크]", "[운세]", "[분석+]", "[특징주]",
+    "주식 초고수는 지금", "초고수는 지금", "고수는 지금", "모닝벨", "글로벌 마켓시황",
+    "마켓시황", "코스피 출발", "코스피 마감", "코스닥 출발", "코스닥 마감",
+    "장중 시황", "마감 시황", "출발 시황", "프리마켓서", "외국인 매수에",
+    "바닥 쳤나", "바닥 지났나", "끝났나", "살펴보니", "쏠린 눈", "전망은",
     "뉴스픽", "매일경제TV", "한경TV", "서울경제TV", "트럼프 NOW",
-    "스톡옵션", "주식매수선택권", "우리사주", "코스닥 출발", "코스닥 마감",
+    "스톡옵션", "주식매수선택권", "우리사주", "수출경쟁력", "일본 가계",
 ]
+
+NOISE_REGEX = re.compile(
+    r"(코스피.{0,12}\d+%대\s*(상승|강세)|SK하이닉스.{0,8}\d+%대\s*↑|삼성전자.{0,8}\d+%대\s*↑)"
+)
 
 US_NOISE_KW = [
     "why nvidia", "why micron", "why broadcom", "better ai stock", "stocks to buy",
     "motley fool", "zacks", "should you buy", "where will nvidia", "what to watch",
-    "opinion:", "podcast", "export-import bank",
+    "opinion:", "podcast", "export-import bank", "japanese households",
+    "third bull market", "set for a",
 ]
 
 STOPWORDS = {
     "속보", "단독", "종합", "반도체", "코스피", "코스닥", "삼성전자", "sk하이닉스",
-    "엔비디아", "마이크론", "젠슨", "청문회", "상원", "주가", "장중", "오늘", "시장",
-    "stock", "shares", "nvidia", "micron", "jensen", "huang", "senate", "hearing", "market", "news",
+    "엔비디아", "마이크론", "오픈ai", "주가", "장중", "오늘", "시장",
+    "stock", "shares", "nvidia", "micron", "openai", "market", "news",
 }
 
 
@@ -197,9 +220,8 @@ def mark_seen(uid, seen_list, seen_set):
 
 
 def save_seen(seen_list):
-    trimmed = seen_list[-5000:]
     with open(STATE_FILE, "w", encoding="utf-8") as f:
-        json.dump(trimmed, f, ensure_ascii=False, indent=2)
+        json.dump(seen_list[-5500:], f, ensure_ascii=False, indent=2)
 
 
 def load_log():
@@ -215,17 +237,15 @@ def load_log():
 
 
 def save_log(logs):
-    trimmed = logs[-400:]
     with open(LOG_FILE, "w", encoding="utf-8") as f:
-        json.dump(trimmed, f, ensure_ascii=False, indent=2)
+        json.dump(logs[-400:], f, ensure_ascii=False, indent=2)
 
 
 def clean_html_text(raw):
     if not raw:
         return ""
     no_tags = re.sub(r"<[^>]+>", " ", raw)
-    unescaped = html.unescape(no_tags)
-    return re.sub(r"\s+", " ", unescaped).strip()[:350]
+    return re.sub(r"\s+", " ", html.unescape(no_tags)).strip()[:380]
 
 
 def tokenize_headline(text):
@@ -245,12 +265,10 @@ def is_duplicate_recent(headline, logs, now_kst, hours=6.0):
                 continue
         except Exception:
             pass
-        old_hl = entry.get("headline", "")
-        tokens_old = tokenize_headline(old_hl)
+        tokens_old = tokenize_headline(entry.get("headline", ""))
         if len(tokens_old) < 3:
             continue
-        overlap = len(tokens_new & tokens_old) / float(min(len(tokens_new), len(tokens_old)))
-        if overlap >= 0.45:
+        if len(tokens_new & tokens_old) / float(min(len(tokens_new), len(tokens_old))) >= 0.45:
             return True
     return False
 
@@ -267,15 +285,13 @@ def parse_item_age_ok(item, now_kst, max_hours=MAX_RSS_AGE_HOURS, default_tz=KST
 
     upper_p = pub_text.upper()
     fallback_tz = UTC if ("GMT" in upper_p or "UTC" in upper_p or upper_p.endswith("Z")) else default_tz
-
     dt = None
     try:
         clean_p = re.sub(r"\bKST\b", "+0900", pub_text, flags=re.I)
         dt = parsedate_to_datetime(clean_p)
     except Exception:
         try:
-            iso_p = pub_text.replace("Z", "+00:00")
-            dt = datetime.fromisoformat(iso_p)
+            dt = datetime.fromisoformat(pub_text.replace("Z", "+00:00"))
         except Exception:
             m = re.search(r"(\d{4})[-./](\d{1,2})[-./](\d{1,2})\s+(\d{1,2}):(\d{2})", pub_text)
             if m:
@@ -296,6 +312,8 @@ def is_trusted_google_item(item, allowed_domains):
         return False, ""
     src_url = (src_el.get("url") or "").lower()
     src_name = (src_el.text or "").strip()
+    if any(bd in src_url for bd in BLOCKED_DOMAINS):
+        return False, src_name
     if any(dom in src_url for dom in allowed_domains):
         return True, src_name
     return False, src_name
@@ -325,23 +343,25 @@ def ai_strict_gate(source, headline, snippet="", recent_headlines=None):
     if not api_key:
         return "ERROR", "", "", "GEMINI_API_KEY 비어 있음"
 
-    time.sleep(0.4)
+    time.sleep(0.35)
     recent_str = "\n".join(f"- {h}" for h in (recent_headlines or [])[-12:]) or "없음"
     prompt = (
-        "당신은 한국 반도체(삼성전자·SK하이닉스·소부장) 및 거시경제 속보 에디터다.\n"
-        "아래 기사가 반도체 투자자가 알아야 할 유의미한 정보인지 판별하라.\n\n"
-        "[차단 -> pass: false]\n"
-        "1. 최근 발송 제목과 사실상 같은 사안의 중복 재탕(특히 이미 여러 번 보낸 청문회 단순 질타 반복)\n"
-        "2. 영양가 없는 단순 나열형 장출발 시황, 가십, 칼럼, 방송 예고, 임원 소액 스톡옵션\n\n"
-        "[통과 -> pass: true]\n"
-        "1. [업황기업] 삼전·닉스·마이크론·엔비디아·브로드컴·TSMC의 HBM/D램 가격·수급·수율·양산·수주·투자·자사주·실적 핵심 소식\n"
-        "2. [월가IB] 골드만삭스·모건스탠리 등 국내외 주요 증권사/IB의 투자의견·목표주가·업황 전망 리포트 핵심\n"
-        "3. [수급시장] 외국인·기관의 유의미한 반도체 집중 매수/매도 전환 또는 신고가·주요 가격대 돌파 핵심 배경\n"
-        "4. [매크로통상] 수출입·고용·물가·연준/한은 금리·환율·관세·수출통제 확정 팩트\n\n"
-        f"[최근 발송 제목]\n{recent_str}\n\n"
+        "당신은 한국 반도체(삼성전자·SK하이닉스) 스윙 트레이더 전용 초엄격 화재경보 게이트키퍼다.\n"
+        "단순 읽을거리나 사후 시황 중계는 100% 폐기하고, 주가 변곡점을 만드는 '방금 발생한 1차 핵심 촉매'만 통과시켜라.\n\n"
+        "[무조건 폐기 -> pass: false]\n"
+        "1. 이미 움직인 주가를 사후 중계하는 시황('코스피 2% 상승', '외국인 매수에 강세', '강세장 진입 목전')\n"
+        "2. 방송 클립·숏폼 요약('모닝벨', '[숏폼]'), 증권사 고객 매매 통계('주식 초고수는 지금'), 막연한 장기 전망 재탕('2028년 공급난')\n"
+        "3. 반도체 수요·금리와 직접 인과관계가 없는 일반 거시 기사(일본 가계 국채 매입, 국가 수출경쟁력 순위, 연간 성장률 전망)\n"
+        "4. 최근 발송 목록과 동일한 사안의 중복 보도 및 사생활 가십 재탕\n\n"
+        "[즉시 통과 -> pass: true]\n"
+        "1. [AI수요충격] OpenAI·Anthropic·MS·Meta·Google·Amazon·Oracle·SoftBank의 매출 정체/미달, CAPEX 축소/지연, 데이터센터 계약·자금조달 이상 징후\n"
+        "2. [업황실적] 엔비디아·마이크론·브로드컴·TSMC·삼전·닉스의 실적·가이던스·수율·HBM/D램 가격·대형 수주·자사주 신규 팩트 및 메이저 IB 투자의견 변경(최초 보도만)\n"
+        "3. [시장비상] 코스피·코스닥 사이드카/서킷브레이커 발동, 외국인 대규모 선물/비차익 급변을 유발한 구체적 원인 속보\n"
+        "4. [매크로규제] 미 고용(NFP)·CPI·FOMC/한은 금리 발표치 확정 및 미 정부·의회의 실제 수출통제·관세 확정 조치\n\n"
+        f"[최근 이미 발송한 제목]\n{recent_str}\n\n"
         f"[심사 대상]\n출처: {source}\n제목: {headline}\n요약문: {snippet}\n\n"
-        'JSON 응답 형식(ko_summary는 핵심 팩트 한국어 1~2문장 90자 이내):\n'
-        '{"pass": true, "tag": "업황기업|월가IB|수급시장|매크로통상", "impact": "호재|악재|중립팩트", "ko_summary": "..."}'
+        'JSON 응답 형식(ko_summary는 주가 영향 핵심만 한국어 1~2문장 90자 이내):\n'
+        '{"pass": true, "tag": "AI수요충격|업황실적|시장비상|매크로규제", "impact": "긴급악재|긴급호재|핵심팩트", "ko_summary": "..."}'
     )
     payload_bytes = json.dumps(
         {
@@ -350,38 +370,33 @@ def ai_strict_gate(source, headline, snippet="", recent_headlines=None):
         }
     ).encode("utf-8")
 
-    last_err = ""
-    for model_name in GEMINI_MODELS:
-        url = f"https://generativelanguage.googleapis.com/v1beta/models/{model_name}:generateContent"
-        req = urllib.request.Request(
-            url,
-            data=payload_bytes,
-            headers={"Content-Type": "application/json", "x-goog-api-key": api_key},
-            method="POST",
-        )
-        try:
-            with urllib.request.urlopen(req, timeout=10) as resp:
-                res = json.loads(resp.read().decode("utf-8"))
-            txt = res["candidates"][0]["content"]["parts"][0]["text"]
-            parsed = json.loads(txt)
-            if not parsed.get("pass", False):
-                return "BLOCK", "", "", model_name
-            tag = parsed.get("tag", "핵심속보").strip()
-            impact = parsed.get("impact", "팩트").strip()
-            ko_sum = parsed.get("ko_summary", "").strip()
-            if not ko_sum:
-                return "BLOCK", "", "", model_name
-            return "PASS", f"[{tag}·{impact}]", ko_sum, model_name
-        except urllib.error.HTTPError as e:
-            err_detail = e.read().decode("utf-8", errors="replace")
-            last_err = f"{model_name} HTTP {e.code}: {err_detail[:80]}"
-        except Exception as e:
-            last_err = f"{model_name} 오류: {str(e)[:80]}"
-
-    return "ERROR", "", "", last_err
+    url = f"https://generativelanguage.googleapis.com/v1beta/models/{GEMINI_MODEL}:generateContent"
+    req = urllib.request.Request(
+        url,
+        data=payload_bytes,
+        headers={"Content-Type": "application/json", "x-goog-api-key": api_key},
+        method="POST",
+    )
+    try:
+        with urllib.request.urlopen(req, timeout=10) as resp:
+            res = json.loads(resp.read().decode("utf-8"))
+        parsed = json.loads(res["candidates"][0]["content"]["parts"][0]["text"])
+        if not parsed.get("pass", False):
+            return "BLOCK", "", "", GEMINI_MODEL
+        tag = parsed.get("tag", "핵심속보").strip()
+        impact = parsed.get("impact", "핵심팩트").strip()
+        ko_sum = parsed.get("ko_summary", "").strip()
+        if not ko_sum:
+            return "BLOCK", "", "", GEMINI_MODEL
+        return "PASS", f"[{tag}·{impact}]", ko_sum, GEMINI_MODEL
+    except urllib.error.HTTPError as e:
+        err_detail = e.read().decode("utf-8", errors="replace")
+        return "ERROR", "", "", f"HTTP {e.code}: {err_detail[:80]}"
+    except Exception as e:
+        return "ERROR", "", "", str(e)[:80]
 
 
-def push_ntfy(title, body, link="", priority="4", tags="loudspeaker", logs=None, record=True):
+def push_ntfy(title, body, link="", priority="5", tags="rotating_light", logs=None, record=True):
     raw_topic = os.environ.get("NTFY_TOPIC", "").strip()
     if not raw_topic:
         raise RuntimeError("Secrets에 NTFY_TOPIC이 비어 있습니다.")
@@ -417,6 +432,155 @@ def push_ntfy(title, body, link="", priority="4", tags="loudspeaker", logs=None,
         })
 
 
+def parse_naver_float(val):
+    if val is None:
+        return None
+    s = str(val).replace(",", "").strip()
+    try:
+        return float(s)
+    except Exception:
+        return None
+
+
+def check_krx_intraday_drawdown(seen_list, seen_set, logs, now_kst):
+    if now_kst.weekday() >= 5:
+        return
+    hhmm = now_kst.hour * 100 + now_kst.minute
+    if not (905 <= hhmm <= 1535):
+        return
+
+    day_key = now_kst.strftime("%Y%m%d")
+    targets = [
+        ("INDEX", "KOSPI", "코스피", 1.2, 0.8, "https://m.stock.naver.com/domestic/index/KOSPI/total"),
+        ("STOCK", "000660", "SK하이닉스", 2.5, 1.5, "https://m.stock.naver.com/domestic/stock/000660/total"),
+        ("STOCK", "005930", "삼성전자", 2.5, 1.5, "https://m.stock.naver.com/domestic/stock/005930/total"),
+    ]
+    for kind, code, label, base_drop, step_drop, page_url in targets:
+        api_url = (
+            f"https://polling.finance.naver.com/api/realtime/domestic/index/{code}"
+            if kind == "INDEX"
+            else f"https://polling.finance.naver.com/api/realtime/domestic/stock/{code}"
+        )
+        try:
+            data = json.loads(fetch_text(api_url, timeout=8))
+            row = (data.get("datas") or [None])[0]
+            if not row:
+                continue
+            cur_p = parse_naver_float(row.get("closePrice"))
+            high_p = parse_naver_float(row.get("highPrice"))
+            chg_pct = parse_naver_float(row.get("fluctuationsRatio")) or 0.0
+            if not cur_p or not high_p or high_p <= 0:
+                continue
+            drop_from_high = ((cur_p - high_p) / high_p) * 100.0
+            if drop_from_high > -base_drop:
+                continue
+            tier = int((abs(drop_from_high) - base_drop) // step_drop) + 1
+            uid = f"KRX_PEAKDN:{day_key}:{code}:{tier}"
+            if uid in seen_set:
+                continue
+            mark_seen(uid, seen_list, seen_set)
+            msg = (
+                f"{label} 당일고점 대비 {drop_from_high:.2f}% 급전직하 "
+                f"(현재 {cur_p:,.2f} / 장중고점 {high_p:,.2f} / 전일대비 {chg_pct:+.2f}%)"
+            )
+            push_ntfy(
+                title=f"[장중급락 경보] {label}",
+                body=msg,
+                link=page_url,
+                priority="5",
+                tags="warning",
+                logs=logs,
+            )
+        except Exception:
+            continue
+
+
+def fetch_yahoo_quote_with_peak(symbol, lookback_bars=36):
+    enc_sym = urllib.parse.quote(symbol)
+    headers = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"}
+
+    url_in = f"https://query1.finance.yahoo.com/v8/finance/chart/{enc_sym}?interval=5m&range=1d&includePrePost=true"
+    req_in = urllib.request.Request(url_in, headers=headers)
+    with urllib.request.urlopen(req_in, timeout=10) as resp:
+        res_in = json.loads(resp.read().decode("utf-8"))["chart"]["result"][0]
+    meta_in = res_in.get("meta", {})
+    q_obj = res_in.get("indicators", {}).get("quote", [{}])[0]
+    closes_in = [c for c in q_obj.get("close", []) if c is not None]
+    highs_in = [h for h in q_obj.get("high", []) if h is not None]
+    live_price = closes_in[-1] if closes_in else meta_in.get("regularMarketPrice")
+    recent_peak = max(highs_in[-lookback_bars:]) if highs_in else live_price
+
+    url_d = f"https://query1.finance.yahoo.com/v8/finance/chart/{enc_sym}?interval=1d&range=5d"
+    req_d = urllib.request.Request(url_d, headers=headers)
+    with urllib.request.urlopen(req_d, timeout=10) as resp:
+        res_d = json.loads(resp.read().decode("utf-8"))["chart"]["result"][0]
+    daily_closes = [
+        c for c in res_d.get("indicators", {}).get("quote", [{}])[0].get("close", [])
+        if c is not None
+    ]
+    reg_state = meta_in.get("marketState", "")
+    if reg_state == "REGULAR" and len(daily_closes) >= 2:
+        prev_close = daily_closes[-2]
+    elif daily_closes:
+        prev_close = daily_closes[-1]
+    else:
+        prev_close = meta_in.get("previousClose") or meta_in.get("chartPreviousClose")
+
+    if not live_price or not prev_close:
+        return None, None, None
+    return float(live_price), float(prev_close), float(recent_peak or live_price)
+
+
+def check_global_market_shock(seen_list, seen_set, logs, now_kst):
+    day_key = now_kst.strftime("%Y%m%d")
+    watch_targets = [
+        ("NQ=F", "나스닥100선물", 1.1, 0.7, 0.8),
+        ("NVDA", "엔비디아", 2.8, 1.8, 2.5),
+        ("MU", "마이크론", 3.2, 2.0, 3.0),
+        ("AVGO", "브로드컴", 3.2, 2.0, 3.0),
+        ("9984.T", "소프트뱅크(OpenAI풍향)", 4.0, 2.5, 3.5),
+        ("KRW=X", "원/달러환율", 0.7, 0.5, 99.0),
+    ]
+    for sym, label, base_th, step, peak_drop_th in watch_targets:
+        try:
+            last_p, prev_p, peak_p = fetch_yahoo_quote_with_peak(sym)
+            if last_p is None:
+                continue
+            pct = ((last_p - prev_p) / prev_p) * 100.0
+            if abs(pct) >= base_th:
+                tier = int((abs(pct) - base_th) // step) + 1
+                direction = "UP" if pct > 0 else "DN"
+                uid = f"SHOCK:{day_key}:{sym}:{direction}:{tier}"
+                if uid not in seen_set:
+                    mark_seen(uid, seen_list, seen_set)
+                    push_ntfy(
+                        title=f"[글로벌급변] {label}",
+                        body=f"{label} ({sym}) 전일대비 {pct:+.2f}% (현재 {last_p:,.2f} / 기준 {prev_p:,.2f})",
+                        link=f"https://finance.yahoo.com/quote/{urllib.parse.quote(sym)}",
+                        priority="5",
+                        tags="warning",
+                        logs=logs,
+                    )
+
+            if peak_p and peak_p > 0:
+                drop_pk = ((last_p - peak_p) / peak_p) * 100.0
+                if drop_pk <= -peak_drop_th:
+                    pk_tier = int((abs(drop_pk) - peak_drop_th) // step) + 1
+                    uid_pk = f"GLB_PEAKDN:{day_key}:{sym}:{pk_tier}"
+                    if uid_pk not in seen_set:
+                        mark_seen(uid_pk, seen_list, seen_set)
+                        push_ntfy(
+                            title=f"[선물·피어 급전직하] {label}",
+                            body=f"{label} 최근고점 대비 {drop_pk:.2f}% 급락 (현재 {last_p:,.2f} / 고점 {peak_p:,.2f})",
+                            link=f"https://finance.yahoo.com/quote/{urllib.parse.quote(sym)}",
+                            priority="5",
+                            tags="warning",
+                            logs=logs,
+                        )
+        except Exception:
+            continue
+
+
 def check_dart(seen_list, seen_set, logs, now_kst):
     api_key = os.environ.get("DART_API_KEY", "").strip()
     if not api_key:
@@ -443,11 +607,10 @@ def check_dart(seen_list, seen_set, logs, now_kst):
         clean_nm = report_nm.replace(" ", "")
         if any(k.replace(" ", "") in clean_nm for k in DART_TIER1_KW):
             corp = TARGET_STOCKS[stock_code]
-            link = f"https://dart.fss.or.kr/dsaf001/main.do?rcpNo={rcept_no}"
             push_ntfy(
                 title=f"[DART 1급공시] {corp}",
                 body=f"{report_nm} (터치 시 공시 원문)",
-                link=link,
+                link=f"https://dart.fss.or.kr/dsaf001/main.do?rcpNo={rcept_no}",
                 priority="5",
                 tags="rotating_light",
                 logs=logs,
@@ -468,6 +631,17 @@ def check_kind(seen_list, seen_set, logs):
             continue
         mark_seen(uid, seen_list, seen_set)
 
+        if any(mk in title for mk in KIND_MARKET_KW):
+            push_ntfy(
+                title="[KRX 시장비상공시]",
+                body=title,
+                link=link,
+                priority="5",
+                tags="rotating_light",
+                logs=logs,
+            )
+            continue
+
         if any(b in title for b in ("스톡옵션", "주식매수선택권")):
             continue
         if any(name in title for name in TARGET_NAMES) and any(sk in title for sk in KIND_STOCK_KW):
@@ -484,7 +658,7 @@ def check_kind(seen_list, seen_set, logs):
 def check_sec_edgar(seen_list, seen_set, logs, now_kst):
     min_date = (now_kst.astimezone(UTC) - timedelta(days=1)).strftime("%Y-%m-%d")
     headers = {
-        "User-Agent": "KSemiRadar/5.1 (alert@ksemiradar.org)",
+        "User-Agent": "KSemiRadar/6.0 (alert@ksemiradar.org)",
         "Accept": "application/json",
     }
     for ticker, cik in SEC_CIKS.items():
@@ -526,101 +700,11 @@ def check_sec_edgar(seen_list, seen_set, logs, now_kst):
             )
 
 
-def check_kr_all_majors(seen_list, seen_set, logs, now_kst, stats):
-    for group_name, feed_url in KR_DOMAIN_GOOGLE_FEEDS:
-        if stats["pushed"] >= MAX_NEWS_PUSH_PER_RUN or stats["ai_calls"] >= 10:
-            return
-        try:
-            root = fetch_xml(feed_url)
-        except Exception:
-            continue
-
-        for item in root.findall(".//item")[:20]:
-            if stats["pushed"] >= MAX_NEWS_PUSH_PER_RUN or stats["ai_calls"] >= 10:
-                return
-            trusted, src_name = is_trusted_google_item(item, KR_TRUSTED_DOMAINS)
-            if not trusted:
-                continue
-            if not parse_item_age_ok(item, now_kst, max_hours=MAX_RSS_AGE_HOURS, default_tz=UTC):
-                continue
-            raw_title = (item.findtext("title") or "").strip()
-            title = raw_title.rsplit(" - ", 1)[0].strip() if " - " in raw_title else raw_title
-            desc = clean_html_text(item.findtext("description") or "")
-            link = (item.findtext("link") or "").strip()
-            if not title:
-                continue
-            evaluate_kr_item(src_name or group_name, title, desc, link, seen_list, seen_set, logs, now_kst, stats)
-
-    for press_name, feed_url in KR_DIRECT_FEEDS:
-        if stats["pushed"] >= MAX_NEWS_PUSH_PER_RUN or stats["ai_calls"] >= 10:
-            return
-        try:
-            root = fetch_xml(feed_url)
-        except Exception:
-            continue
-
-        for item in root.findall(".//item")[:20]:
-            if stats["pushed"] >= MAX_NEWS_PUSH_PER_RUN or stats["ai_calls"] >= 10:
-                return
-            if not parse_item_age_ok(item, now_kst, max_hours=MAX_RSS_AGE_HOURS, default_tz=KST):
-                continue
-            title = (item.findtext("title") or "").strip()
-            desc = clean_html_text(item.findtext("description") or "")
-            link = (item.findtext("link") or "").strip()
-            if not title:
-                continue
-            evaluate_kr_item(press_name, title, desc, link, seen_list, seen_set, logs, now_kst, stats)
-
-
-def evaluate_kr_item(press_label, title, desc, link, seen_list, seen_set, logs, now_kst, stats):
-    uid = f"KR51:{title}"
-    if uid in seen_set:
-        return
-    stats["scanned"] += 1
-
-    if any(n in title for n in NOISE_KW):
-        mark_seen(uid, seen_list, seen_set)
-        return
-
-    combined = f"{title} {desc}"
-    if press_label != "한국은행" and not any(s in combined for s in KR_SUBJECT_KW):
-        mark_seen(uid, seen_list, seen_set)
-        return
-    if is_duplicate_recent(title, logs, now_kst):
-        mark_seen(uid, seen_list, seen_set)
-        return
-
-    mark_seen(uid, seen_list, seen_set)
-    stats["ai_calls"] += 1
-    recent_hls = [x.get("headline", "") for x in logs[-15:]]
-    status, badge, ko_sum, detail = ai_strict_gate(press_label, title, desc, recent_hls)
-    if status == "PASS":
-        push_ntfy(
-            title=f"{badge} {press_label}",
-            body=f"{title}\n핵심: {ko_sum}",
-            link=link,
-            priority="5",
-            tags="newspaper",
-            logs=logs,
-        )
-        stats["pushed"] += 1
-    elif status == "ERROR":
-        stats["last_err"] = detail
-        if any(k in title for k in ("[속보]", "[단독]", "목표주가", "투자의견", "공급계약", "잠정실적")):
-            push_ntfy(
-                title=f"[{press_label}] 주요속보",
-                body=title,
-                link=link,
-                priority="5",
-                tags="newspaper",
-                logs=logs,
-            )
-            stats["pushed"] += 1
-
-
 def check_us_primary_rss(seen_list, seen_set, logs, now_kst, stats):
+    us_ai_calls = 0
+    us_pushed = 0
     for source_name, feed_url in US_PRIMARY_RSS_FEEDS:
-        if stats["pushed"] >= MAX_NEWS_PUSH_PER_RUN or stats["ai_calls"] >= 12:
+        if us_ai_calls >= 8 or us_pushed >= 3:
             return
         try:
             root = fetch_xml(feed_url)
@@ -628,7 +712,7 @@ def check_us_primary_rss(seen_list, seen_set, logs, now_kst, stats):
             continue
 
         for item in root.findall(".//item")[:15]:
-            if stats["pushed"] >= MAX_NEWS_PUSH_PER_RUN or stats["ai_calls"] >= 12:
+            if us_ai_calls >= 8 or us_pushed >= 3:
                 return
             trusted, src_name = is_trusted_google_item(item, US_TRUSTED_DOMAINS)
             if not trusted:
@@ -639,7 +723,7 @@ def check_us_primary_rss(seen_list, seen_set, logs, now_kst, stats):
             title = raw_title.rsplit(" - ", 1)[0].strip() if " - " in raw_title else raw_title
             desc = clean_html_text(item.findtext("description") or "")
             link = (item.findtext("link") or "").strip()
-            uid = f"US51:{title}"
+            uid = f"US60:{title}"
             if uid in seen_set:
                 continue
             stats["scanned"] += 1
@@ -650,6 +734,7 @@ def check_us_primary_rss(seen_list, seen_set, logs, now_kst, stats):
                 continue
 
             mark_seen(uid, seen_list, seen_set)
+            us_ai_calls += 1
             stats["ai_calls"] += 1
             label = src_name or source_name
             recent_hls = [x.get("headline", "") for x in logs[-15:]]
@@ -663,9 +748,95 @@ def check_us_primary_rss(seen_list, seen_set, logs, now_kst, stats):
                     tags="rotating_light",
                     logs=logs,
                 )
+                us_pushed += 1
                 stats["pushed"] += 1
             elif status == "ERROR":
                 stats["last_err"] = detail
+
+
+def evaluate_kr_item(press_label, title, desc, link, seen_list, seen_set, logs, now_kst, stats, kr_budget):
+    uid = f"KR60:{title}"
+    if uid in seen_set:
+        return
+    stats["scanned"] += 1
+
+    if any(n in title for n in NOISE_KW) or NOISE_REGEX.search(title):
+        mark_seen(uid, seen_list, seen_set)
+        return
+
+    combined = f"{title} {desc}"
+    if press_label != "한국은행" and not any(s in combined for s in KR_SUBJECT_KW):
+        mark_seen(uid, seen_list, seen_set)
+        return
+    if is_duplicate_recent(title, logs, now_kst):
+        mark_seen(uid, seen_list, seen_set)
+        return
+
+    mark_seen(uid, seen_list, seen_set)
+    kr_budget["ai"] += 1
+    stats["ai_calls"] += 1
+    recent_hls = [x.get("headline", "") for x in logs[-15:]]
+    status, badge, ko_sum, detail = ai_strict_gate(press_label, title, desc, recent_hls)
+    if status == "PASS":
+        push_ntfy(
+            title=f"{badge} {press_label}",
+            body=f"{title}\n핵심: {ko_sum}",
+            link=link,
+            priority="5",
+            tags="newspaper",
+            logs=logs,
+        )
+        kr_budget["pushed"] += 1
+        stats["pushed"] += 1
+    elif status == "ERROR":
+        stats["last_err"] = detail
+
+
+def check_kr_all_majors(seen_list, seen_set, logs, now_kst, stats):
+    kr_budget = {"ai": 0, "pushed": 0}
+    for group_name, feed_url in KR_DOMAIN_GOOGLE_FEEDS:
+        if kr_budget["pushed"] >= 3 or kr_budget["ai"] >= 8:
+            return
+        try:
+            root = fetch_xml(feed_url)
+        except Exception:
+            continue
+
+        for item in root.findall(".//item")[:20]:
+            if kr_budget["pushed"] >= 3 or kr_budget["ai"] >= 8:
+                return
+            trusted, src_name = is_trusted_google_item(item, KR_TRUSTED_DOMAINS)
+            if not trusted:
+                continue
+            if not parse_item_age_ok(item, now_kst, max_hours=MAX_RSS_AGE_HOURS, default_tz=UTC):
+                continue
+            raw_title = (item.findtext("title") or "").strip()
+            title = raw_title.rsplit(" - ", 1)[0].strip() if " - " in raw_title else raw_title
+            desc = clean_html_text(item.findtext("description") or "")
+            link = (item.findtext("link") or "").strip()
+            if not title:
+                continue
+            evaluate_kr_item(src_name or group_name, title, desc, link, seen_list, seen_set, logs, now_kst, stats, kr_budget)
+
+    for press_name, feed_url in KR_DIRECT_FEEDS:
+        if kr_budget["pushed"] >= 3 or kr_budget["ai"] >= 10:
+            return
+        try:
+            root = fetch_xml(feed_url)
+        except Exception:
+            continue
+
+        for item in root.findall(".//item")[:20]:
+            if kr_budget["pushed"] >= 3 or kr_budget["ai"] >= 10:
+                return
+            if not parse_item_age_ok(item, now_kst, max_hours=MAX_RSS_AGE_HOURS, default_tz=KST):
+                continue
+            title = (item.findtext("title") or "").strip()
+            desc = clean_html_text(item.findtext("description") or "")
+            link = (item.findtext("link") or "").strip()
+            if not title:
+                continue
+            evaluate_kr_item(press_name, title, desc, link, seen_list, seen_set, logs, now_kst, stats, kr_budget)
 
 
 def check_fed_monetary(seen_list, seen_set, logs):
@@ -691,80 +862,6 @@ def check_fed_monetary(seen_list, seen_set, logs):
             )
 
 
-def fetch_yahoo_accurate_quote(symbol):
-    enc_sym = urllib.parse.quote(symbol)
-    headers = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"}
-
-    url_intraday = f"https://query1.finance.yahoo.com/v8/finance/chart/{enc_sym}?interval=5m&range=1d&includePrePost=true"
-    req_in = urllib.request.Request(url_intraday, headers=headers)
-    with urllib.request.urlopen(req_in, timeout=10) as resp:
-        data_in = json.loads(resp.read().decode("utf-8"))
-    res_in = data_in["chart"]["result"][0]
-    meta_in = res_in.get("meta", {})
-    closes_in = [
-        c for c in res_in.get("indicators", {}).get("quote", [{}])[0].get("close", [])
-        if c is not None
-    ]
-    live_price = closes_in[-1] if closes_in else meta_in.get("regularMarketPrice")
-
-    url_daily = f"https://query1.finance.yahoo.com/v8/finance/chart/{enc_sym}?interval=1d&range=5d"
-    req_d = urllib.request.Request(url_daily, headers=headers)
-    with urllib.request.urlopen(req_d, timeout=10) as resp:
-        data_d = json.loads(resp.read().decode("utf-8"))
-    res_d = data_d["chart"]["result"][0]
-    daily_closes = [
-        c for c in res_d.get("indicators", {}).get("quote", [{}])[0].get("close", [])
-        if c is not None
-    ]
-    reg_state = meta_in.get("marketState", "")
-    if reg_state == "REGULAR" and len(daily_closes) >= 2:
-        prev_close = daily_closes[-2]
-    elif daily_closes:
-        prev_close = daily_closes[-1]
-    else:
-        prev_close = meta_in.get("previousClose") or meta_in.get("chartPreviousClose")
-
-    if not live_price or not prev_close:
-        return None, None
-    return float(live_price), float(prev_close)
-
-
-def check_market_shock(seen_list, seen_set, logs, now_kst):
-    day_key = now_kst.strftime("%Y%m%d")
-    watch_targets = [
-        ("NQ=F", "나스닥100선물", 1.2, 0.8),
-        ("NVDA", "엔비디아", 3.0, 2.0),
-        ("MU", "마이크론", 3.5, 2.0),
-        ("AVGO", "브로드컴", 3.5, 2.0),
-        ("KRW=X", "원/달러환율", 0.8, 0.5),
-    ]
-    for sym, label, base_th, step in watch_targets:
-        try:
-            last_p, prev_p = fetch_yahoo_accurate_quote(sym)
-            if last_p is None:
-                continue
-            pct = ((last_p - prev_p) / prev_p) * 100.0
-            if abs(pct) < base_th:
-                continue
-            tier = int((abs(pct) - base_th) // step) + 1
-            direction = "UP" if pct > 0 else "DN"
-            uid = f"SHOCK:{day_key}:{sym}:{direction}:{tier}"
-            if uid in seen_set:
-                continue
-            mark_seen(uid, seen_list, seen_set)
-            headline = f"{label} ({sym}) {pct:+.2f}% 급변 (현재 {last_p:,.2f} / 직전종가 {prev_p:,.2f})"
-            push_ntfy(
-                title=f"[시세급변] {sym}",
-                body=headline,
-                link=f"https://finance.yahoo.com/quote/{urllib.parse.quote(sym)}",
-                priority="5",
-                tags="warning",
-                logs=logs,
-            )
-        except Exception:
-            continue
-
-
 if __name__ == "__main__":
     is_test = os.environ.get("TEST_PING", "") == "true"
     now_kst = datetime.now(KST)
@@ -772,22 +869,23 @@ if __name__ == "__main__":
     logs_list = load_log()
     stats = {"scanned": 0, "ai_calls": 0, "pushed": 0, "last_err": ""}
 
-    check_market_shock(seen_list, seen_set, logs_list, now_kst)
+    check_krx_intraday_drawdown(seen_list, seen_set, logs_list, now_kst)
+    check_global_market_shock(seen_list, seen_set, logs_list, now_kst)
     check_sec_edgar(seen_list, seen_set, logs_list, now_kst)
     check_dart(seen_list, seen_set, logs_list, now_kst)
     check_kind(seen_list, seen_set, logs_list)
-    check_kr_all_majors(seen_list, seen_set, logs_list, now_kst, stats)
     check_us_primary_rss(seen_list, seen_set, logs_list, now_kst, stats)
+    check_kr_all_majors(seen_list, seen_set, logs_list, now_kst, stats)
     check_fed_monetary(seen_list, seen_set, logs_list)
 
     save_seen(seen_list)
     save_log(logs_list)
 
     if is_test:
-        err_note = f"\n참고: {stats['last_err']}" if stats["last_err"] else ""
+        err_note = f"\n오류참고: {stats['last_err']}" if stats["last_err"] else "\nAI 엔진(3.5-flash-lite) 오류 0건"
         push_ntfy(
-            title="[K-Semi Radar v5.1] 실전 스캔 리포트",
-            body=f"신규 확인 {stats['scanned']}건 → AI 심사 {stats['ai_calls']}건 → 알짜 발송 {stats['pushed']}건 완료{err_note}",
+            title="[K-Semi Radar v6.0] 전방수요·고점급락 경보 가동",
+            body=f"스캔 {stats['scanned']}건 → AI심사 {stats['ai_calls']}건 → 발송 {stats['pushed']}건{err_note}",
             link="https://ntfy.sh",
             priority="5",
             tags="white_check_mark",
