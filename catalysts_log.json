@@ -1,19 +1,5 @@
 [
   {
-    "time_kst": "2026-12-03 04:04:39",
-    "source": "[영문1차속보] US의회·정부원문",
-    "headline": "Barrasso Urges Stronger Safeguards to Protect America’s AI Advantage",
-    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQ1BWRmZSWDcwdlpjb3JWVHhDY3dLZFI5dDhUSk9vdjJTU0R1bVhsRGZIREJONHYyMHNwby1mRXdIVDVWREFBb19zN2M0NzUxTTdrdzhsTDRFRjB2YUlyWXRWLUt4am1JYVdvVDNreWo0MFE1MDVES1F3Vi1rd0RrYjNvbHNyYThoWkhSZ3N5NmtfenFSNTUyV2lEOVoxY1h3a0E?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-03 04:04:39",
-    "source": "[영문1차속보] US의회·정부원문",
-    "headline": "Mace Opens Hearing on Detecting and Preventing AI-Enabled Cyber Incidents",
-    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORnVGVnY0b3BJN0V2THJMTC1EM1hOZWdtX2xqZW5FSTk5a2NES1gtdkNlWVkxVkRzUU9BWjRMM1lucGlhdmxkT2NFWlctSTc2RGFVdGlYRWZoS2owQzgwU3U0ZWtXV3JDVFlWbmtVcVNvdnVrZ21STlVHUm1vSFpXaktienZiZzJqTUdNMEpTNGNDdjQtc3Naam9RMjIydVAwNHFQcGtTMEZSeTBYdjZR?oc=5",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-03 04:04:40",
     "source": "[영문1차속보] US반도체·규제속보",
     "headline": "Trump and Jensen Huang considering joint appearance following week of congressional scrutiny",
@@ -2797,6 +2783,20 @@
     "source": "[업황기업·악재] CNBC",
     "headline": "IDCA CEO는 데이터센터의 가장 큰 위험이 짧은 수명이라고 진단했으며, 이는 관련 인프라 및 반도체 수요에 변동성을 줄 수 있습니다.",
     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPOG5fNHBGYTYzYU5JS3JoTlYtbEtrNlp5LUgyWnF2cnloaDhJWVdBeXVWWWJvTnNIRTRxTmtpNm9GTnBwbFhOclltdExkRG5wUGdfYjg4RkdnZmY5aHVFTWtlZVRpa2VHb1Jkd1hqRF9XaXdqMnFGZkZjcWJSbzA2b05vMVdFTWVZUVlEVmdtbGdfcld5R3JPTlBUcmhQZlpIYlEzTmZXLTRxNWlTbXdwNA?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-04 16:40:55",
+    "source": "[업황기업·악재] Bloomberg.com",
+    "headline": "AI 수익성 우려로 글로벌 증시가 하락세를 보이며 반도체 업종에도 투자 심리 위축 요인으로 작용하고 있습니다.",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWWNya1Q2QnhYYTBSbXZDYzgwQzA4YktTaktBSEQ2WEhsUEFMRGs0ZGcxRWhudzVvZ0NBeE1Pa1hhMnNlMzBUXzdVQUJFRXBab1E5TU1XSHVmVDdPRFFtSFdOUzhBaXotQ2lEVUJKZ1E1Mm04WkF0bnR1SC1WMURkZ3RVT0U2Q2NmYURIVjJSQU50Tm9Z?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-04 16:41:00",
+    "source": "[매크로통상·중립팩트] Bloomberg.com",
+    "headline": "공급 과잉 전망과 완화 기대감으로 유가가 하락세를 보이고 있습니다.",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQOGpOOGxqVU5ZY2o1aW1kX1Jzd25TeWR3a3hpVF9EejZCbS02WmZ6WDNab3YzV2xlNjRtUUpBNDVRcDd0X3N1aXRidDdXWllLN1liQ0VZVk9mbFAzLXppa0hsam1zaklRWEJJVi0waWFjUmpjdUQ2OXlOXzF2Qk5ONDhUQ2w0TjlqUmxlRkNkV0EwTTZhME4yMzJmX0ZUaHJRMVE?oc=5",
     "priority": 5
   }
 ]
