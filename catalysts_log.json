@@ -2,27 +2,6 @@
   {
     "time_kst": "2026-12-03 00:15:38",
     "source": "[Fed 통화정책]",
-    "headline": "Minutes of the Federal Open Market Committee, October 27-28, 2026",
-    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261118a.htm",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-03 00:15:38",
-    "source": "[Fed 통화정책]",
-    "headline": "Federal Reserve announces revised tentative schedule of Federal Open Market Committee meetings in 2027",
-    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-03 00:15:38",
-    "source": "[Fed 통화정책]",
-    "headline": "Federal Reserve issues FOMC statement",
-    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-03 00:15:38",
-    "source": "[Fed 통화정책]",
     "headline": "Minutes of the Board's discount rate meetings on August 17, September 9, and September 16, 2026",
     "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261013a.htm",
     "priority": 5
@@ -2797,6 +2776,27 @@
     "source": "[업황기업·악재] SBS Biz",
     "headline": "[숏폼] 엔비디아 쪼개기? 엘리자베스 워런, 분할론 제기 모닝벨",
     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1TOGJKYTV2akYxakI5NWJ3TmFiSlJMdnRCUXY2ZU90OWRTSFNObnJsRVJPUkwtdVU1YV9FanVlN1gyNG4xWXBtaXpsWUpadmNqaEEw?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-04 10:35:29",
+    "source": "[매크로통상·호재] SBS 뉴스",
+    "headline": "S&P \"반도체 호황…한국 성장률, 올해 3.7%·내년 3% 전망\"",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPLS1hYk1peGZTajZickNOZGV5bzVCTXV3WHg3TVR6ZHpnOWRZZ1NZRHVCSUljbGJKSUVpWFV3b1BfMUFTcjY1amVCSXRkazh5bE1Pand0R0dJQVNCTWFIR3lQVnliWFhfVTJ1QjdMUmlaX1RwQ09mNDFJS3NORGYtdWJEMlRlQ3dSV3FYQ2pMWdIBZkFVX3lxTFBaWm1zdl9oSkdRVnlfSHdSYXR6a25uS18tUnRSTnBlRnYyaktSbExsSG12ZF9zZzd1NVBvUlAxWFlFWkpTbHRyS2tNTDkwUmVlZi1MclRLVUhDb3o0aTRKdy1Yc0ptQQ?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-04 10:35:46",
+    "source": "[업황기업·호재] 조선비즈",
+    "headline": "ST, AI 서버·자동차용 80V 전력 반도체 6종 출시… “중간 전압 시장 공략”",
+    "link": "https://biz.chosun.com/it-science/ict/2026/12/04/HCEFVXQ4JZHETOBMBHAV4U342Y/",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-04 10:35:56",
+    "source": "[매크로통상·호재] Bloomberg",
+    "headline": "미국 반도체 주가 강세의 영향으로 아시아 증시가 반도체 중심의 상승세를 기록할 것으로 전망됩니다.",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWWNya1Q2QnhYYTBSbXZDYzgwQzA4YktTaktBSEQ2WEhsUEFMRGs0ZGcxRWhudzVvZ0NBeE1Pa1hhMnNlMzBUXzdVQUJFRXBab1E5TU1XSHVmVDdPRFFtSFdOUzhBaXotQ2lEVUJKZ1E1Mm04WkF0bnR1SC1WMURkZ3RVT0U2Q2NmYURIVjJSQU50Tm9Z?oc=5",
     "priority": 5
   }
 ]
