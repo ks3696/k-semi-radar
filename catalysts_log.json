@@ -2,13 +2,6 @@
   {
     "time_kst": "2026-12-03 00:30:47",
     "source": "[Fed 통화정책]",
-    "headline": "Minutes of the Board's discount rate meetings on July 20 and July 29, 2026",
-    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260825a.htm",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-03 00:30:47",
-    "source": "[Fed 통화정책]",
     "headline": "Minutes of the Federal Open Market Committee, July 28–29, 2026",
     "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260819a.htm",
     "priority": 5
@@ -2797,6 +2790,13 @@
     "source": "[업황기업·악재] SBS Biz",
     "headline": "젠슨 황, 엔비디아칩 중국 밀반입 공개 인정…의혹 대부분 부인",
     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB5R1dMeDF6UXYwTmExMkIzZF9qMEQycVBwbHRwYTUxR1RIWnBMT0dHcWlDTEN1VXZEQ09kZ0xJLWRNVDNYUWFlSW5qM0tJMmVNYTU00gFYQVVfeXFMT20zZFpORWhHRlRUSW1iWXJ1M1Z5NVlqZUM3bkNkZURqVTdfTlFRc3pGQ2VBbEZSUFFpX2EzaG5DVzNSOFpqaENncDBHMkZRRkphWnk4OU0xRg?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-04 13:01:18",
+    "source": "[매크로통상·중립팩트] WSJ",
+    "headline": "엔화 약세 반전은 일본 자체의 정책적 움직임에 달려있다고 월스트리트저널이 보도했다.",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOM1RKaDhXT3BsaVhvV3dsYklFcl80MmZsMHVncjdRa0FDaWVuanFNX3dOdnJZYUdXTnN3XzhYRWFoYWh4M3lWc2dtWDRhMVR5cE40bUJ2bFBlODNYUVVxVGN2VTl1eW9rcElkN0ZIWUhCSHZHOFlRQ0dVQ1oyYnhrRWgtcngzTmtEcWxrN21lUDF0dS1qeUE?oc=5",
     "priority": 5
   }
 ]
