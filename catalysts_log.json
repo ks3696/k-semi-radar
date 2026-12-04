@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-03 00:30:47",
-    "source": "[Fed 통화정책]",
-    "headline": "Minutes of the Federal Open Market Committee, July 28–29, 2026",
-    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260819a.htm",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-03 00:30:48",
     "source": "[Fed 통화정책]",
     "headline": "Federal Reserve issues FOMC statement",
@@ -2797,6 +2790,13 @@
     "source": "[매크로통상·중립팩트] WSJ",
     "headline": "엔화 약세 반전은 일본 자체의 정책적 움직임에 달려있다고 월스트리트저널이 보도했다.",
     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOM1RKaDhXT3BsaVhvV3dsYklFcl80MmZsMHVncjdRa0FDaWVuanFNX3dOdnJZYUdXTnN3XzhYRWFoYWh4M3lWc2dtWDRhMVR5cE40bUJ2bFBlODNYUVVxVGN2VTl1eW9rcElkN0ZIWUhCSHZHOFlRQ0dVQ1oyYnhrRWgtcngzTmtEcWxrN21lUDF0dS1qeUE?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-04 13:10:46",
+    "source": "[매크로통상·악재] 연합국제",
+    "headline": "노무라 \"美규제에 中 AI칩 지출 '年26조원' 내수로 전환 가능성\"",
+    "link": "https://www.yna.co.kr/view/AKR20261204085400089",
     "priority": 5
   }
 ]
