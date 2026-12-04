@@ -415,7 +415,6 @@ def ai_strict_gate(source, headline, snippet="", recent_headlines=None, now_kst=
                 return "BLOCK", "", "", model_name
             return "PASS", f"[{tag}·{impact}]", ko_sum, model_name
         except urllib.error.HTTPError as e:
-            err_detail = e.read().decode("utf-8", errors="replace")
             last_err = f"{model_name} HTTP {e.code}"
             continue
         except Exception as e:
@@ -482,6 +481,8 @@ def check_krx_intraday_drawdown(seen_list, seen_set, logs, now_kst):
         ("INDEX", "KOSPI", "코스피", 1.2, 0.8, "https://m.stock.naver.com/domestic/index/KOSPI/total"),
         ("STOCK", "000660", "SK하이닉스", 2.5, 1.5, "https://m.stock.naver.com/domestic/stock/000660/total"),
         ("STOCK", "005930", "삼성전자", 2.5, 1.5, "https://m.stock.naver.com/domestic/stock/005930/total"),
+        ("STOCK", "0193T0", "KODEX 하이닉스2배(0193T0)", 4.5, 2.5, "https://m.stock.naver.com/domestic/stock/0193T0/total"),
+        ("STOCK", "488080", "TIGER 반도체TOP10레버(488080)", 4.5, 2.5, "https://m.stock.naver.com/domestic/stock/488080/total"),
     ]
     for kind, code, label, base_drop, step_drop, page_url in targets:
         api_url = (
@@ -507,9 +508,10 @@ def check_krx_intraday_drawdown(seen_list, seen_set, logs, now_kst):
             if uid in seen_set:
                 continue
             mark_seen(uid, seen_list, seen_set)
+            fmt = ",.2f" if kind == "INDEX" else ",.0f"
             msg = (
                 f"{label} 당일고점 대비 {drop_from_high:.2f}% 급전직하 "
-                f"(현재 {cur_p:,.2f} / 장중고점 {high_p:,.2f} / 전일대비 {chg_pct:+.2f}%)"
+                f"(현재 {format(cur_p, fmt)} / 장중고점 {format(high_p, fmt)} / 전일대비 {chg_pct:+.2f}%)"
             )
             push_ntfy(
                 title=f"[장중급락 경보] {label}",
@@ -689,7 +691,7 @@ def check_kind(seen_list, seen_set, logs, now_kst):
 def check_sec_edgar(seen_list, seen_set, logs, now_kst):
     min_date = (now_kst.astimezone(UTC) - timedelta(days=1)).strftime("%Y-%m-%d")
     headers = {
-        "User-Agent": "KSemiRadar/6.1 (alert@ksemiradar.org)",
+        "User-Agent": "KSemiRadar/6.2 (alert@ksemiradar.org)",
         "Accept": "application/json",
     }
     for ticker, cik in SEC_CIKS.items():
@@ -756,7 +758,7 @@ def check_us_primary_rss(seen_list, seen_set, logs, now_kst, stats):
             raw_title = (item.findtext("title") or "").strip()
             title = raw_title.rsplit(" - ", 1)[0].strip() if " - " in raw_title else raw_title
             desc = clean_html_text(item.findtext("description") or "")
-            uid = f"US61:{title}"
+            uid = f"US62:{title}"
             if uid in seen_set:
                 continue
             stats["scanned"] += 1
@@ -788,7 +790,7 @@ def check_us_primary_rss(seen_list, seen_set, logs, now_kst, stats):
 
 
 def evaluate_kr_item(press_label, title, desc, link, seen_list, seen_set, logs, now_kst, stats, kr_budget):
-    uid = f"KR61:{title}"
+    uid = f"KR62:{title}"
     if uid in seen_set:
         return
     if has_stale_url_date(link, now_kst):
@@ -924,9 +926,9 @@ if __name__ == "__main__":
     save_log(logs_list)
 
     if is_test:
-        err_note = f"\n오류참고: {stats['last_err']}" if stats["last_err"] else "\nAI 3중 엔진(3.5-lite/3.6-flash/3.1-lite) 오류 0건"
+        err_note = f"\n오류참고: {stats['last_err']}" if stats["last_err"] else "\nAI 3중 엔진 오류 0건 · 0193T0/488080 장중감시 탑재"
         push_ntfy(
-            title="[K-Semi Radar v6.1] 구기사 차단·3중 AI 개통",
+            title="[K-Semi Radar v6.2] 레버리지2종·고점급락 감시 완료",
             body=f"스캔 {stats['scanned']}건 → AI심사 {stats['ai_calls']}건 → 발송 {stats['pushed']}건{err_note}",
             link="https://ntfy.sh",
             priority="5",
