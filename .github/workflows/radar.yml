@@ -8,31 +8,30 @@ on:
   workflow_dispatch:
     inputs:
       test_ping:
-        description: 'Send test ping notification'
+        description: "Send test notification (true/false)"
         required: false
-        default: 'true'
-
-concurrency:
-  group: k-semi-radar-run
-  cancel-in-progress: false
+        default: "true"
+  repository_dispatch:
+    types: [ping-radar]
 
 permissions:
   contents: write
 
+concurrency:
+  group: k-semi-radar-main
+  cancel-in-progress: false
+
 jobs:
-  radar:
+  scan:
     runs-on: ubuntu-latest
     timeout-minutes: 5
+    env:
+      FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: "true"
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Set up Python
-        uses: actions/setup-python@v5
-        with:
-          python-version: '3.11'
-
-      - name: Run Radar
+      - name: Run Catalyst Radar
         env:
           DART_API_KEY: ${{ secrets.DART_API_KEY }}
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
