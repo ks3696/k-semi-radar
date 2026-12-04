@@ -2,27 +2,6 @@
   {
     "time_kst": "2026-12-03 00:15:38",
     "source": "[Fed 통화정책]",
-    "headline": "Federal Reserve issues FOMC statement",
-    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260729a.htm",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-03 00:15:38",
-    "source": "[Fed 통화정책]",
-    "headline": "Minutes of the Board's discount rate meetings on June 8 and June 17, 2026",
-    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260714a.htm",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-03 00:15:38",
-    "source": "[Fed 통화정책]",
-    "headline": "Federal Reserve announces the leadership and objectives of its task forces to advance the conduct of monetary policy",
-    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260709a.htm",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-03 00:15:38",
-    "source": "[Fed 통화정책]",
     "headline": "Minutes of the Federal Open Market Committee, June 16-17, 2026",
     "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260708a.htm",
     "priority": 5
@@ -2797,6 +2776,27 @@
     "source": "[업황기업·악재] Bloomberg",
     "headline": "중국 AI 스타트업 미니맥스가 중국산 칩 구동에 특화된 신규 AI 모델을 공개하며 미국 제재 속 자립화 시도를 가속화함.",
     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQLV91MkUweTlUbW9OVTB4em1HTTBJdFJ1R1paaFlrS05vd2VaektBd1ZJMG4wanl0Sk4yV0dOdDZCaHA0T2VIWmh4eERVTmpqVG9OdWJBaGVUN3oyMWhxWTVsUV9pUUhnNk5CTFQ0SnJiMjVYRHRqTVBOcnM5SlFpYWJsckIwTUpaTFFDcDVqdjhCN1pVTjVISkFkd2x1cFZ5NEQ3Z2lxaXJhQUx6c0E?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-04 11:05:32",
+    "source": "[매크로통상·악재] 매일경제",
+    "headline": "젠슨 황 “앨리스 황과 사랑없는 성관계”…AI칩 中밀반입 공개인정",
+    "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1raUVsd1ZrdE1jWTczbFVYTzFyOUdXbTI4cUpUTTJtV3AxbXdyNUNSajQ3T0R4ZHlqOVdtdFBpUTZhLTh5QXc?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-04 11:05:34",
+    "source": "[매크로통상·중립팩트] 한국경제",
+    "headline": "젠슨 황, 미 의회에서 시험대에 오르다[이번주 WSJ]",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ZS2EwRWRlNTJjNktFOThtdG9WYXZsWUJaM3cwSjl3THQ0U3Y5ajVpc2lOb3hqbmZPMUg1QmIwUGxqQW5LVXd5dzBOclFScUZVMWZycW1ucVFUUQ?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-04 11:06:00",
+    "source": "[매크로통상·악재] Bloomberg",
+    "headline": "미 의회가 대중국 AI 반도체 수출 통제를 더욱 강화하는 법안 채택에 한 걸음 더 다가섰습니다.",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObHF0LVBzY0NUZGlXVTQyS3g0TS03UzE5bFdFNmdmSnRlZjZjRTg2NG9DUEtqZUR5SjR0U3BpNmUybzFqcTdrOWRBblItUUV1eEEySEtNV0t5a2MybmtRcWdDc1ZyR1RteGpyZlIzdk9sNk1aUVZMRURPOHdzeElmX0cwRlFxUG1Ic2ZuNVdpaGhaVVVmdjJXSkd2UG1XeElPX21QTjdsNm9vLWdJeldsNDRR?oc=5",
     "priority": 5
   }
 ]
