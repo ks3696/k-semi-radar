@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-03 00:45:38",
-    "source": "[Fed 통화정책]",
-    "headline": "Minutes of the Board's discount rate meetings on August 17, September 9, and September 16, 2026",
-    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261013a.htm",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-03 00:45:39",
     "source": "[Fed 통화정책]",
     "headline": "Minutes of the Federal Open Market Committee, September 15-16, 2026",
@@ -2797,6 +2790,13 @@
     "source": "[매크로통상·중립팩트] CNBC",
     "headline": "웰스파고는 2027년 하반기 미 달러화 약세로 아시아 통화가 지지를 받을 것으로 전망했습니다.",
     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcnhLbTl1Mm50anNpMmlDaDlwVkpBcWZGSFI4cXUtOHo0QWlHU0dTVy1kN1pDYkpleFpGVnNyT216T284M3BtRElxSkhhVUxfVGppdnRiWktHMXFGWUs4S25WWGNiYjJHOTREU3ZEVjNUT05ZdzZqR3ZjZ3RVSjgzMUhOVnBBVTVUMC1CeDRpeWFaYkpCSEMyQXFmTEpmSVYwYlJJdzZtTjd4WEFaLUV6Xw?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-04 14:50:39",
+    "source": "[매크로통상·중립팩트] 연합산업",
+    "headline": "수출 1조달러 유공자에 628점 포상…삼전닉스 부사장 금탑훈장(종합)",
+    "link": "https://www.yna.co.kr/view/AKR20261204040651003",
     "priority": 5
   }
 ]
