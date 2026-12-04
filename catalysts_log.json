@@ -2,27 +2,6 @@
   {
     "time_kst": "2026-12-03 00:45:38",
     "source": "[Fed 통화정책]",
-    "headline": "Minutes of the Federal Open Market Committee, October 27-28, 2026",
-    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261118a.htm",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-03 00:45:38",
-    "source": "[Fed 통화정책]",
-    "headline": "Federal Reserve announces revised tentative schedule of Federal Open Market Committee meetings in 2027",
-    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-03 00:45:38",
-    "source": "[Fed 통화정책]",
-    "headline": "Federal Reserve issues FOMC statement",
-    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-03 00:45:38",
-    "source": "[Fed 통화정책]",
     "headline": "Minutes of the Board's discount rate meetings on August 17, September 9, and September 16, 2026",
     "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261013a.htm",
     "priority": 5
@@ -2797,6 +2776,27 @@
     "source": "[매크로통상·중립팩트] CNBC",
     "headline": "미 연준의 금리 인하 기대감이 2027년 2분기까지 엔화 환율에 영향을 미칠 것이라는 전망이 제기되었습니다.",
     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPaGV1akU1dk5vY2hmZFBPSDVabzFBYW52VG80UGwwTnRxbnZWVGNVVVFDTUUxNURUaDhhQWcxdmpmbkJRQTNSSEhUcjdGLU9qQ0NCdVlpbWNJdXQ0b0lSRzJYUXQwTkJRdTRtRHpQWnlJNFdMUTJTQTJDb0VVZWI2ZTBBdkpJNnZlV3J2YzBtLXprR2FtS3JIMDdpTll5c21wZEx4djZsc1RxY3o4Q0lIdg?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-04 14:45:41",
+    "source": "[업황기업·중립팩트] 매경속보",
+    "headline": "HBM 반격 이끈 ‘설계통’…진짜 시험대 아직 [CEO 라운지]",
+    "link": "https://www.mk.co.kr/news/business/12226154",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-04 14:45:48",
+    "source": "[매크로통상·악재] Bloomberg.com",
+    "headline": "인도 중앙은행이 예상치보다 큰 폭인 0.5%포인트 금리 인상을 단행했습니다.",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZS05N0Z1VUxhSXVqMFRVczZLRHpVRUFEM0U2eGJfYVI0bnZpeHpvdGFsZmV4NkRCQ010WG1YY2pJdnFCSjlxV3hOcEVWNnVNQjVyNnZ5dzdqR3VNeURlcV9JVHhoZ3E5S3NpQ29mNnJMekFCeUxOenh0OWVadTBrSXc3eFlOY0VZQnFhMVAweENFWXctTXJ1aFFfdnpDXzdZZ2ZLMHNWOWpTRTVl?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-04 14:45:49",
+    "source": "[매크로통상·중립팩트] CNBC",
+    "headline": "웰스파고는 2027년 하반기 미 달러화 약세로 아시아 통화가 지지를 받을 것으로 전망했습니다.",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcnhLbTl1Mm50anNpMmlDaDlwVkpBcWZGSFI4cXUtOHo0QWlHU0dTVy1kN1pDYkpleFpGVnNyT216T284M3BtRElxSkhhVUxfVGppdnRiWktHMXFGWUs4S25WWGNiYjJHOTREU3ZEVjNUT05ZdzZqR3ZjZ3RVSjgzMUhOVnBBVTVUMC1CeDRpeWFaYkpCSEMyQXFmTEpmSVYwYlJJdzZtTjd4WEFaLUV6Xw?oc=5",
     "priority": 5
   }
 ]
