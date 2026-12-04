@@ -1,19 +1,5 @@
 [
   {
-    "time_kst": "2026-12-03 00:30:48",
-    "source": "[Fed 통화정책]",
-    "headline": "Federal Reserve issues FOMC statement",
-    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260617a.htm",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-03 00:45:29",
-    "source": "[시세급변 경보] NVDA",
-    "headline": "엔비디아(프리·본장·애프터) (NVDA) -3.78% 급변 (현재 150.51 / 기준 156.42)",
-    "link": "https://finance.yahoo.com/quote/NVDA",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-03 00:45:30",
     "source": "[금리경보] US 10Y",
     "headline": "미 10년물 국채금리 5.07% (+1.2bp) 경계선 도달",
@@ -2797,6 +2783,20 @@
     "source": "[시세급변] NQ=F",
     "headline": "나스닥100선물 (NQ=F) -1.85% 급변 (현재 27,145.00 / 직전종가 27,656.50)",
     "link": "https://finance.yahoo.com/quote/NQ%3DF",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-04 14:05:28",
+    "source": "[매크로통상·악재] 조선일보",
+    "headline": "\"엔비디아 AI 칩 中 거쳐 이란 군사용 활용돼\"",
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNUUFWRWVoQk11NXNEVV9yVlFxVzJEYnN2UlpGcXV4a3lIQUFzNWhLaWx4NjBHbEtkbHFOOVp5VkhrT25lcGwtcVFnTG8xUXBMTWxmZXg1RV9pU3NYTmFSNVpOY0hia0FXbjZUNDh3cFJrdHlYUXNtT3VxZ3N5ZEFMQkFKWQ?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-04 14:05:50",
+    "source": "[업황기업·악재] WSJ",
+    "headline": "엔비디아의 미 의회 증언 여파로 아시아 증시가 하락세를 보이며 투자 심리가 위축되었습니다.",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNWNObzZJMTluRTBqM0hueUNScWRfaWxxY2VTeWhvWFNGcTJ6NEZEN25Qc2Vvd0x1S012QXBwM3liaENEWnd0VEhKal9NUGxjWlUwTHVuQUVtZWlRQ0E4OVB0Rk8wS2VFcFY1dUczOW9sMXNEY25oZHZLZXIySDNZV05jZUtzOE54eFpIWU16cmVaTl9fQ19ENWdCSENuUQ?oc=5",
     "priority": 5
   }
 ]
