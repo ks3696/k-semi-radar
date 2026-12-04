@@ -1,20 +1,6 @@
 [
   {
     "time_kst": "2026-12-03 03:08:44",
-    "source": "[영문1차속보] US의회·정부원문",
-    "headline": "Ranking Member Maxine Waters: “The Long, Terrible Night of the MAGA Economy Is Finally Ending… We Look Forward to a Future of Finance Where Affordability, Accessibility, and Accountability Are Put First.”",
-    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTVM4anVCcWRFS1h4ZndCbTdSTmVoTVlhbnJkYVJVaDRSRE1TRGFkbUhJTE0wOHpKdWxMczQwcUI3aHhJcXEyS3EtLTl5RmFDQjVuNHJCSTNyemdGYWJpTnZNLTFYS2w3N3RIUmJSMjhVNHJlLXNnUGt1QlBzeDlXQl8xcjFnNGZPQ2UzLU5aRWhqZw?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-03 03:08:44",
-    "source": "[영문1차속보] US반도체·규제속보",
-    "headline": "Nvidia Chips to China: Timeline of What Trump Administration Officials Knew, and When They Knew It",
-    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOMXhkb1RhY0dCWUV0c2VzWTlfcXE1NEtnRXMtSDRLcmsyLUtoTjZDN3Rla0c5NHNrU3BvRUU4ZmhPeVFjamxCbnlZdmlfWnhYRjNaZ1BuRDJiME8wWFZYXzlKUHM1cElpNW1Bdy1WSkdaNGx1Zk1xcnlBSzZJbDhqeXlNaw?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-03 03:08:44",
     "source": "[영문1차속보] US반도체·규제속보",
     "headline": "Republicans are owning a rare break with Trump on Nvidia scandal",
     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1DR2FJTTd1M0lnSEdiV25RcE1kbVp1V3JWck9ud3Z2SHotRlFGYVpJSENIekFRTmZDTWZsT1FxTjQwQ3htRXRJZGR6dnJxQTVJdllmeXIzdnRsU0IzcXM4RFNKRjVZYnZEOXlpTF96Mk5DOWV4THBzS0xGeDE?oc=5",
@@ -2797,6 +2783,20 @@
     "source": "[업황기업·악재] 연합마켓",
     "headline": "TSMC 외국인 지분 20년만의 최저…美 칩규제 등 영향",
     "link": "https://www.yna.co.kr/view/AKR20261204118700009",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-04 15:55:38",
+    "source": "[업황기업·악재] 동아경제",
+    "headline": "‘오픈AI’ 쇼크에…코스피 5%대 급락 5200선 마감",
+    "link": "https://www.donga.com/news/Economy/article/all/20261204/135144024/1",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-04 15:55:42",
+    "source": "[매크로통상·악재] WSJ",
+    "headline": "암호화폐 폭락과 맞물려 AI 관련 우려가 재부각되면서 아시아 증시가 하락세를 보였다.",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNWNObzZJMTluRTBqM0hueUNScWRfaWxxY2VTeWhvWFNGcTJ6NEZEN25Qc2Vvd0x1S012QXBwM3liaENEWnd0VEhKal9NUGxjWlUwTHVuQUVtZWlRQ0E4OVB0Rk8wS2VFcFY1dUczOW9sMXNEY25oZHZLZXIySDNZV05jZUtzOE54eFpIWU16cmVaTl9fQ19ENWdCSENuUQ?oc=5",
     "priority": 5
   }
 ]
