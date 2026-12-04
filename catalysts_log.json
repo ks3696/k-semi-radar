@@ -2,13 +2,6 @@
   {
     "time_kst": "2026-12-03 00:30:47",
     "source": "[Fed 통화정책]",
-    "headline": "Federal Reserve Board and Federal Open Market Committee release economic projections from the September 15-16 FOMC meeting",
-    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916b.htm",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-03 00:30:47",
-    "source": "[Fed 통화정책]",
     "headline": "Minutes of the Board's discount rate meetings on July 20 and July 29, 2026",
     "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260825a.htm",
     "priority": 5
@@ -2797,6 +2790,13 @@
     "source": "[매크로통상·호재] Bloomberg.com",
     "headline": "원/달러 환율이 달러 강세에도 불구하고 2년 내 최고 수준으로 상승하며 원화 강세를 기록했습니다.",
     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQzZya1NwOVJycFNEZ1VpM2h4a3lLYl83bHVwT01NcG90YV9POTBKN0FuSER2N2tIUUhTTVl3b2xnNWE2OGVVVmxzb2dNVXVxSy1nOEtrTUF5eU0zYVczRGhxWjYzWVhNRVhwU0dXRFpjWHhVOWtTeDJDelZyNURZYndvcVFtR3RTYzMwaXFZYUpkSEFUM0t4NUJEN09wc0hmSlR3bjVMNHVmZHIwbUNabg?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-04 12:45:34",
+    "source": "[업황기업·악재] SBS Biz",
+    "headline": "젠슨 황, 엔비디아칩 중국 밀반입 공개 인정…의혹 대부분 부인",
+    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB5R1dMeDF6UXYwTmExMkIzZF9qMEQycVBwbHRwYTUxR1RIWnBMT0dHcWlDTEN1VXZEQ09kZ0xJLWRNVDNYUWFlSW5qM0tJMmVNYTU00gFYQVVfeXFMT20zZFpORWhHRlRUSW1iWXJ1M1Z5NVlqZUM3bkNkZURqVTdfTlFRc3pGQ2VBbEZSUFFpX2EzaG5DVzNSOFpqaENncDBHMkZRRkphWnk4OU0xRg?oc=5",
     "priority": 5
   }
 ]
