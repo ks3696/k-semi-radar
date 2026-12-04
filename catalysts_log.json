@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-03 01:47:02",
-    "source": "[촉매 속보] 미의회·통제·반도체",
-    "headline": "엔비디아 사태 미 행정부로 번지나⋯러트닉 청문회 일정 재조정",
-    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE16a2dqbkxEOTJDbDlfM0FyM08yVVBYUkRFc3o5S09BMWF1c2hfaG54N0NYLVNWX0VRbFpQVndLQ3JkeWZ2TkQ3VEtYUzk3S1J5Z2luZ2o3NUI?oc=5",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-03 02:03:06",
     "source": "[촉매 속보] 미의회·통제·반도체",
     "headline": "러트닉 美 상무장관, 17일 상원 은행위 선서 조사…엔비디아 대중 수출통제 추궁",
@@ -2797,6 +2790,13 @@
     "source": "[매크로통상·악재] 연합마켓",
     "headline": "\"美의회, 국방수권법에 칩규제 3법 넣기로 의견 접근\"",
     "link": "https://www.yna.co.kr/view/AKR20261204112200009",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-04 15:20:49",
+    "source": "[매크로통상·악재] Reuters",
+    "headline": "AI 관련 우려가 다시 부각되면서 글로벌 증시가 하락세를 보였다.",
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNeklocFRRaDlZUFI2VEVGNDNEallYUWEyMGQ5ZXRqd1hrWWlNUEEyYVlpdDduXzJZRFozQ2oyU0NiSm1Oa2Z5cE9ESXNYel9zSUFQSm8zN0lRV1pNb1A0aExQWXVaX0NRd0hJLXdQVXNlNTlkQ0JmdkNNZndZSlJBTkhPNA?oc=5",
     "priority": 5
   }
 ]
