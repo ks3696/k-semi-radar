@@ -2,13 +2,6 @@
   {
     "time_kst": "2026-12-03 00:30:48",
     "source": "[Fed 통화정책]",
-    "headline": "Federal Reserve issues FOMC statement",
-    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260729a.htm",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-03 00:30:48",
-    "source": "[Fed 통화정책]",
     "headline": "Minutes of the Board's discount rate meetings on June 8 and June 17, 2026",
     "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260714a.htm",
     "priority": 5
@@ -2797,6 +2790,13 @@
     "source": "[매크로통상·악재] 연합국제",
     "headline": "노무라 \"美규제에 中 AI칩 지출 '年26조원' 내수로 전환 가능성\"",
     "link": "https://www.yna.co.kr/view/AKR20261204085400089",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-04 13:15:51",
+    "source": "[매크로통상·중립팩트] Reuters",
+    "headline": "엔비디아 변호인에 따르면 중국 테크 기업들이 미 정부의 AI 칩 판매 규제 가이드라인 초안에 피드백을 제공했습니다.",
+    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxONElxajVGUFNITVIyUWQ1OU1keDlGMjZEY0dGa09sNVJ2LUd6b2gySDh3UWpDZVFmYjlqbGxtSzhrR0FaWDcwd2lnZllfMzMtc244MDZXMm8zS3ZWQjVILXdoRXhNSWdkWlZteVAzUEFzTS1MUzh6b2JQYklydGx5MXpBaUZLUXdsQkZETnMwaUpHQTVXWEpqcnh2Njl4dVhNYjJRRmtwd0hMUTRRM3hSS0Z2aWJVekNsbDBtTEx0ZUcwajBKZDdyV2plWlo?oc=5",
     "priority": 5
   }
 ]
