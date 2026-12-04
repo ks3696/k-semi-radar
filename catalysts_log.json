@@ -2,13 +2,6 @@
   {
     "time_kst": "2026-12-03 03:08:44",
     "source": "[영문1차속보] US의회·정부원문",
-    "headline": "CRSRA Application Guide",
-    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE83ZGJvYzFkLUtNMFl3QVdnR1pqcmwwdDNnc2dkbVVhRmt4OVJCcnhXM0VodXRuNWVUanBmNkRFUFRBWkZ0am1IWGt6UVJKbHdtV2dCcm5nQjl2QXdGLURlTA?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-03 03:08:44",
-    "source": "[영문1차속보] US의회·정부원문",
     "headline": "Ranking Member Maxine Waters: “The Long, Terrible Night of the MAGA Economy Is Finally Ending… We Look Forward to a Future of Finance Where Affordability, Accessibility, and Accountability Are Put First.”",
     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTVM4anVCcWRFS1h4ZndCbTdSTmVoTVlhbnJkYVJVaDRSRE1TRGFkbUhJTE0wOHpKdWxMczQwcUI3aHhJcXEyS3EtLTl5RmFDQjVuNHJCSTNyemdGYWJpTnZNLTFYS2w3N3RIUmJSMjhVNHJlLXNnUGt1QlBzeDlXQl8xcjFnNGZPQ2UzLU5aRWhqZw?oc=5",
     "priority": 5
@@ -2797,6 +2790,13 @@
     "source": "[매크로통상·중립팩트] 조선비즈",
     "headline": "[속보] 원·달러 환율, 1.4원 오른 1322.7원",
     "link": "https://biz.chosun.com/policy/policy_sub/2026/12/04/UFMVPGRVNVAM5PTAC3HE5OD5WY/",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-04 15:40:38",
+    "source": "[업황기업·악재] 연합마켓",
+    "headline": "TSMC 외국인 지분 20년만의 최저…美 칩규제 등 영향",
+    "link": "https://www.yna.co.kr/view/AKR20261204118700009",
     "priority": 5
   }
 ]
