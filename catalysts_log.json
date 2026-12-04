@@ -2,13 +2,6 @@
   {
     "time_kst": "2026-12-03 00:30:48",
     "source": "[Fed 통화정책]",
-    "headline": "Minutes of the Federal Open Market Committee, June 16-17, 2026",
-    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260708a.htm",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-03 00:30:48",
-    "source": "[Fed 통화정책]",
     "headline": "Federal Reserve issues FOMC statement",
     "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260617a.htm",
     "priority": 5
@@ -2797,6 +2790,13 @@
     "source": "[매크로통상·중립팩트] Bloomberg.com",
     "headline": "중국 국가대표 기금이 11월에 사상 최대 규모의 ETF를 매입했다고 블룸버그인텔리전스가 밝혔다.",
     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORFZ1MVdQVTd5M0JtcFR1dy1HdlAxZ1JmdE12eEJmZnpmcEVvYlUxaTZJcHliYkluTk5UMXRsamp3a21ja2xBdElkVzduUUhKc2lDUm1JZEY1VExycDZILUJUTDNpWEpqOFJyU2NWSU5JNTk0VnFfZExmZ3RRQUlqcXNhSXRITkkxd0g0eGRqNUNKdURuaF9vU29odEFmM0ZCVlA2b0VWVndaNkdjV2lrVw?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-04 14:00:45",
+    "source": "[시세급변] NQ=F",
+    "headline": "나스닥100선물 (NQ=F) -1.85% 급변 (현재 27,145.00 / 직전종가 27,656.50)",
+    "link": "https://finance.yahoo.com/quote/NQ%3DF",
     "priority": 5
   }
 ]
