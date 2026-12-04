@@ -1,950 +1,5 @@
 [
   {
-    "time_kst": "2026-12-03 07:24:29",
-    "source": "[인포스탁]",
-    "headline": "KOSPI 종합",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-03 07:24:29",
-    "source": "[인포스탁]",
-    "headline": "KOSDAQ 종합",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-03 07:24:29",
-    "source": "[인포스탁]",
-    "headline": "KOSPI200",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-03 07:24:29",
-    "source": "[인포스탁]",
-    "headline": "KOSPI200 야간선물",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-03 07:24:29",
-    "source": "[인포스탁]",
-    "headline": "MSCI KOREA ETF (EWY)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-03 07:24:29",
-    "source": "[인포스탁]",
-    "headline": "일본 NIKKEI 225",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-03 07:24:29",
-    "source": "[인포스탁]",
-    "headline": "중국 CSI 300",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-03 07:24:29",
-    "source": "[인포스탁]",
-    "headline": "DOW JONES",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-03 07:24:29",
-    "source": "[인포스탁]",
-    "headline": "NASDAQ 100",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-03 07:24:29",
-    "source": "[인포스탁]",
-    "headline": "필라델피아반도체",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-03 07:24:29",
-    "source": "[인포스탁]",
-    "headline": "유로스탁스 50",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-03 07:24:29",
-    "source": "[인포스탁]",
-    "headline": "영국 FTSE 100",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-03 07:24:29",
-    "source": "[인포스탁]",
-    "headline": "독일 DAX40",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-03 07:24:29",
-    "source": "[인포스탁]",
-    "headline": "프랑스 CAC40",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-03 07:24:29",
-    "source": "[인포스탁]",
-    "headline": "WTI(USD/배럴)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-03 07:24:29",
-    "source": "[인포스탁]",
-    "headline": "구리(USD/파운드)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-03 07:24:29",
-    "source": "[인포스탁]",
-    "headline": "금(USD/온스)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-03 07:24:29",
-    "source": "[인포스탁]",
-    "headline": "은(USD/온스)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-03 07:24:29",
-    "source": "[인포스탁]",
-    "headline": "韓 국고채 3년",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-03 07:24:29",
-    "source": "[인포스탁]",
-    "headline": "韓 국고채 10년",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-03 07:24:29",
-    "source": "[인포스탁]",
-    "headline": "美 국채 2년물",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-03 07:24:29",
-    "source": "[인포스탁]",
-    "headline": "美 국채 10년물",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-03 07:24:29",
-    "source": "[인포스탁]",
-    "headline": "비트코인(USD/BTC)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-03 07:24:29",
-    "source": "[인포스탁]",
-    "headline": "1. 개장 전 주요 이슈 점검 / 주요 뉴스 클리핑",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-03 07:24:29",
-    "source": "[인포스탁]",
-    "headline": "* 美 ADP 11월 민간고용 7만6천명 증가…시장 전망 하회",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-03 07:24:29",
-    "source": "[인포스탁]",
-    "headline": "* 트럼프-젠슨 황, 4일 TSMC 착공식 동반 참석 검토…상원 청문회가 변수",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-03 07:24:29",
-    "source": "[인포스탁]",
-    "headline": "* 트럼프 \"외국기업, 美서 공장 가동하면 관세 없을 것\"",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-03 07:24:29",
-    "source": "[인포스탁]",
-    "headline": "* WSJ \"트럼프·러트닉 주식회사…美혁신 해치는 국가자본주의\"",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-03 07:24:29",
-    "source": "[인포스탁]",
-    "headline": "* 美법무 \"반도체 불법 판매 여러 건 수사…엔비디아는 포함 안 돼\"",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-03 07:24:29",
-    "source": "[인포스탁]",
-    "headline": "* 美 상무장관, 17일 상원서 '엔비디아 대중 우회 수출' 비공개 증언",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-03 07:24:29",
-    "source": "[인포스탁]",
-    "headline": "* 젠슨 황 \"정부와 협력 중요…안전·보안 강화 위한 실질 조치 필요\"",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-03 07:24:29",
-    "source": "[인포스탁]",
-    "headline": "* 엔비디아 GTC 행사에 깜짝 등장한 젠슨 황…\"매우 기쁘다\"",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-03 07:24:29",
-    "source": "[인포스탁]",
-    "headline": "* 버핏 타계 이튿날 확대된 AI주 매도세…'인간 신뢰' 철학 재조명",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-03 07:24:29",
-    "source": "[인포스탁]",
-    "headline": "* 美-日 재무 수장, 3일 밤 온라인 회담…5개월 만 환율 공조 기대감",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-03 07:30:45",
-    "source": "[촉매 속보] 미의회·통제·반도체",
-    "headline": "[美특징주]상원 청문회 앞둔 젠슨 황에 의원들 비판 지속…엔비디아 3% 하락",
-    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNbkxLeEpuZHl3bVBoUmVxN2llMXdhRlJfNlhDQkFhLWpBcWcyX1EtTTFHQXFNX1VybnFLU2lwOGRlZzU4bG1WTG5RS2tpU0pPTnkyMWtNRDFpNGI4Q2piT2xWYk5DYXNybl9xRW5RakFRZ1hORmJZS3hsX1MzcjVVRA?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-03 08:00:47",
-    "source": "[영문1차속보] US의회·정부원문",
-    "headline": "Video: Ricketts Previews Jensen Huang Senate Hearing",
-    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWm01Z2JBZldtN0EtUTZLOFY0dmUxZUczMGgzOGRYVnJqcFIzTEhFRGVwaVJpOXgwTWFDQ2NhLWtvMDBHc1VtOHZDclllcFRNOTVkUkV6OGs0MDlzcFNUUWw3QmhNSXVDbWhVcFJYWFhLTDRJMGhIQjdqckVhc2M2Z3YzNzZVMmxxZTJSOXV4QzFTZHp5Skdmc2liT0pUTzcyYmZDOWc4MA?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-03 08:15:31",
-    "source": "[영문1차속보] US반도체·규제속보",
-    "headline": "On Trump and Nvidia, Rubio Walks a Delicate Line",
-    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4yOEFqNTB5SVNvYVlvOTIySGJ3TUthNXhoSEc0bk9QTVFXU2ZuTU9pOThYTEoxc3V0QnNtRjYxRjdELXFFWkIxTGNGdEx2VUNqcVUxQ2t1VGR5akh5aFFmbXVoVUVBMklmMS16cERUUlhKaDZtYkY1eDd3?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-03 08:15:38",
-    "source": "[촉매 속보] 미의회·통제·반도체",
-    "headline": "젠슨 황 청문회, '면죄부'될까...\"앨리스 황 中간첩이라 생각 안 했어\"",
-    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB2ZFNaR0VzZjJDal9TWnk5bVFzYUVGSlB3bGtHdzNpNkF0VDJYbG0tdmJRY2NLT0tmdm5jZHE4di1GMVcweV9VZTdQbXowaFZzUDJCU2tPUTVRSDFZUEJFbEpVaE1oSFpUTmpz0gFvQVVfeXFMTzluVVA1QjdtVkdLa1U1TU5mSnY3bG0tUkJWZXF6NWtjaDRERGtlYzdVaGVMZmhoamZDR2o4V3BYTFlMcERGdUtPZ00zUHRFbmdSWmJ1WXl6TFlkWkczSm0zOFBUMGtMcEtCd1M3cGNJ?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-03 08:30:39",
-    "source": "[영문1차속보] US의회·정부원문",
-    "headline": "Brown in AI Hearing: The American People Are Concerned About What AI Means for Their Future and We Need Stronger Protections for Workers and Communities",
-    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdU5iTmJVdGxtcmQtd3NoM2Jjb1pYb2oyUjNSaUloY3VrM0daeU5uNkVCQUphdDlNRU50R0FjSk92QVBNZGRsZ3habm9IZzByMW1HMnFqdnF2VG1SbXFFMzlIbGRTb3BldHR1eThPNWxGWXEzX2Q1OHl1RVlxMUVYdVNlOWJwamh5VmEzTHRLbzdiMVBXSEF6UThLcUxMU21FRE1EazI5NkttVldGWVY4aVQxbHg2ZVlFVGszRWxodjVYZw?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-03 08:30:46",
-    "source": "[촉매 속보] 미의회·통제·반도체",
-    "headline": "내일 젠슨 황 공개 청문회...민주당 \"시작에 불과, 모든 것 파헤칠 것\"",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE93Q01ESGg3Qm9IbTJLTkJyd090Y2N2TVZOcWNrZzNuOTJUMGdPbEczaWVLVGQzclBTMkhKbEpmck9zc2V4NGVOX2Q0UXJ5LUt0MU9rRW5UVXVsQXBjYmc?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-03 08:30:46",
-    "source": "[촉매 속보] 미의회·통제·반도체",
-    "headline": "젠슨 황, 美 의회 12시간 마라톤 청문회…“엔비디아 칩 中 우회 반출 인정”",
-    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBwLTFlZWFRR0xiaXBQSFFfYmdCOWJyWUpCU1c1VTFTYWNzemdpd2gtazg2Z3BtZHdyaE1uTXlmRHFHOURPeDRKV3FQLUF6Zw?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-03 08:30:47",
-    "source": "[촉매 속보] 미의회·통제·반도체",
-    "headline": "젠슨 황, 반도체 일부 중국 우회 반출 인정…트럼프 행정부 수출통제 책임론으로 확산(종합)",
-    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBRaGZDNERSTng0R0lNc2ZweWotYjZHT2tuSFQyOElNOHdMY2FfYThFMktKVGk2YnpJcE9kUWpfenpvaTFMVTVtZnk2di1JeEtKZU1iWWVMRDdab3ZCWV9pbQ?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-03 08:30:47",
-    "source": "[촉매 속보] 미의회·통제·반도체",
-    "headline": "'中 AI칩 밀반입' 논란에 칼 빼든 젠슨 황…법무책임자에 수출통제 맡긴다",
-    "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPam5GQ05SMjZtc1VFVXNRYV9VaHNPYzh1UHZuVEI4OFVZS0l5bzVZWURoZ0FXZEhnRVh0M1RwSTQteG1jd1IwenhoSXJNeUVyNjc4aFhPOVFMUHVsVWpPZHpzd2hZUWlxOHQzek9vaUZBNUJmcC1zM3NpTlpDZEpzMGEtOVlpYzRReEtTR2xOaHZrZzdjSTIzVFFhTDAxWEhnLU95ZHIyeDJZb0NPZm82b0xLSjlVc3FiYkNOYzJ2ZU9XM0FncnctSFAwcGJ5WHFqRjJ5a2NPRlItcXBmU0RSTHlNQVF1NDFkRFkxWldXdGI2MGVCSEd6Qw?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-03 08:30:47",
-    "source": "[촉매 속보] 반도체·자사주·실적",
-    "headline": "곽동신 한미반도체 회장, 100억원 규모 자사주 추가 매입",
-    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5MOFBiS2h0NWo1M1hqM1dxTC1uZ3laV1o3UTJwalU1NzFubzgtWEhBb0F2emI0MFpISjNJWFBoRkRlaXlYdTE3S3pKQndqZjdlMGR6RTdTZElsM3pvX0QtRVpKdVM?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-03 08:45:33",
-    "source": "[촉매 속보] 미의회·통제·반도체",
-    "headline": "[굿모닝 오늘의 증시] 젠슨 황 상원청문회 경계감↑ 'VIX 반토막' 상승 시그널?",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBLd0NVOFFaZXFxSm1MX2hjWFhmc2VWUTJtM2xwdHdQRE9xQ214Z0NLV0g2b3RkRTdPOUtjQ1dsSjFzWFp2c3FvcXRESFFUVEVwQk9FbHZDaEtfQUo3SmZMZTJOLU9EcjR5?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-03 08:45:34",
-    "source": "[촉매 속보] 미의회·통제·반도체",
-    "headline": "젠슨 황, 美의회 압박에 이틀 연속 의사당행…수출통제 논란 확산",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5wZFBLbEVkaEFqcW1jb0F6QWtYTWNkSmZRZ2F2OGEwY1VIWEFKcjNFeDZaX2M5cWtkWUlEQ1FZTERMazBDeDktYUc4X3JiNHZhWHNPQ3dOZFVJMnNjMGhwdWo4bG5UaWlf?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-03 09:00:53",
-    "source": "[촉매 속보] 미의회·통제·반도체",
-    "headline": "첫 청문회 ‘모르쇠’ 일관한 젠슨 황, 美 의회 여야 초당적 질타에 ‘사면초가’이틀 연속",
-    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA2TERHaDZvQl80S2pXMTBsQ0UzXzlhVHBZa1pDbVFaX2pyVVlmWGMwVFplRXVUcDZwaXp1b1dXY20ycEViWHFScWJsOUlxdVB3eG1lLQ?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-03 09:15:32",
-    "source": "[영문1차속보] US의회·정부원문",
-    "headline": "Crawford Requests NVIDIA’s Jensen Huang Appear for Classified Hearing Before House Intel Committee",
-    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOenNVTGtJTEU2OUp4NlpEUTJhWjlUa2ZXQzhvcHh5Vk13bUY1NndKd1E0dE10cnpxdjlka25FNWxCd3JfQ2ZRUzVtYldrOUxERm1GTGh6TmJKSW40dTFUYmRDTGlmSDFOYzdJeUVGT3ZBOExmVDFDU1NFNGNBMWJfSHRBSDBtLUtrd1BVMGpoOGd4ckl1RFU3eE5zaFc5aEY1ekFjWTN5bTBuQXhLMDZJYUpCQTB1MG9OSGxEMkFuSGIzTHROdmtUOWZaN1dNY21qd3hleFdMMA?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-03 09:15:33",
-    "source": "[영문1차속보] US의회·정부원문",
-    "headline": "Untitled",
-    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOeDJhbmJqOFM0SXdLUmRtdXE0Q1Z3eTFWaUFfSnNiZW5lcDJEZDNOSnRMNWZDYlhQNWhVeXF1QmZseXhsNjlvcEd6bV83dEJQYXJDUjNia3lyTkNmR0trZ0hwbGFrY3VNaF9SM3EtbEx6WWdGUEtybENqRWFjWXFMbFpGR3FuRUFOSm56VUlfQWxwU3BiS0RKckpjeXF3TU9yMlNvWjBTbm9saV9CaHFVQlUzbHhqUQ?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-03 09:15:33",
-    "source": "[영문1차속보] US의회·정부원문",
-    "headline": "OFFICE OF THE NATIONAL CYBER DIRECTOR NATIONAL SECURITY AGENCY CYBERSECURITY AND INFRASTRUCTURE SECURITY AGENCY FOR IMMEDIATE RE",
-    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNURoYjdIeTgxaXR1MTJFeUdpOExFR19Sb3hEc0trVDFsS01xOUh3WVZWendUcGFaU3U4TUxDeVVKR1NtTHRRanpHWUZYMEp6RUhyQjgwWUJBUU50TmZIM2VMU3FXRUNTZXdpOThHdkI1bUMtYTFqQXJBLTJDUE1MdGl0V3Y?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-03 09:15:38",
-    "source": "[촉매 속보] 미의회·통제·반도체",
-    "headline": "젠슨 황 청문회 후폭풍에 엔비디아 3%↓…다우는 7일 연속 올랐지만 나스닥은 하락",
-    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE12c1dGVmFxc2Z2amM5RlJGazdrMVFQcGRLd2RGLXRGYmh6WDdPSHhrUVgyYW1zMENCYlRtWk9tSHNRTjIySkxXYUJLSXl5SllGd0VEa09WQkJQY1pGYXRUN29UWkJYRVhDdWc?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-03 09:15:38",
-    "source": "[촉매 속보] 미의회·통제·반도체",
-    "headline": "젠슨 황, 美 청문회서 \"모른다\" 일관…여야 \"국가안보 의혹 외면\"",
-    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9XNVlkaC1XVktoVUJQTGNRejdXblM5NjRua19BM3BiR1pJcVI0TV9oMnZrazF6akd2TFZGRkIwQlhoYTRYdGtMRERxbU5CT0tNYXRJN0tjZmV0N3NKVUNxVFQwRFNRSG5RaWc?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-03 09:30:35",
-    "source": "[영문1차속보] US의회·정부원문",
-    "headline": "Congresswoman Sarah McBride (@congresswomansarahmcbride)",
-    "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxOWkVMUzUtTUo0SlF2MFRxOWl4eDZGalZMRzFVVmdqUm9uamVSM0dmOGZja3ZKVGFyS05aekZSTTRHOWpJQmlxa0xNblA3R0hTMFhXOV9SdVpveEV3aWJ1REppeE9ndVM2V2xGYUhhYlRpZ2NPMm9RbDRyaGJ4NmRLNndXUHp5YVJtQzNZcGlmVlF1Q1VEZkFSRDE5VjFianNTUzdFSnJhTXJGaWVleG0zR3BRcHVUVWdnVTBQNmFUcTBod25qUW1XWk81RDBLYnQ3QTBzRTdEV3ZQZjBMZTVjUTJPSjMyY1BvRXBSMjdfZ0RPY25RRmZBRW1jR25iUmpTSUhUMnNOWDhqdVNiQXNzSmJoTWtrd2hDTDJXZUN3QTVLWmw5enFj?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-03 09:45:39",
-    "source": "[촉매 속보] 미의회·통제·반도체",
-    "headline": "[뉴욕 브리핑] 젠슨황 청문회에 AI주 '흔들'…엔비디아 3% 하락",
-    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1lVTZqVGpseDE0Q1pHSzExNVZRYm5rc1dsNUlJOVFMSzNOTWhkWGI5TzhHZ250bmZzaDR5MUpJLUVsNDRfUldoZ2QxNXZReVpraDJValN3?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-03 09:45:39",
-    "source": "[촉매 속보] 미의회·통제·반도체",
-    "headline": "美하원 정보위, 젠슨 황에 9일 청문회 출석 요구",
-    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5RQlRyZlpuNG9ya05xOE9JWmREYTlyRzVLZ2U4a0J6ZnJIU0RVOUVBMlF3U1hQOWRGTjVMRktRaUswUHZaVDZpX3dBeDhHQ0R6OG93UkU5c0g5Z2xT?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-03 09:45:39",
-    "source": "[촉매 속보] 미의회·통제·반도체",
-    "headline": "청문회서 궁지 몰린 젠슨황…트럼프 ‘구원 카드’로 뒤집기?",
-    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBWNmxnME9wSWx1Z3RzcHJIT3psY2dBZEtMVEZUbDNpWGsxOWlWTkQyZlFSNkNRUDRLOXVPdFA1ZnpyTXk4N3F6a0o2QUFIZ2lkdFE?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-03 10:00:53",
-    "source": "[촉매 속보] 미의회·통제·반도체",
-    "headline": "젠슨 황, 엔비디아 행사에 깜짝 등장‥내일 청문회",
-    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB1UjNSWmdmUk5BcDU3TENMWl9qUlp5M0o1Y2NyazNMR3dudGM4amFHMDZfWFNvQURfYnQxU1QyVy1aNjhqeEd0dkRFQUxJbUdOM1hKMTJjQk1HVTh3WW1IdjlFbllHa2QzSWdaYXdicTRGQWsxOXV30gF3QVVfeXFMTi10bkJBWXd5VktUZE5ReWFfcnhSUm9PTWZWLVhxbWpFTnZkRVppYnptT3FkY1V3TXFNQnVUTUpZdm81MEdFSXJ2ekdXWWY1TkcyT1AwR2dieXIwaHNYcHB5WFJGN0FaQzZJcWVOV1BaeDZmT25NTG8?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-03 10:00:54",
-    "source": "[촉매 속보] 미의회·통제·반도체",
-    "headline": "\"19조 원어치 칩 유출도 모른다고?\"… 젠슨 황 청문회 '모르쇠' 증언에 미 의회 격분",
-    "link": "https://news.google.com/rss/articles/CBMisAJBVV95cUxPeEs1TmZLQnhGeVhFWE5vaWk1Ymdod3E3ZmlQbU9maHdPRnpOTjc3a2JNSHh4MUVPUG9JZFJzSjFMcjYwdjA5eS1keHRKS3FMVmJIb2xZQTR4QWlKeFJ5QjRRQ1V4dk1MYTAydVh2R0djZmVpOTRyWXZxU3RyMkZwNHplTVFqOG11Z085bVNxcUtqczl3TGxpNHR0WVVtZW5tTGM1aE9KdkdXUTBOeHJJSDJwVEFablBZWUIwR19FTGVlam12N2VZcWI5NVRhTWNzanVJSlF4c2s5bkNlTGlmZHFUeDZEYm5YN3htekYyUHVUN1UzZGpjbUY2V2llb1BLNTJnVmtMQ0QwclF1eDBsa0w4X0xPaGp6VldyQllEaVUxQ05hNFZsR1BGRklJNE1m?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-03 10:15:36",
-    "source": "[촉매 속보] 미의회·통제·반도체",
-    "headline": "\"칩 하나하나 수량 파악했다\"더니…젠슨 황, 청문회 답변과 모순",
-    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBSbzdJcnJXTDZ3eWRvNTVQMGlBWUNUQ3c5bGlvUXdWaTRqbm1ndjRQZWZFTG8wZjdBekxCakVWSDR4QWtpVVFPd1FhNkltNnZQR2JhbkFqOGFqWWI4eTA1Q9IBeEFVX3lxTFAtNElKa25JN2VwV2xTMEFqOWprUWxXa1lQTV9xZkh0bHpsNzNkNVh5RnBqeVdHcFN6bGhtS0szcFpwZ2l0QmdrWm10cjhRbDVxQUQ1U3lwdHZyeEZyUlQ5Szh3VVJ3cDMzWmQ2dVN5MUlyaTg5SjBpWg?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-03 10:15:36",
-    "source": "[촉매 속보] 미의회·통제·반도체",
-    "headline": "美법무부, 엔비디아에 소환장…“수사 대상 아닌 증인”",
-    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9fb2kyQWwxLW5IVldhWEZEQmR2UFRwTzgxUy1uMF9jUHJSQlk3TVlJdTdBWDhYNVA2V0xiQmRmNE0tRndYcmVSV2R2Xzd5M3dFTnN0dkppcThBeGFHQzR3YW9vZjkzN2c?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-03 10:30:38",
-    "source": "[영문1차속보] US의회·정부원문",
-    "headline": "ICYMI: Sen. Banks Joins Hammer and Nigel",
-    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVVpPX0IyMEo1YV9yUTUwSTQyT1NHcVppOExoNXN3VG9YbDJQMnZFQTJLZF93a0s5SmpKcS1xTWdzczFDT3hoTjNmbTBDclcyUzFUSmtiMTJYNUo0ZExqUk9QRjRKODRCYUFKMWFyQy1oMF9xNTlvQmpqQ2VjVko2cG5MT3QtZy1BMVJxdXpGcDVKUQ?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-03 10:30:38",
-    "source": "[영문1차속보] US의회·정부원문",
-    "headline": "Moolenaar: NVIDIA’s Top Lawyer Deepens National Security Concerns",
-    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRjlOdHBYckU2VEI4dmNEdHhRdGNVMFAtVUlmbF9BVDFpMTZwS1JlQm5YT3d2djVpd096MlpBMHF3LVhiczVvaDFQTEU4dnVmYW15bVNTZklranROVDZpdEhHc0VjY2pjeGs3dlR3OUFYaUlVMUVxQmkzMDA0UWh1QWVOZlJwZ1NsbE9QQTlCRFY3ZmVSWmloeGRrTGpkZ1dlRENGSS1KSHR1MjhsN3BUMk1sWEg5Q1pOOHd2RzFMSGJKQQ?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-03 10:30:44",
-    "source": "[촉매 속보] 미의회·통제·반도체",
-    "headline": "美의회 청문회 선 젠슨 황... 첩보 영화처럼 '기억 상실증' 방어",
-    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5Sb0Vma1dVclpsV19ZZ3FNVDRNLXBkQVBTZ1FTWU1hQjVQVWI1Q3c3VWdneDRwU0RtOTRKa3lEckQ2NFQzakQ0dUdlYmhMR0t3ZGVxN1Y4VGJFMVZjc2FEOG16VG7SAWhBVV95cUxQRTVBYWV3QW5zdlUyVGpfeUpha3hiZDJhVnMwc0hwYnRwbmlKbGJsc0ltUXlacW5hU05pVVVBQ1YtNnNqbnRmQ3REeDFIQkpTT0F3TGZsbjR4LXZBbmdSWVkybi1nZ2V2Vg?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-03 10:45:35",
-    "source": "[촉매 속보] 미의회·통제·반도체",
-    "headline": "[핫피플]젠슨 황, 美 하원 비공개 청문회…‘모르쇠’ 일관",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1zcnBUOGl1NmwyTUVFQzdzcWlRUmFkZDJFYkJJaHdrbTk3c2Ztb2tscjRfZ0xSaG9YdHFObnY3ZVRRM0dkQ0pXaWo2QUpsbGltZ0dRX2ZtdDVsVWJZUnRJ?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-03 11:00:46",
-    "source": "[영문1차속보] US의회·정부원문",
-    "headline": "Moreno, Slotkin, Moolenaar, Dingell Reach Bipartisan, Bicameral Agreement to Ban Chinese Vehicles from American Soil",
-    "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNNVV5elFvRWxKNTdzNjZMNkcyTi1pMEFuYnhxQkFwUDFCRTU3bEUxNjVLdy1lX1VBMmVocUJXMjhTTjhJaS0xdDJNNTZvTEkzU1dQazlWcU5QN1ZocDFJSXRDbFF4cEpUX2ZqTFVOQkdWbW9CbEdCRFd2bm1PdG9YVHN5d1hyZWhtYmllU0NFc2cyZmpSYVBCSEdydENCc0RPLUhSNVkwSnZ3T0tYcnFyTkwwbFVHTmNLMUlpaWRGaWhMSnBRMEczdm0yald3ajZqSlpUSjBmeHJpSEJjcUdyYVJyREx3V0xueEJXdC1UeS01YVFCbWFIbjNCZw?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-03 11:15:35",
-    "source": "[촉매 속보] 미의회·통제·반도체",
-    "headline": "美 청문회 따로 나간 엔비디아 간부, 젠슨 황과 '딴소리'",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5rQ0p0M3gzb21jR1ZtSHZyWGZDNTNxOXd5dWxZdkdBQ0djanpIMUtGVjBDVDN6WFNQZHdXUGlacmM2M1pTX2xfd3ItZVFTUnl6Mi1QSkgxYTdHUQ?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-03 11:15:35",
-    "source": "[촉매 속보] 미의회·통제·반도체",
-    "headline": "\"숨길 것 없다\"···美상무장관, 엔비디아 관련 청문회 출석키로",
-    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4yQ20yMkFaQy0wei1KWDllR2dsWWJyVmtSOW1XU1FpWkloTEJvclMzVzZNSHViV3JjTjdBVnh4a1I2cWR3Rm9adUxqY1N0d0hIZUltb0xIQXg3aTlTSHprenROdElMOFVUdDY2YXpB?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-03 11:45:26",
-    "source": "[영문1차속보] US의회·정부원문",
-    "headline": "1 Statement of Jensen Huang US Senate Banking Committee December 3, 2026 Chairman Scott and Ranking Member Warren, thank you for",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAtX0huT0ZKdzNhZVpVTEdTMVBRZ1hxU21vWVhERWZwVVdza3pIUWM5WWoxX2xOZlV4YnVvTjYyakpxZFRKc0FUOTVKd0dtczBGcnRaeENDWnBDd3ZfaV9MbkhkMUIzbGQ2NkNITEdqSV8?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-03 11:45:47",
-    "source": "[촉매 속보] 미의회·통제·반도체",
-    "headline": "젠슨 황 하원 비공개청문회 녹취록 공개 예정…\"엔비디아 검토중\"",
-    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5YTk5lc3V3SWdCVTFyTzV0dXh3Y1dIX0NFblNfX3NHdmJTdUFXUnJOV2pYMHZ2X0xYUVgzVFpDdndqTzg2UjFSa0l0LWVfcUJqVlNBVHR4QkF5NnhJWXZoZjZ4VnlmTjQ?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-03 11:45:47",
-    "source": "[촉매 속보] 미의회·통제·반도체",
-    "headline": "돌아온 젠슨 황, 美 청문회 질타에도 GTC 등판…건재함 과시",
-    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBGLWViNE9KQ1BOLVBtakZOQzZRV1E1WllZLTE2aDdRck55ZzRLNFYwZElKOXR1aTZUQnV5STlpQmRrWWttcHgyS1hPVlBIV2gzOGVyc0FRRTZFazVYOEtkaHdDalpFbGJjenZZMGNhdVNKUQ?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-03 11:45:47",
-    "source": "[촉매 속보] 미의회·통제·반도체",
-    "headline": "미 하원 청문회서 나온 앨리스 황의 엔비디아 취업 요청 : 국제",
-    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBPUGIySkg0aEw4Y2hLRXBlY0gxcERqNTdvdEF1MUJFamUtS2JVdVNWTXJydFl5T0Jaa1kzZ0pNc09hN1VNZ183LWEyaw?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-03 11:45:48",
-    "source": "[촉매 속보] 반도체·자사주·실적",
-    "headline": "에이직랜드, SK하이닉스 공급계약 427억 원으로 정정…매출액 대비 58.6%",
-    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5fOS1yNnlQT3JiM2doTDFkTlcwZ1Z0LWphVS1tNEwyUUxQVlBhMGpRcHZidnBOSE1iejg0V0k2eEN1WTRzYU9Pa0taVlZnaHZLeDljSTdRcUVqMjRyTk1LU2xwR2ZITnFiRVJwOQ?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-03 12:00:47",
-    "source": "[영문1차속보] US반도체·규제속보",
-    "headline": "Read Nvidia CEO Jensen Huang's opening statement to the Senate Banking Committee tomorrow",
-    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQaTZ6eUlQdkZaUHFzUVBCSzdveU1lbjRBczdBalpzQkp3SXBuMUVLaHRPX2MyeFB2WmFlZGFlLWtldVdJNXp5d25EbkhSTlBMSHh0Q044UTkxUWVrX0RGaTY3TGNPTi1PMTdIMEtLRC1hbUt3UlZhWE9lcHVUbFBZMGJXemFmM3dJdkw3MUItTXZTSGpGLVUtNDhLdlA?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-03 12:00:54",
-    "source": "[촉매 속보] 미의회·통제·반도체",
-    "headline": "[이슈] 위기의 젠슨 황, 청문회서 AI칩 대중 우회 반출 첫 인정… 엔비디아 법무총괄도 등 돌려",
-    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8yMl9KdWlQczVieTRONHR6QTQ0dzA4ell1a0dZWUVpSzgzS3cwSDNfYk52SnZ6RG5lbk5TZEJ3TUY3UTZlcGU5UFEtZXFrX1V6Q0FuekZZemM0WEdJNmZjQ25IdnM5bnFwbktVRUNB?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-03 12:15:29",
-    "source": "[영문1차속보] US반도체·규제속보",
-    "headline": "What we've learned and what we still don't know as Jensen Huang appears for public hearing",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1GZXUxZlBzeDlVQUZqekVxWFUyWHN6REREcFBfNjdlSURoeHJvY0ZNd0lzQkZUWXJVNEU3aG5qZWNSMmcwaEtrai16S2RHZkY3aFBjc3YwRE9sejg?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-03 12:15:37",
-    "source": "[촉매 속보] 미의회·통제·반도체",
-    "headline": "'中 우회 반출' 첫 인정한 젠슨 황…오늘밤 공개 청문회 분수령",
-    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1OUnRyc3p0TktjZnNKMU5VWmJGRkxTTC0wNHRQckNtbTZlZmR2enBoMjhNQzZsWFpiNDZfX2pZRVAzUFhSMlJIZjg3d1U2RzdWWnh30gFYQVVfeXFMUGFBam9kT2lnSGstdlIzOWotWHVsSm1MdVNlc3ZWWWd2Z3RYMW5lU0JyV1JfVlJlWmVSd1lsWUY2SC03NDF1R2ZGSlI2SGZhZHFKakJMQjJfZQ?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-03 12:15:37",
-    "source": "[촉매 속보] 미의회·통제·반도체",
-    "headline": "젠슨 황은 엔비디아 칩이 중국으로 불법적으로 밀수되고 있음을 인정했습니다.",
-    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWUxnWmd2QXZhU1B0Sm14OVZWaG9PbGc5SUVuSk9pUHpoNEJOR0xLU3pZM2otYVVCT2tlZmdWU29CUHRvOUxqSEJueXlFbWZVbUhYS1hELUkzSTlHNndJeWpUTG9jbHN5WUpQclNZaDlncWxRSXA5WkRYNU53N3JoZENGVy1rWWt3Z0dLSU55ajZEbVVPWktwSDNB?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-03 12:18:06",
-    "source": "[인포스탁]",
-    "headline": "인포스탁 모바일 주식 신문",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-03 12:18:06",
-    "source": "[인포스탁]",
-    "headline": "2026. 12. 03 11:30",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-03 12:18:06",
-    "source": "[인포스탁]",
-    "headline": "기준시간 : 2026년 12월 3일 11시 18분. 미국 : 10분 지연. 아시아 : 15분 지연. 대만 : 20분 지연.",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-03 12:18:06",
-    "source": "[인포스탁]",
-    "headline": "[정치/사회/국내 기타]",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-03 12:18:06",
-    "source": "[인포스탁]",
-    "headline": "지역화폐/ 전자결제(전자화폐)/ 핀테크(FinTech)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-03 12:18:06",
-    "source": "[인포스탁]",
-    "headline": "내년 지역화폐 예산 확대 소식 등에 상승",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-03 12:18:06",
-    "source": "[인포스탁]",
-    "headline": "美 BAAJA 하원 통과에 따른 AI 데이터 불확실성 완화 및 샌디스크 \"낸드 수요 견조\" 언급 소식 등에 상승",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-03 12:18:06",
-    "source": "[인포스탁]",
-    "headline": "우주항공산업(누리호/인공위성 등)/ 스페이스X(SpaceX)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-03 12:18:06",
-    "source": "[인포스탁]",
-    "headline": "젠슨 황, 우주 데이터센터 구상 재차 언급 속 관련 사업 기대감 확대 등에 상승",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-03 12:18:06",
-    "source": "[인포스탁]",
-    "headline": "방위산업/전쟁 및 테러",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-03 12:18:06",
-    "source": "[인포스탁]",
-    "headline": "국방예산안 통과 목적 美 국방장관 교체 검토 소식 및 내년 국방예산 70조원 돌파 소식 등에 상승",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-03 12:18:06",
-    "source": "[인포스탁]",
-    "headline": "엔비디아-인플렉션 양자컴퓨팅 협력 기대감 지속 속 美 양자컴퓨팅 관련주 급등 영향 등에 상승",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-03 12:18:06",
-    "source": "[인포스탁]",
-    "headline": "증시 반등 수혜 기대감 등에 상승",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-03 12:18:06",
-    "source": "[인포스탁]",
-    "headline": "[인포스탁 테마분류를 통해서 상세한 기업개요 및 테마개요/관련종목 확인하시길 바랍니다.]",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-03 12:18:06",
-    "source": "[인포스탁]",
-    "headline": "[특징 종목 : 코스피]",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-03 12:18:06",
-    "source": "[인포스탁]",
-    "headline": "한화시스템 (272210)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-03 12:18:06",
-    "source": "[인포스탁]",
-    "headline": "1,500억원 규모 공급계약 체결에 급등",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-03 12:18:06",
-    "source": "[인포스탁]",
-    "headline": "두산퓨얼셀 (336260)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-03 12:18:06",
-    "source": "[인포스탁]",
-    "headline": "310억원(최근 매출액대비 6.82%) 규모 공급계약 체결에 강세",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-03 12:18:06",
-    "source": "[인포스탁]",
-    "headline": "티엠씨 (217590)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-03 12:18:06",
-    "source": "[인포스탁]",
-    "headline": "417억원 규모 신규시설(MV Cable 생산 공장) 투자 결정에 강세",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-03 12:18:06",
-    "source": "[인포스탁]",
-    "headline": "삼성E&A (028050)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-03 12:18:06",
-    "source": "[인포스탁]",
-    "headline": "3.63조원(최근 매출액대비 40.29%) 규모 공급계약 체결 및 국내 신평사 2곳서 건설업 최고 등급 AA- 획득 소식에 강세",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-03 12:18:06",
-    "source": "[인포스탁]",
-    "headline": "디아이 (003160)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-03 12:18:06",
-    "source": "[인포스탁]",
-    "headline": "해외 거점 확충에 따른 성장 기대감 등에 강세",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-03 12:18:06",
-    "source": "[인포스탁]",
-    "headline": "한올바이오파마 (009420)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-03 12:18:06",
-    "source": "[인포스탁]",
-    "headline": "난치성 류마티스 관절염 임상 긍정적 결과 및 그레이브스병 임상 기대감 등에 상승",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-03 12:18:06",
-    "source": "[인포스탁]",
-    "headline": "한신공영 (004960)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-03 12:18:06",
-    "source": "[인포스탁]",
-    "headline": "1,023.25억원(최근 매출액대비 8.9%) 규모 공급계약 체결에 상승",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-03 12:18:06",
-    "source": "[인포스탁]",
-    "headline": "[특징 종목 : 코스닥]",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-03 12:18:06",
-    "source": "[인포스탁]",
-    "headline": "퀀텀레일 (070300)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-03 12:18:06",
-    "source": "[인포스탁]",
-    "headline": "50억원 규모 앤로보틱스 주식 신규 취득 결정 등에 상한가",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-03 12:18:06",
-    "source": "[인포스탁]",
-    "headline": "지투지바이오, 동사 경영권 인수 추진 소식에 상한가",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-03 12:18:06",
-    "source": "[인포스탁]",
-    "headline": "랩지노믹스 (084650)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-03 12:18:06",
-    "source": "[인포스탁]",
-    "headline": "취약X증후군 진단키트 유럽 기술이전 소식에 급등",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-03 12:18:06",
-    "source": "[인포스탁]",
-    "headline": "와이즈버즈 (273060)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-03 12:18:06",
-    "source": "[인포스탁]",
-    "headline": "주가 저평가 분석 등에 급등",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-03 12:18:06",
-    "source": "[인포스탁]",
-    "headline": "비보존 제약 (082800)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-03 12:18:06",
-    "source": "[인포스탁]",
-    "headline": "관계사 비보존, 美 FDA와 오피란제린 임상 3상 설계 합의 소식 등에 급등",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-03 12:18:06",
-    "source": "[인포스탁]",
-    "headline": "벡트로보틱스 (457600)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-03 12:18:06",
-    "source": "[인포스탁]",
-    "headline": "美 AI 초전도체 플랫폼 기업 출신 인사 영입 소식 등에 급등",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-03 12:18:06",
-    "source": "[인포스탁]",
-    "headline": "AI 기반 컨텐츠 제작 및 IP 수익화 기대감 등에 급등",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-03 12:18:06",
-    "source": "[인포스탁]",
-    "headline": "앱클론 (174900)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-03 12:18:06",
-    "source": "[인포스탁]",
-    "headline": "종속회사 에이엑스에어로스페이스, 오르비텍 항공사업부 양수 결정에 따른 우주항공 진출 본격화 기대감에 급등",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-03 12:18:06",
-    "source": "[인포스탁]",
-    "headline": "크리에이츠 (439270)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-03 12:18:06",
-    "source": "[인포스탁]",
-    "headline": "북미 시장 확대 및 구독형 소프트웨어 사업 성장 기대감 등에 급등",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-03 12:18:06",
-    "source": "[인포스탁]",
-    "headline": "아크릴 (0007C0)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-03 12:18:06",
-    "source": "[인포스탁]",
-    "headline": "의료 특화 AI 모델 '프랭크' 글로벌 빅테크 추월 및 병원 라이선스 공급 추진 소식 등에 급등",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-03 12:18:06",
-    "source": "[인포스탁]",
-    "headline": "인제니아테라퓨틱스(Reg.S) (950260)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-03 12:18:06",
-    "source": "[인포스탁]",
-    "headline": "MSD 3상 순항 및 신장질환 기술이전 기대감 등에 급등",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-03 12:18:06",
-    "source": "[인포스탁]",
-    "headline": "보로노이 (310210)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-03 12:18:06",
-    "source": "[인포스탁]",
-    "headline": "VRN11 임상 우위 분석 및 신약 기업 중 최선호주 선정 등에 급등",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-03 12:18:06",
-    "source": "[인포스탁]",
-    "headline": "에스오에스랩 (464080)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-03 12:18:06",
-    "source": "[인포스탁]",
-    "headline": "美 4족 보행 로봇 라이다 연동 성공 소식에 강세",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-03 12:18:06",
-    "source": "[인포스탁]",
-    "headline": "마키나락스 (477850)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-03 12:18:06",
-    "source": "[인포스탁]",
-    "headline": "충남테크노파크와 13.04억원 규모 AI솔루션 공급 계약 체결에 상승",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-03 12:18:06",
-    "source": "[인포스탁]",
-    "headline": "에스티오 (098660)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-03 12:18:06",
-    "source": "[인포스탁]",
-    "headline": "시가배당률 15% 이상 차등배당 계획 속 상승",
-    "link": "",
-    "priority": 4
-  },
-  {
     "time_kst": "2026-12-03 12:18:06",
     "source": "[인포스탁]",
     "headline": "더코디 (224060)",
@@ -2798,5 +1853,250 @@
     "headline": "월스트리트저널이 엔비디아 이사회 운영의 구조적 리스크를 지적하며 글로벌 AI 반도체 투자 심리에 부정적 영향을 미치고 있습니다.",
     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZWtUbnpscFU5UUthZEZiR2NJS3NiUUlEYmo0Rk82WTk5cmRNTktrUHFVRWhwSXFod3k0RGJBTjF6X1dLS2V6ekhuZlYycHBpT2h0TUptOVc4akpRanRTRXNOYndGV3hLNkVoRVF4a0gzX3dScDBCd2VmcDhHRGdXbktOOWNVajhqSVA3WXZSX0diOTVrS3RLXw?oc=5",
     "priority": 5
+  },
+  {
+    "time_kst": "2026-12-04 20:59:10",
+    "source": "[인포스탁]",
+    "headline": "[준회원 가입 바로가기(클릭)]",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-04 20:59:10",
+    "source": "[인포스탁]",
+    "headline": "KOSPI 종합",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-04 20:59:10",
+    "source": "[인포스탁]",
+    "headline": "KOSDAQ 종합",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-04 20:59:10",
+    "source": "[인포스탁]",
+    "headline": "KOSPI200",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-04 20:59:10",
+    "source": "[인포스탁]",
+    "headline": "일본 NIKKEI 225",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-04 20:59:10",
+    "source": "[인포스탁]",
+    "headline": "중국 CSI 300",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-04 20:59:10",
+    "source": "[인포스탁]",
+    "headline": "1. 장마감 주요 이슈 점검 / 주요 뉴스 클리핑",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-04 20:59:10",
+    "source": "[인포스탁]",
+    "headline": "* 오픈AI, 연환산 매출 목표치 20% 밑돌아…IPO 앞두고 '빨간불'",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-04 20:59:10",
+    "source": "[인포스탁]",
+    "headline": "* JP모간 ‘박스피’ 시절 韓주식 비중 확대 주장…“비상장 간접투자 검토”",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-04 20:59:10",
+    "source": "[인포스탁]",
+    "headline": "* 젠슨 황 청문회 5대 쟁점…밀반입 인정부터 '복귀 거래' 의혹까지",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-04 20:59:10",
+    "source": "[인포스탁]",
+    "headline": "* \"엔비디아 칩으로 학습한 中위성 AI…이란, 미군 공격에 활용\"",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-04 20:59:10",
+    "source": "[인포스탁]",
+    "headline": "* 美 트럼프, 인프라 인허가 단축법 서명...韓 대미 투자 탄력",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-04 20:59:10",
+    "source": "[인포스탁]",
+    "headline": "* \"글로벌 AI 자본지출 증가세 정점 지났을 수도\"",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-04 20:59:10",
+    "source": "[인포스탁]",
+    "headline": "* 내년 中경제 청사진은…\"내수부양보다 기술자립 무게\"",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-04 20:59:10",
+    "source": "[인포스탁]",
+    "headline": "* 메타, 휴대용 AI 기기 '뮤즈 참' 출시…40만원",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-04 20:59:10",
+    "source": "[인포스탁]",
+    "headline": "* 이젠 여권까지? AI發 암호체계 와해 공포…빅테크들 “양자내성암호 도입해야”",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-04 20:59:10",
+    "source": "[인포스탁]",
+    "headline": "* 테슬라·스페이스X ‘성탄 빅딜’ 나오나…역사상 최대 M&A 눈 앞",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-04 20:59:10",
+    "source": "[인포스탁]",
+    "headline": "* 비트코인 5만 달러 선 위협…코인베이스 ‘적색경보’ 발령",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-04 20:59:10",
+    "source": "[인포스탁]",
+    "headline": "* 앤트로픽, 21일 나스닥100 편입…\"패시브 펀드 수요 16조원\"",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-04 20:59:10",
+    "source": "[인포스탁]",
+    "headline": "* 키옥시아, 최대 2조2천억엔 규모 자사주 매입…발행주식의 25%",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-04 20:59:10",
+    "source": "[인포스탁]",
+    "headline": "* 무디스, 나이키 신용등급 'A3'로 강등…\"턴어라운드 지연·현금흐름 악화\"",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-04 20:59:10",
+    "source": "[인포스탁]",
+    "headline": "* 달러-엔, 한때 161엔대 진입 후 되돌림",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-04 20:59:10",
+    "source": "[인포스탁]",
+    "headline": "* AI 투자 둔화 우려 걷힌다…\"IT 부품 수요 여전히 견조\"",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-04 20:59:10",
+    "source": "[인포스탁]",
+    "headline": "* \"글로벌 낸드 3분기 매출 23% 증가, 역대 최고…삼성전자 1위\"",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-04 20:59:10",
+    "source": "[인포스탁]",
+    "headline": "* SSD에 밀렸던 HDD의 부활…AI 데이터센터가 살렸다",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-04 20:59:10",
+    "source": "[인포스탁]",
+    "headline": "* 中 전기차 배터리, 안방 밖서도 점유율 57%…K-3사, 25%대 하락",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-04 20:59:10",
+    "source": "[인포스탁]",
+    "headline": "* 블프 효과 인터넷 쇼핑 결제액 역대 최대…쿠팡 압도적 1위",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-04 20:59:10",
+    "source": "[인포스탁]",
+    "headline": "* 오픈AI는 포항, 앤트로픽은 동해… 데이터센터 유치전, 계약은 ‘산 넘어 산’",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-04 20:59:10",
+    "source": "[인포스탁]",
+    "headline": "* 반도체 수출 6000억弗 시대…석화·철강·배터리는 공급과잉 '몸살'",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-04 20:59:10",
+    "source": "[인포스탁]",
+    "headline": "* \"AI 투자 2028년부터 수확기…메모리 수요 증가세 지속\"",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-04 20:59:10",
+    "source": "[인포스탁]",
+    "headline": "* 삼성전자, '구리선 대신 빛으로 연결'…4나노 광엔진 첫 구현",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-04 20:59:10",
+    "source": "[인포스탁]",
+    "headline": "* SK하이닉스, 美 벤처투자 조직에 로봇 애널리스트·펀드운용 전문가 영입",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-04 20:59:10",
+    "source": "[인포스탁]",
+    "headline": "* IBK증권 \"美 수입 태양광 최저가격제, 현지생산 한화솔루션에 유리\"",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-04 20:59:10",
+    "source": "[인포스탁]",
+    "headline": "* 대신증권 \"내년 한·독 국방예산 증액…K방산 기회 넓어진다\"",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-04 20:59:10",
+    "source": "[인포스탁]",
+    "headline": "* 시장을 움직이는 테마, 주도주를 가장 빠르게!! 인포스탁 모바일 주식신문",
+    "link": "",
+    "priority": 4
   }
 ]
