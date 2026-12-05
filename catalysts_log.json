@@ -2329,5 +2329,33 @@
     "headline": "\"네덜란드, ASML 중국수출 규제 완화안도 거부…폐기 입장\"",
     "link": "https://www.yna.co.kr/view/AKR20261205022700009",
     "priority": 5
+  },
+  {
+    "time_kst": "2026-12-05 10:00:41",
+    "source": "[글로벌급변] 엔비디아",
+    "headline": "엔비디아 (NVDA) 전일대비 -11.25% (현재 133.63 / 기준 150.57)",
+    "link": "https://finance.yahoo.com/quote/NVDA",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-05 10:00:42",
+    "source": "[글로벌급변] 마이크론",
+    "headline": "마이크론 (MU) 전일대비 -6.70% (현재 710.10 / 기준 761.10)",
+    "link": "https://finance.yahoo.com/quote/MU",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-05 10:00:42",
+    "source": "[글로벌급변] 브로드컴",
+    "headline": "브로드컴 (AVGO) 전일대비 -9.27% (현재 312.20 / 기준 344.08)",
+    "link": "https://finance.yahoo.com/quote/AVGO",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-05 10:01:05",
+    "source": "[매크로규제·긴급악재] Reuters",
+    "headline": "미 의회가 엔비디아 CEO의 청문회 답변 태도를 문제 삼으며 규제 리스크가 심화되어 투자 심리에 부정적입니다.",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQaU1uWXhhSjVCWWUtdXpQa2NOUDQzZUFReUQ5bTZSM0pjM1BEU2V2VTI1akV5QXRUSVJHM013WUxHaGtEaWRwdm9tRWhFMk5GNUxMUVhqb2VYTlNzRlJDa3ZyalZ6eWw5Z2EwTGhsQmJTLUhlUzBSaDQxb3FsbXJFekRHeXdlMHhISHNUVGpuQVpSak5rekZ6b0lqVGgtRjBFcTVzQTIwQzVMRm9DcEIyUnZn?oc=5",
+    "priority": 5
   }
 ]
