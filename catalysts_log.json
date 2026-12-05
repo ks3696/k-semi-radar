@@ -2413,5 +2413,26 @@
     "headline": "OpenAI가 연말 매출 증가 목표 달성에 실패하며 내부 실적 목표치를 하회해 AI 수요 둔화 우려가 확산되고 있습니다.",
     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9qM2NXM2ZHTTNuN0c1cmdLMkxSN3JuZF9IX2hUc0dZNTgyNFhUSFFDRDhzdG1UVEFyQTV5TlkxMVNQdlJsN2JkdjdSaFpycVQwckFmbkdRQlQ5eGZvcGtwU1Q1N2ZrVzczRENFYV9MSGxRZE0?oc=5",
     "priority": 5
+  },
+  {
+    "time_kst": "2026-12-06 06:00:38",
+    "source": "[글로벌급변] 엔비디아",
+    "headline": "엔비디아 (NVDA) 전일대비 -3.73% (현재 133.63 / 기준 138.81)",
+    "link": "https://finance.yahoo.com/quote/NVDA",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-06 06:00:38",
+    "source": "[선물·피어 고점이탈] 엔비디아",
+    "headline": "엔비디아 최근고점 대비 -3.73% 급락 (현재 133.63 / 고점 138.81)",
+    "link": "https://finance.yahoo.com/quote/NVDA",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-06 06:00:39",
+    "source": "[선물·피어 고점이탈] 소프트뱅크(OpenAI풍향)",
+    "headline": "소프트뱅크(OpenAI풍향) 최근고점 대비 -9.64% 급락 (현재 3,169.00 / 고점 3,507.00)",
+    "link": "https://finance.yahoo.com/quote/9984.T",
+    "priority": 5
   }
 ]
