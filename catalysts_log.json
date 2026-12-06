@@ -2504,5 +2504,40 @@
     "headline": "‘중국판 엔비디아’ 무어스레드, AI 클러스터에 자체 GPU 2만 개 공급｜Global Money Club",
     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE45QVI0cmRGQm5NbXVOOXIyenYtOWR3dFJNMU9DNU15LU9XN3pMLVktSHJnMl93UTNFdzF0TGMzQzNfMzlaeC1HemhsRklvaHJuNFBNbDlTSzdPTzA?oc=5",
     "priority": 5
+  },
+  {
+    "time_kst": "2026-12-07 06:00:44",
+    "source": "[글로벌급변] 엔비디아",
+    "headline": "엔비디아 (NVDA) 전일대비 -3.73% (현재 133.63 / 기준 138.81)",
+    "link": "https://finance.yahoo.com/quote/NVDA",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-07 06:00:44",
+    "source": "[선물·피어 고점이탈] 엔비디아",
+    "headline": "엔비디아 최근고점 대비 -3.73% 급락 (현재 133.63 / 고점 138.81)",
+    "link": "https://finance.yahoo.com/quote/NVDA",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-07 06:00:45",
+    "source": "[선물·피어 고점이탈] 소프트뱅크(OpenAI풍향)",
+    "headline": "소프트뱅크(OpenAI풍향) 최근고점 대비 -9.64% 급락 (현재 3,169.00 / 고점 3,507.00)",
+    "link": "https://finance.yahoo.com/quote/9984.T",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-07 06:00:54",
+    "source": "[매크로규제·긴급악재] Reuters",
+    "headline": "미 NSA가 AI 기반 암호화 기술에 대한 제한 검토에 착수하며 반도체·보안 섹터에 지정학적 규제 리스크가 부각되고 있습니다.",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZWRrOGV2X2RUNzJ2LWFQbXljNHVKak9WUnBrWUhvdWFjT1gtbk9GZ2FSNDFSc3ZSY0JsU2hldktnQVQtczFxWkd0MDliYW8xdHJBVFlCRDREZkU2OW9oeFlmbWZqM2MyTHFPUU5DaWtER05iMzNhWUJQU0xJRUVsSDhsYndUVkt5UGhUOHVDV0QyUVloS1FWODVfZ2liMVpQ?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-07 06:00:59",
+    "source": "[매크로규제·긴급악재] 동아일보",
+    "headline": "트럼프 “美에 공장 안 지으면 300% 관세” 한중일 거론 으름장",
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE90T25OY2pTRFFWellSQ0NkX2g3YmoxS3B6RC1Eb3lsVWxvbnNsa253cGFIWUtLTjVBLWZRb0twV0xxcVAzSmxlRmVNQkVDUXNsS3paSVg1R2tfeW0yMDVUdjR1Y1lPWDhweU1oV2RQdEljNUs5bEtR0gFmQVVfeXFMUEppaVJyLUtxZE5vTElJZG9ieDFSQUt1bHhNZWtZR1VWVF90X19ydUJJOE9pY1NETzlDZFZGaDRSVnc0aGp4TFBzUkE0cndoc25zUDBobjhDVnh6di16NDM2WVJ3bF93?oc=5",
+    "priority": 5
   }
 ]
