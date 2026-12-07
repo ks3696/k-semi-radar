@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-04 10:01:23",
-    "source": "[수급시장·호재] Chosunbiz",
-    "headline": "美 반도체주 훈풍에…코스피, 1% 상승한 5500선",
-    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOME82X3Q4TDJIVWdicUpmZ0lONV9oU3NwX21BSFdyQ2VwWmFxZ3ppajFPRzF2enlxcXZ5VVROMXpmUVpWeWNaT3JkOEJHSElXR0F1WktaVnNhTE1jaGZFSlctNXVsMkg5Y1BWRzB4ZUdTYTNpSEdYMl94NHNEeUtkSXRHZDVBY0hL0gGcAUFVX3lxTFBUS1cxYUMzRW8zYzdETlVra1h3X0Uta0twYkxfNDZ3NFpvY3dhcEpCc25RejZqaHVXdjJUOUtydm9kUm9QU0JIZmRkcW1EVnc1R045ZVpyRDBjTW9aUEtlck1uN0ZnbkdtdkJ6Q1dESnA0anhBN1UwNE5CZk9lYm9IYnpwVElZcWpPczBoWDgzamhIY1JhZmk5UmFXaw?oc=5",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-04 10:01:28",
     "source": "[월가IB·호재] 한국경제",
     "headline": "골드만삭스가 마이크론 찍자 '훨훨'…21만전자·140만닉스 눈앞",
@@ -2797,6 +2790,13 @@
     "source": "[글로벌급변] 엔비디아",
     "headline": "엔비디아 (NVDA) 전일대비 -4.62% (현재 132.40 / 기준 138.81)",
     "link": "https://finance.yahoo.com/quote/NVDA",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-07 21:40:43",
+    "source": "[업황실적·긴급악재] CNBC",
+    "headline": "번스타인이 D램 가격 정점 전망을 근거로 마이크론 투자의견을 하향 조정하여 국내 메모리 반도체 투심에 부정적 영향이 예상됩니다.",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQc0VLMF8zZDhvQmctSTFxUThRQ1BHWFQyVFdaSkpiNjVUbWVlMGVTV0JHZ0dDVnhGa1p2T2RCbjBTbS1ZbFFOQ2NMSGF4TEFxeVNQN01vMlFWc0o5R2FJVnVuMGJlU2gzZVN2NmZiOE4tV0l4a0JraURGby1ZVk4zc211SXdPTmpwbWxFbkRXajlKWk44RXZfMWlwdzhYSUZwamZLbnVB?oc=5",
     "priority": 5
   }
 ]
