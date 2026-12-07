@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-04 10:00:50",
-    "source": "[시세급변] MU",
-    "headline": "마이크론 (MU) +7.96% 급변 (현재 776.76 / 직전종가 719.51)",
-    "link": "https://finance.yahoo.com/quote/MU",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-04 10:01:09",
     "source": "[매크로통상·악재] 연합뉴스",
     "headline": "\"美상무, 엔비디아 밀수 수사 방해…부하들은 FBI에 사건 이첩\"",
@@ -2797,6 +2790,13 @@
     "source": "[업황실적·긴급악재] WSJ",
     "headline": "엔비디아가 내부 통제 취약점으로 인해 분기 보고서 제출을 연기하며 반도체 투자 심리에 직격탄이 될 전망이다.",
     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPY0N3N25hVnk0SS1iNnNvYWdCbkdYeTRDTmt2M2Ewd1hOV1poXzNxcXdCU1NsQXRxTVdIQkJ6cm8xcVdMVl9WTjI4d2Q1dk0xQnFuRmc5dzM5ODgyZ1JlMi0zSU1aLXgzbkU4b2o4WTY5T055ay1TeVRIaW04WjVCMlZnQ2JSSlY0bW9mRm1MemE3SndkRG1KbUZrczhEQUlFeVNMMmFuTWpzR2FSSHBPQmlsaTFQODhaTVBtTkZ6NXZkZkww?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-07 21:00:49",
+    "source": "[업황실적·긴급악재] WSJ",
+    "headline": "엔비디아가 회계 문제 및 최고경영자 거취 우려로 주가 하락세를 연장하며 반도체 투심에 직격탄이 되고 있습니다.",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTDZwcUtoZUJzWWkwcE41c1dFUDhmVVpvdklKenNfWjdGRnJ4LXJvOUYxeG5ITnZVTTJ3UklUUXRBY1FjZUY4cEgzNUFlbWlzZnV4ci1HQmt0c1RlNWxFb0NvR3FRQzdFS1E5bWRXVWZLWnJzcmVNcHNZdUR6VlZvekpvME1SMjltM01kOG11ZkZsWFh0M2thM3hrWC1KN0p1UzVIcG90clQ?oc=5",
     "priority": 5
   }
 ]
