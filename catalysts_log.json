@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-04 10:30:43",
-    "source": "[업황기업·악재] SBS Biz",
-    "headline": "[숏폼] 엔비디아 쪼개기? 엘리자베스 워런, 분할론 제기 모닝벨",
-    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1TOGJKYTV2akYxakI5NWJ3TmFiSlJMdnRCUXY2ZU90OWRTSFNObnJsRVJPUkwtdVU1YV9FanVlN1gyNG4xWXBtaXpsWUpadmNqaEEw?oc=5",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-04 10:35:29",
     "source": "[매크로통상·호재] SBS 뉴스",
     "headline": "S&P \"반도체 호황…한국 성장률, 올해 3.7%·내년 3% 전망\"",
@@ -2797,6 +2790,13 @@
     "source": "[업황실적·핵심팩트] 조선비즈",
     "headline": "SK하이닉스, ‘자체 연산 HBM’ 설계 검토… 전력효율·발열 문제 잡는다",
     "link": "https://biz.chosun.com/it-science/ict/2026/12/08/LGTZ7GCXJRB7TOKILIRU3Y52H4/",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-08 06:35:33",
+    "source": "[업황실적·긴급악재] 연합마켓",
+    "headline": "번스타인 \"메모리값 정점 임박\"…마이크론·샌디스크 급락",
+    "link": "https://www.yna.co.kr/view/AKR20261208011700009",
     "priority": 5
   }
 ]
