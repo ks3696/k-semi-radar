@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-04 06:01:01",
-    "source": "[청문회문답·악재] U.S. Senate (.gov)",
-    "headline": "미 상원 청문회에서 케네디 의원이 엔비디아 젠슨 황 CEO를 상대로 국가안보 리스크와 반도체 밀반입 의혹을 강하게 추궁함.",
-    "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNcE9GY1ZTLTU0eDVGZUE5MktmU2pRNTB2OFBlMDhDOXVfRXhrMk0yanl2akZ6MVJjZW9hUFRoZVZJVVNuUE5QZ1h3c3liMFZ5UVhhN0lvZXJZczNkMGQ5Z2lWd3JVNzJxZEF4ZjExV29BV0xCbHJaWHRfWUlhMDAyUUgyQklYcVJmc251WXVVZS1rM0NndUJoWHdLX21KTzMzWW5YQVZNUW9mVnEwZHFmclliLUVJc1VlbDh6SFc4dzEtNDdqUXRPWTdVUEc2WkJOM24yQmxVTzVvSFM2d1A4X3JDc2lPcTRadHc?oc=5",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-04 06:01:03",
     "source": "[청문회문답·악재] Senate Committee on Banking, Housing, and Urban Affairs (.gov)",
     "headline": "미 상원 은행위원회 청문회에서 엘리자베스 워런 의원이 엔비디아 젠슨 황 CEO를 상대로 질의를 진행함.",
@@ -2797,6 +2790,13 @@
     "source": "[DART 1급공시] 삼성전자",
     "headline": "조회공시요구(풍문또는보도)에대한답변(미확정) (터치 시 공시 원문)",
     "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207800533",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-07 15:50:31",
+    "source": "[KIND 반도체공시]",
+    "headline": "[유]삼성전자 조회공시 요구(풍문 또는 보도)에 대한 답변(미확정) (터치 시 원문)",
+    "link": "http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261207000533&docno=",
     "priority": 5
   }
 ]
