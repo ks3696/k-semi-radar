@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-03 17:00:58",
-    "source": "[매일경제] 주요속보",
-    "headline": "[매일경제TV] 젠슨 황 청문회에 쏠린 눈",
-    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA0dTEta3V4THQ5NGJYWnhUREVkUDlxaHNubE5ObGlaQkFwZ1VfUW1IMzB1VjFuQ2djSnhJTi1qektBbGMxYU9ISkRDNEhqODA3Vk81dg?oc=5",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-03 17:35:32",
     "source": "[SBS 뉴스] 주요속보",
     "headline": "\"누가 돈 벌었는지 까보자!\" 백악관 조여오는 '젠슨 황 청문회'…\"러트닉 장관 뭘 숨겨?\" 공화당 불만 터지더니 (트럼프 NOW)",
@@ -2797,6 +2790,13 @@
     "source": "[선물·피어 고점이탈] 나스닥100선물",
     "headline": "나스닥100선물 최근고점 대비 -0.81% 급락 (현재 26,899.00 / 고점 27,120.00)",
     "link": "https://finance.yahoo.com/quote/NQ%3DF",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-07 09:58:10",
+    "source": "[장중고점붕괴] TIGER 반도체TOP10레버(488080)",
+    "headline": "TIGER 반도체TOP10레버(488080) 당일고점 대비 -9.57% 이탈 (현재 15,125 / 장중고점 16,725 / 전일대비 -3.85%)",
+    "link": "https://m.stock.naver.com/domestic/stock/488080/total",
     "priority": 5
   }
 ]
