@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-04 02:30:47",
-    "source": "[미상원 공식원문] [청문회문답·중립팩트]",
-    "headline": "미 상원 은행위원회에서 엔비디아 CEO 젠슨 황을 상대로 한 워런 의원의 질의 문건이 신규 게시됨.",
-    "link": "https://www.banking.senate.gov/newsroom/minority/warren-questioning-of-nvidia-ceo-jensen-huang",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-04 02:45:52",
     "source": "[청문회문답·악재] 한경국제",
     "headline": "트럼프 측근들도 집중 공격.. 반도체 불법유출 알고도 앨리스황과 관계 '인정'[젠슨 황 청문회]",
@@ -2797,6 +2790,13 @@
     "source": "[업황실적·긴급악재] Bloomberg",
     "headline": "엔비디아가 칩 출하 검토에 나서면서 대만 증시가 5% 급락했습니다. 이는 국내 반도체 전반의 공급망 불안과 투자 심리 위축으로 이어질 수 있습니다.",
     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORzJxSlBaaUFRdktnT0o4dXR1MXlDNk05R2FySzR5UDAxZm5SNmdRUzczUGd3aWMzSkhqQ3JWR0NFbTZ1NGJzRXUwTEVQbXhuc0FkSlZMdWpwVjdVLVVrSi1rWjRvbmRxR0hPQUdTTUcyV1VzQk9Yc3hZTmtfYVJ5cV9jU3FRdTQwQzFHcTg0Rk50cERkdkE5NENXN0o0dWVrZ0txblRlN2diUQ?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-07 11:32:31",
+    "source": "[순간급락 트리거] 코스피",
+    "headline": "코스피 5분 만에 -0.61% 수직낙하 (5,290.71 → 5,258.66 / 전일대비 +0.33%)",
+    "link": "https://m.stock.naver.com/domestic/index/KOSPI/total",
     "priority": 5
   }
 ]
