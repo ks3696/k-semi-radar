@@ -1,26 +1,5 @@
 [
   {
-    "time_kst": "2026-12-04 10:22:42",
-    "source": "[업황기업·악재] Bloomberg",
-    "headline": "엔비디아 관련 여파로 글로벌 투자자들이 TSMC 주식을 매도하며 이탈하는 현상이 가속화되고 있다.",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOEFXUkVLSy12blhfQ0k2dHZ0YmdCbi1QRm5PTUxPUHhmNHVYMEJRZDdEalM0WjBldUM1OThRNWxVbVNhR0hmTVVybjZjdGFGcVR1bmxYMWNWcUkxTlZXdEdzSGFTNFpLYWNDc0ItczNySk1IbFJKdDdRb1VZbjJvQ3VESjlIcXFHcnpkYVRsR3d2bmplS2VNT1B3emhSU2tCUmNRRzV4QUdGNlU1N2RIaTRrUQ?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-04 10:25:26",
-    "source": "[KIND 반도체공시]",
-    "headline": "[유]SK스퀘어 풍문 또는 보도에 대한 해명(미확정)(자회사의 주요경영사항) (터치 시 원문)",
-    "link": "http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261204000157&docno=",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-04 10:25:46",
-    "source": "[매크로통상·악재] Bloomberg",
-    "headline": "미국의 대중국 반도체 규제 강화 여파로 바이트댄스의 브라질 데이터센터 구축 차질 발생.",
-    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVERqQ3E4a2E2XzNfTEwxb0lHcW5mZ20zM1pjTnlDdjlKY0JxeHpScTdWNXlLREVLTkJBYUwzVkRnU3JTbEhhTGRhcG5ZdnpXaFRIYnZFWHNlQlJBT242dUhzSmg0ek5Ed0J2eUpwQjhscVBIWGl5bmxIT2J3ckNaNUtBSW5oWHQxcWZlbl90Tk5NeE9uQV9BUHdkUmRUek9fZFFsMG1iTDd5NDBLQ1NzdnI1anBiQQ?oc=5",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-04 10:26:22",
     "source": "[수급시장·호재] CNBC",
     "headline": "한국 코스피가 11월 저점 대비 20% 이상 상승하며 강세장 진입을 목전에 두고 있음.",
@@ -2797,6 +2776,27 @@
     "source": "[매크로규제·긴급악재] 동아일보",
     "headline": "또 사퇴 위기 몰린 러트닉… 공화당서도 “수출통제권 박탈해야”",
     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBmaHFiRGMwYXUzMUlqcjBfNVYybThlVzh3a3RpbUstYVBvNEdvaWRlWG9wMDlwOW9hY1N4TDdNQWJOcUs4NWNQTWdDMTZfcmlBVngwMVpldU1SOGtWbk5ORE9NTlBzclY0cE1renR2TDBWNGPSAWZBVV95cUxOZmV1dnQ5RmN5UWQybWgwdVRBaUQ3ZFUzbFliM3dqZGVPN3VNN202Skd5Zm1TZUJ0UWY0VmNDYVNQangwZ3oyUzVYZmJJZUxqcmRHNnFXdnNta1FsYVBxVkV0a2stOEE?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-08 06:00:58",
+    "source": "[AI수요충격·긴급악재] Reuters",
+    "headline": "월스트리트가 AI 성장 둔화 우려로 하락세를 보여 국내 반도체 투심에 부담으로 작용할 전망입니다.",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSGpWN0Y1bUNFR3Y2RHEySTRFTy1JWEhVWmNXSTk2X1YtY2VXNmV5LWVMajJlNlFDQlFuQkU1Rkl1UmtEQW4zaGN0c2NDaVhHU3FfcXdhU01rSmxkQUd2ZG9xWmhhblAtWmV3c2xXczlmZ3hDQW42RWdlaW42SGVSQTRka0R6YlpQTlFKMklkV0RuM0JKMG51RHJZcXdYMGx0N3VfNFE1OUZRa3FxYkE?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-08 06:01:43",
+    "source": "[업황실적·긴급악재] 매일경제 마켓",
+    "headline": "‘대책없는 긍정왕’ 노무라마저…삼성전자 목표가 낮췄다",
+    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBCT3hlSXBRU3JpMzloR0JaaEFCNi1jLTlnT195VnIyNjVhd0VhRkJpMXIxamMwaUJlZ05BQXlvLTZQMFQyRVV4UjBPM200QnhIT1E?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-08 06:02:07",
+    "source": "[AI수요충격·긴급악재] 매일경제",
+    "headline": "차터커뮤니케이션즈, 20억달러 비용절감과 설비투자 감소 전망에 주목",
+    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1SREpPYmxDbzJWVFcyekI3a053b3lQZXItbXN2d3ViY1pTQzJlalQwTzVOZnhBOXcxNkZmY3pLTktDNXluWlgzYm9Zd3BkSk1LY0E?oc=5",
     "priority": 5
   }
 ]
