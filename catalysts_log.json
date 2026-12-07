@@ -1,19 +1,5 @@
 [
   {
-    "time_kst": "2026-12-04 10:09:18",
-    "source": "[월가IB·호재] 한국경제",
-    "headline": "'젠슨 황 악재' 끝났나…\"정책發 업종 순환매 주목\" [분석+]",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA2UWdyTHF6UzVrN2ZudWRUc0pOa1NJNXkwdjdfWkZFS1J3Y3VYUUVKUTdpTVk1d2JqM1dxOHNjUTVPTV9XRmN5Sy1ReHV6MTNzaU5UOFR6Nmt0QQ?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-04 10:09:23",
-    "source": "[업황기업·호재] 한국경제",
-    "headline": "코스피, 美훈풍에 1%대 상승…\"메모리업황 둔화 우려 과도\"",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1JZVBRRklTa0tGM1BoUUxkczhXMVc1emhwZkZPMVFsTENGUklIMzZyMm5NSEVFakw2dDRydDZVWWF6VDVrU3FfWUN2S1pvRFhDbF9TT0NsQ0E0Zw?oc=5",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-04 10:19:15",
     "source": "[매크로통상·중립팩트] 한경증권",
     "headline": "\"FOMC 금리 인상은 선반영…관건은 내년 점도표\"-IBK",
@@ -2797,6 +2783,20 @@
     "source": "[선물·피어 고점이탈] 마이크론",
     "headline": "마이크론 최근고점 대비 -3.05% 급락 (현재 684.51 / 고점 706.06)",
     "link": "https://finance.yahoo.com/quote/MU",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-08 02:36:01",
+    "source": "[선물·피어 고점이탈] 나스닥100선물",
+    "headline": "나스닥100선물 최근고점 대비 -0.83% 급락 (현재 26,456.25 / 고점 26,679.00)",
+    "link": "https://finance.yahoo.com/quote/NQ%3DF",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-08 02:36:09",
+    "source": "[AI수요충격·긴급호재] Bloomberg",
+    "headline": "엔비디아·OpenAI·마이크로소프트의 AI 에이전트 협력 강화 소식은 빅테크의 AI 투자 지속성을 확인시켜 주며 반도체 수요에 긍정적입니다.",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNM0NCZXJ1RkNxNDQtcXpVVFVqdXVSS1NXSUlXdVViX0J1X0h3VG0yUnQ2NFhwbkN4Y05rUkJRRTVOelB1MjVLQjByMmI5R0k5b3NGUzcyM192NGJtRFV3eFh2U1JJdzhYajBWZW9oejVpcUtvc1JPZmZ3OW5IZ1A4Vk1nNWpyU2UwdTk1UDlSVFVjZlc4TUkxOHFqZjBhWm9UOG5hNHlZNFZGdkJxaHNJ?oc=5",
     "priority": 5
   }
 ]
