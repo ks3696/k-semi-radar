@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-04 01:50:51",
-    "source": "[청문회문답·악재] 연합국제",
-    "headline": "젠슨황, 엔비디아칩 중국 밀반입 공개 인정…의혹 대부분은 부인",
-    "link": "https://www.yna.co.kr/view/AKR20261204002100071",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-04 02:05:40",
     "source": "[청문회문답·악재] 조선비즈",
     "headline": "“엔비디아 반도체 中 밀수 실태 유감”… 젠슨 황, 공개 청문회서 첫 인정",
@@ -2797,6 +2790,13 @@
     "source": "[Fed 통화정책]",
     "headline": "Minutes of the Federal Open Market Committee, July 28–29, 2026",
     "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260819a.htm",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-07 10:46:50",
+    "source": "[순간급락 트리거] 코스피",
+    "headline": "코스피 6분 만에 -0.64% 수직낙하 (5,256.80 → 5,223.07 / 전일대비 -0.35%)",
+    "link": "https://m.stock.naver.com/domestic/index/KOSPI/total",
     "priority": 5
   }
 ]
