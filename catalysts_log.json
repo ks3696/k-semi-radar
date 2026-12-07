@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-04 06:10:49",
-    "source": "[청문회문답·악재] 연합국제",
-    "headline": "\"조국 팔아넘겨\" 젠슨황 십자포화…여당마저 \"당신말 못믿겠다\"",
-    "link": "https://www.yna.co.kr/view/AKR20261204006100071",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-04 07:01:06",
     "source": "[청문회문답·악재] 조선비즈",
     "headline": "美 여야, 젠슨 황에 한목소리 질타… “당신이 그렇게 순진한가”",
@@ -2797,6 +2790,13 @@
     "source": "[매크로규제·긴급악재] 조선비즈",
     "headline": "美 연준, 이번 주 금리 인상 유력…트럼프·워시 갈등 본격화하나",
     "link": "https://biz.chosun.com/international/international_general/2026/12/07/W4GSA5BWGRBYFMQ4NMYNMLV5QE/",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-07 16:30:44",
+    "source": "[DART 1급공시] 테스",
+    "headline": "단일판매ㆍ공급계약체결(자율공시) (터치 시 공시 원문)",
+    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207900631",
     "priority": 5
   }
 ]
