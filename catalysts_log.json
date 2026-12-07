@@ -1,33 +1,5 @@
 [
   {
-    "time_kst": "2026-12-03 20:10:33",
-    "source": "[KIND 핵심공시]",
-    "headline": "유가증권시장 자기주식매매 신청내역(유가증권시장)",
-    "link": "http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261203000838&docno=",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-03 20:15:33",
-    "source": "[KIND 핵심공시]",
-    "headline": "[코]쿠콘 공매도 과열종목 지정(공매도 거래 금지 적용)",
-    "link": "http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261203000841&docno=",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-03 20:15:33",
-    "source": "[KIND 핵심공시]",
-    "headline": "[코]석경에이티 공매도 과열종목 지정(공매도 거래 금지 적용)",
-    "link": "http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261203000840&docno=",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-03 22:27:07",
-    "source": "[미상원 공식원문] 신규문건",
-    "headline": "Protecting America’s AI Advantage: Oversight of U.S. Export Controls Hart Senate Office Building 216 December 3, 2026 @ 10:00 AM (상원 공식 페이지 신규 게시)",
-    "link": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-03 22:27:07",
     "source": "[미상원 공식원문] 신규문건",
     "headline": "Full Committee Hearing: Export-Import Bank Reauthorization (상원 공식 페이지 신규 게시)",
@@ -2797,6 +2769,34 @@
     "source": "[장중고점붕괴] SK하이닉스",
     "headline": "SK하이닉스 당일고점 대비 -5.53% 이탈 (현재 1,214,000 / 장중고점 1,285,000 / 전일대비 -3.11%)",
     "link": "https://m.stock.naver.com/domestic/stock/000660/total",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-07 10:05:22",
+    "source": "[장중고점붕괴] 코스피",
+    "headline": "코스피 당일고점 대비 -3.81% 이탈 (현재 5,138.11 / 장중고점 5,341.44 / 전일대비 -1.97%)",
+    "link": "https://m.stock.naver.com/domestic/index/KOSPI/total",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-07 10:05:30",
+    "source": "[DART 1급공시] 삼성전자",
+    "headline": "조회공시요구(풍문또는보도) (터치 시 공시 원문)",
+    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207800248",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-07 10:05:30",
+    "source": "[KIND 반도체공시]",
+    "headline": "[유]삼성전자 조회공시 요구(풍문 또는 보도) (터치 시 원문)",
+    "link": "http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261207000248&docno=",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-07 10:05:34",
+    "source": "[업황실적·긴급호재] Bloomberg",
+    "headline": "미 법무부(DOJ), 엔비디아 젠슨 황 CEO 및 사측의 범죄 혐의 증거 없다고 공식 발표.",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQ1IwVjdmRnNoYno0MzBBRWtKT2xtMl9TZloyUFowV0J0S3J6WjR2MTdCSmxOM0tGSzBBdVhJZEN1emI3V2VZOHFENXV0M0JVM3QyRjZKbHZhcWdvSTUwYWhaQ25ZV2FTV2l6a1RJdFRIUW9jOXh2ZEN3VjNnM3pJeDhBT2RBSFVkT3F0ZDllNzhLUXlmclZWa1Zhc0pqOGZNMGFtb01BOA?oc=5",
     "priority": 5
   }
 ]
