@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-03 17:00:52",
-    "source": "[연합산업] 주요속보",
-    "headline": "SK하이닉스 김주선 사장, 스톡옵션 행사…자사주 459주 취득",
-    "link": "https://www.yna.co.kr/view/AKR20261203165900003",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-03 17:00:58",
     "source": "[매일경제] 주요속보",
     "headline": "[매일경제TV] 젠슨 황 청문회에 쏠린 눈",
@@ -2797,6 +2790,13 @@
     "source": "[순간급락 트리거] 코스피",
     "headline": "코스피 6분 만에 -0.59% 수직낙하 (5,215.99 → 5,185.20 / 전일대비 -1.08%)",
     "link": "https://m.stock.naver.com/domestic/index/KOSPI/total",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-07 09:50:32",
+    "source": "[선물·피어 고점이탈] 나스닥100선물",
+    "headline": "나스닥100선물 최근고점 대비 -0.81% 급락 (현재 26,899.00 / 고점 27,120.00)",
+    "link": "https://finance.yahoo.com/quote/NQ%3DF",
     "priority": 5
   }
 ]
