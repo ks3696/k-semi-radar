@@ -1,75 +1,5 @@
 [
   {
-    "time_kst": "2026-12-03 22:27:08",
-    "source": "[미상원 공식원문] 신규문건",
-    "headline": "Senator Warren Statement on Jensen Huang Reinstatement as NVIDIA CEO (상원 공식 페이지 신규 게시)",
-    "link": "https://www.banking.senate.gov/newsroom/minority/senator-warren-statement-on-jensen-huang-reinstatement-as-nvidia-ceo",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-03 22:27:09",
-    "source": "[미상원 공식원문] 신규문건",
-    "headline": "Senator Warren Statement on NVIDIA CEO Jensen Huang’s Resignation (상원 공식 페이지 신규 게시)",
-    "link": "https://www.banking.senate.gov/newsroom/minority/senator-warren-statement-on-nvidia-ceo-jensen-huangs-resignation",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-03 22:27:09",
-    "source": "[미상원 공식원문] 신규문건",
-    "headline": "Senators Warren and Coons Direct Lutnick, Rubio and Miller to Preserve NVIDIA Records Following Reports of Foreign Intelligence Operation Targeting CEO Jensen Huang (상원 공식 페이지 신규 게시)",
-    "link": "https://www.banking.senate.gov/newsroom/minority/senators-warren-and-coons-direct-lutnick-rubio-and-miller-to-preserve-nvidia-records-following-reports-of-foreign-intelligence-operation-targeting-ceo-jensen-huang",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-03 22:45:54",
-    "source": "[청문회문답·악재] AP News",
-    "headline": "엔비디아 CEO 젠슨 황이 미 의회 자금 및 규제 심화 속에서 공개 청문회에 출석해 증언할 예정입니다.",
-    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQUswS1BlVmI1WnY2UnM4ajY2eFhlZEhNRFliZ21veUc1bGpGcUpCSzRvOUdCcHhfb0VTTlhqQjRfUjZka3N6S3o3Rl9PelgydExLZGROQ19UdlhFWjZWcUphMnU1WU41V1hrUDNObjVmOVpMZFFWNjBpaHY3NUwzUXFMYlRkRVVMazVheWhyYnpLdw?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-03 23:50:43",
-    "source": "[외신1차속보] Reuters",
-    "headline": "Wall St opens lower as Nvidia CEO Huang's Senate hearing looms",
-    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMUdXMmhMdklhMnpqbnM2X0JpRnhmZlVSSmNaczZzUy1Kb1A0Q0FWTFNsbGxaSFMxWk9PcXROV2dyWFQ3Y1NKaEk2akFlWFZXZmN6dTZ0MWw5V19vaEVrSkYwNkFiQnY2LVk4RmNyZE9Od2J2R3ZsZk9MdHA2cDlkcUFWQWd5a2FwS2hJRlU3RHFkVVJfQWN2NDZqYm1fZ0FFOURJVXFB?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-03 23:55:38",
-    "source": "[청문회문답·악재] 연합국제",
-    "headline": "젠슨 황, 불법행위 거듭 부인…\"엔비디아 지정학적 위치 몰랐다\"",
-    "link": "https://www.yna.co.kr/view/AKR20261203199100071",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-04 00:40:36",
-    "source": "[청문회문답·중립팩트] Bloomberg.com",
-    "headline": "엔비디아 CEO 젠슨 황이 상원 청문회를 앞두고 온화한 태도를 취하며 긴장감을 완화했습니다.",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMEs5aTFtbUhENWpkUVdoU25wNUlkSUsxbW9Oell0OVpmRWI1QnVPdEptaUM0ak1TRWh3Zzc5V0d6VVhJN212MHAxMVZmcE1ZYS1mUjFuclRBQnJBaE1qTk5ZWVJtSlh0N0FLZDVDN1NRZDEwS3ZQU1pnWTVjT0FpTW5YOS0wNXJNRnc4b3BmV01nM3ZhdXNhS2JiSkxmUWhVWDctbTZIeV9pMm5LNGFudko2bVE?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-04 00:45:30",
-    "source": "[미상원 공식원문] [청문회문답·중립팩트]",
-    "headline": "미 상원 은행위원회 젠슨 황 청문회에서 엘리자베스 워런 의원의 모두발언이 신규 게시되었습니다.",
-    "link": "https://www.banking.senate.gov/newsroom/minority/warren-opening-statement-at-jensen-huang-hearing",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-04 00:50:33",
-    "source": "[외신1차속보] CNBC",
-    "headline": "Sen. Elizabeth Warren: Jensen Huang won’t get away with acting like ‘Bambi’ in Senate hearing",
-    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOQy1JRXAwblA4MkVYMU92ODJ2SDVKZ3FCNVVnbVc3VHpIcWFVNVE5WXZqMjRxUWhYbU5FMXlKZ3F6M1loNFRfYTQ5dEliUF9LLVpUcG50bTlfeG92UXdaWERjR19KbW1laW9pMGEwVDVrTV9pQ3BiWmxFZkRPaVZKU3Byd1p1N1AxV2ZHYV9FeXA3a2VXRU5mMkhGdldmSlNPamQ2UjBxaXBqTkl6VHJnaC1zNGFER0tWREppU1VIVFlicnpZUW5VUlRVOFB1T1U?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-04 01:10:31",
-    "source": "[외신1차속보] Senator Jim Banks (.gov)",
-    "headline": "THIS MORNING: Sen. Banks to Question NVIDIA CEO Jensen Huang at Senate Banking Committee Hearing on AI Export Controls",
-    "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOX3RQcFBtSGlzQWpFaEQtVnBDc3laWC1za3A3azdtLS1MaG1MMUtQY3NRaDZuQlFTYUw1MkNqQURpRklGSjNvalRaSFIweUxxVC1obF9wbTlYNkRGa0lxekJxQnA0dzBaeFpCV0g0LVdobGxBSXVKdjZNVzFWWlR0OWluLTB0ZlNXak9wSWZqQUdJYjhTMVFrRmV4TlBNMHA3VUtWbk1pU19HWlRQbUxOc3I4Ym5id3huaExQdGhTTFViZWFGVWYzSUJpQlFWSnRpN2d1aEd0b08ybjU5U1QweDVCS0N5RWtsdTFjeXdsUjkxRzBwT2ZaQzdn?oc=5",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-04 01:50:51",
     "source": "[청문회문답·악재] 연합국제",
     "headline": "젠슨황, 엔비디아칩 중국 밀반입 공개 인정…의혹 대부분은 부인",
@@ -2797,6 +2727,76 @@
     "source": "[선물·피어 고점이탈] 나스닥100선물",
     "headline": "나스닥100선물 최근고점 대비 -1.65% 급락 (현재 26,671.25 / 고점 27,120.00)",
     "link": "https://finance.yahoo.com/quote/NQ%3DF",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-07 10:25:46",
+    "source": "[Fed 통화정책]",
+    "headline": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
+    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-07 10:25:46",
+    "source": "[Fed 통화정책]",
+    "headline": "Minutes of the Federal Open Market Committee, October 27-28, 2026",
+    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261118a.htm",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-07 10:25:47",
+    "source": "[Fed 통화정책]",
+    "headline": "Federal Reserve announces revised tentative schedule of Federal Open Market Committee meetings in 2027",
+    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-07 10:25:47",
+    "source": "[Fed 통화정책]",
+    "headline": "Federal Reserve issues FOMC statement",
+    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-07 10:25:47",
+    "source": "[Fed 통화정책]",
+    "headline": "Minutes of the Board's discount rate meetings on August 17, September 9, and September 16, 2026",
+    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261013a.htm",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-07 10:25:47",
+    "source": "[Fed 통화정책]",
+    "headline": "Minutes of the Federal Open Market Committee, September 15-16, 2026",
+    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261007a.htm",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-07 10:25:47",
+    "source": "[Fed 통화정책]",
+    "headline": "Federal Reserve issues FOMC statement",
+    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916a.htm",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-07 10:25:47",
+    "source": "[Fed 통화정책]",
+    "headline": "Federal Reserve Board and Federal Open Market Committee release economic projections from the September 15-16 FOMC meeting",
+    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916b.htm",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-07 10:25:48",
+    "source": "[Fed 통화정책]",
+    "headline": "Minutes of the Board's discount rate meetings on July 20 and July 29, 2026",
+    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260825a.htm",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-07 10:25:48",
+    "source": "[Fed 통화정책]",
+    "headline": "Minutes of the Federal Open Market Committee, July 28–29, 2026",
+    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260819a.htm",
     "priority": 5
   }
 ]
