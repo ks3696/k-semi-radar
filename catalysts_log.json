@@ -2,13 +2,6 @@
   {
     "time_kst": "2026-12-04 07:24:36",
     "source": "[인포스탁]",
-    "headline": "2026. 12. 04 06:58 초판",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-04 07:24:36",
-    "source": "[인포스탁]",
     "headline": "· 美) 11월 고용동향보고서(현지시간)",
     "link": "",
     "priority": 4
@@ -2797,6 +2790,13 @@
     "source": "[매크로규제·긴급악재] 연합국제",
     "headline": "대만, 첨단 반도체 수출통제 확대 추진…美 대중국 규제 공조",
     "link": "https://www.yna.co.kr/view/AKR20261207118400009",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-07 17:01:04",
+    "source": "[업황실적·긴급악재] 조선비즈",
+    "headline": "삼성 파운드리, 성숙 공정 흑자에도 내년 적자 전망… 엑시노스·첨단 공정이 수익성 변수",
+    "link": "https://biz.chosun.com/it-science/ict/2026/12/07/SSZI6BLKWREYVNOB73SG55NWNQ/",
     "priority": 5
   }
 ]
