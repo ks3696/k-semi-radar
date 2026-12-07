@@ -1,11 +1,4 @@
 [
-  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261204000687&docno=",
-  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261204000185&docno=",
-  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261204000190&docno=",
-  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261204000686&docno=",
-  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261204000659&docno=",
-  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261204000655&docno=",
-  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261204000682&docno=",
   "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261204000680&docno=",
   "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261204000678&docno=",
   "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261204000676&docno=",
@@ -5498,5 +5491,12 @@
   "KR62:ソウル電子通信、微博幹部の法人が買収へ　半年で再売却",
   "KR62:반년 만에 또 주인 바뀌는 서울전자통신, 中웨이보 현직 경영진 인수전 등판",
   "KR62:[MM] 반년 만에 또 주인 바뀌는 서울전자통신, 中웨이보 현직 경영진 인수전 등판",
-  "KR62:박은빈X김재원, 궁중 로맨스 '궁에는 개꽃이 산다'서 첫 호흡"
+  "KR62:박은빈X김재원, 궁중 로맨스 '궁에는 개꽃이 산다'서 첫 호흡",
+  "KR62:강원도, ‘2027 세계 추천 여행지 20선’에 올라",
+  "KR62:서학 초고수들, 반도체 반등에 베팅...엔비디아·인텔·마이크론 쓸어담아",
+  "KR62:[사진]일구대상 KIA 김도영",
+  "KR62:[사진]구자욱-김도영-곽빈, '즐거운 미소'",
+  "KR62:[사진]일구상 시상식, 한 자리에 모인 수상자들",
+  "KR62:[사진]일구상 시상식, 영광의 얼굴들",
+  "KR62:“주52시간 이후 제조업 매출 14%-정규직 고용 8% 줄었다”"
 ]
