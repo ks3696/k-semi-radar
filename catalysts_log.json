@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-03 13:00:51",
-    "source": "[촉매 속보] 미의회·통제·반도체",
-    "headline": "\"앨리스 황, 젠슨 황에 취업 요청\" 엔비디아 법무총괄, 청문회서 증언",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE94aE5iempaM0NIVE4yVzQwTWJtSktOVUZmWWtjSnZGQkNxbC13TDE3eTZjcEJUblNzSjRBMndLb2dNbG9ZdWlZdGFpbUd6ZUpCUlNYZzNkVVEzRTBTakE?oc=5",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-03 13:15:29",
     "source": "[영문1차속보] US반도체·규제속보",
     "headline": "Rubio Sounded Alarms on Nvidia, but Trump and Huang Persisted",
@@ -2797,6 +2790,13 @@
     "source": "[순간급락 트리거] TIGER 반도체TOP10레버(488080)",
     "headline": "TIGER 반도체TOP10레버(488080) 5분 만에 -3.03% 수직낙하 (16,310 → 15,815 / 전일대비 +0.54%)",
     "link": "https://m.stock.naver.com/domestic/stock/488080/total",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-07 09:20:30",
+    "source": "[글로벌 순간투매] 소프트뱅크(OpenAI풍향)",
+    "headline": "소프트뱅크(OpenAI풍향) (9984.T) 10분 내 -2.69% 수직급락 (3,233.00 → 3,146.00)",
+    "link": "https://finance.yahoo.com/quote/9984.T",
     "priority": 5
   }
 ]
