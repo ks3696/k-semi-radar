@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-04 10:40:48",
-    "source": "[매크로통상·악재] 매경속보",
-    "headline": "젠슨 황, 中 공산당과 비공개 합의 인정…“핵심기술 美로 안 가져오겠다”",
-    "link": "https://www.mk.co.kr/news/world/12226018",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-04 10:45:48",
     "source": "[매크로통상·호재] CNBC",
     "headline": "한국 코스피가 AI 관련주 중심의 극심한 변동성 속에서도 올해 세 번째 강세장 진입을 목전에 두고 있다.",
@@ -2797,6 +2790,13 @@
     "source": "[AI수요충격·핵심팩트] 연합뉴스",
     "headline": "오픈AI·MS·엔비디아, AI에이전트간 데이터 호환 연합",
     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBYZWNYTjhLeDZOa2VoQ25zU2VjRmx0SnhMUW1Nd3dka2kwWkNxb2R1M0l2ZGpuRDhHV09tbXotbDZlN0QzdWVCMkhJa2hSN2RKLThzZS1pMnYwdEnSAWBBVV95cUxNVm9xNl9qX291QzRxRUkxajBoRXkxdjlTTG0xQkFKejVSZjJmSHI3a1pDSjd2VURpdjhieEdad2tHdGtySTRkZWN0anROUXFEM0x1NFpMc1R4d01ZMk5PNi0?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-08 07:40:39",
+    "source": "[AI수요충격·긴급악재] Bloomberg.com",
+    "headline": "엔비디아 임원이 미 의회 청문회에서 수출 통제 및 사업 지속성에 대해 명확한 답변을 내놓지 못해 의원들의 의구심이 증폭됨. 대중국 규제 리스크 재점화로 반도체 투심 악화 우려.",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOYXp1NUl3ZlpkREdTMkZuMGJRa3EtYWVqb3E4QTZGRmlIQk9XYTBHaWtoZUZXUWwyRHNfYV8xUUdiblY0YUFVVkY3UFJZNk5saXpUUV9VVVFNTVFpYnBrak5BWWstSW9Rc21PODUzemlWZ2lZSHJYcG40V09FakNGOEVIQV96M3MtZkVZMW43cFM5OG1QQWJQU0p6MDFwczdnY2dlY3BUbWFoWF90MW5GdQ?oc=5",
     "priority": 5
   }
 ]
