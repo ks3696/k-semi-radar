@@ -1,19 +1,5 @@
 [
   {
-    "time_kst": "2026-12-03 22:27:07",
-    "source": "[미상원 공식원문] 신규문건",
-    "headline": "Full Committee Hearing: Export-Import Bank Reauthorization (상원 공식 페이지 신규 게시)",
-    "link": "https://www.banking.senate.gov/hearings/03/19/2026/export-import-bank-reauthorization",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-03 22:27:08",
-    "source": "[미상원 공식원문] 신규문건",
-    "headline": "Joint statement from Senators Coons, Warren, Wyden, Reed, Cantwell on Nvidia decision to reinstate Jensen Huang as CEO (상원 공식 페이지 신규 게시)",
-    "link": "https://www.banking.senate.gov/newsroom/minority/joint-statement-from-senators-coons-warren-wyden-reed-cantwell-on-nvidia-decision-to-reinstate-jensen-huang-as-ceo",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-03 22:27:08",
     "source": "[미상원 공식원문] 신규문건",
     "headline": "Senator Warren Statement on Jensen Huang Reinstatement as NVIDIA CEO (상원 공식 페이지 신규 게시)",
@@ -2797,6 +2783,20 @@
     "source": "[업황실적·긴급호재] Bloomberg",
     "headline": "미 법무부(DOJ), 엔비디아 젠슨 황 CEO 및 사측의 범죄 혐의 증거 없다고 공식 발표.",
     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQ1IwVjdmRnNoYno0MzBBRWtKT2xtMl9TZloyUFowV0J0S3J6WjR2MTdCSmxOM0tGSzBBdVhJZEN1emI3V2VZOHFENXV0M0JVM3QyRjZKbHZhcWdvSTUwYWhaQ25ZV2FTV2l6a1RJdFRIUW9jOXh2ZEN3VjNnM3pJeDhBT2RBSFVkT3F0ZDllNzhLUXlmclZWa1Zhc0pqOGZNMGFtb01BOA?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-07 10:15:29",
+    "source": "[글로벌 순간투매] 나스닥100선물",
+    "headline": "나스닥100선물 (NQ=F) 10분 내 -0.63% 수직급락 (26,840.50 → 26,671.25)",
+    "link": "https://finance.yahoo.com/quote/NQ%3DF",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-07 10:15:29",
+    "source": "[선물·피어 고점이탈] 나스닥100선물",
+    "headline": "나스닥100선물 최근고점 대비 -1.65% 급락 (현재 26,671.25 / 고점 27,120.00)",
+    "link": "https://finance.yahoo.com/quote/NQ%3DF",
     "priority": 5
   }
 ]
