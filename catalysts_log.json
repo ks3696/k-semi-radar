@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-04 03:45:44",
-    "source": "[청문회문답·중립팩트] 한경국제",
-    "headline": "\"앨리스 황 취업 요청, 관계 끝난 후였다\" 방어[젠슨 황 청문회]",
-    "link": "https://www.hankyung.com/article/202612048571i",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-04 06:00:52",
     "source": "[청문회문답·악재] Politico",
     "headline": "젠슨 황 엔비디아 CEO가 상원 청문회에서 부진한 모습을 보이며 의원들로부터 강한 질타를 받았습니다.",
@@ -2797,6 +2790,13 @@
     "source": "[순간급락 트리거] 코스피",
     "headline": "코스피 4분 만에 -0.58% 수직낙하 (5,298.37 → 5,267.81 / 전일대비 +0.50%)",
     "link": "https://m.stock.naver.com/domestic/index/KOSPI/total",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-07 14:20:42",
+    "source": "[업황실적·긴급악재] 한국경제",
+    "headline": "젠슨 황 '내년 퇴진' 확률 2배 올랐다…엔비디아, 20년 만에 공시 지연",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBKbGg4V2FWcElHbHJMUDVMS2xtVFExbDlDdjMyVFdpNXBydGxWM1lHYmZZTC1NRUs3RHlZZ1otdTQzcU9tUk4yNXE2U2NNdmxEblZQbVVtSzZmUQ?oc=5",
     "priority": 5
   }
 ]
