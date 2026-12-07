@@ -2,13 +2,6 @@
   {
     "time_kst": "2026-12-04 07:24:36",
     "source": "[인포스탁]",
-    "headline": "· 트럼프, TSMC 美 공장 착공식 참석(현지시간)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-04 07:24:36",
-    "source": "[인포스탁]",
     "headline": "· 국토교통부, ‘제5차 국가철도망 구축계획’ 공청회 개최",
     "link": "",
     "priority": 4
@@ -2797,6 +2790,13 @@
     "source": "[매크로규제·핵심팩트] 동아경제",
     "headline": "정부 “美 관세합의 유지 수차례 확인…25%로 상향 우려 안해도 돼”",
     "link": "https://www.donga.com/news/Economy/article/all/20261207/135156431/1",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-07 18:00:44",
+    "source": "[글로벌급변] 마이크론",
+    "headline": "마이크론 (MU) 전일대비 -3.41% (현재 702.26 / 기준 727.08)",
+    "link": "https://finance.yahoo.com/quote/MU",
     "priority": 5
   }
 ]
