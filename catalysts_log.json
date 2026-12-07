@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-04 03:10:41",
-    "source": "[청문회문답·악재] U.S. Senate (.gov)",
-    "headline": "미 상원이 엔비디아 젠슨 황 CEO에게 공식 서한을 발송하여 대중국 반도체 밀반입 관련 압박을 이어감.",
-    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdXpjVi1Ob3ljVE9UMWJHMzg1TEU1V2FocWpOY1dhWjA3V0ZmRDVPSFlacnhZdGdUNDZCbTBQOXJ6OE1TYmQySVk3Z3djUHVGMDN5a0p0SWhSN2VEWEZnTXZncXJrTnd6bEtQMnFzV3pZbnNoenAwOVlST2JMc1ExNnc4WnlpU3pCVmF0LVZiTEgwRVRtQ3RDajB4a3RqQQ?oc=5",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-04 03:45:44",
     "source": "[청문회문답·중립팩트] 한경국제",
     "headline": "\"앨리스 황 취업 요청, 관계 끝난 후였다\" 방어[젠슨 황 청문회]",
@@ -2797,6 +2790,13 @@
     "source": "[AI수요충격·긴급호재] WSJ",
     "headline": "Cognition의 30억 달러 대규모 투자 유치는 AI 지능 시장의 강력한 수요를 방증하며 국내 AI 반도체 투자 심리에 우호적이다.",
     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQjgtOEVyRVRPS2RHWkpYVkZ3QzUwV1hUaWV6SVQ5a09LRU0tVmZjbXZveklmR1NXdEVJem5oX29oY2c5Yl9TeDRRVkttZkp0OGhLX3YxSXBkYWRUM3NhU2k0bm94eTZFMUVhVjN4SHlLWUpZSUdacnB5WjBXc3FIU2xfTWpqeGZPUTZiSURkOUFxRkZEWVpZcG5BNTVZenVKdUFkTXVYNnQwSXBvN19GamtnZ2c?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-07 12:45:29",
+    "source": "[순간급락 트리거] 코스피",
+    "headline": "코스피 4분 만에 -0.58% 수직낙하 (5,298.37 → 5,267.81 / 전일대비 +0.50%)",
+    "link": "https://m.stock.naver.com/domestic/index/KOSPI/total",
     "priority": 5
   }
 ]
