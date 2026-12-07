@@ -1,19 +1,5 @@
 [
   {
-    "time_kst": "2026-12-04 02:45:52",
-    "source": "[청문회문답·악재] 한경국제",
-    "headline": "트럼프 측근들도 집중 공격.. 반도체 불법유출 알고도 앨리스황과 관계 '인정'[젠슨 황 청문회]",
-    "link": "https://www.hankyung.com/article/202612048567i",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-04 02:55:25",
-    "source": "[청문회문답·악재] AP News",
-    "headline": "젠슨 황 엔비디아 CEO가 상원 청문회에서 자사 반도체의 중국 밀반입 사실을 공식 시인함.",
-    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQUswS1BlVmI1WnY2UnM4ajY2eFhlZEhNRFliZ21veUc1bGpGcUpCSzRvOUdCcHhfb0VTTlhqQjRfUjZka3N6S3o3Rl9PelgydExLZGROQ19UdlhFWjZWcUphMnU1WU41V1hrUDNObjVmOVpMZFFWNjBpaHY3NUwzUXFMYlRkRVVMazVheWhyYnpLdw?oc=5",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-04 03:10:37",
     "source": "[청문회문답·악재] AP News",
     "headline": "젠슨 황 엔비디아 CEO가 상원 청문회에서 사생활 및 반도체 밀반입 의혹으로 거센 질의를 받음.",
@@ -2797,6 +2783,20 @@
     "source": "[순간급락 트리거] 코스피",
     "headline": "코스피 5분 만에 -0.61% 수직낙하 (5,290.71 → 5,258.66 / 전일대비 +0.33%)",
     "link": "https://m.stock.naver.com/domestic/index/KOSPI/total",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-07 11:40:40",
+    "source": "[매크로규제·긴급악재] 연합뉴스",
+    "headline": "대만 엔비디아 직원, AI서버 74대 中밀수출…\"일부 日 경유\"",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA3R19xS1JzRXd1X21ua3FwaG1ENFdvRHhhaFVtdzdrU0JtNjFjVTNyRGI0RXBOWUhoTFF0aUdueEE4anVhMmNVaFZBX2VDY056cjlFN012WjgydDjSAWBBVV95cUxPX1BQQ3hjZ3hUTC01S3ZoVE9WbDFWR3BWal9vVkIzWmNYTUNSaWsxNERuVzNHWkZvQVJXMDV0TnBUYlFkdjEwNGZuVmdqTENwRkY2LV9raEJrdG10US1tREI?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-07 11:40:42",
+    "source": "[매크로규제·긴급악재] 연합뉴스",
+    "headline": "트럼프 300% 관세압박에 삼성·SK 고심…미국 추가투자 나서나",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAySUdWbDVIQXVhLS0yWDZnZVBZWHBEUjQ1SVBmZm9KWkg2TjEwWThITzJZZW5BeEJhdHEtRzVKZmtCbEdiUVFoQURBc0t1QjYzNzN6VlhSSEYyVHfSAWBBVV95cUxOVTZ0SGtXUHRKWGNwSHUxZWo0dm10bEthRjRwaEJFcUpPNUg0cVlsdFpheE5LSXFVVy1jM2Zwa2ZZRUNRQncyT2FTX2tURVZ0ejYzdVhFc09uWFYtRUpCaGE?oc=5",
     "priority": 5
   }
 ]
