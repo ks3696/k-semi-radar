@@ -1,33 +1,5 @@
 [
   {
-    "time_kst": "2026-12-03 12:18:06",
-    "source": "[인포스탁]",
-    "headline": "더코디 (224060)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-03 12:45:34",
-    "source": "[영문1차속보] US반도체·규제속보",
-    "headline": "Meredith O’Rourke, a top Trump fundraiser, solicited Nvidia’s $25 million White House ballroom donation",
-    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQUG96TjNlVEV3cmpKVFJmclU0aDFfMUhYOHFhemZqdC1ORWNVZU1SNDVya2ZWRFNiay1JMERLVXJjdlZfOEFVMElhTVA5cnZrVWN5cW54TV9YUl9Xb0pCcEhXQklhblJOMjZDV0RLVEk4OElhTDVGaTQ0R3RjRVEwMUZzU056ZHFaa2RodDJWb3JSbFhNT2xDQ1Z3MV9jV0NPYmtneGMwOC1BNEQ4VnRpdFFnbC1mdkFmLWc?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-03 12:45:34",
-    "source": "[영문1차속보] US반도체·규제속보",
-    "headline": "Singapore-Based DayOne Cuts Ties With Megaspeed Unit Following US Chip Curbs",
-    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVDk1RmgxYWtFVHN0RzlMa1VqYTBRbDkydFJ1YTFOVnJuRjFucjBkUHMwWENmX1Fud09xZDkxNXhiMlpHOFIyS0tPX3ZobE54eW5iUVNCcXJsYVJLX2R3ZTZHOEVhZU1FZ2k2RGpYR1A3MnpZVVRUa1hmeGNfR2lLenhOemw5RF9zRlNpX2ZJUVBfeEhpWmpLbVZOZ3dmOVJHeDlsdWg1eHNTbjduWUdoQw?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-03 13:00:43",
-    "source": "[영문1차속보] US반도체·규제속보",
-    "headline": "'I did not believe Megaspeed was diverting chips to China,' Jensen Huang says ahead of public hearing",
-    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNejgtYVFWT2syTlJhV0hqWDNBa3VIdXBGb2tCSVhJQUNvZzJ3d29PNTFfb0pFWDhRY19QdTJqaEZmNkxfU3dMczZMQnN0Rk1FMWpjbjZVTURCQUNsRHpDRGgwQzVreU9CVHlDcmlmSTgyZkFoWk02TlliaWhlNERBQtIBhgFBVV95cUxNSlN0MDFiUWkxWl8xRVhnejliLW02UEVvNFVpVTRLN2ZuRjZVQTVrd1JxaXlJcmlWcW8xRnE3YUNoYlI0bHpwS3dhMzI0ZzgyVzFFUlRtQ0NXRXB4aGlyOFlhVVNSUGJUV1pkTEYzeThXek94WGNVMmtuRGtjaldGcjRzb0tEQQ?oc=5",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-03 13:00:51",
     "source": "[촉매 속보] 미의회·통제·반도체",
     "headline": "\"앨리스 황, 젠슨 황에 취업 요청\" 엔비디아 법무총괄, 청문회서 증언",
@@ -2769,6 +2741,62 @@
     "source": "[순간급락 트리거] SK하이닉스",
     "headline": "SK하이닉스 6분 만에 -1.41% 수직낙하 (1,278,000 → 1,260,000 / 전일대비 +0.56%)",
     "link": "https://m.stock.naver.com/domestic/stock/000660/total",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-07 09:15:36",
+    "source": "[AI수요충격·긴급악재] 한국경제",
+    "headline": "15% 급등했다 10% 급락…오픈AI 우려에 소프트뱅크 주가 요동",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5FOFZRLUhoSm5UVFRvT0x5MWxLNFpnaG9BRnpJdFowcTJMRWdZMGhhQWRUN1VHRFQ4RlFMMGowel9PUnN0WV9HcXBVdE9NOV9DYXc1cjFVY1hGdw?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-07 09:16:36",
+    "source": "[장중고점붕괴] 코스피",
+    "headline": "코스피 당일고점 대비 -1.33% 이탈 (현재 5,270.34 / 장중고점 5,341.44 / 전일대비 +0.55%)",
+    "link": "https://m.stock.naver.com/domestic/index/KOSPI/total",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-07 09:16:36",
+    "source": "[장중고점붕괴] SK하이닉스",
+    "headline": "SK하이닉스 당일고점 대비 -2.65% 이탈 (현재 1,251,000 / 장중고점 1,285,000 / 전일대비 -0.16%)",
+    "link": "https://m.stock.naver.com/domestic/stock/000660/total",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-07 09:16:37",
+    "source": "[장중고점붕괴] 삼성전자",
+    "headline": "삼성전자 당일고점 대비 -2.74% 이탈 (현재 188,400 / 장중고점 193,700 / 전일대비 -0.21%)",
+    "link": "https://m.stock.naver.com/domestic/stock/005930/total",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-07 09:16:38",
+    "source": "[장중고점붕괴] KODEX 하이닉스2배(0193T0)",
+    "headline": "KODEX 하이닉스2배(0193T0) 당일고점 대비 -5.12% 이탈 (현재 4,635 / 장중고점 4,885 / 전일대비 +0.00%)",
+    "link": "https://m.stock.naver.com/domestic/stock/0193T0/total",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-07 09:16:39",
+    "source": "[장중고점붕괴] TIGER 반도체TOP10레버(488080)",
+    "headline": "TIGER 반도체TOP10레버(488080) 당일고점 대비 -5.14% 이탈 (현재 15,865 / 장중고점 16,725 / 전일대비 +0.86%)",
+    "link": "https://m.stock.naver.com/domestic/stock/488080/total",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-07 09:16:39",
+    "source": "[알고리즘 바스켓 투매 경보] 동시다발 수직낙하",
+    "headline": "프로그램 투매 시작 징후 포착 (즉시 호가·스탑 점검):",
+    "link": "https://m.stock.naver.com/domestic/index/KOSPI/total",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-07 09:17:28",
+    "source": "[순간급락 트리거] TIGER 반도체TOP10레버(488080)",
+    "headline": "TIGER 반도체TOP10레버(488080) 5분 만에 -3.03% 수직낙하 (16,310 → 15,815 / 전일대비 +0.54%)",
+    "link": "https://m.stock.naver.com/domestic/stock/488080/total",
     "priority": 5
   }
 ]
