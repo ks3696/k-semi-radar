@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-04 02:15:41",
-    "source": "[청문회문답·호재] 연합국제",
-    "headline": "트럼프, 젠슨황 청문회 중 엄호…\"엔비디아 성장에 집중케 해야\"",
-    "link": "https://www.yna.co.kr/view/AKR20261204002400071",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-04 02:30:47",
     "source": "[미상원 공식원문] [청문회문답·중립팩트]",
     "headline": "미 상원 은행위원회에서 엔비디아 CEO 젠슨 황을 상대로 한 워런 의원의 질의 문건이 신규 게시됨.",
@@ -2797,6 +2790,13 @@
     "source": "[매크로규제·긴급호재] 매경속보",
     "headline": "트럼프 “금리 너무 높은 건 연준 잘못…대폭 인하 필요”",
     "link": "https://www.mk.co.kr/news/world/12227543",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-07 11:20:38",
+    "source": "[업황실적·긴급악재] Bloomberg",
+    "headline": "엔비디아가 칩 출하 검토에 나서면서 대만 증시가 5% 급락했습니다. 이는 국내 반도체 전반의 공급망 불안과 투자 심리 위축으로 이어질 수 있습니다.",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORzJxSlBaaUFRdktnT0o4dXR1MXlDNk05R2FySzR5UDAxZm5SNmdRUzczUGd3aWMzSkhqQ3JWR0NFbTZ1NGJzRXUwTEVQbXhuc0FkSlZMdWpwVjdVLVVrSi1rWjRvbmRxR0hPQUdTTUcyV1VzQk9Yc3hZTmtfYVJ5cV9jU3FRdTQwQzFHcTg0Rk50cERkdkE5NENXN0o0dWVrZ0txblRlN2diUQ?oc=5",
     "priority": 5
   }
 ]
