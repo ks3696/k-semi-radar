@@ -1,19 +1,5 @@
 [
   {
-    "time_kst": "2026-12-04 06:05:30",
-    "source": "[미상원 공식원문] [청문회문답·악재]",
-    "headline": "미 상원 의원들이 엔비디아 CEO의 비위 의혹에 대한 내부 조사 결과 제출을 공식 요구함.",
-    "link": "https://www.banking.senate.gov/newsroom/minority/us-senators-want-to-see-nvidias-internal-investigation-of-ceos-misconduct",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-04 06:10:36",
-    "source": "[청문회문답·악재] U.S. Senate (.gov)",
-    "headline": "미 상원 청문회에서 갈레고 의원이 젠슨 황 엔비디아 CEO의 수출통제 완화 로비 의혹을 강하게 추궁함.",
-    "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPVmtGTDRwbU4wT051UTBzMTVyR2tSZDdiRS1ESjVySmQ2cWtrdS1hM25ueWdIX3ZWZWVxMVBRY0tFYUlrVjBxZ1h5d3hObllUWWFkLTRaZFVSZDZGemk2Y2xFcW1YR1dDZC10dW5uaVA3aDc0cVZPWl9oRjRoWFdERWRxS1lTN1pJTXlzdVJOZVdlV2xEQWNwcDBURlZTTVhDLWM1RU1reVJwWnBmVER2aE5GZ3BmYUpOejE1UXpZdFg4ckFhSFF1a1ZTYkxFRllSalZsYzU2Q0VIWUNoYS1vSm1CM3Q4dw?oc=5",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-04 06:10:37",
     "source": "[청문회문답·악재] U.S. Senate (.gov)",
     "headline": "미 상원 수출통제 감독 청문회에서 팀 스콧 의원이 오프닝 발언을 통해 대중국 수출통제 강화 기조를 재확인함.",
@@ -2797,6 +2783,20 @@
     "source": "[매크로규제·핵심팩트] 매경속보",
     "headline": "한은 금통위원 “높은 불확실성 아래 양날의 검”…점도표 개선 필요성 검토",
     "link": "https://www.mk.co.kr/news/economy/12227864",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-07 16:10:39",
+    "source": "[AI수요충격·긴급호재] Chosunbiz",
+    "headline": "AWS·앤트로픽, 클로드 기업 데이터센터에 심는다… 온프레미스 AI 협력 확대",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPTnhOdUNvT19mSU1kV19DNFcwRlBDV0lGbFlPMzM0REQzOU5FZ2t3YTlQZFpJQmVYZUtfbF90azQyWmw4Qm94QWNLTHJFY1dmWjdyRlQ2Yk5oREdMNlpBRTFxMEMtMEFoUFc3RGdyZmFvX1dPNlBEZlJjU1hfekFmM0dB?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-07 16:10:46",
+    "source": "[업황실적·긴급호재] 매경속보",
+    "headline": "전남광주, 반도체 투자 총괄에 삼성 출신 주은기…기술정책에 SK 전용주 임명",
+    "link": "https://www.mk.co.kr/news/politics/12227875",
     "priority": 5
   }
 ]
