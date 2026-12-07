@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-04 09:00:48",
-    "source": "[청문회문답·악재] U.S. Senate (.gov)",
-    "headline": "미 상원 케이티 브릿 의원이 엔비디아 젠슨 황 CEO를 상대로 국가 안보 관련 질의를 진행하며 압박함.",
-    "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNNmNqR1paSW5GaEdodzhUNWQwRnNPUm5yd0U3R3liaXkxOUZqNzltbGs4cXo0eVU5S04xUzVWZzY1RnZqM0RIVU5TLVAwNU5VVkcyanEtRTZ5R1RmTmZnYlg0WWVyYi1vcjZXdnZwTHNfSnUtQ1NjenRfTVUtS3RDdmt1WHV2YjlFWWpNeF9xa0JuNWY4VEtkYnFZeDBIZlMtTlFfX3ViOTJMVC04WUg1Zk0zeTlJVk0ybHFPLWJ1QVdZemhwMEZkcDlDbUcwTHFzeXRoSExvOFAwc3ZTOTd4V1VEQVFteklMNWN4cHJB?oc=5",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-04 09:45:50",
     "source": "[매크로통상·악재] SBS Biz",
     "headline": "CNBC 엔비디아칩 쓴 중국산 위성, 이란 측 미군 공격에 활용",
@@ -2798,5 +2791,12 @@
     "headline": "애드바이오텍 (179530)",
     "link": "",
     "priority": 4
+  },
+  {
+    "time_kst": "2026-12-07 18:20:39",
+    "source": "[업황실적·긴급악재] 한국경제",
+    "headline": "CXMT, 지난달 HBM3E 양산 시작",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1LYXItRkUxWkxVNFg3Tzh4RG1TMGp2SGdidU5tRjJLSk5uQjZmUk5GZXYwdVZsUm9IWF9OVkttMVh2YzNkOHhRRjNhZ1dDaWJvR19lYkdaSUF1QQ?oc=5",
+    "priority": 5
   }
 ]
