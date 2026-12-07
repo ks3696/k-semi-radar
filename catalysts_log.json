@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-04 10:01:09",
-    "source": "[매크로통상·악재] 연합뉴스",
-    "headline": "\"美상무, 엔비디아 밀수 수사 방해…부하들은 FBI에 사건 이첩\"",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9RMmJzV1k2RkxyNU5QYUpEazFPS1RkNUZwc1ZVZjhLTy1tMmcwaXlWTVNDYmk5MFN0ZzdtcFU5d0xnN1AtbzZQUEIyaGk3WDhfWFNnZFRMdXpXYVnSAWBBVV95cUxNZTFyRDdma2NJM2dxTGZteTNlR1N0cGQ3Vmg1ZURMNURlU0NlNUdxTXJsRzJkaWVUWnJoM19WWTRFX2RUX05QNHhqUThHVDBFOFRUbjlidWk4S2dHejlYT1A?oc=5",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-04 10:01:23",
     "source": "[수급시장·호재] Chosunbiz",
     "headline": "美 반도체주 훈풍에…코스피, 1% 상승한 5500선",
@@ -2797,6 +2790,13 @@
     "source": "[업황실적·긴급악재] WSJ",
     "headline": "엔비디아가 회계 문제 및 최고경영자 거취 우려로 주가 하락세를 연장하며 반도체 투심에 직격탄이 되고 있습니다.",
     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTDZwcUtoZUJzWWkwcE41c1dFUDhmVVpvdklKenNfWjdGRnJ4LXJvOUYxeG5ITnZVTTJ3UklUUXRBY1FjZUY4cEgzNUFlbWlzZnV4ci1HQmt0c1RlNWxFb0NvR3FRQzdFS1E5bWRXVWZLWnJzcmVNcHNZdUR6VlZvekpvME1SMjltM01kOG11ZkZsWFh0M2thM3hrWC1KN0p1UzVIcG90clQ?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-07 21:10:29",
+    "source": "[글로벌급변] 엔비디아",
+    "headline": "엔비디아 (NVDA) 전일대비 -4.62% (현재 132.40 / 기준 138.81)",
+    "link": "https://finance.yahoo.com/quote/NVDA",
     "priority": 5
   }
 ]
