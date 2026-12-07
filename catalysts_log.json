@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-04 10:09:12",
-    "source": "[월가IB·호재] 한국경제",
-    "headline": "SK하이닉스 바닥 쳤나…컨센서스 변화 살펴보니",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9pVFZ2TkZ5d3dUR2k3OXg2NkZEMnFybXo4aThQNFVocXdYd2xJYWcyMDh6Y3NmWWJHY0VYVGNuUERGT05ZaFU2LU5nRjFEbTY3Qk1WREVveHI3QQ?oc=5",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-04 10:09:18",
     "source": "[월가IB·호재] 한국경제",
     "headline": "'젠슨 황 악재' 끝났나…\"정책發 업종 순환매 주목\" [분석+]",
@@ -2796,6 +2789,13 @@
     "time_kst": "2026-12-07 21:45:33",
     "source": "[글로벌급변] 마이크론",
     "headline": "마이크론 (MU) 전일대비 -5.44% (현재 687.53 / 기준 727.08)",
+    "link": "https://finance.yahoo.com/quote/MU",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-07 21:50:31",
+    "source": "[선물·피어 고점이탈] 마이크론",
+    "headline": "마이크론 최근고점 대비 -3.05% 급락 (현재 684.51 / 고점 706.06)",
     "link": "https://finance.yahoo.com/quote/MU",
     "priority": 5
   }
