@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-04 07:01:06",
-    "source": "[청문회문답·악재] 조선비즈",
-    "headline": "美 여야, 젠슨 황에 한목소리 질타… “당신이 그렇게 순진한가”",
-    "link": "https://biz.chosun.com/international/international_general/2026/12/04/G4KXJBKUBVBBNLGRFDCJD3TTVA/",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-04 07:20:31",
     "source": "[청문회문답·악재] AP News",
     "headline": "미 상원 청문회에서 엔비디아 젠슨 황 CEO를 상대로 국가안보 리스크와 밀반입 의혹 등 강도 높은 질의가 이어짐.",
@@ -2797,6 +2790,13 @@
     "source": "[DART 1급공시] 테스",
     "headline": "단일판매ㆍ공급계약체결(자율공시) (터치 시 공시 원문)",
     "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207900631",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-07 16:35:25",
+    "source": "[KIND 반도체공시]",
+    "headline": "[코]테스 단일판매ㆍ공급계약체결(자율공시) (터치 시 원문)",
+    "link": "http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261207000631&docno=",
     "priority": 5
   }
 ]
