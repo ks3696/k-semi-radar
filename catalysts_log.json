@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-04 06:01:03",
-    "source": "[청문회문답·악재] Senate Committee on Banking, Housing, and Urban Affairs (.gov)",
-    "headline": "미 상원 은행위원회 청문회에서 엘리자베스 워런 의원이 엔비디아 젠슨 황 CEO를 상대로 질의를 진행함.",
-    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNajZsWXZlS0tSMlFGRkFsbTVOaUxlYU1XcGNnRlIyMXNON2NfcWtfd2Rta2FIX2JmNURzNGV2WmRqcGNickZGVktCYzZtNUxHb2tURWF0RGtLVTByOWlTZkhxMGRZNWRTdDI3R2NzVzVyd1dzZlJFNTFMRkpyLVE5S0pEUWZBWjRDRl8xVm1HUk1iMHduY05CTVB3?oc=5",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-04 06:05:30",
     "source": "[미상원 공식원문] [청문회문답·악재]",
     "headline": "미 상원 의원들이 엔비디아 CEO의 비위 의혹에 대한 내부 조사 결과 제출을 공식 요구함.",
@@ -2797,6 +2790,13 @@
     "source": "[KIND 반도체공시]",
     "headline": "[유]삼성전자 조회공시 요구(풍문 또는 보도)에 대한 답변(미확정) (터치 시 원문)",
     "link": "http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261207000533&docno=",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-07 16:00:59",
+    "source": "[매크로규제·핵심팩트] 매경속보",
+    "headline": "한은 금통위원 “높은 불확실성 아래 양날의 검”…점도표 개선 필요성 검토",
+    "link": "https://www.mk.co.kr/news/economy/12227864",
     "priority": 5
   }
 ]
