@@ -1,40 +1,5 @@
 [
   {
-    "time_kst": "2026-12-03 14:15:41",
-    "source": "[조선경제] 주요속보",
-    "headline": "증안펀드 확대에 은행권 자본 부담 가중… 당국, 완화안 고심",
-    "link": "https://www.chosun.com/economy/stock-finance/2026/12/03/MVQTQYJVGFTDGOBYGNSWIYZYMY/",
-    "priority": 3
-  },
-  {
-    "time_kst": "2026-12-03 14:35:41",
-    "source": "[SBS Biz] 주요속보",
-    "headline": "젠슨 황, 12시간 청문회서 쏟아진 '모른다'…중국행 엔비디아 칩 논란 안고 美 상원 선다",
-    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB2MXJIeEV6Q0pWbjM5ZlNWMkdJM2JEWVVRX2dOVXRlRmw2VFJvM3lDejZEYlhoWXBwcmFtSkxudnhSd0RpXzVfbHRlTnhOTkJ3TzJF?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-03 15:05:29",
-    "source": "[연합마켓] 주요속보",
-    "headline": "\"증안펀드 가동 시점 언제? 코스피 4,500 수준으로 예상\"",
-    "link": "https://www.yna.co.kr/view/AKR20261203134800008",
-    "priority": 3
-  },
-  {
-    "time_kst": "2026-12-03 15:20:33",
-    "source": "[연합마켓] 주요속보",
-    "headline": "中 빅테크 3사, 美 수출통제에 '탈엔비디아 대책' 본격화",
-    "link": "https://www.yna.co.kr/view/AKR20261203133900009",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-03 15:40:40",
-    "source": "[한경증권] 주요속보",
-    "headline": "턴어라운드 앞둔 주식시장, 바닥 지났나…마이크론 어닝부터 디젤 크랙까지",
-    "link": "https://www.hankyung.com/article/202612011915i",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-03 17:00:52",
     "source": "[연합산업] 주요속보",
     "headline": "SK하이닉스 김주선 사장, 스톡옵션 행사…자사주 459주 취득",
@@ -2797,6 +2762,41 @@
     "source": "[AI수요충격·긴급악재] 한국경제",
     "headline": "오픈AI 매출 쇼크에 엔비디아까지 흔들…삼전닉스 또 파란불",
     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9lYkVWWktYWWNoQlVxSTJlR3lhT3RvbF9rZllLeGFUX1FZM0pSaVVtSF85czV1SHViNTRjYTRXR0xxVkhnNFQ5MkNlR08wS3NuXzBxZE4tcUYwQQ?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-07 09:45:28",
+    "source": "[장중고점붕괴] 삼성전자",
+    "headline": "삼성전자 당일고점 대비 -4.08% 이탈 (현재 185,800 / 장중고점 193,700 / 전일대비 -1.59%)",
+    "link": "https://m.stock.naver.com/domestic/stock/005930/total",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-07 09:45:31",
+    "source": "[글로벌 순간투매] 소프트뱅크(OpenAI풍향)",
+    "headline": "소프트뱅크(OpenAI풍향) (9984.T) 10분 내 -2.95% 수직급락 (3,185.00 → 3,091.00)",
+    "link": "https://finance.yahoo.com/quote/9984.T",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-07 09:46:36",
+    "source": "[장중고점붕괴] 코스피",
+    "headline": "코스피 당일고점 대비 -2.93% 이탈 (현재 5,185.20 / 장중고점 5,341.44 / 전일대비 -1.08%)",
+    "link": "https://m.stock.naver.com/domestic/index/KOSPI/total",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-07 09:46:38",
+    "source": "[장중고점붕괴] KODEX 하이닉스2배(0193T0)",
+    "headline": "KODEX 하이닉스2배(0193T0) 당일고점 대비 -9.72% 이탈 (현재 4,410 / 장중고점 4,885 / 전일대비 -4.85%)",
+    "link": "https://m.stock.naver.com/domestic/stock/0193T0/total",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-07 09:46:39",
+    "source": "[순간급락 트리거] 코스피",
+    "headline": "코스피 6분 만에 -0.59% 수직낙하 (5,215.99 → 5,185.20 / 전일대비 -1.08%)",
+    "link": "https://m.stock.naver.com/domestic/index/KOSPI/total",
     "priority": 5
   }
 ]
