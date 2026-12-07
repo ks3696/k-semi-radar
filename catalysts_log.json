@@ -1,19 +1,5 @@
 [
   {
-    "time_kst": "2026-12-03 13:30:44",
-    "source": "[촉매 속보] 미의회·통제·반도체",
-    "headline": "美상무, 상원 청문회 출석 공방 끝에 '공개 출석' 가닥…\"숨길 거 없다\"",
-    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5pTllEX2lkQ1ZSb2FjamgtX19VcURNc2piZUpCT0U2OGVMd1dyUThNQnlHS0JnZG10OUFIOFh2ei01MGxackdKNHZFbHRlRjVWbGRoNzRYaG9WU1RicG8yWtIBeEFVX3lxTE80Tms2MFR3dEJjQUJHcE1KR2s3WFlxSDdkVUt4WDlQdHJoZ3FSbDZBc0QtWndZbVowYXZtSFJzcVFveDdzdVFmblZsanZaMU1oRkR0VFlfRzNjMTlOQVV5dXlQWi00dm4ybnluQ19wMVpYek16TWtnag?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-03 13:45:27",
-    "source": "[영문1차속보] US반도체·규제속보",
-    "headline": "Nvidia CEO Jensen Huang commits to stopping chip smuggling ahead of Senate testimony",
-    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNMnBjcDdaS0hZYm1Dc3JoVXU1LWxjY3AtYlNkQU5JZDNWRkV1OFZDejNOMnppWjdoRUlyZGRxZUlxSGFaaXdNS3RSclZRMlpnWUZYdkhwTzA2Vm55WGhKOThGMTNjbDcwU2FZTDR0M2oxclZ3NGhSYlYxWERqYUdqcHpNQkV3OWxUVTZfQThqSmJfSmtYeUpuZlhTQmwxS3BWTkl6Y3BhTFlqMl9Qc3FsRjd4U3RCYUhHME5EVnBIbEh5eE9kSThhNk4wY2JubTFMWjBoOTdfSU5fY3ZS?oc=5",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-03 14:15:41",
     "source": "[조선경제] 주요속보",
     "headline": "증안펀드 확대에 은행권 자본 부담 가중… 당국, 완화안 고심",
@@ -2797,6 +2783,20 @@
     "source": "[알고리즘 바스켓 투매 경보] 동시다발 수직낙하",
     "headline": "프로그램 투매 시작 징후 포착 (즉시 호가·스탑 점검):",
     "link": "https://m.stock.naver.com/domestic/stock/000660/total",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-07 09:35:28",
+    "source": "[장중고점붕괴] TIGER 반도체TOP10레버(488080)",
+    "headline": "TIGER 반도체TOP10레버(488080) 당일고점 대비 -7.09% 이탈 (현재 15,540 / 장중고점 16,725 / 전일대비 -1.21%)",
+    "link": "https://m.stock.naver.com/domestic/stock/488080/total",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-07 09:35:34",
+    "source": "[AI수요충격·긴급악재] 한국경제",
+    "headline": "오픈AI 매출 쇼크에 엔비디아까지 흔들…삼전닉스 또 파란불",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9lYkVWWktYWWNoQlVxSTJlR3lhT3RvbF9rZllLeGFUX1FZM0pSaVVtSF85czV1SHViNTRjYTRXR0xxVkhnNFQ5MkNlR08wS3NuXzBxZE4tcUYwQQ?oc=5",
     "priority": 5
   }
 ]
