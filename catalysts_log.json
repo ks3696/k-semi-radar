@@ -1,19 +1,5 @@
 [
   {
-    "time_kst": "2026-12-03 17:35:32",
-    "source": "[SBS 뉴스] 주요속보",
-    "headline": "\"누가 돈 벌었는지 까보자!\" 백악관 조여오는 '젠슨 황 청문회'…\"러트닉 장관 뭘 숨겨?\" 공화당 불만 터지더니 (트럼프 NOW)",
-    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOT0FHbEZ4SXF2UmVzTWhqbzN3SFVhLUw0RmtHbVFJcUVvdXNnYTZ0eEphNUpVTm9xZW5ZdExqbWE2bTYzN0xYSk8zMVd6ZzdTRFFnRWFlTzRZYWx5dUR5bVJDRHhkMnVuRGtlX3M1aDVRbU5kOXdLa2puajgwY3VYSHZySWI1NXY3RktzaFp3clVKTDA4dWo2d3FydDFid0lXakJmWWprT3YxeTJn0gFmQVVfeXFMUGhVZ0lIQW81NkVFX3h6WUN1OEhIRXJSckE3S2IzczBTV2dEYXhlSGkwdE0zOWJGbVJfNUZRVi1NekRYV1g1dFFJTmNRaERfSnlXN1ZIN0lQcEJ6YllJQmg4SjRpWVN3?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-03 19:00:43",
-    "source": "[시세급변 경보] NVDA",
-    "headline": "엔비디아(프리·본장·애프터) (NVDA) -5.16% 급변 (현재 148.34 / 기준 156.42)",
-    "link": "https://finance.yahoo.com/quote/NVDA",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-03 20:10:33",
     "source": "[KIND 핵심공시]",
     "headline": "유가증권시장 자기주식매매 신청내역(유가증권시장)",
@@ -2797,6 +2783,20 @@
     "source": "[장중고점붕괴] TIGER 반도체TOP10레버(488080)",
     "headline": "TIGER 반도체TOP10레버(488080) 당일고점 대비 -9.57% 이탈 (현재 15,125 / 장중고점 16,725 / 전일대비 -3.85%)",
     "link": "https://m.stock.naver.com/domestic/stock/488080/total",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-07 10:01:55",
+    "source": "[순간급락 트리거] 코스피",
+    "headline": "코스피 7분 만에 -0.72% 수직낙하 (5,199.72 → 5,162.03 / 전일대비 -1.52%)",
+    "link": "https://m.stock.naver.com/domestic/index/KOSPI/total",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-07 10:03:30",
+    "source": "[장중고점붕괴] SK하이닉스",
+    "headline": "SK하이닉스 당일고점 대비 -5.53% 이탈 (현재 1,214,000 / 장중고점 1,285,000 / 전일대비 -3.11%)",
+    "link": "https://m.stock.naver.com/domestic/stock/000660/total",
     "priority": 5
   }
 ]
