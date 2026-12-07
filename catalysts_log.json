@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-04 06:00:53",
-    "source": "[청문회문답·악재] Financial Times",
-    "headline": "FT 보도: 젠슨 황 엔비디아 CEO가 상원 청문회에서 AI 칩 밀반입 및 국가안보 관련 의원들의 거센 질의와 질타를 받음.",
-    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOT3BhQ09PNzRHdS1zcE9zUGVFZFpOM1VUMGRfY1lqMXNDUnRwOHhQMUZpR2FKeTZjbjE5cmxFaUdFUW9RLUhQTE9qTUJtOGtfQTJuZ2E3WUxzT0xtaW51SENnT1BfdU1UNGdSa056MTJ6bk11amk5RUNWZmJCNm5CT2MyNHc?oc=5",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-04 06:01:01",
     "source": "[청문회문답·악재] U.S. Senate (.gov)",
     "headline": "미 상원 청문회에서 케네디 의원이 엔비디아 젠슨 황 CEO를 상대로 국가안보 리스크와 반도체 밀반입 의혹을 강하게 추궁함.",
@@ -2797,6 +2790,13 @@
     "source": "[AI수요충격·긴급악재] Bloomberg",
     "headline": "AI 네오클라우드 업체들이 데이터센터 문제로 지출을 40% 축소할 예정으로 나타나 국내 AI 반도체 수요에 타격이 예상된다.",
     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONU5XN3hWT25BN2JxSGc4eXJXUVV5RjFfN2lINGh5V3FOa2FqQnVJRWY0b09WUGlRaXZJUmFPWW1UbkpldmxvNEZtVHVTV0pwTy1uX0wyYmhBQzZZQm9YdGtGT0gxVlQ5dXZnTzFKak02WUNPNWZfdVROZnR1VlN1MWtSdHEtaVN1aDIwRFgxcXBtLXJ1eUhMLS1wMVpyX3EwRUI4MlBHN2tGUFlMeWJTb3Vna2g?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-07 15:45:38",
+    "source": "[DART 1급공시] 삼성전자",
+    "headline": "조회공시요구(풍문또는보도)에대한답변(미확정) (터치 시 공시 원문)",
+    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207800533",
     "priority": 5
   }
 ]
