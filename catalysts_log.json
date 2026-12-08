@@ -1,19 +1,5 @@
 [
   {
-    "time_kst": "2026-12-04 18:00:45",
-    "source": "[시세급변] AVGO",
-    "headline": "브로드컴 (AVGO) -3.91% 급변 (현재 330.61 / 직전종가 344.08)",
-    "link": "https://finance.yahoo.com/quote/AVGO",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-04 18:10:59",
-    "source": "[매크로통상·중립팩트] Bloomberg.com",
-    "headline": "중동 불안에도 불구하고 원유 공급 과잉 우려가 부각되며 국제유가가 하락세를 지속하고 있습니다.",
-    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPN1pVeHJOdF91ZHNxYmNtNTkxbm1TckozNndGTVBuSWtsOTNiYWowLXJ5cE9OMlJRV0JTNEJHQWJ6a0c1eWhpaHZtUzZsYlAzU3d4MGtoN3FleFQ0aU9QbWZpdHFiUHpWZHJiOHhuR0hEcm96SGFZV3FRZ29QOW5JSWZFWm13U0ZaQWRYNkpJT0IyQUFHUjBTdHM4R0Q?oc=5",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-04 18:30:47",
     "source": "[월가IB·호재] 중앙일보",
     "headline": "제프리스 “AI 반도체 급락은 일시적 조정…연말 증시 반등할 것”｜Global Money Club",
@@ -2797,6 +2783,20 @@
     "source": "[매크로규제·긴급악재] 연합국제",
     "headline": "美검찰, 앨리스황 연계 中기업인 기소…엔비디아칩 中에 빼돌려",
     "link": "https://www.yna.co.kr/view/AKR20261209009800071",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-09 08:00:48",
+    "source": "[DART 1급공시] 삼성전자",
+    "headline": "유상증자결정(종속회사의주요경영사항) (터치 시 공시 원문)",
+    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800011",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-09 08:00:56",
+    "source": "[업황실적·긴급호재] 연합산업",
+    "headline": "[1보] 삼성전자, 미국 데이터센터 냉각업체 모덱서스 19조원에 인수",
+    "link": "https://www.yna.co.kr/view/AKR20261209022000003",
     "priority": 5
   }
 ]
