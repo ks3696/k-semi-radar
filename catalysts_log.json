@@ -1,54 +1,5 @@
 [
   {
-    "time_kst": "2026-12-04 14:20:35",
-    "source": "[업황기업·중립팩트] SBS Biz",
-    "headline": "'주식 더 줄게' 엔비디아, 핵심 인력 이탈 우려 대책",
-    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBqQTlaWEFzUmxGRmF6SnZaX2lWa05qVDJGRzFiNUQ4VUNIeHBDek93UU5SMkdBN0tUWkNHN05SbmxyamhzRXRSUEFiSTh4b0dBUHM40gFYQVVfeXFMT01IZ0VSMXFqUl9zTmpXUzlQWkR6OWtMbC12SlJBenJGUTFzeS1FVHVnOTl0dWI4elJEVkFubGxzWmlneWRyQmQ2Q2F0NEpqaDZ3eC1UeTBvWA?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-04 14:20:52",
-    "source": "[매크로통상·중립팩트] 동아경제",
-    "headline": "신현송 “기후 위험, 지평선 너머 일 아냐…통화정책에도 영향”",
-    "link": "https://www.donga.com/news/Economy/article/all/20261204/135143762/1",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-04 14:20:55",
-    "source": "[업황기업·악재] Bloomberg.com",
-    "headline": "오픈에이아이(OpenAI)가 내부 매출 목표 달성에 차질을 빚고 있다는 WSJ 보도로 인해 AI 수익성 우려가 커질 수 있습니다.",
-    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMUxwTFc1UjdOb1B1VUM2c2lpT3BRSjFhRHo0RDNyLVFhbml1bnMwc01oNTVQdUhSeGNqUWlXbFdGbnJEZWtrMWNwak02ZUVybUY2UDJqN3Bya2dGN0NETE5mOXc4Rzc4MWIxaVliSzViWHVCQnZ2UmN6eEN2OUFzNUdsbWRwNEw1b1p5SWFyNDd1V3FfS0ZXLWRrZVkzZnZ6VXd5VFVCZDJnWlF4?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-04 14:25:39",
-    "source": "[업황기업·중립팩트] 연합산업",
-    "headline": "SK하이닉스, 고삼저수지 하류로 우회방류…관로 23㎞ 매설",
-    "link": "https://www.yna.co.kr/view/AKR20261204090400061",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-04 14:25:57",
-    "source": "[매크로통상·중립팩트] CNBC",
-    "headline": "미국 소비자들이 물가 부담에도 불구하고 지출을 지속하고 있다는 진단이 나왔습니다.",
-    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPWmRQdVFVSDdQS1E0RzBoYVRHOHRfejlMWHBtMVRLd1JQa3dPTVNYN3pDM2pfOVdzX2VFVVB0ZWc3VTRCZ2ktYzB2OVVNR2xSSDJkbXRYRzRxRWxYLUR4QmhTUkE5X1FYazVXUU0zdUVRaWV6Xzk1QlFuSFJiQmxWbHpxcEljcUpDMHJZMjNCRDNmWFVWUjM5ckszNEdDS3dpS19XVC1QRG9WR3VUVVhiWUZwUEJVYmxhMk9iX3hR?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-04 14:31:08",
-    "source": "[매크로통상·중립팩트] CNBC",
-    "headline": "전 미국 상공회의소 간부는 중국이 미국과의 관계 강도를 과대평가하고 있을 수 있다고 진단했습니다.",
-    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeXN3eTJ2dEJMZXViWmtDd0I1aHRVU1lOSm94US1fWUlVNV9jNVczc1hDSFYxbllUY04zeUVOQWRJR2U2LUNmLXNYUWRydzlYcEJ1ZENzWU54akExUlJrOUpNZjU0N3prRkFmVU13bHhEQ19OZjIwcEZIWUJLdGdlNW9GdlRSQ0dZQ3NOcEFSYV9ZLUphZHpDSVZhYWJNSWpyeTQ1WTNYZlNKR2hIWWxpaHRlRXNNejMt?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-04 14:35:27",
-    "source": "[매크로통상·악재] SBS Biz",
-    "headline": "돌아온 젠슨 황, 다시 위기 맞았다…中 반도체 밀반입 인정에 엔비디아 '술렁'",
-    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9lU0I2TWNUcHdINzBEUnprN3FvNVR4aVhvUDZLYUd5dksxNmJOUWdsZW1nRHlPaFdsNWtiS0JqR1JldEJhTURvbV9pUXJGaG01Nm5R0gFYQVVfeXFMTlJkcGhQeXRxU0laZXFGd2YySXFHSkZkTk5oRWVfQ28zRDEyZEdWSjY4a1k2dVJCbzVJdEt4QWRxZGFMNllJcGh3MS1DOWV5QzRPSTB6YlEtQQ?oc=5",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-04 14:40:53",
     "source": "[매크로통상·중립팩트] CNBC",
     "headline": "미 연준의 금리 인하 기대감이 2027년 2분기까지 엔화 환율에 영향을 미칠 것이라는 전망이 제기되었습니다.",
@@ -2797,6 +2748,55 @@
     "source": "[Fed 통화정책]",
     "headline": "Federal Reserve announces revised tentative schedule of Federal Open Market Committee meetings in 2027",
     "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-08 21:01:17",
+    "source": "[Fed 통화정책]",
+    "headline": "Federal Reserve issues FOMC statement",
+    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-08 21:01:17",
+    "source": "[Fed 통화정책]",
+    "headline": "Minutes of the Board's discount rate meetings on August 17, September 9, and September 16, 2026",
+    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261013a.htm",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-08 21:01:17",
+    "source": "[Fed 통화정책]",
+    "headline": "Minutes of the Federal Open Market Committee, September 15-16, 2026",
+    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261007a.htm",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-08 21:01:17",
+    "source": "[Fed 통화정책]",
+    "headline": "Federal Reserve issues FOMC statement",
+    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916a.htm",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-08 21:01:17",
+    "source": "[Fed 통화정책]",
+    "headline": "Federal Reserve Board and Federal Open Market Committee release economic projections from the September 15-16 FOMC meeting",
+    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916b.htm",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-08 21:01:17",
+    "source": "[Fed 통화정책]",
+    "headline": "Minutes of the Board's discount rate meetings on July 20 and July 29, 2026",
+    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260825a.htm",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-08 21:01:18",
+    "source": "[Fed 통화정책]",
+    "headline": "Minutes of the Federal Open Market Committee, July 28–29, 2026",
+    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260819a.htm",
     "priority": 5
   }
 ]
