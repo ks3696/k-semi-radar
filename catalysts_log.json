@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-04 18:00:44",
-    "source": "[시세급변] MU",
-    "headline": "마이크론 (MU) -4.30% 급변 (현재 728.39 / 직전종가 761.10)",
-    "link": "https://finance.yahoo.com/quote/MU",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-04 18:00:45",
     "source": "[시세급변] AVGO",
     "headline": "브로드컴 (AVGO) -3.91% 급변 (현재 330.61 / 직전종가 344.08)",
@@ -2798,5 +2791,12 @@
     "headline": "· 엔키화이트햇 신규 상장",
     "link": "",
     "priority": 4
+  },
+  {
+    "time_kst": "2026-12-09 07:35:39",
+    "source": "[매크로규제·긴급악재] 연합국제",
+    "headline": "美검찰, 앨리스황 연계 中기업인 기소…엔비디아칩 中에 빼돌려",
+    "link": "https://www.yna.co.kr/view/AKR20261209009800071",
+    "priority": 5
   }
 ]
