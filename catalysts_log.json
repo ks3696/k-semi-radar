@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-04 14:40:53",
-    "source": "[매크로통상·중립팩트] CNBC",
-    "headline": "미 연준의 금리 인하 기대감이 2027년 2분기까지 엔화 환율에 영향을 미칠 것이라는 전망이 제기되었습니다.",
-    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPaGV1akU1dk5vY2hmZFBPSDVabzFBYW52VG80UGwwTnRxbnZWVGNVVVFDTUUxNURUaDhhQWcxdmpmbkJRQTNSSEhUcjdGLU9qQ0NCdVlpbWNJdXQ0b0lSRzJYUXQwTkJRdTRtRHpQWnlJNFdMUTJTQTJDb0VVZWI2ZTBBdkpJNnZlV3J2YzBtLXprR2FtS3JIMDdpTll5c21wZEx4djZsc1RxY3o4Q0lIdg?oc=5",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-04 14:45:41",
     "source": "[업황기업·중립팩트] 매경속보",
     "headline": "HBM 반격 이끈 ‘설계통’…진짜 시험대 아직 [CEO 라운지]",
@@ -2797,6 +2790,13 @@
     "source": "[Fed 통화정책]",
     "headline": "Minutes of the Federal Open Market Committee, July 28–29, 2026",
     "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260819a.htm",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-08 21:30:48",
+    "source": "[매크로규제·긴급악재] CNBC",
+    "headline": "미국의 대중국 반도체 규제 여파로 엔비디아 칩 판매사들이 중국 대신 미국 데이터센터 거래를 우선시하고 있음.",
+    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1KVUhKWlpadXBRTFhjb3dtYTRSVjl5b2dsS1V6eS1fUWJRbzMwV0xMSHNCandJV0VlZW01WDJsVXFpRGh5cjgxZnZQU1RQNzM0SDVGaU5tRDJtbHJlbUs1Yklqci1zSDVqYnFqdFVROW5GbEZNRUFGSTNLSG7SAYIBQVVfeXFMUGoyeFNWMVlVdkQ5NGlzNlZMNjZjRDdMVEp5Y3gwVU5scjlLOVJWcnB0LUNkemRCYWdxdTZMaVlxU2x3LVJHNGY4SzdEek92NFdwczFKa25oQ0VwaDNQWkJnUmh6cVlmSzZZYWwwRk1ybld4YVh1NE9QVkpCOHBvVXAxZw?oc=5",
     "priority": 5
   }
 ]
