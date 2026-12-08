@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-04 11:01:18",
-    "source": "[업황기업·악재] Bloomberg",
-    "headline": "중국 AI 스타트업 미니맥스가 중국산 칩 구동에 특화된 신규 AI 모델을 공개하며 미국 제재 속 자립화 시도를 가속화함.",
-    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQLV91MkUweTlUbW9OVTB4em1HTTBJdFJ1R1paaFlrS05vd2VaektBd1ZJMG4wanl0Sk4yV0dOdDZCaHA0T2VIWmh4eERVTmpqVG9OdWJBaGVUN3oyMWhxWTVsUV9pUUhnNk5CTFQ0SnJiMjVYRHRqTVBOcnM5SlFpYWJsckIwTUpaTFFDcDVqdjhCN1pVTjVISkFkd2x1cFZ5NEQ3Z2lxaXJhQUx6c0E?oc=5",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-04 11:05:32",
     "source": "[매크로통상·악재] 매일경제",
     "headline": "젠슨 황 “앨리스 황과 사랑없는 성관계”…AI칩 中밀반입 공개인정",
@@ -2797,6 +2790,13 @@
     "source": "[업황실적·긴급악재] Bloomberg.com",
     "headline": "엔비디아가 밀수칩 우려로 슈퍼마이크로와의 일부 거래를 차단하면서 AI 하드웨어 공급망 및 규제 리스크가 재부각되었습니다.",
     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNSFFkMDdpMlprcTJ3YmlSa21wazlSYnhUekh1NVFOSk9yUVQ5eF9oU1FzcDZIRGVKRFdiZU5VdDhDRkpPdFNwZVpobEw5TDdkMXRqNEYtd2wxc1BXUXA3TjZRNXpfc19MMTV3dnNrNUV3V3NYdTNSWjduZUNpOXpEMmpBVTYwcENtTzJRcVNIWUVVc2sxT3BjdHZXUXVoeXlRazdUXzgzS0VZYTA0bWQxVzlSX0FNQkVqTXhWU1RPZ3M?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-08 09:53:16",
+    "source": "[순간급락 트리거] 코스피",
+    "headline": "코스피 6분 만에 -0.69% 수직낙하 (5,246.47 → 5,210.48 / 전일대비 -0.26%)",
+    "link": "https://m.stock.naver.com/domestic/index/KOSPI/total",
     "priority": 5
   }
 ]
