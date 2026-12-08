@@ -1,19 +1,5 @@
 [
   {
-    "time_kst": "2026-12-04 13:15:51",
-    "source": "[매크로통상·중립팩트] Reuters",
-    "headline": "엔비디아 변호인에 따르면 중국 테크 기업들이 미 정부의 AI 칩 판매 규제 가이드라인 초안에 피드백을 제공했습니다.",
-    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxONElxajVGUFNITVIyUWQ1OU1keDlGMjZEY0dGa09sNVJ2LUd6b2gySDh3UWpDZVFmYjlqbGxtSzhrR0FaWDcwd2lnZllfMzMtc244MDZXMm8zS3ZWQjVILXdoRXhNSWdkWlZteVAzUEFzTS1MUzh6b2JQYklydGx5MXpBaUZLUXdsQkZETnMwaUpHQTVXWEpqcnh2Njl4dVhNYjJRRmtwd0hMUTRRM3hSS0Z2aWJVekNsbDBtTEx0ZUcwajBKZDdyV2plWlo?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-04 13:55:27",
-    "source": "[업황기업·호재] Chosunbiz",
-    "headline": "딥엑스, 국내 NPU 기업 최초 ‘200만불 수출의 탑’… 수출 6배로",
-    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOY1hLSEtDQ1N1aDhYVzh3eHBoZl9WZGxHRnplQ01LVU1xejBHRmdwN19hbEFaOVpTUWxvV2NZRUhIZDJrbWRZaTFsNXp1dDBiYTVEajBlMnNWbTIyaEdHSEtaRWxaVEY0ZmxFZE41T1dXdDNKMjNkUVZyZDdvRm00bHB30gGWAUFVX3lxTE8xSGhsVFljdE5sb1Y0M21WLWpsVGtiVmdGLTZOVE96dUlRTm5seHY5SzVqZkJ3a3g3OW1Sd3F2MTBTSFQtdHREQjdxVVFvWFVpNGN5WmFkb1pNMEpib083d1hWYXZ5QlVIMHFaRkZ2bU4yX3BKTFQ1SGFtME9QTEJuY2dMSG1CNUFaZk5hOUJUbmNlMkhwUQ?oc=5",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-04 13:55:41",
     "source": "[매크로통상·중립팩트] Bloomberg.com",
     "headline": "중국 국가대표 기금이 11월에 사상 최대 규모의 ETF를 매입했다고 블룸버그인텔리전스가 밝혔다.",
@@ -2797,6 +2783,20 @@
     "source": "[업황실적·긴급호재] 조선비즈",
     "headline": "과기정통부·엔비디아, AI-RAN 생태계 협력 MoU… 연세대에 연구 거점 마련",
     "link": "https://biz.chosun.com/it-science/ict/2026/12/08/CEMSU63OBNDK5K42DLV773FG64/",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-08 16:45:32",
+    "source": "[DART 1급공시] SK하이닉스",
+    "headline": "조회공시요구(풍문또는보도)에대한답변(부인) (터치 시 공시 원문)",
+    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208800566",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-08 16:45:33",
+    "source": "[KIND 반도체공시]",
+    "headline": "[유]SK하이닉스 조회공시 요구(풍문 또는 보도)에 대한 답변(부인) (터치 시 원문)",
+    "link": "http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261208000566&docno=",
     "priority": 5
   }
 ]
