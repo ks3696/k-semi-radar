@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-04 11:00:52",
-    "source": "[수급시장·호재] 한국경제",
-    "headline": "코스피, 외국인 매수에 2%대 상승…SK하이닉스 5%대↑",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE44LWRtTm5kbU1QV0FOSERlSTdmN0lNZkp5aVpON0JDQzJaV2Jyc2ItcncxbkUxaWg1MGxKdUUwMlZmSDRMNXFGQTdfM1RiTUxFcnZmdkFsMkZtUQ?oc=5",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-04 11:01:15",
     "source": "[매크로통상·악재] 조선비즈",
     "headline": "對中 AI칩 수출 규제한다더니… 알리바바·바이트댄스 수정 의견까지 전달받은 美 정부",
@@ -2797,6 +2790,13 @@
     "source": "[업황실적·긴급악재] Chosunbiz",
     "headline": "번스타인, 삼성전자·SK하이닉스 목표가 대폭 하향",
     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxObHZQZXZGMFBQZ014VWU2bWNReVdjX3pKc2lXbi04VnFDaHNLaWhHX2Nxbi1icjZTaEwxdWx2Y25ZVWFQX2t2QUV6bWFabC00MWpJbHQtNjZfZE9wUDMzczBwWDBxSGstR29DdjRMenEtTVlLQXpESWlIZGhXRkN0MWptSkJFUnhu0gGcAUFVX3lxTE1JWmd1S3VlbUJJbFF3VEhvUzdrWTI3Qmg4WmUwYlRIM0owbFBzY3AwWkxjbjhnd0c1YjNFcDAwYmMxRlZMTExNeDJMQm0zbzdLVmxpdDBYYnUyd1dYbllYQXFXTHllNDl5ci1YdERtQjdSNGVJTGlya2U3QWdVQUE3WmFXTEp1NXU4TVFtN0hHcU9tSUtWdG5LcFRnZw?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-08 09:35:37",
+    "source": "[매크로규제·긴급악재] 연합마켓",
+    "headline": "AMD도 중국사업 리스크…CNBC \"엔비디아와 다르다\"",
+    "link": "https://www.yna.co.kr/view/AKR20261208044200009",
     "priority": 5
   }
 ]
