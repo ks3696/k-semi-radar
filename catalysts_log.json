@@ -1,19 +1,5 @@
 [
   {
-    "time_kst": "2026-12-04 15:05:43",
-    "source": "[수급시장·악재] 동아경제",
-    "headline": "[속보]코스피 오후 들어 급락…4%대 떨어져 매도 사이드카",
-    "link": "https://www.donga.com/news/Economy/article/all/20261204/135144024/1",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-04 15:05:53",
-    "source": "[Fed 통화정책]",
-    "headline": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
-    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-04 15:05:53",
     "source": "[Fed 통화정책]",
     "headline": "Minutes of the Federal Open Market Committee, October 27-28, 2026",
@@ -2797,6 +2783,20 @@
     "source": "[매크로규제·긴급악재] 매경속보",
     "headline": "동남아 데이터센터 30% ‘중국흔적’…美월가에서 돈까지 대줬다",
     "link": "https://www.mk.co.kr/news/world/12229435",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-09 06:40:32",
+    "source": "[SEC 8-K 직통] META",
+    "headline": "META 8-K 긴급공시 (항목: 원문확인 / 2026-12-08)",
+    "link": "https://www.sec.gov/ix?doc=/Archives/edgar/data/1326801/000162828026077948/meta-20261203.htm",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-09 06:40:44",
+    "source": "[업황실적·긴급악재] CNBC",
+    "headline": "엔비디아 CEO 관련 스캔들 여파로 신용등급 강등 가능성이 제기되어 AI 반도체 투자 심리에 단기 악재로 작용할 수 있습니다.",
+    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5SOXJkUHB1Tlh3TmM5MTByZnA5QjVCbURQeGJPSXZ2amVWSmRKdmZaXzNaTWNHbjBRQTRxVFVCdmQyVGJyMGpKZ180b3kybDJKbm12YzBtN1BMSWVUOTR6QlBpdFBtcG9WQUFDX05sNjhXWjllRjB0bTln0gF_QVVfeXFMT3E1R3dhQ1JnSnA5cnJRWVlLbmwyMXVoU1Q0RW42bEhLVUZSRDhsUTRJcGx3VTg3dW9UUTZTUkhoTkhMY1RMMTJzUk5ibDNsbF9sbVlTVEx1Q1Vac3hNd1NjRkpXQnZtTGNrMlcxeGpHSm1ybVZLVWpLUFMzLWp1RQ?oc=5",
     "priority": 5
   }
 ]
