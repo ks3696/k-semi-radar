@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-04 19:01:01",
-    "source": "[매크로통상·호재] 매경속보",
-    "headline": "\"내년 韓 경제성장률 3.1%\"… OECD,전망치 0.5%P 상향",
-    "link": "https://www.mk.co.kr/news/economy/12226479",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-04 19:01:07",
     "source": "[매크로통상·호재] 동아경제",
     "headline": "OECD, 내년 韓 경제 성장률, 3.1%로 전망…2년 연속 3%대 예측",
@@ -2797,6 +2790,13 @@
     "source": "[업황실적·긴급호재] 조선비즈",
     "headline": "삼성전자, 19조원 들여 모덱서스 인수… 하만 넘어 ‘역대 최대 M&A’",
     "link": "https://biz.chosun.com/it-science/ict/2026/12/09/32PDEUU7ARFSHDGBYWKQLGOAKA/",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-09 08:45:53",
+    "source": "[AI수요충격·핵심팩트] 연합산업",
+    "headline": "오픈AI, 신임 한국 대표에 정기현 전 LG전자 부사장",
+    "link": "https://www.yna.co.kr/view/AKR20261209026600017",
     "priority": 5
   }
 ]
