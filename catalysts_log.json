@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-04 13:55:41",
-    "source": "[매크로통상·중립팩트] Bloomberg.com",
-    "headline": "중국 국가대표 기금이 11월에 사상 최대 규모의 ETF를 매입했다고 블룸버그인텔리전스가 밝혔다.",
-    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORFZ1MVdQVTd5M0JtcFR1dy1HdlAxZ1JmdE12eEJmZnpmcEVvYlUxaTZJcHliYkluTk5UMXRsamp3a21ja2xBdElkVzduUUhKc2lDUm1JZEY1VExycDZILUJUTDNpWEpqOFJyU2NWSU5JNTk0VnFfZExmZ3RRQUlqcXNhSXRITkkxd0g0eGRqNUNKdURuaF9vU29odEFmM0ZCVlA2b0VWVndaNkdjV2lrVw?oc=5",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-04 14:00:45",
     "source": "[시세급변] NQ=F",
     "headline": "나스닥100선물 (NQ=F) -1.85% 급변 (현재 27,145.00 / 직전종가 27,656.50)",
@@ -2797,6 +2790,13 @@
     "source": "[KIND 반도체공시]",
     "headline": "[유]SK하이닉스 조회공시 요구(풍문 또는 보도)에 대한 답변(부인) (터치 시 원문)",
     "link": "http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261208000566&docno=",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-08 17:25:39",
+    "source": "[매크로규제·긴급악재] 동아경제",
+    "headline": "오픈AI·앤스로픽, 90일마다 감사관 평가 받아야…AI안전법 ‘어슈어 법안’ 발의",
+    "link": "https://www.donga.com/news/Economy/article/all/20261208/135162835/1",
     "priority": 5
   }
 ]
