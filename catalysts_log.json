@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-04 13:10:46",
-    "source": "[매크로통상·악재] 연합국제",
-    "headline": "노무라 \"美규제에 中 AI칩 지출 '年26조원' 내수로 전환 가능성\"",
-    "link": "https://www.yna.co.kr/view/AKR20261204085400089",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-04 13:15:51",
     "source": "[매크로통상·중립팩트] Reuters",
     "headline": "엔비디아 변호인에 따르면 중국 테크 기업들이 미 정부의 AI 칩 판매 규제 가이드라인 초안에 피드백을 제공했습니다.",
@@ -2797,6 +2790,13 @@
     "source": "[업황실적·긴급악재] AP News",
     "headline": "엔비디아가 젠슨 황 CEO 관련 조사를 이유로 SEC 분기 보고서 제출 기한을 넘기며 불확실성이 커졌습니다.",
     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYmZJQ1NvQTdYUWdoZklxVXJaTUhpWkM1RDlOZ25rUlNQTzFCdjdMOGxETDVDN2o1bUV6aGtTcHpUZmZXTUJ6WHRScDFUVnhjZnFjelpJSTFDUnktMlZ0a1RuWGpYTDBrZmI2Y0xFcVUxZ0FHX29jV19sS0V2dy1pSVdqc0NDU3NwZ2F5VV9jYnZkN0N0MjFJY3FoUFdHbV9o?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-08 16:05:56",
+    "source": "[업황실적·긴급호재] 조선비즈",
+    "headline": "과기정통부·엔비디아, AI-RAN 생태계 협력 MoU… 연세대에 연구 거점 마련",
+    "link": "https://biz.chosun.com/it-science/ict/2026/12/08/CEMSU63OBNDK5K42DLV773FG64/",
     "priority": 5
   }
 ]
