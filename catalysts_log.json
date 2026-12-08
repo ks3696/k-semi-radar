@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-04 12:30:59",
-    "source": "[매크로통상·중립팩트] Reuters",
-    "headline": "연준의 긴축 베팅 강화로 달러화가 6주 연속 상승세를 기록하며 강세를 보이고 있습니다.",
-    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMl91X3NXYy1fdUJPQllpcmVoOEJQUjJad2paX1ktMDNNSDFGeGVhcmxPTjJGSVFqb1Z6OEY3bkJRS3p5UlZJWG11V0lvdEdxX2NjOUNxYmFtNmdSN3ZLRFZrR1VhbS1LbHZYU2dEUFVHNVFuWG5QbXp3QVQ3RXR6dE9qcWFLR2pISzZ3RFBjRlJIUGVKazZ1WkRWNWEwQS14VmE4SkZENA?oc=5",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-04 12:35:51",
     "source": "[매크로통상·호재] 한경경제",
     "headline": "美 국무부 \"민감도 낮은 무기기술 韓 수출 규제 완화, 내달 시행 기대\"",
@@ -2797,6 +2790,13 @@
     "source": "[선물·피어 고점이탈] 소프트뱅크(OpenAI풍향)",
     "headline": "소프트뱅크(OpenAI풍향) 최근고점 대비 -6.18% 급락 (현재 3,021.00 / 고점 3,220.00)",
     "link": "https://finance.yahoo.com/quote/9984.T",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-08 10:45:37",
+    "source": "[업황실적·핵심팩트] WSJ",
+    "headline": "AI 데이터센터의 반도체 물량 독점으로 완성차 업계가 다시 반도체 부족 현상에 직면하며 칩 수요의 견조함이 재확인되었습니다.",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTnBpcGs5WmhfVWJ3ajFoelRseWYtT1loZmJIRHdRc05VaFJvaUpTTGxGS0Utb1A1UDZfai1jUGhKVldDbTRFY212eTV0ZEkyT1BESlBmQlYyZ182bVJCcVg1YTgtM3hJdDhXNnlEZzM3bm5HR2xsNWxGd196QXBqT0lQaHE1ejlfb3Blc1B4ckhFSE5DbEJZbmZ4OThPLVlzM0lzTkNfbTRlZzBRYlNZT05QTzVZcHNvbWNV?oc=5",
     "priority": 5
   }
 ]
