@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-04 14:00:45",
-    "source": "[시세급변] NQ=F",
-    "headline": "나스닥100선물 (NQ=F) -1.85% 급변 (현재 27,145.00 / 직전종가 27,656.50)",
-    "link": "https://finance.yahoo.com/quote/NQ%3DF",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-04 14:05:28",
     "source": "[매크로통상·악재] 조선일보",
     "headline": "\"엔비디아 AI 칩 中 거쳐 이란 군사용 활용돼\"",
@@ -2797,6 +2790,13 @@
     "source": "[매크로규제·긴급악재] 동아경제",
     "headline": "오픈AI·앤스로픽, 90일마다 감사관 평가 받아야…AI안전법 ‘어슈어 법안’ 발의",
     "link": "https://www.donga.com/news/Economy/article/all/20261208/135162835/1",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-08 17:31:08",
+    "source": "[AI수요충격·긴급악재] 매일경제",
+    "headline": "동남아 데이터센터 30% 中연계 … 월가서 돈줄 댔다",
+    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9QR3RpNklKUG5GMm5BUk1QSlA5WFhkbXRxcl8zQVluVVBfVHd4SkJzZ3pmbmhjMmozVWkxODZUMVc3TENBTFg4ekh2MENXZw?oc=5",
     "priority": 5
   }
 ]
