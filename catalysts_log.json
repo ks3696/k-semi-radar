@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-04 18:45:38",
-    "source": "[수급시장·악재] SBS Biz",
-    "headline": "'검은 금요일' 5200선 추락…'오픈AI 쇼크' 반도체 와르르",
-    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1uT3BCd3BBWVNwLS04QUt5aWt6Mm1JWDI3cnItTFlYaTlJTnNTRXJOZnpqQ1ZRMFZTdnNDdUlDcVhEZWcyZHp5ckxZZFJTMVpkZ1BV?oc=5",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-04 19:01:01",
     "source": "[매크로통상·호재] 매경속보",
     "headline": "\"내년 韓 경제성장률 3.1%\"… OECD,전망치 0.5%P 상향",
@@ -2797,6 +2790,13 @@
     "source": "[업황실적·긴급호재] 연합마켓",
     "headline": "한투증권 \"삼전, 배당금 상향 여지·숏커버링 영향에 긍정적\"",
     "link": "https://www.yna.co.kr/view/AKR20261209024800008",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-09 08:36:10",
+    "source": "[업황실적·긴급호재] 조선비즈",
+    "headline": "삼성전자, 19조원 들여 모덱서스 인수… 하만 넘어 ‘역대 최대 M&A’",
+    "link": "https://biz.chosun.com/it-science/ict/2026/12/09/32PDEUU7ARFSHDGBYWKQLGOAKA/",
     "priority": 5
   }
 ]
