@@ -1,61 +1,5 @@
 [
   {
-    "time_kst": "2026-12-04 11:05:32",
-    "source": "[매크로통상·악재] 매일경제",
-    "headline": "젠슨 황 “앨리스 황과 사랑없는 성관계”…AI칩 中밀반입 공개인정",
-    "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1raUVsd1ZrdE1jWTczbFVYTzFyOUdXbTI4cUpUTTJtV3AxbXdyNUNSajQ3T0R4ZHlqOVdtdFBpUTZhLTh5QXc?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-04 11:05:34",
-    "source": "[매크로통상·중립팩트] 한국경제",
-    "headline": "젠슨 황, 미 의회에서 시험대에 오르다[이번주 WSJ]",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ZS2EwRWRlNTJjNktFOThtdG9WYXZsWUJaM3cwSjl3THQ0U3Y5ajVpc2lOb3hqbmZPMUg1QmIwUGxqQW5LVXd5dzBOclFScUZVMWZycW1ucVFUUQ?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-04 11:06:00",
-    "source": "[매크로통상·악재] Bloomberg",
-    "headline": "미 의회가 대중국 AI 반도체 수출 통제를 더욱 강화하는 법안 채택에 한 걸음 더 다가섰습니다.",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObHF0LVBzY0NUZGlXVTQyS3g0TS03UzE5bFdFNmdmSnRlZjZjRTg2NG9DUEtqZUR5SjR0U3BpNmUybzFqcTdrOWRBblItUUV1eEEySEtNV0t5a2MybmtRcWdDc1ZyR1RteGpyZlIzdk9sNk1aUVZMRURPOHdzeElmX0cwRlFxUG1Ic2ZuNVdpaGhaVVVmdjJXSkd2UG1XeElPX21QTjdsNm9vLWdJeldsNDRR?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-04 11:10:41",
-    "source": "[업황기업·호재] IT조선",
-    "headline": "AI 낸드 수요 폭증…2028년 물량까지 선점",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5KREc5Sk81UUVzbVEwellOTk1oS1NvampxdHk3YkRfNm5MZTRRZ1M3a0ltNWNWVS1WLWhaQ2ROdTZ2cWZ0M2pZQ0pQNzQzOUdiV0x2M0pLT3VtajlHNXVMc20xc2FJUUNrUW51V0dsNFfSAXRBVV95cUxOVlpUSUJwZEphZUF3TkhKZHRIaEZXRXN2YmhKSFE3VlNyZWZ2ZGRVdTFlQ2xqZ2VZYkVTQVdtTkNpdEVwQ3QwRGpBXzhMVS03UnFpVnJuMklLRHdVWU0xTU0wbjBmc05weDNKT3loRmNoajFMaQ?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-04 11:15:34",
-    "source": "[수급시장·중립팩트] 매일경제",
-    "headline": "반도체 대장 두고 엇갈린 투심…SK하이닉스 담고 삼성전자 팔았다 [주식 초고수는 지금]",
-    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9WTkM4NUQ4Z1lRTC1hNUM0UURsMDhRX0dqYUpUZ293X09hUDVXQlZrQUVLTXl4V1FoRWN0OURCWDh1U1prdmpRNW9SOXR1a3kwOFE?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-04 11:15:51",
-    "source": "[업황기업·중립팩트] WSJ",
-    "headline": "OpenAI가 연말 매출 증가 목표 달성에 차질을 빚고 있으며 내부 목표치에 미달한 것으로 나타났다.",
-    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9qM2NXM2ZHTTNuN0c1cmdLMkxSN3JuZF9IX2hUc0dZNTgyNFhUSFFDRDhzdG1UVEFyQTV5TlkxMVNQdlJsN2JkdjdSaFpycVQwckFmbkdRQlQ5eGZvcGtwU1Q1N2ZrVzczRENFYV9MSGxRZE0?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-04 11:35:27",
-    "source": "[월가IB·호재] SBS Biz",
-    "headline": "[숏폼] 메모리 공급난 2028년까지 월가, 마이크론 '픽'",
-    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9KaTRNZ2xuenJmTW5BTHkxTF9jZVAyMlVkTTVEWFVacHhoY2YtdkNKM0pTcUZHVDlibFptMGtxT2FIU21vbE5fSkIxeGt3Q016T19YdUUtOXXSAVhBVV95cUxPSmk0TWdsbnpyZk1uQUx5MUxfY2VQMjJVZE01RFhVWnB4aGNmLXZDSjNKU3FGR1Q5YmxabTBrcU9hSFNtb2xOX0pCMXhrd0NNek9fWHVFLTl1?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-04 11:35:32",
-    "source": "[매크로통상·악재] 연합마켓",
-    "headline": "中 AI 업계, 모델공개 제한·칩 자립 '투트랙'",
-    "link": "https://www.yna.co.kr/view/AKR20261204074100009",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-04 11:40:38",
     "source": "[업황기업·호재] Chosunbiz",
     "headline": "주가 급락에 인재 유출 우려… 엔비디아, 특별 주식 보상 지급",
@@ -2797,6 +2741,62 @@
     "source": "[순간급락 트리거] 코스피",
     "headline": "코스피 6분 만에 -0.69% 수직낙하 (5,246.47 → 5,210.48 / 전일대비 -0.26%)",
     "link": "https://m.stock.naver.com/domestic/index/KOSPI/total",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-08 10:00:47",
+    "source": "[장중고점붕괴] 코스피",
+    "headline": "코스피 당일고점 대비 -1.25% 이탈 (현재 5,183.95 / 장중고점 5,249.52 / 전일대비 -0.77%)",
+    "link": "https://m.stock.naver.com/domestic/index/KOSPI/total",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-08 10:00:48",
+    "source": "[장중고점붕괴] SK하이닉스",
+    "headline": "SK하이닉스 당일고점 대비 -2.50% 이탈 (현재 1,209,000 / 장중고점 1,240,000 / 전일대비 -2.03%)",
+    "link": "https://m.stock.naver.com/domestic/stock/000660/total",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-08 10:00:49",
+    "source": "[장중고점붕괴] KODEX 하이닉스2배(0193T0)",
+    "headline": "KODEX 하이닉스2배(0193T0) 당일고점 대비 -4.95% 이탈 (현재 4,325 / 장중고점 4,550 / 전일대비 -3.78%)",
+    "link": "https://m.stock.naver.com/domestic/stock/0193T0/total",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-08 10:00:50",
+    "source": "[글로벌급변] 엔비디아",
+    "headline": "엔비디아 (NVDA) 전일대비 -6.12% (현재 130.32 / 기준 138.81)",
+    "link": "https://finance.yahoo.com/quote/NVDA",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-08 10:00:50",
+    "source": "[글로벌급변] 마이크론",
+    "headline": "마이크론 (MU) 전일대비 -6.73% (현재 678.17 / 기준 727.08)",
+    "link": "https://finance.yahoo.com/quote/MU",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-08 10:00:59",
+    "source": "[AI수요충격·긴급호재] Reuters",
+    "headline": "아마존이 영국 데이터센터 건설을 추진 중이라는 보도로 AI 인프라 투자 지속성이 확인되었습니다.",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOY1ZIS1p6VmJyU3hkLTBDUW1nSG1ybkZJTnRvM3NMTDdVM0tBUktaZEpjM19QZTJwSGVQd1R4a3pzS0VWN3h1T3FIcGR3REY5MllhcTYyYmlvbkhSRGhkNUt2a0lkTkhPdTVCYnR2UzdvQWZIUVpINFZlX0Q4dHBVclEzU2RDSDMyRGVqVThRVVJlVUFzaHRFUVFZNHRSbXlrODFBTTFMNVJmUWpYUm1tQ3dIUzc?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-08 10:01:02",
+    "source": "[업황실적·핵심팩트] 한국경제",
+    "headline": "\"마이크론보다 삼전닉스가 낫다\"…월가의 파격적인 전망",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAtZlJCcWZ0UVZEYXRtU3BQcEhtdkNpYlkwWVZtWEs4SHA4VnJESzZoS2xXMHB2SFJQcDlMSGlDUEwxdExvMDl6QjNJVFkxNnZjRm10MjB0VUE0dw?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-08 10:02:03",
+    "source": "[장중고점붕괴] TIGER 반도체TOP10레버(488080)",
+    "headline": "TIGER 반도체TOP10레버(488080) 당일고점 대비 -4.69% 이탈 (현재 14,535 / 장중고점 15,250 / 전일대비 -4.91%)",
+    "link": "https://m.stock.naver.com/domestic/stock/488080/total",
     "priority": 5
   }
 ]
