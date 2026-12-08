@@ -1,26 +1,5 @@
 [
   {
-    "time_kst": "2026-12-04 14:05:50",
-    "source": "[업황기업·악재] WSJ",
-    "headline": "엔비디아의 미 의회 증언 여파로 아시아 증시가 하락세를 보이며 투자 심리가 위축되었습니다.",
-    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNWNObzZJMTluRTBqM0hueUNScWRfaWxxY2VTeWhvWFNGcTJ6NEZEN25Qc2Vvd0x1S012QXBwM3liaENEWnd0VEhKal9NUGxjWlUwTHVuQUVtZWlRQ0E4OVB0Rk8wS2VFcFY1dUczOW9sMXNEY25oZHZLZXIySDNZV05jZUtzOE54eFpIWU16cmVaTl9fQ19ENWdCSENuUQ?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-04 14:10:27",
-    "source": "[시세급변] NQ=F",
-    "headline": "나스닥100선물 (NQ=F) -2.06% 급변 (현재 27,086.50 / 직전종가 27,656.50)",
-    "link": "https://finance.yahoo.com/quote/NQ%3DF",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-04 14:10:48",
-    "source": "[업황기업·중립팩트] WSJ",
-    "headline": "엔비디아가 국가 안보 및 수출 통제 준수 프로그램을 확대 강화하고 있습니다.",
-    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOd0RFMEdHSlIxbFQ1RE5rQThCVkZTY3gtenkwbEZnQnZlZ2Q5Z0laZl9JZFBiTWNjem50RUxVTDNsQXlGUFhJa0FpZVRwZE1GWFlsa2tqbjRyRzlRSkJxSWplUHBpVm1tbjZqMVkzbUN3NHZiVDhQTXBBX0NsZ2E4S1ZvQXI2UmYzT2tIbHp6V09odWZtMTBiTmQ4U01fSHpkaUswSzhrdnI1VlU1MGl0Z0hkQ0hiZ0xYOEY5emZxM0o2dnBsYUVkNUt0YkctdmRvMFVnTl9hRGZ4MlFpaXc?oc=5",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-04 14:10:50",
     "source": "[매크로통상·호재] Bloomberg.com",
     "headline": "중국 인민은행(PBOC)이 경기 부양과 위험 완화를 위해 연말 유동성 지원을 대폭 확대했습니다.",
@@ -2797,6 +2776,27 @@
     "source": "[업황실적·긴급악재] Bloomberg.com",
     "headline": "JP모건이 AI 트레이드 둔화를 근거로 한국 코스피 목표주가를 42% 대폭 하향 조정했습니다.",
     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNUVkZXJuVFNPVzhwdDRlOThFXzRLdUMxNGZrNVgzWHJfdWU1emhMUWRMM29YcEVsT3IwU0liQzdibDJqd1JibWg5LW9uU2JJelp6VWZFY0Y2Um1pUWxRY2h0ZG0yU19FcG5PRlNiR2ZJdV9EZFc4Wl94QU92cGxhd2dJYWpveUZLWkhxZjdxb0ZGeU92dTdxWUJNLVQ3c3l4NlN6TUhrMGJ0RmtPMDVleA?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-08 17:45:34",
+    "source": "[AI수요충격·핵심팩트] 매일경제",
+    "headline": "'AI 비서' 동맹 맺은 엔비디아·오픈AI·MS",
+    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4tZ3dTRFBQb2t5QUN1VWtDT2Y4Tkk1b01vZUxJQ3JGMVMyYkk5ZnF1Z2d2TjkwUG9XcGNCdGg0WXhJeG5zSkc4NlBCTUJnZw?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-08 17:45:37",
+    "source": "[업황실적·긴급악재] 매일경제",
+    "headline": "\"사이버테러發 수요 늘 것\" … \"D램·낸드 가격 정점 임박\"",
+    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE11TnVnZUVJOW5nX1E1b183OHM3M1hTSTFDQzhNV29BeTByc0ZHa3dQaTMyanNtQkQ0NXRGOWtBOXJSTDhkcHhON0liTGE1UQ?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-08 17:45:46",
+    "source": "[업황실적·긴급호재] 매경속보",
+    "headline": "이재용·최태원 함께 광주행 … 호남 메가프로젝트 속도전",
+    "link": "https://www.mk.co.kr/news/business/12229158",
     "priority": 5
   }
 ]
