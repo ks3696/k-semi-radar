@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-04 12:10:54",
-    "source": "[수급시장·호재] Bloomberg.com",
-    "headline": "한국 증시가 반도체 대형주들의 상승세에 힘입어 7거래일 만에 20% 급등하며 강세를 보였습니다.",
-    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPU3pVMHd2dVdXRUxUMjU0SlRwSUdoU2NLRkNkc2F1bVU3SW16QldubHZCWEwzamh1Q0FsR0NhWXRQU2FRb2ZncnI2VnR5NWRYR0tOa2Y3QU9TcU42bVZOMERldk9SS3VFU0xNRnVpMmNkYW5PMWdrZVAzc2dsSzYxUmFiek9waUJGTk9aOEZIWTBTSy1ibzF6cXRjLWhJYy04M1hvQXpndFFOeG5PdHFv?oc=5",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-04 12:15:54",
     "source": "[업황기업·호재] CNBC",
     "headline": "AI 스타트업 앤스로픽이 오는 12월 21일 나스닥-100 지수에 편입될 예정입니다.",
@@ -2797,6 +2790,13 @@
     "source": "[업황실적·핵심팩트] 동아경제",
     "headline": "10월 경상흑자 504억 달러 ‘역대 2위’…한은 “연간 5천억 달러 가능”",
     "link": "https://www.donga.com/news/Economy/article/all/20261208/135159945/1",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-08 10:15:30",
+    "source": "[글로벌 순간투매] 소프트뱅크(OpenAI풍향)",
+    "headline": "소프트뱅크(OpenAI풍향) (9984.T) 10분 내 -3.25% 수직급락 (3,141.00 → 3,039.00)",
+    "link": "https://finance.yahoo.com/quote/9984.T",
     "priority": 5
   }
 ]
