@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-04 14:10:50",
-    "source": "[매크로통상·호재] Bloomberg.com",
-    "headline": "중국 인민은행(PBOC)이 경기 부양과 위험 완화를 위해 연말 유동성 지원을 대폭 확대했습니다.",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNLXZGVmM5N3ppWXZSNGVHQVZFSTRZanRCMWxmM3owZUcyR3ZTZHJlLXNTaFpGVEhaMUNOTEhaZmo0STNFMXdxUzVuZUIwbVFDMW40c2hhUDRaSVVBLXpncEF5NHRLb1pJUDdvTlVxTXdsR2hWS0REZXhHaFNNeXVkSU13VERLeG1MSzNaU1ZacU4zdENzTF9HMHRwbVk2dk55c01Ub3hBSUpyUEdveHA4NG93Skg?oc=5",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-04 14:15:36",
     "source": "[업황기업·호재] 한국경제",
     "headline": "수출 6배 뛰었다…삼성 손잡은 '이곳' 대박 났다",
@@ -2797,6 +2790,13 @@
     "source": "[업황실적·긴급호재] 매경속보",
     "headline": "이재용·최태원 함께 광주행 … 호남 메가프로젝트 속도전",
     "link": "https://www.mk.co.kr/news/business/12229158",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-08 19:15:46",
+    "source": "[매크로규제·긴급악재] 연합마켓",
+    "headline": "JP모건 \"내년 코스피 전망 12,500→7,200 하향…변동성 부담\"",
+    "link": "https://www.yna.co.kr/view/AKR20261208180200008",
     "priority": 5
   }
 ]
