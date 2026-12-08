@@ -1,26 +1,5 @@
 [
   {
-    "time_kst": "2026-12-04 14:15:36",
-    "source": "[업황기업·호재] 한국경제",
-    "headline": "수출 6배 뛰었다…삼성 손잡은 '이곳' 대박 났다",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE53RHFfVndKTnRrdEdGM1NvSVlpZmdYREdVOHoyLXVyTi1zWTM0S0hocy1ibHZkczRLM21VSTVSMkx0cXBFaWs0aXVINzBZQ3dpVjUyX2huNGhLQQ?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-04 14:15:56",
-    "source": "[매크로통상·악재] Bloomberg.com",
-    "headline": "글로벌 증시가 AI 수익성 우려와 비트코인 하락 등의 여파로 동반 약세를 기록했습니다.",
-    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWWNya1Q2QnhYYTBSbXZDYzgwQzA4YktTaktBSEQ2WEhsUEFMRGs0ZGcxRWhudzVvZ0NBeE1Pa1hhMnNlMzBUXzdVQUJFRXBab1E5TU1XSHVmVDdPRFFtSFdOUzhBaXotQ2lEVUJKZ1E1Mm04WkF0bnR1SC1WMURkZ3RVT0U2Q2NmYURIVjJSQU50Tm9Z?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-04 14:15:57",
-    "source": "[업황기업·중립팩트] CNBC",
-    "headline": "중국산 자체 칩이 차세대 AI 물결을 주도하기에는 기술적 한계로 어려움을 겪을 수 있다는 분석이 제기되었습니다.",
-    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZGZmQTlsUVU4LUl4dE01UWN0TS03dEhrZzhtTEc4QmV2RWlfM1djLXJlNnBzeS0ya2ZMUUJKV1EyNU5CX2tLMDRQTW9xWXRiMndDVW1KNklpalZTRk0yVGwxWnFBSjdualJBQTRqbG5GTEw5SEVVcERlWFN3Tm1VTHpSMmxYUXFQcmVwZGtjaW94MWJQMHRuV2d4SGJNU3dUbFdmU3I5OU9RS0RMazZvZA?oc=5",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-04 14:20:35",
     "source": "[업황기업·중립팩트] SBS Biz",
     "headline": "'주식 더 줄게' 엔비디아, 핵심 인력 이탈 우려 대책",
@@ -2797,6 +2776,27 @@
     "source": "[매크로규제·긴급악재] 연합마켓",
     "headline": "JP모건 \"내년 코스피 전망 12,500→7,200 하향…변동성 부담\"",
     "link": "https://www.yna.co.kr/view/AKR20261208180200008",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-08 20:55:56",
+    "source": "[Fed 통화정책]",
+    "headline": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
+    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-08 20:55:56",
+    "source": "[Fed 통화정책]",
+    "headline": "Minutes of the Federal Open Market Committee, October 27-28, 2026",
+    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261118a.htm",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-08 20:55:56",
+    "source": "[Fed 통화정책]",
+    "headline": "Federal Reserve announces revised tentative schedule of Federal Open Market Committee meetings in 2027",
+    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm",
     "priority": 5
   }
 ]
