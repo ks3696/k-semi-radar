@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-04 18:30:47",
-    "source": "[월가IB·호재] 중앙일보",
-    "headline": "제프리스 “AI 반도체 급락은 일시적 조정…연말 증시 반등할 것”｜Global Money Club",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5VSTlWNTNWMGJZTE1jSWFrMUNTRkhfVk1kZTMyRkZCVTRHMzVQTm91WDhmWThJd2pNaE44eUlQY3BFSVEwdjdfVXNJNkRzM3k5LXN0UnZjVm91cms?oc=5",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-04 18:45:38",
     "source": "[수급시장·악재] SBS Biz",
     "headline": "'검은 금요일' 5200선 추락…'오픈AI 쇼크' 반도체 와르르",
@@ -2797,6 +2790,13 @@
     "source": "[업황실적·긴급호재] 연합산업",
     "headline": "[1보] 삼성전자, 미국 데이터센터 냉각업체 모덱서스 19조원에 인수",
     "link": "https://www.yna.co.kr/view/AKR20261209022000003",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-09 08:25:53",
+    "source": "[업황실적·긴급호재] 연합마켓",
+    "headline": "한투증권 \"삼전, 배당금 상향 여지·숏커버링 영향에 긍정적\"",
+    "link": "https://www.yna.co.kr/view/AKR20261209024800008",
     "priority": 5
   }
 ]
