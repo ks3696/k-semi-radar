@@ -2,13 +2,6 @@
   {
     "time_kst": "2026-12-04 15:05:53",
     "source": "[Fed 통화정책]",
-    "headline": "Minutes of the Federal Open Market Committee, October 27-28, 2026",
-    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261118a.htm",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-04 15:05:53",
-    "source": "[Fed 통화정책]",
     "headline": "Federal Reserve announces revised tentative schedule of Federal Open Market Committee meetings in 2027",
     "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm",
     "priority": 5
@@ -2797,6 +2790,13 @@
     "source": "[업황실적·긴급악재] CNBC",
     "headline": "엔비디아 CEO 관련 스캔들 여파로 신용등급 강등 가능성이 제기되어 AI 반도체 투자 심리에 단기 악재로 작용할 수 있습니다.",
     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5SOXJkUHB1Tlh3TmM5MTByZnA5QjVCbURQeGJPSXZ2amVWSmRKdmZaXzNaTWNHbjBRQTRxVFVCdmQyVGJyMGpKZ180b3kybDJKbm12YzBtN1BMSWVUOTR6QlBpdFBtcG9WQUFDX05sNjhXWjllRjB0bTln0gF_QVVfeXFMT3E1R3dhQ1JnSnA5cnJRWVlLbmwyMXVoU1Q0RW42bEhLVUZSRDhsUTRJcGx3VTg3dW9UUTZTUkhoTkhMY1RMMTJzUk5ibDNsbF9sbVlTVEx1Q1Vac3hNd1NjRkpXQnZtTGNrMlcxeGpHSm1ybVZLVWpLUFMzLWp1RQ?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-09 06:45:32",
+    "source": "[AI수요충격·긴급악재] 한국경제",
+    "headline": "美 5개 주, 앤트로픽 주요 지수 조기 편입에 제동",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8wdnZhVndaRWVVZTB0S3JoT3c1Q1FSY0xFMVo5NERyN0RfZ01kaWlkWE9zSDVLS3Y5LTJ6aEZaakcyaEFxNzVjekZ4ZGg4NXdxb1dYdXQwYzBPdw?oc=5",
     "priority": 5
   }
 ]
