@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-04 19:01:07",
-    "source": "[매크로통상·호재] 동아경제",
-    "headline": "OECD, 내년 韓 경제 성장률, 3.1%로 전망…2년 연속 3%대 예측",
-    "link": "https://www.donga.com/news/Economy/article/all/20261204/135143879/1",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-04 19:25:27",
     "source": "[매크로통상·악재] 매일경제",
     "headline": "중국과 합의하고 칩도 밀수되고…젠슨 황, 美 의회서 코너 몰렸다",
@@ -2797,6 +2790,13 @@
     "source": "[AI수요충격·핵심팩트] 연합산업",
     "headline": "오픈AI, 신임 한국 대표에 정기현 전 LG전자 부사장",
     "link": "https://www.yna.co.kr/view/AKR20261209026600017",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-09 09:05:34",
+    "source": "[AI수요충격·긴급악재] Reuters",
+    "headline": "미국 5개 주 정부 수장이 스페이스X 변동성을 이유로 앤트로픽의 지수 편입 연기를 요구하며 AI 섹터 투자 심리에 악영향을 미치고 있습니다.",
+    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQSWZxR3RkdlpkS1hITkMwRjN3WGtELS1VdllkbTlGRFZzaDBqOWp1dlBjMEJ2MHplYktZTktoOWNzWEhCeTlGbmhPTU5UWGJDSHdkalRUTFM4WWJFNk83NVp5WHdNb0V2a3oybHZCLW5nazhRTjVfT2lOUVlCbUt2dm1qaU1QQXNJVWdWTk5jb1hzS0RfZDAwSnFBQ0E1bmtVSjQxb0c3dFpDR1dPclNaMGJsSTYwNFJFcEczNzlFWVVUNThIamVzamJraE9qUQ?oc=5",
     "priority": 5
   }
 ]
