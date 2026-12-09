@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-04 19:31:03",
-    "source": "[업황기업·악재] WSJ",
-    "headline": "오픈AI의 매출 우려로 기술주 투자 심리가 위축되면서 미국 주가지수 선물 가격이 하락했습니다.",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdGJEbzFfaXMxQ0czQ1FKUjFMYkdOVVNjUEVEeTZLaW03WVBTZTBscUQ5cVFPVGxOTnBKLVE0OEdqSnZOUXhzUENpTlVwU2F6bUZXeWpXR1VuWDZuMkFteGk0ZWo1WGhBSUhhNHl3V29RLUhSVXV0djdpdWZaUDUxa2VCQ0E3VmhaR2FnZFF3WnR1d1hFNmMyUFB1bmFmVEZ3S0RPN2J2blpwdUdQMjhnXzhJZw?oc=5",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-04 19:40:36",
     "source": "[업황기업·악재] 매일경제 마켓",
     "headline": "인텔, 파운드리 고객사 지분투자 검토 소식에 지분 희석 우려 부각",
@@ -2797,6 +2790,13 @@
     "source": "[글로벌 순간투매] 소프트뱅크(OpenAI풍향)",
     "headline": "소프트뱅크(OpenAI풍향) (9984.T) 10분 내 -2.49% 수직급락 (3,410.00 → 3,325.00)",
     "link": "https://finance.yahoo.com/quote/9984.T",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-09 10:05:35",
+    "source": "[업황실적·핵심팩트] CNBC",
+    "headline": "마벨 CEO가 루멘텀 인수 건을 방어하며 주가 급락 속에서도 실적 잠재력을 강조했습니다.",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMXZpRU1tdm9Bc21EMFFrY3QxbENzaE14RHpNWXp2RE9wTkVXU3UwRkw5aERvSDBsNkdDaU04bW05LUVYVGt3X2tpVjVjamU4VU1fZDJzT1BNTEF0a0h3bzZuYXFzdUhESXVfbTkwWjhHSFJnT19DTG50UVJUTkNkOXFJSWhEVXFaRktFQTFjcTh5VThSemlodm91eVc4NGFZ0gGmAUFVX3lxTE85WHdYUGkxY3Q0MGRNUGZyV3NYa2EyVE5BVWl5bkJmX1UxTkdESUhnaXVtZDNpTlFrRUgySEVxS1FvcEFBdkpZd0ppNW9FaTlVM0doVVBYT2Q5eHk3d2dQd0R2bmNxekVHV2FOZ1kxMWtXRXFEX3B2OE5pYXJXNXZHZVpxYzF4VFVYZ3hrWk1TcjZDTml3OWx4T2ZVbW5RY0lFVE9BOWc?oc=5",
     "priority": 5
   }
 ]
