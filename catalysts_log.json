@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-04 20:40:48",
-    "source": "[업황실적·긴급악재] WSJ",
-    "headline": "월스트리트저널이 엔비디아 이사회 운영의 구조적 리스크를 지적하며 글로벌 AI 반도체 투자 심리에 부정적 영향을 미치고 있습니다.",
-    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZWtUbnpscFU5UUthZEZiR2NJS3NiUUlEYmo0Rk82WTk5cmRNTktrUHFVRWhwSXFod3k0RGJBTjF6X1dLS2V6ekhuZlYycHBpT2h0TUptOVc4akpRanRTRXNOYndGV3hLNkVoRVF4a0gzX3dScDBCd2VmcDhHRGdXbktOOWNVajhqSVA3WXZSX0diOTVrS3RLXw?oc=5",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-04 20:59:10",
     "source": "[인포스탁]",
     "headline": "[준회원 가입 바로가기(클릭)]",
@@ -2797,6 +2790,13 @@
     "source": "[매크로규제·긴급악재] Bloomberg.com",
     "headline": "미 법무부(DOJ)의 엔비디아 밀반출 연루 수사가 본격화되면서 대중국 수출 규제 리스크가 다시 부각되고 있습니다.",
     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMWk5cHlEcGsyY3lzcjAxdmJSazlFZTFEWnJhZWdKMFZNak1LakdibFd6dmJIeWpNT0FqQVZ2WGRpMDkzeGNKaGZmNUU5RWxXeWlVLUdjeEJfZWYzSmJvenJXTm9KSnEyMEVQNjlEd0EyUkNLRjRoXzFFalNKUXlvNThnbGoyQVB1Z2x0Q1RTSzhOaHRLbFI1UTF5eUNMWk9iZnRrendKN3Fpd3lQcmlhWThvLVhFSmc?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-09 12:10:30",
+    "source": "[선물·피어 고점이탈] 나스닥100선물",
+    "headline": "나스닥100선물 최근고점 대비 -0.92% 급락 (현재 26,443.00 / 고점 26,688.25)",
+    "link": "https://finance.yahoo.com/quote/NQ%3DF",
     "priority": 5
   }
 ]
