@@ -2,13 +2,6 @@
   {
     "time_kst": "2026-12-04 20:59:10",
     "source": "[인포스탁]",
-    "headline": "일본 NIKKEI 225",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-04 20:59:10",
-    "source": "[인포스탁]",
     "headline": "중국 CSI 300",
     "link": "",
     "priority": 4
@@ -2797,6 +2790,13 @@
     "source": "[매크로규제·핵심팩트] Reuters",
     "headline": "트럼프 측근이 연준 이사들에게 금리 인상을 요구하는 이메일을 발송했다는 보도가 나왔습니다.",
     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNaGtLbmtVNTViU3VmT0NjSzdCMG52X3h1OUE1NndXNC1iMkNwbXdjTy1FU052NlY1eGhtOHI2a1EtMmJyTTRPUktaeTBQTWdSNFNEN05XQmpWb1l3RWVqRVI5akUzcVdyVWRrZW9faGxpbUlfV05sdjhTTjVaU1FCMGRoLWZRVnFsdVI2dGswV05peUJwWmM5YTFxcUFsTV94eWNxakJ1ekI1Qmt3OXJUeg?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-09 14:00:56",
+    "source": "[AI수요충격·긴급악재] Bloomberg.com",
+    "headline": "사모 대출기관들이 클라우드 기업에 중국 고객사와의 거래 중단을 압박하며 AI 인프라 및 자금조달 리스크가 부각되고 있습니다.",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRmVRWFNyV01QYjRBYmNTOHRVMU9iMXpuc01zSFQ5Vlp1SERsd3NtdXFlSy0xNW5hbTdsdjYyUy1BRkJMR3psc3pSUjloS0NtdTZQUTZYOTRqV1NaRHNoOHY5aFFHejM4eGlOQWxzYl9jZ2stTW1leUN3cW9Cd0NNaURaLVZpQjRrX3B6SzVCNzhhbTdmQkM2UnhUMC1UcGtraEVqR2FCUDNod05ycTlUUzNwSjVsQQ?oc=5",
     "priority": 5
   }
 ]
