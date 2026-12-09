@@ -2,13 +2,6 @@
   {
     "time_kst": "2026-12-04 20:59:10",
     "source": "[인포스탁]",
-    "headline": "* JP모간 ‘박스피’ 시절 韓주식 비중 확대 주장…“비상장 간접투자 검토”",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-04 20:59:10",
-    "source": "[인포스탁]",
     "headline": "* 젠슨 황 청문회 5대 쟁점…밀반입 인정부터 '복귀 거래' 의혹까지",
     "link": "",
     "priority": 4
@@ -2797,6 +2790,13 @@
     "source": "[매크로규제·긴급호재] 연합마켓",
     "headline": "美국방수권법안에 반도체 3법…삼성·SK 기존 중국내 공장 예외",
     "link": "https://www.yna.co.kr/view/AKR20261209118500009",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-09 15:13:20",
+    "source": "[장중고점붕괴] KODEX 하이닉스2배(0193T0)",
+    "headline": "KODEX 하이닉스2배(0193T0) 당일고점 대비 -4.63% 이탈 (현재 4,425 / 장중고점 4,640 / 전일대비 -7.14%)",
+    "link": "https://m.stock.naver.com/domestic/stock/0193T0/total",
     "priority": 5
   }
 ]
