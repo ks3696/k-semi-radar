@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-04 20:29:15",
-    "source": "[선물·피어 급전직하] 소프트뱅크(OpenAI풍향)",
-    "headline": "소프트뱅크(OpenAI풍향) 최근고점 대비 -9.64% 급락 (현재 3,169.00 / 고점 3,507.00)",
-    "link": "https://finance.yahoo.com/quote/9984.T",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-04 20:29:23",
     "source": "[AI수요충격·긴급악재] Bloomberg.com",
     "headline": "오픈AI의 매출 성장 둔화 보고서로 인해 글로벌 AI 관련주 전반의 급락세가 촉발되었습니다.",
@@ -2797,6 +2790,13 @@
     "source": "[선물·피어 고점이탈] 소프트뱅크(OpenAI풍향)",
     "headline": "소프트뱅크(OpenAI풍향) 최근고점 대비 -3.55% 급락 (현재 3,289.00 / 고점 3,410.00)",
     "link": "https://finance.yahoo.com/quote/9984.T",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-09 10:50:39",
+    "source": "[매크로규제·긴급악재] Bloomberg.com",
+    "headline": "미국 의회 청문회 이후 새로운 대중국 반도체 수출 통제가 패스트트랙으로 추진되며 국내 반도체 전반에 불확실성 증대",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQeU1ZdFlCQ3NzUFItd3lVRkdSdk8xVURaWVlEMUxoQ2JmZWx2RjhzZzB6cXNJV0dwaDFHd1pqbDJTZW5Td2xWeWZMcXVMb3pwRjAtMVd6MmZFZ0RFUkJQZVpqS3h4Z0dURmgyVS16Q3I5QklKRHEzd3JmN0xPSGo5RjlRUERPWW9lUWtGTHhzY04wVlBwaThSTFpWZm42QkNaSjQ0S1ZHNFFKYm9tT3J1OEJSZG5iZw?oc=5",
     "priority": 5
   }
 ]
