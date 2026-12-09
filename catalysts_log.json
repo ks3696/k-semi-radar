@@ -2,13 +2,6 @@
   {
     "time_kst": "2026-12-04 20:59:10",
     "source": "[인포스탁]",
-    "headline": "* 오픈AI, 연환산 매출 목표치 20% 밑돌아…IPO 앞두고 '빨간불'",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-04 20:59:10",
-    "source": "[인포스탁]",
     "headline": "* JP모간 ‘박스피’ 시절 韓주식 비중 확대 주장…“비상장 간접투자 검토”",
     "link": "",
     "priority": 4
@@ -2797,6 +2790,13 @@
     "source": "[장중고점붕괴] 코스피",
     "headline": "코스피 당일고점 대비 -1.21% 이탈 (현재 5,245.56 / 장중고점 5,309.76 / 전일대비 -1.55%)",
     "link": "https://m.stock.naver.com/domestic/index/KOSPI/total",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-09 14:55:34",
+    "source": "[매크로규제·긴급호재] 연합마켓",
+    "headline": "美국방수권법안에 반도체 3법…삼성·SK 기존 중국내 공장 예외",
+    "link": "https://www.yna.co.kr/view/AKR20261209118500009",
     "priority": 5
   }
 ]
