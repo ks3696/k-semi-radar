@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-04 19:25:50",
-    "source": "[매크로통상·중립팩트] Reuters",
-    "headline": "AI 관련 우려와 연준 전망 속에서 미 달러화가 6주 연속 상승세를 기록했습니다.",
-    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMl91X3NXYy1fdUJPQllpcmVoOEJQUjJad2paX1ktMDNNSDFGeGVhcmxPTjJGSVFqb1Z6OEY3bkJRS3p5UlZJWG11V0lvdEdxX2NjOUNxYmFtNmdSN3ZLRFZrR1VhbS1LbHZYU2dEUFVHNVFuWG5QbXp3QVQ3RXR6dE9qcWFLR2pISzZ3RFBjRlJIUGVKazZ1WkRWNWEwQS14VmE4SkZENA?oc=5",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-04 19:31:03",
     "source": "[업황기업·악재] WSJ",
     "headline": "오픈AI의 매출 우려로 기술주 투자 심리가 위축되면서 미국 주가지수 선물 가격이 하락했습니다.",
@@ -2797,6 +2790,13 @@
     "source": "[AI수요충격·긴급악재] Bloomberg.com",
     "headline": "블룸버그가 AI 수요 위협으로 인해 메모리 반도체 슈퍼사이클에 균열이 가고 있다고 보도하며 투자 심리에 악영향을 미치고 있습니다.",
     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRXhwaXV3QXYwa09hNHVvLTE1aEc3LUxub2hMSkw0U3ljN25URm0wNnVpN2RPUS1MdVN6aW9rWWk2Y3VPSVdDZzF6OGlSRjBHWXFOWUtaSWtrNEJBRmd0RVZZcjFfN05CWEdaNUJaaE9DRC1ZamJKZmdyWmNjTDJrSmpEN0NrMG1OWnl4aWtDMjVjbnZmckl2RG5kbU1QWWEwdUgzSzJSbHh5Wk1wSXRiaGNB?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-09 09:45:30",
+    "source": "[글로벌 순간투매] 소프트뱅크(OpenAI풍향)",
+    "headline": "소프트뱅크(OpenAI풍향) (9984.T) 10분 내 -2.49% 수직급락 (3,410.00 → 3,325.00)",
+    "link": "https://finance.yahoo.com/quote/9984.T",
     "priority": 5
   }
 ]
