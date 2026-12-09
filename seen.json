@@ -1,8 +1,4 @@
 [
-  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261207000681&docno=",
-  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261207000706&docno=",
-  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261207000756&docno=",
-  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261207000755&docno=",
   "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261207000726&docno=",
   "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261207000736&docno=",
   "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261207000718&docno=",
@@ -5498,5 +5494,9 @@
   "KR62:누수·천장재 탈락에 법적 분쟁까지...몸살 앓는 인천 신축 공공 청사",
   "KR62:지난달 전국 아파트 분양가 ㎡당 877만원…두달만에 최고치 경신",
   "KR62:경과원, 중소기업 인재양성 앞장…올해 맞춤형 직무교육 68회 운영",
-  "KR62:가천대, ‘2026 가천인의 밤’ 개최…동문 교류·협력 강화"
+  "KR62:가천대, ‘2026 가천인의 밤’ 개최…동문 교류·협력 강화",
+  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261209000219&docno=",
+  "KR62:동남아 막히자 유럽으로…中 엔비디아 AI칩 밀수 경로 바뀌었다",
+  "KR62:중국 11월 생산자물가 5.3% 올라…'유가 주춤'에 상승률 둔화",
+  "KR62:게임 종사자 88% \"업무에 AI 활용\"…작년보다 16%p 증가"
 ]

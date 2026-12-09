@@ -2,13 +2,6 @@
   {
     "time_kst": "2026-12-04 20:59:10",
     "source": "[인포스탁]",
-    "headline": "[준회원 가입 바로가기(클릭)]",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-04 20:59:10",
-    "source": "[인포스탁]",
     "headline": "KOSPI 종합",
     "link": "",
     "priority": 4
@@ -2797,6 +2790,13 @@
     "source": "[선물·피어 고점이탈] 나스닥100선물",
     "headline": "나스닥100선물 최근고점 대비 -0.92% 급락 (현재 26,443.00 / 고점 26,688.25)",
     "link": "https://finance.yahoo.com/quote/NQ%3DF",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-09 13:01:06",
+    "source": "[매크로규제·긴급악재] 한국경제",
+    "headline": "동남아 막히자 유럽으로…中 엔비디아 AI칩 밀수 경로 바뀌었다",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBhTkt5Q3dBMjRNVl9Gc3NOWlZRMlF1RTdCQlIwckkyQUJYWUk0UExJVDdxMVhnSm9tdHFYMXVwVFJDUVNNc05KSUVMd2NCTlF1ZnRhQkV4SURXUQ?oc=5",
     "priority": 5
   }
 ]
