@@ -2,13 +2,6 @@
   {
     "time_kst": "2026-12-04 20:59:10",
     "source": "[인포스탁]",
-    "headline": "* 젠슨 황 청문회 5대 쟁점…밀반입 인정부터 '복귀 거래' 의혹까지",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-04 20:59:10",
-    "source": "[인포스탁]",
     "headline": "* \"엔비디아 칩으로 학습한 中위성 AI…이란, 미군 공격에 활용\"",
     "link": "",
     "priority": 4
@@ -2797,6 +2790,13 @@
     "source": "[장중고점붕괴] KODEX 하이닉스2배(0193T0)",
     "headline": "KODEX 하이닉스2배(0193T0) 당일고점 대비 -4.63% 이탈 (현재 4,425 / 장중고점 4,640 / 전일대비 -7.14%)",
     "link": "https://m.stock.naver.com/domestic/stock/0193T0/total",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-09 15:15:45",
+    "source": "[AI수요충격·긴급악재] Bloomberg.com",
+    "headline": "글로벌 채권 시장에서 AI 거래 리스크가 부각되며 안전자산 선호 심리가 확산되었습니다.",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNN09yNE1lb19QMTNuSDJmOU5IOEtaOGFLOGlFd3dXZ2RIRl9lbG1PVUpWRnhQWDA4dlRsT3VwYlp6eEZaN1pCSVl3V0tIcW9OOTZqOGdrNTZVc3gwaDU4dzh5WUE4c3pnbngxd0VpdHpCWVdGMW5QeEd4ZjV5WF9iQUNoMkRobTNTV0ZKNkIzX3g4NkhWbVBWcUUyTlZpNV9fU0drbEhodTJTUS1wZGZvU0s5Yw?oc=5",
     "priority": 5
   }
 ]
