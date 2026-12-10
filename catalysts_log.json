@@ -1,950 +1,5 @@
 [
   {
-    "time_kst": "2026-12-07 08:48:37",
-    "source": "[인포스탁]",
-    "headline": "· 日) 3분기 GDP(수정치)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-07 08:48:37",
-    "source": "[인포스탁]",
-    "headline": "· 日) 10월 경상수지",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-07 08:48:37",
-    "source": "[인포스탁]",
-    "headline": "· 日) 11월 은행대출",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-07 08:48:37",
-    "source": "[인포스탁]",
-    "headline": "· 日) 11월 경기현황지수",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-07 08:48:37",
-    "source": "[인포스탁]",
-    "headline": "· 美) FOMC 회의 발표(현지시간)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-07 08:48:37",
-    "source": "[인포스탁]",
-    "headline": "· 美) 11월 기존주택판매(현지시간)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-07 08:48:37",
-    "source": "[인포스탁]",
-    "headline": "· 美) 브로드컴 실적발표(현지시간)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-07 08:48:37",
-    "source": "[인포스탁]",
-    "headline": "· 엔비디아 분기보고서 제출 마감일(현지시간)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-07 08:48:37",
-    "source": "[인포스탁]",
-    "headline": "· 아시아개발은행(ADB), 2026년 아시아경제전망(보충전망) 발표",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-07 08:48:37",
-    "source": "[인포스탁]",
-    "headline": "· 정부 제2우주센터 입지 의결",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-07 08:48:37",
-    "source": "[인포스탁]",
-    "headline": "· 비상경제본부 회의 겸 경제관계장관회의",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-07 08:48:37",
-    "source": "[인포스탁]",
-    "headline": "· 코리아 테크 페스티벌",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-07 08:48:37",
-    "source": "[인포스탁]",
-    "headline": "· 한화에어로스페이스, 한화, 최대 1.7조원 들여 호주 오스탈 美사업부 인수 추진 보도 관련 재공시 기한",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-07 08:48:37",
-    "source": "[인포스탁]",
-    "headline": "· 3분기 국민소득(잠정)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-07 08:48:37",
-    "source": "[인포스탁]",
-    "headline": "· SM C&C 거래정지(주식병합)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-07 08:48:37",
-    "source": "[인포스탁]",
-    "headline": "· 우진비앤지 추가상장(유상증자)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-07 09:11:49",
-    "source": "[순간급락 트리거] SK하이닉스",
-    "headline": "SK하이닉스 6분 만에 -1.41% 수직낙하 (1,278,000 → 1,260,000 / 전일대비 +0.56%)",
-    "link": "https://m.stock.naver.com/domestic/stock/000660/total",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-07 09:15:36",
-    "source": "[AI수요충격·긴급악재] 한국경제",
-    "headline": "15% 급등했다 10% 급락…오픈AI 우려에 소프트뱅크 주가 요동",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5FOFZRLUhoSm5UVFRvT0x5MWxLNFpnaG9BRnpJdFowcTJMRWdZMGhhQWRUN1VHRFQ4RlFMMGowel9PUnN0WV9HcXBVdE9NOV9DYXc1cjFVY1hGdw?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-07 09:16:36",
-    "source": "[장중고점붕괴] 코스피",
-    "headline": "코스피 당일고점 대비 -1.33% 이탈 (현재 5,270.34 / 장중고점 5,341.44 / 전일대비 +0.55%)",
-    "link": "https://m.stock.naver.com/domestic/index/KOSPI/total",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-07 09:16:36",
-    "source": "[장중고점붕괴] SK하이닉스",
-    "headline": "SK하이닉스 당일고점 대비 -2.65% 이탈 (현재 1,251,000 / 장중고점 1,285,000 / 전일대비 -0.16%)",
-    "link": "https://m.stock.naver.com/domestic/stock/000660/total",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-07 09:16:37",
-    "source": "[장중고점붕괴] 삼성전자",
-    "headline": "삼성전자 당일고점 대비 -2.74% 이탈 (현재 188,400 / 장중고점 193,700 / 전일대비 -0.21%)",
-    "link": "https://m.stock.naver.com/domestic/stock/005930/total",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-07 09:16:38",
-    "source": "[장중고점붕괴] KODEX 하이닉스2배(0193T0)",
-    "headline": "KODEX 하이닉스2배(0193T0) 당일고점 대비 -5.12% 이탈 (현재 4,635 / 장중고점 4,885 / 전일대비 +0.00%)",
-    "link": "https://m.stock.naver.com/domestic/stock/0193T0/total",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-07 09:16:39",
-    "source": "[장중고점붕괴] TIGER 반도체TOP10레버(488080)",
-    "headline": "TIGER 반도체TOP10레버(488080) 당일고점 대비 -5.14% 이탈 (현재 15,865 / 장중고점 16,725 / 전일대비 +0.86%)",
-    "link": "https://m.stock.naver.com/domestic/stock/488080/total",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-07 09:16:39",
-    "source": "[알고리즘 바스켓 투매 경보] 동시다발 수직낙하",
-    "headline": "프로그램 투매 시작 징후 포착 (즉시 호가·스탑 점검):",
-    "link": "https://m.stock.naver.com/domestic/index/KOSPI/total",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-07 09:17:28",
-    "source": "[순간급락 트리거] TIGER 반도체TOP10레버(488080)",
-    "headline": "TIGER 반도체TOP10레버(488080) 5분 만에 -3.03% 수직낙하 (16,310 → 15,815 / 전일대비 +0.54%)",
-    "link": "https://m.stock.naver.com/domestic/stock/488080/total",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-07 09:20:30",
-    "source": "[글로벌 순간투매] 소프트뱅크(OpenAI풍향)",
-    "headline": "소프트뱅크(OpenAI풍향) (9984.T) 10분 내 -2.69% 수직급락 (3,233.00 → 3,146.00)",
-    "link": "https://finance.yahoo.com/quote/9984.T",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-07 09:30:38",
-    "source": "[장중고점붕괴] 코스피",
-    "headline": "코스피 당일고점 대비 -2.00% 이탈 (현재 5,234.41 / 장중고점 5,341.44 / 전일대비 -0.14%)",
-    "link": "https://m.stock.naver.com/domestic/index/KOSPI/total",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-07 09:30:40",
-    "source": "[장중고점붕괴] KODEX 하이닉스2배(0193T0)",
-    "headline": "KODEX 하이닉스2배(0193T0) 당일고점 대비 -7.68% 이탈 (현재 4,510 / 장중고점 4,885 / 전일대비 -2.70%)",
-    "link": "https://m.stock.naver.com/domestic/stock/0193T0/total",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-07 09:30:41",
-    "source": "[순간급락 트리거] 코스피",
-    "headline": "코스피 5분 만에 -0.58% 수직낙하 (5,264.84 → 5,234.41 / 전일대비 -0.14%)",
-    "link": "https://m.stock.naver.com/domestic/index/KOSPI/total",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-07 09:30:42",
-    "source": "[선물·피어 고점이탈] 소프트뱅크(OpenAI풍향)",
-    "headline": "소프트뱅크(OpenAI풍향) 최근고점 대비 -3.56% 급락 (현재 3,118.00 / 고점 3,233.00)",
-    "link": "https://finance.yahoo.com/quote/9984.T",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-07 09:31:43",
-    "source": "[장중고점붕괴] SK하이닉스",
-    "headline": "SK하이닉스 당일고점 대비 -4.12% 이탈 (현재 1,232,000 / 장중고점 1,285,000 / 전일대비 -1.68%)",
-    "link": "https://m.stock.naver.com/domestic/stock/000660/total",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-07 09:32:33",
-    "source": "[알고리즘 바스켓 투매 경보] 동시다발 수직낙하",
-    "headline": "프로그램 투매 시작 징후 포착 (즉시 호가·스탑 점검):",
-    "link": "https://m.stock.naver.com/domestic/stock/000660/total",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-07 09:35:28",
-    "source": "[장중고점붕괴] TIGER 반도체TOP10레버(488080)",
-    "headline": "TIGER 반도체TOP10레버(488080) 당일고점 대비 -7.09% 이탈 (현재 15,540 / 장중고점 16,725 / 전일대비 -1.21%)",
-    "link": "https://m.stock.naver.com/domestic/stock/488080/total",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-07 09:35:34",
-    "source": "[AI수요충격·긴급악재] 한국경제",
-    "headline": "오픈AI 매출 쇼크에 엔비디아까지 흔들…삼전닉스 또 파란불",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9lYkVWWktYWWNoQlVxSTJlR3lhT3RvbF9rZllLeGFUX1FZM0pSaVVtSF85czV1SHViNTRjYTRXR0xxVkhnNFQ5MkNlR08wS3NuXzBxZE4tcUYwQQ?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-07 09:45:28",
-    "source": "[장중고점붕괴] 삼성전자",
-    "headline": "삼성전자 당일고점 대비 -4.08% 이탈 (현재 185,800 / 장중고점 193,700 / 전일대비 -1.59%)",
-    "link": "https://m.stock.naver.com/domestic/stock/005930/total",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-07 09:45:31",
-    "source": "[글로벌 순간투매] 소프트뱅크(OpenAI풍향)",
-    "headline": "소프트뱅크(OpenAI풍향) (9984.T) 10분 내 -2.95% 수직급락 (3,185.00 → 3,091.00)",
-    "link": "https://finance.yahoo.com/quote/9984.T",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-07 09:46:36",
-    "source": "[장중고점붕괴] 코스피",
-    "headline": "코스피 당일고점 대비 -2.93% 이탈 (현재 5,185.20 / 장중고점 5,341.44 / 전일대비 -1.08%)",
-    "link": "https://m.stock.naver.com/domestic/index/KOSPI/total",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-07 09:46:38",
-    "source": "[장중고점붕괴] KODEX 하이닉스2배(0193T0)",
-    "headline": "KODEX 하이닉스2배(0193T0) 당일고점 대비 -9.72% 이탈 (현재 4,410 / 장중고점 4,885 / 전일대비 -4.85%)",
-    "link": "https://m.stock.naver.com/domestic/stock/0193T0/total",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-07 09:46:39",
-    "source": "[순간급락 트리거] 코스피",
-    "headline": "코스피 6분 만에 -0.59% 수직낙하 (5,215.99 → 5,185.20 / 전일대비 -1.08%)",
-    "link": "https://m.stock.naver.com/domestic/index/KOSPI/total",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-07 09:50:32",
-    "source": "[선물·피어 고점이탈] 나스닥100선물",
-    "headline": "나스닥100선물 최근고점 대비 -0.81% 급락 (현재 26,899.00 / 고점 27,120.00)",
-    "link": "https://finance.yahoo.com/quote/NQ%3DF",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-07 09:58:10",
-    "source": "[장중고점붕괴] TIGER 반도체TOP10레버(488080)",
-    "headline": "TIGER 반도체TOP10레버(488080) 당일고점 대비 -9.57% 이탈 (현재 15,125 / 장중고점 16,725 / 전일대비 -3.85%)",
-    "link": "https://m.stock.naver.com/domestic/stock/488080/total",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-07 10:01:55",
-    "source": "[순간급락 트리거] 코스피",
-    "headline": "코스피 7분 만에 -0.72% 수직낙하 (5,199.72 → 5,162.03 / 전일대비 -1.52%)",
-    "link": "https://m.stock.naver.com/domestic/index/KOSPI/total",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-07 10:03:30",
-    "source": "[장중고점붕괴] SK하이닉스",
-    "headline": "SK하이닉스 당일고점 대비 -5.53% 이탈 (현재 1,214,000 / 장중고점 1,285,000 / 전일대비 -3.11%)",
-    "link": "https://m.stock.naver.com/domestic/stock/000660/total",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-07 10:05:22",
-    "source": "[장중고점붕괴] 코스피",
-    "headline": "코스피 당일고점 대비 -3.81% 이탈 (현재 5,138.11 / 장중고점 5,341.44 / 전일대비 -1.97%)",
-    "link": "https://m.stock.naver.com/domestic/index/KOSPI/total",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-07 10:05:30",
-    "source": "[DART 1급공시] 삼성전자",
-    "headline": "조회공시요구(풍문또는보도) (터치 시 공시 원문)",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207800248",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-07 10:05:30",
-    "source": "[KIND 반도체공시]",
-    "headline": "[유]삼성전자 조회공시 요구(풍문 또는 보도) (터치 시 원문)",
-    "link": "http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261207000248&docno=",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-07 10:05:34",
-    "source": "[업황실적·긴급호재] Bloomberg",
-    "headline": "미 법무부(DOJ), 엔비디아 젠슨 황 CEO 및 사측의 범죄 혐의 증거 없다고 공식 발표.",
-    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQ1IwVjdmRnNoYno0MzBBRWtKT2xtMl9TZloyUFowV0J0S3J6WjR2MTdCSmxOM0tGSzBBdVhJZEN1emI3V2VZOHFENXV0M0JVM3QyRjZKbHZhcWdvSTUwYWhaQ25ZV2FTV2l6a1RJdFRIUW9jOXh2ZEN3VjNnM3pJeDhBT2RBSFVkT3F0ZDllNzhLUXlmclZWa1Zhc0pqOGZNMGFtb01BOA?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-07 10:15:29",
-    "source": "[글로벌 순간투매] 나스닥100선물",
-    "headline": "나스닥100선물 (NQ=F) 10분 내 -0.63% 수직급락 (26,840.50 → 26,671.25)",
-    "link": "https://finance.yahoo.com/quote/NQ%3DF",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-07 10:15:29",
-    "source": "[선물·피어 고점이탈] 나스닥100선물",
-    "headline": "나스닥100선물 최근고점 대비 -1.65% 급락 (현재 26,671.25 / 고점 27,120.00)",
-    "link": "https://finance.yahoo.com/quote/NQ%3DF",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-07 10:25:46",
-    "source": "[Fed 통화정책]",
-    "headline": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
-    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-07 10:25:46",
-    "source": "[Fed 통화정책]",
-    "headline": "Minutes of the Federal Open Market Committee, October 27-28, 2026",
-    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261118a.htm",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-07 10:25:47",
-    "source": "[Fed 통화정책]",
-    "headline": "Federal Reserve announces revised tentative schedule of Federal Open Market Committee meetings in 2027",
-    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-07 10:25:47",
-    "source": "[Fed 통화정책]",
-    "headline": "Federal Reserve issues FOMC statement",
-    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-07 10:25:47",
-    "source": "[Fed 통화정책]",
-    "headline": "Minutes of the Board's discount rate meetings on August 17, September 9, and September 16, 2026",
-    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261013a.htm",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-07 10:25:47",
-    "source": "[Fed 통화정책]",
-    "headline": "Minutes of the Federal Open Market Committee, September 15-16, 2026",
-    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261007a.htm",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-07 10:25:47",
-    "source": "[Fed 통화정책]",
-    "headline": "Federal Reserve issues FOMC statement",
-    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916a.htm",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-07 10:25:47",
-    "source": "[Fed 통화정책]",
-    "headline": "Federal Reserve Board and Federal Open Market Committee release economic projections from the September 15-16 FOMC meeting",
-    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916b.htm",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-07 10:25:48",
-    "source": "[Fed 통화정책]",
-    "headline": "Minutes of the Board's discount rate meetings on July 20 and July 29, 2026",
-    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260825a.htm",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-07 10:25:48",
-    "source": "[Fed 통화정책]",
-    "headline": "Minutes of the Federal Open Market Committee, July 28–29, 2026",
-    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260819a.htm",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-07 10:46:50",
-    "source": "[순간급락 트리거] 코스피",
-    "headline": "코스피 6분 만에 -0.64% 수직낙하 (5,256.80 → 5,223.07 / 전일대비 -0.35%)",
-    "link": "https://m.stock.naver.com/domestic/index/KOSPI/total",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-07 10:50:36",
-    "source": "[AI수요충격·긴급악재] 뷰타임즈",
-    "headline": "美반도체 수출 통제 후폭풍…아시아 AI 데이터센터 자금줄 경고등 | 더구루",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE05Zll6YkhXT1lkLW9XalY0Y1FsRWFWeUpWNDE3ZEFVS1NIRkFKalpsaU00UDVQR1dSQ3Z5bzZKQWJIM2NwUUMteWJnT01EZ05EX2J5Tkl2LWtwd9IBX0FVX3lxTE1LVzNWc290M21wdzdfV1hJVWt3ekcwYjhNc01hZWRLVEhMNm9jSmFXbXFHZ0VfSGkteWhrRmJxc2hxYUwwelM0Vnc2SDFDbDZTR2Fhcmh4Y0NoY0VHOFdJ?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-07 10:55:40",
-    "source": "[매크로규제·긴급호재] 매경속보",
-    "headline": "트럼프 “금리 너무 높은 건 연준 잘못…대폭 인하 필요”",
-    "link": "https://www.mk.co.kr/news/world/12227543",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-07 11:20:38",
-    "source": "[업황실적·긴급악재] Bloomberg",
-    "headline": "엔비디아가 칩 출하 검토에 나서면서 대만 증시가 5% 급락했습니다. 이는 국내 반도체 전반의 공급망 불안과 투자 심리 위축으로 이어질 수 있습니다.",
-    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORzJxSlBaaUFRdktnT0o4dXR1MXlDNk05R2FySzR5UDAxZm5SNmdRUzczUGd3aWMzSkhqQ3JWR0NFbTZ1NGJzRXUwTEVQbXhuc0FkSlZMdWpwVjdVLVVrSi1rWjRvbmRxR0hPQUdTTUcyV1VzQk9Yc3hZTmtfYVJ5cV9jU3FRdTQwQzFHcTg0Rk50cERkdkE5NENXN0o0dWVrZ0txblRlN2diUQ?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-07 11:32:31",
-    "source": "[순간급락 트리거] 코스피",
-    "headline": "코스피 5분 만에 -0.61% 수직낙하 (5,290.71 → 5,258.66 / 전일대비 +0.33%)",
-    "link": "https://m.stock.naver.com/domestic/index/KOSPI/total",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-07 11:40:40",
-    "source": "[매크로규제·긴급악재] 연합뉴스",
-    "headline": "대만 엔비디아 직원, AI서버 74대 中밀수출…\"일부 日 경유\"",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA3R19xS1JzRXd1X21ua3FwaG1ENFdvRHhhaFVtdzdrU0JtNjFjVTNyRGI0RXBOWUhoTFF0aUdueEE4anVhMmNVaFZBX2VDY056cjlFN012WjgydDjSAWBBVV95cUxPX1BQQ3hjZ3hUTC01S3ZoVE9WbDFWR3BWal9vVkIzWmNYTUNSaWsxNERuVzNHWkZvQVJXMDV0TnBUYlFkdjEwNGZuVmdqTENwRkY2LV9raEJrdG10US1tREI?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-07 11:40:42",
-    "source": "[매크로규제·긴급악재] 연합뉴스",
-    "headline": "트럼프 300% 관세압박에 삼성·SK 고심…미국 추가투자 나서나",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAySUdWbDVIQXVhLS0yWDZnZVBZWHBEUjQ1SVBmZm9KWkg2TjEwWThITzJZZW5BeEJhdHEtRzVKZmtCbEdiUVFoQURBc0t1QjYzNzN6VlhSSEYyVHfSAWBBVV95cUxOVTZ0SGtXUHRKWGNwSHUxZWo0dm10bEthRjRwaEJFcUpPNUg0cVlsdFpheE5LSXFVVy1jM2Zwa2ZZRUNRQncyT2FTX2tURVZ0ejYzdVhFc09uWFYtRUpCaGE?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-07 12:05:32",
-    "source": "[AI수요충격·긴급호재] WSJ",
-    "headline": "Cognition의 30억 달러 대규모 투자 유치는 AI 지능 시장의 강력한 수요를 방증하며 국내 AI 반도체 투자 심리에 우호적이다.",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQjgtOEVyRVRPS2RHWkpYVkZ3QzUwV1hUaWV6SVQ5a09LRU0tVmZjbXZveklmR1NXdEVJem5oX29oY2c5Yl9TeDRRVkttZkp0OGhLX3YxSXBkYWRUM3NhU2k0bm94eTZFMUVhVjN4SHlLWUpZSUdacnB5WjBXc3FIU2xfTWpqeGZPUTZiSURkOUFxRkZEWVpZcG5BNTVZenVKdUFkTXVYNnQwSXBvN19GamtnZ2c?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-07 12:45:29",
-    "source": "[순간급락 트리거] 코스피",
-    "headline": "코스피 4분 만에 -0.58% 수직낙하 (5,298.37 → 5,267.81 / 전일대비 +0.50%)",
-    "link": "https://m.stock.naver.com/domestic/index/KOSPI/total",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-07 14:20:42",
-    "source": "[업황실적·긴급악재] 한국경제",
-    "headline": "젠슨 황 '내년 퇴진' 확률 2배 올랐다…엔비디아, 20년 만에 공시 지연",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBKbGg4V2FWcElHbHJMUDVMS2xtVFExbDlDdjMyVFdpNXBydGxWM1lHYmZZTC1NRUs3RHlZZ1otdTQzcU9tUk4yNXE2U2NNdmxEblZQbVVtSzZmUQ?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-07 14:55:31",
-    "source": "[AI수요충격·긴급악재] Bloomberg",
-    "headline": "AI 네오클라우드 업체들이 데이터센터 문제로 지출을 40% 축소할 예정으로 나타나 국내 AI 반도체 수요에 타격이 예상된다.",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONU5XN3hWT25BN2JxSGc4eXJXUVV5RjFfN2lINGh5V3FOa2FqQnVJRWY0b09WUGlRaXZJUmFPWW1UbkpldmxvNEZtVHVTV0pwTy1uX0wyYmhBQzZZQm9YdGtGT0gxVlQ5dXZnTzFKak02WUNPNWZfdVROZnR1VlN1MWtSdHEtaVN1aDIwRFgxcXBtLXJ1eUhMLS1wMVpyX3EwRUI4MlBHN2tGUFlMeWJTb3Vna2g?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-07 15:45:38",
-    "source": "[DART 1급공시] 삼성전자",
-    "headline": "조회공시요구(풍문또는보도)에대한답변(미확정) (터치 시 공시 원문)",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207800533",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-07 15:50:31",
-    "source": "[KIND 반도체공시]",
-    "headline": "[유]삼성전자 조회공시 요구(풍문 또는 보도)에 대한 답변(미확정) (터치 시 원문)",
-    "link": "http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261207000533&docno=",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-07 16:00:59",
-    "source": "[매크로규제·핵심팩트] 매경속보",
-    "headline": "한은 금통위원 “높은 불확실성 아래 양날의 검”…점도표 개선 필요성 검토",
-    "link": "https://www.mk.co.kr/news/economy/12227864",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-07 16:10:39",
-    "source": "[AI수요충격·긴급호재] Chosunbiz",
-    "headline": "AWS·앤트로픽, 클로드 기업 데이터센터에 심는다… 온프레미스 AI 협력 확대",
-    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPTnhOdUNvT19mSU1kV19DNFcwRlBDV0lGbFlPMzM0REQzOU5FZ2t3YTlQZFpJQmVYZUtfbF90azQyWmw4Qm94QWNLTHJFY1dmWjdyRlQ2Yk5oREdMNlpBRTFxMEMtMEFoUFc3RGdyZmFvX1dPNlBEZlJjU1hfekFmM0dB?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-07 16:10:46",
-    "source": "[업황실적·긴급호재] 매경속보",
-    "headline": "전남광주, 반도체 투자 총괄에 삼성 출신 주은기…기술정책에 SK 전용주 임명",
-    "link": "https://www.mk.co.kr/news/politics/12227875",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-07 16:15:41",
-    "source": "[매크로규제·긴급악재] 조선비즈",
-    "headline": "美 연준, 이번 주 금리 인상 유력…트럼프·워시 갈등 본격화하나",
-    "link": "https://biz.chosun.com/international/international_general/2026/12/07/W4GSA5BWGRBYFMQ4NMYNMLV5QE/",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-07 16:30:44",
-    "source": "[DART 1급공시] 테스",
-    "headline": "단일판매ㆍ공급계약체결(자율공시) (터치 시 공시 원문)",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207900631",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-07 16:35:25",
-    "source": "[KIND 반도체공시]",
-    "headline": "[코]테스 단일판매ㆍ공급계약체결(자율공시) (터치 시 원문)",
-    "link": "http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261207000631&docno=",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-07 16:55:40",
-    "source": "[매크로규제·긴급악재] 연합국제",
-    "headline": "대만, 첨단 반도체 수출통제 확대 추진…美 대중국 규제 공조",
-    "link": "https://www.yna.co.kr/view/AKR20261207118400009",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-07 17:01:04",
-    "source": "[업황실적·긴급악재] 조선비즈",
-    "headline": "삼성 파운드리, 성숙 공정 흑자에도 내년 적자 전망… 엑시노스·첨단 공정이 수익성 변수",
-    "link": "https://biz.chosun.com/it-science/ict/2026/12/07/SSZI6BLKWREYVNOB73SG55NWNQ/",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-07 17:05:27",
-    "source": "[업황실적·핵심팩트] Bloomberg.com",
-    "headline": "삼성전자의 고가 모덱수스 인수는 AI 냉각 시장의 치열한 경쟁을 보여주며, 향후 관련 밸류체인 실적에 영향을 미칠 전망이다.",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOc0NrbHhQRHFzSU4xc2EzSk1jaVNpVjhVdVNkTlJxblpsSTNUdDBJYUhWWHItakxseVNaVXZUdjJ1WDlmVlNIRjFVeHAxSHgzRXRtcDFaV2t4UEtKZDdGRVNpbmhaOC1WcDU2MWFEbXJTRGxzVlF3U2U0MDkzTjJ4ZGdZdmY1WEhnTzBya3h0eVJUd2hYekx3OEFUVWdfNmRiTmxvSlMwb29SSDZQc2h6WGJyVQ?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-07 17:20:42",
-    "source": "[매크로규제·핵심팩트] 동아경제",
-    "headline": "정부 “美 관세합의 유지 수차례 확인…25%로 상향 우려 안해도 돼”",
-    "link": "https://www.donga.com/news/Economy/article/all/20261207/135156431/1",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-07 18:00:44",
-    "source": "[글로벌급변] 마이크론",
-    "headline": "마이크론 (MU) 전일대비 -3.41% (현재 702.26 / 기준 727.08)",
-    "link": "https://finance.yahoo.com/quote/MU",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-07 18:19:37",
-    "source": "[인포스탁]",
-    "headline": "2026. 12. 07 18:30",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-07 18:19:37",
-    "source": "[인포스탁]",
-    "headline": "수급별로는 외국인, 기관, 개인이 각각 5,906억, 3,035억, 12억 순매도. 선물시장에서 개인과 기관이 각각 736계약, 870계약 순매도, 외국인은 1,606계약 순매수.",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-07 18:19:37",
-    "source": "[인포스탁]",
-    "headline": "[투자 주체별 매매 동향 - 코스피]",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-07 18:19:37",
-    "source": "[인포스탁]",
-    "headline": "[투자 주체별 매매 동향 - 코스닥]",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-07 18:19:37",
-    "source": "[인포스탁]",
-    "headline": "[프로그램 매매 동향]",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-07 18:19:37",
-    "source": "[인포스탁]",
-    "headline": "[증시 주변 자금동향]",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-07 18:19:37",
-    "source": "[인포스탁]",
-    "headline": "* 최근(2026/12/03) 기준(거래대금은 당일기준)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-07 18:19:37",
-    "source": "[인포스탁]",
-    "headline": "[국내펀드 자금 유출입 동향]",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-07 18:19:37",
-    "source": "[인포스탁]",
-    "headline": "* 최근(2026/12/04) 기준)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-07 18:19:37",
-    "source": "[인포스탁]",
-    "headline": "12월7일 중국 상해종합지수는 엔비디아 분기보고서 제출 지연에 따른 AI 관련주 약세 등에 하락.",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-07 18:19:37",
-    "source": "[인포스탁]",
-    "headline": "다만, 중국 중앙정치국 회의 결과가 발표된 점은 증시의 낙폭을 축소.",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-07 18:19:37",
-    "source": "[인포스탁]",
-    "headline": "12월7일 일본 니케이지수는 엔비디아發 AI 우려 지속 속 기술주 약세 등에 하락.",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-07 18:19:37",
-    "source": "[인포스탁]",
-    "headline": "일본 니케이지수는 엔비디아發 AI 우려 지속 속 기술주 약세 등에 하락하는 모습.",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-07 18:19:37",
-    "source": "[인포스탁]",
-    "headline": "다만, 키옥시아 홀딩스(+4.07%)가 18조원대 자사주 매입을 발표 속 급등한 점은 증시 하락을 제한했음.",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-07 18:19:37",
-    "source": "[인포스탁]",
-    "headline": "아울러 반발 매수세가 유입된 점도 증시에 긍정적으로 작용.",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-07 18:19:37",
-    "source": "[인포스탁]",
-    "headline": "보안주(정보)/ 양자암호/양자컴퓨팅/ SI(시스템통합)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-07 18:19:37",
-    "source": "[인포스탁]",
-    "headline": "글로벌 사이버 보안 위협 우려 확대 속 美 빅테크 양자내성암호 도입 촉구 모멘텀 지속, LG엔솔 사이버공격에 생산 중단 소식 등에 상승",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-07 18:19:37",
-    "source": "[인포스탁]",
-    "headline": "지배구조 개선 기대감 지속 등에 상승",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-07 18:19:37",
-    "source": "[인포스탁]",
-    "headline": "항공/저가 항공사(LCC)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-07 18:19:37",
-    "source": "[인포스탁]",
-    "headline": "국제유가 하락 및 中, 한국인 무비자 입국 2년 연장 소식 등에 상승",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-07 18:19:37",
-    "source": "[인포스탁]",
-    "headline": "트럼프 대통령, '김정은과 아주 좋은 관계, 조만간 만날 것' 발언 등에 상승",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-07 18:19:37",
-    "source": "[인포스탁]",
-    "headline": "2027년 경상이익 증가 및 주주환원 기대감 등에 소폭 상승",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-07 18:19:37",
-    "source": "[인포스탁]",
-    "headline": "엔비디아 분기보고서 제출 지연 우려 및 오픈 AI, 연환산 매출 내부 전망치 미달 여파 지속 등에 하락",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-07 18:19:37",
-    "source": "[인포스탁]",
-    "headline": "[테마별 등락률 : 상승]",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-07 18:19:37",
-    "source": "[인포스탁]",
-    "headline": "핀테크(FinTech)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-07 18:19:37",
-    "source": "[인포스탁]",
-    "headline": "딥페이크(deepfake)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-07 18:19:37",
-    "source": "[인포스탁]",
-    "headline": "[테마별 등락률 : 하락]",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-07 18:19:37",
-    "source": "[인포스탁]",
-    "headline": "반도체 기판(FC-BGA/PCB/MLB 등)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-07 18:19:37",
-    "source": "[인포스탁]",
-    "headline": "고체산화물 연료전지(SOFC)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-07 18:19:37",
-    "source": "[인포스탁]",
-    "headline": "CXL(컴퓨트익스프레스링크)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-07 18:19:37",
-    "source": "[인포스탁]",
-    "headline": "HBM(고대역폭메모리)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-07 18:19:37",
-    "source": "[인포스탁]",
-    "headline": "우주태양광(페로브스카이트 등)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-07 18:19:37",
-    "source": "[인포스탁]",
-    "headline": "[특징 종목 : 코스피]",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-07 18:19:37",
-    "source": "[인포스탁]",
-    "headline": "다올투자증권 (030210)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-07 18:19:37",
-    "source": "[인포스탁]",
-    "headline": "자본시장대전환위, 유진투자증권의 동사 '인수 방식 우려' 표명 속 급등",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-07 18:19:37",
-    "source": "[인포스탁]",
-    "headline": "한신공영 (004960)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-07 18:19:37",
-    "source": "[인포스탁]",
-    "headline": "50억원 규모 자사주 취득 신탁계약 체결 결정에 급등",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-07 18:19:37",
-    "source": "[인포스탁]",
-    "headline": "SNT다이내믹스 (003570)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-07 18:19:37",
-    "source": "[인포스탁]",
-    "headline": "미래 무기체계 플랫폼 공개 예정 소식 속 상승",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-07 18:19:37",
-    "source": "[인포스탁]",
-    "headline": "美 BAAJA 시행에 따른 전력 인프라 수혜 기대감 등에 상승",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-07 18:19:37",
-    "source": "[인포스탁]",
-    "headline": "F&F (383220)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-07 18:19:37",
-    "source": "[인포스탁]",
-    "headline": "테일러메이드 인수 성공 시 성장성 확보 분석 등에 상승",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-07 18:19:37",
-    "source": "[인포스탁]",
-    "headline": "롯데쇼핑 (023530)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-07 18:19:37",
-    "source": "[인포스탁]",
-    "headline": "홈플러스 영업 위축에 따른 반사수혜 기대감 등에 상승",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-07 18:19:37",
-    "source": "[인포스탁]",
-    "headline": "일신석재 (007110)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-07 18:19:37",
-    "source": "[인포스탁]",
-    "headline": "관리종목지정 해제 속 상승",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-07 18:19:37",
-    "source": "[인포스탁]",
-    "headline": "GS건설 (006360)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-07 18:19:37",
-    "source": "[인포스탁]",
-    "headline": "내년 실적 턴어라운드 및 동해 AIDC 기대감 등에 상승",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-07 18:19:37",
-    "source": "[인포스탁]",
-    "headline": "LG에너지솔루션 (373220)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-07 18:19:37",
-    "source": "[인포스탁]",
-    "headline": "사이버 공격으로 국내외 생산시설 가동 중단에 소폭 하락",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-07 18:19:37",
-    "source": "[인포스탁]",
-    "headline": "[특징 종목 : 코스닥]",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-07 18:19:37",
-    "source": "[인포스탁]",
-    "headline": "타임X AI (304840)",
-    "link": "",
-    "priority": 4
-  },
-  {
     "time_kst": "2026-12-07 18:19:37",
     "source": "[인포스탁]",
     "headline": "최대주주와 삼성동 5MW급 데이터센터 공동사업 검토 소식에 상한가",
@@ -2796,6 +1851,251 @@
     "time_kst": "2026-12-10 18:17:30",
     "source": "[인포스탁]",
     "headline": "대한광통신 (010170)",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-10 21:41:38",
+    "source": "[인포스탁]",
+    "headline": "[준회원 가입 바로가기(클릭)]",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-10 21:41:38",
+    "source": "[인포스탁]",
+    "headline": "KOSPI 종합",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-10 21:41:38",
+    "source": "[인포스탁]",
+    "headline": "KOSDAQ 종합",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-10 21:41:38",
+    "source": "[인포스탁]",
+    "headline": "KOSPI200",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-10 21:41:38",
+    "source": "[인포스탁]",
+    "headline": "일본 NIKKEI 225",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-10 21:41:38",
+    "source": "[인포스탁]",
+    "headline": "중국 CSI 300",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-10 21:41:38",
+    "source": "[인포스탁]",
+    "headline": "1. 장마감 주요 이슈 점검 / 주요 뉴스 클리핑",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-10 21:41:38",
+    "source": "[인포스탁]",
+    "headline": "* 연준, 금리 올리고 내년 '두번 더' 시사…워시 \"인플레 악화 안돼\"",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-10 21:41:38",
+    "source": "[인포스탁]",
+    "headline": "* 美 하원, 3개월짜리 임시예산안 가결…연방정부 셧다운 회피 첫발",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-10 21:41:38",
+    "source": "[인포스탁]",
+    "headline": "* 엔비디아, 지연된 분기 보고서 제출…내부통제 미비 인정",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-10 21:41:38",
+    "source": "[인포스탁]",
+    "headline": "* 엔비디아, 젠슨 황 CEO 기본급 1달러…주식 보상 전액 포기",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-10 21:41:38",
+    "source": "[인포스탁]",
+    "headline": "* 피치 \"AI 부채 급증으로 금융 전염 위험 커져\" 경고",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-10 21:41:38",
+    "source": "[인포스탁]",
+    "headline": "* 브로드컴 AI 매출 245%↑…웨이퍼·메모리 선급금 지급",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-10 21:41:38",
+    "source": "[인포스탁]",
+    "headline": "* 로우스 \"주택시장 둔화 상관없이 성장\"…시장점유율 확대 목표",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-10 21:41:38",
+    "source": "[인포스탁]",
+    "headline": "* 네비우스, 캐너코드 목표가 190달러 제시에 급등",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-10 21:41:38",
+    "source": "[인포스탁]",
+    "headline": "* 도이체방크 \"양자보안 선제 주자 래티스 세미컨덕터 매수\"…목표가 150달러",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-10 21:41:38",
+    "source": "[인포스탁]",
+    "headline": "* 美상원 차기 은행위원장, AI 기업에 '초강력 규제' 예고",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-10 21:41:38",
+    "source": "[인포스탁]",
+    "headline": "* 젠슨황, 이젠 미국서 '비호감 인물'…52% \"AI, 인류에 해롭다\"",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-10 21:41:38",
+    "source": "[인포스탁]",
+    "headline": "* 구글, 제미나이에 클로드·오픈AI까지 품는다…기업 AI 시장 공략",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-10 21:41:38",
+    "source": "[인포스탁]",
+    "headline": "* 코스트코, 내일 실적발표…'멤버십 성장·마진' 검증대",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-10 21:41:38",
+    "source": "[인포스탁]",
+    "headline": "* 美 17개주 실업급여시스템 AI 공격…9개주 접속불능",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-10 21:41:38",
+    "source": "[인포스탁]",
+    "headline": "* 中 올해 석유 소비량 6.5% 감소 전망…코로나 때보다 감소폭 커",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-10 21:41:38",
+    "source": "[인포스탁]",
+    "headline": "* 美하원, 中자동차 2042년까지 수입 금지안 통과…트럼프는 '노코멘트'",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-10 21:41:38",
+    "source": "[인포스탁]",
+    "headline": "* 반도체 겨울 오나…\"2029년 SK하이닉스 이익 91% 급감할 수도\"",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-10 21:41:38",
+    "source": "[인포스탁]",
+    "headline": "* 삼성전자, 모덱서스에 152% 프리미엄…19조 몸값 정당화할까",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-10 21:41:38",
+    "source": "[인포스탁]",
+    "headline": "* 이마트, 삼성생명 주식 활용해 1조 조달…동서울터미널·센터필드 지분 인수",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-10 21:41:38",
+    "source": "[인포스탁]",
+    "headline": "* 구글도 AI 에이전트 본격화… \"AI, 알려주는 것보다 해주는 것으로\"",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-10 21:41:38",
+    "source": "[인포스탁]",
+    "headline": "* 여천NCC로 여수 석유화학 합친다…3사 공동경영",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-10 21:41:38",
+    "source": "[인포스탁]",
+    "headline": "* 산업은행 해킹에 17개국 IP 동원…고객 216명 정보 유출",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-10 21:41:38",
+    "source": "[인포스탁]",
+    "headline": "* 메타, 개인 AI 에이전트 '뮤즈' 한국 상륙",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-10 21:41:38",
+    "source": "[인포스탁]",
+    "headline": "* 현대차그룹 ‘로봇개’ 美 의회에 떴다…보스턴다이나믹스, 中 추격 경고",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-10 21:41:38",
+    "source": "[인포스탁]",
+    "headline": "* 시높시스·삼성SDI, 배터리 공정 가상 검증 협력",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-10 21:41:38",
+    "source": "[인포스탁]",
+    "headline": "* \"美 국방수권법 수혜, CES 기대도\"..주목받는 현대모비스 '로보틱스'",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-10 21:41:38",
+    "source": "[인포스탁]",
+    "headline": "* 다올증권 \"반도체 기판 업종, 판가 인상으로 실적 성장 기대\"",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-10 21:41:38",
+    "source": "[인포스탁]",
+    "headline": "* iM증권, 레인보우로보틱스 목표가↑…\"삼성전자와 협력 공고\"",
     "link": "",
     "priority": 4
   }
