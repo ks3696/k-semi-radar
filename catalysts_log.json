@@ -1,250 +1,5 @@
 [
   {
-    "time_kst": "2026-12-07 18:19:37",
-    "source": "[인포스탁]",
-    "headline": "최대주주와 삼성동 5MW급 데이터센터 공동사업 검토 소식에 상한가",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-07 18:19:37",
-    "source": "[인포스탁]",
-    "headline": "덱스터 (206560)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-07 18:19:37",
-    "source": "[인포스탁]",
-    "headline": "액면병합 후 변경상장 첫날 IP 기반 사업 확대 기대감 등에 상한가",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-07 18:19:37",
-    "source": "[인포스탁]",
-    "headline": "폴라리스오피스 (041020)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-07 18:19:37",
-    "source": "[인포스탁]",
-    "headline": "AI 해킹에 따른 모바일 문서 보안 수요 증가 소식에 급등",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-07 18:19:37",
-    "source": "[인포스탁]",
-    "headline": "애드바이오텍 (179530)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-07 18:20:39",
-    "source": "[업황실적·긴급악재] 한국경제",
-    "headline": "CXMT, 지난달 HBM3E 양산 시작",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1LYXItRkUxWkxVNFg3Tzh4RG1TMGp2SGdidU5tRjJLSk5uQjZmUk5GZXYwdVZsUm9IWF9OVkttMVh2YzNkOHhRRjNhZ1dDaWJvR19lYkdaSUF1QQ?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-07 19:05:28",
-    "source": "[매크로규제·긴급악재] Bloomberg.com",
-    "headline": "EU가 대중국 의존도 탈피를 위해 관세 및 수출 통제 계획을 발표하며 글로벌 반도체 공급망 규제가 강화될 전망입니다.",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUlJwcnh3VmVxdVNkejhkLTUxc2JOVmtfcDBBQ1lXaEtPTzNTdHh1dG9aaXRZbXZoNkVOOVZ2WkE0dnh1blY5WmI3Q0poWG1zeERnMEZ1RDhDMWNFcE1qWEJsX1Z5c0dHVXN0Q0FydHNsOTBaQVVudHZVSzJqYXVFc19TYXRvU2MxVEZHZXdrTWlIZ255MFRGSHAwOUxDUW93UkFJelB1Z0lIWm5KbVdTSVk1VQ?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-07 19:45:43",
-    "source": "[업황실적·긴급호재] Bloomberg",
-    "headline": "삼성전자가 150억 달러 규모의 대형 계약을 체결하며 연말 국내 M&A 시장에 긍정적인 모멘텀을 제공했습니다.",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSjE2cVdLSzhCTGVTalU4aDdyclc1M2Z4VGZRUlNFNUI2dEVhaFVXUGZsQzJ1eExoZ0FEdGpfM2dZVmlOZHZwVk9Pc2ZCMWhLSW5uSk1zYXF0SUNGT3c1Q3g4T00zeE02WkdoM0o5dllZaGh0dElvTi1HdjlkcWV4SWMySlNmLXlZMXJ4VzlRQjQ1bXIyY2x6Vl9TN3NpNW96S25VekRJZktsTFR2ZndBQTg2ZFU?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-07 19:50:34",
-    "source": "[AI수요충격·긴급악재] WSJ",
-    "headline": "OpenAI가 내부 매출 목표 달성에 실패하며 주요 빅테크의 AI 투자 수익성 우려와 향후 CAPEX 축소 가능성이 제기되었습니다.",
-    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9WZUVPQlRLN192bk5Pdm5ZM0VmSF9pR24wTmVoNkFLQmdqU1JQT0I5ZWpjNDFwVUhSQTBVRkczckpvSTMzOTdfS1hneXFXa0cxenZOTVI0OGs2MDZOX1ZIZ183RFNPVGgtSkpKYkJhRmV3OVk?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-07 19:55:43",
-    "source": "[AI수요충격·핵심팩트] Bloomberg",
-    "headline": "엔비디아의 야간 거래 호가 스프레드가 평소 대비 4배 확대됨. 시장 유동성 경색 및 변동성 급증 신호로, 반도체 투심에 즉각적인 리스크 요인으로 작용할 전망.",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUWZBVDcxSW0yUWZlNjlzNC1zZjBMMWJvWnNzd0RHNFVnNzlONXNtRy1iNWZkUnNGdzU4enoxSzZ1ODdZVVlOMEkzc3Z3N2FwN1V1YkMzQU94YXFqcnZ4YlhfZlhhbElQbXl5dnRvOXJGdUN6RXROMHpOdGZGZzE0ajhoUnRjOVZMMW40Y2xxQTR2VjZvVzJSYVhUWFR4ckY1VjUxNVkwSTgyRURXdlFyZFBoMA?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-07 20:45:35",
-    "source": "[매크로규제·긴급호재] CNBC",
-    "headline": "미국 고용 지표(NFP) 서프라이즈 미달로 달러화 베팅에 급격한 변동이 발생하며 매크로 환경에 영향을 미치고 있습니다.",
-    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBCWmpwU1Rxc3lDRmpXSkc1bnpnVHNuX3pLN3ViTUZEcDNUMGJyOWtxRmx1UTkxWWxQS1pXUnlMeVltVF92WmJObUFLMDAyRjU5MElSdEUxaUhhMFNLdEg5Qi05WnNKYWdhU2ZFTURaYjdVcVnSAXhBVV95cUxNNzhhVzBqalY4N3Q4Z1JTOW4zM2U4NE1WRW5hMWxEclhUbk1abjBOQ2VXZThCWWRiblNqaUMxRFFZWWNzZjB3UEdkREQzcnFEcDhVbEE0TXktT2V0S2xsOXVsZmhBaE96eGh6YWdzV2c1ZFZWQkxHSS0?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-07 20:50:35",
-    "source": "[업황실적·긴급악재] WSJ",
-    "headline": "엔비디아가 내부 통제 취약점으로 인해 분기 보고서 제출을 연기하며 반도체 투자 심리에 직격탄이 될 전망이다.",
-    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPY0N3N25hVnk0SS1iNnNvYWdCbkdYeTRDTmt2M2Ewd1hOV1poXzNxcXdCU1NsQXRxTVdIQkJ6cm8xcVdMVl9WTjI4d2Q1dk0xQnFuRmc5dzM5ODgyZ1JlMi0zSU1aLXgzbkU4b2o4WTY5T055ay1TeVRIaW04WjVCMlZnQ2JSSlY0bW9mRm1MemE3SndkRG1KbUZrczhEQUlFeVNMMmFuTWpzR2FSSHBPQmlsaTFQODhaTVBtTkZ6NXZkZkww?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-07 21:00:49",
-    "source": "[업황실적·긴급악재] WSJ",
-    "headline": "엔비디아가 회계 문제 및 최고경영자 거취 우려로 주가 하락세를 연장하며 반도체 투심에 직격탄이 되고 있습니다.",
-    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTDZwcUtoZUJzWWkwcE41c1dFUDhmVVpvdklKenNfWjdGRnJ4LXJvOUYxeG5ITnZVTTJ3UklUUXRBY1FjZUY4cEgzNUFlbWlzZnV4ci1HQmt0c1RlNWxFb0NvR3FRQzdFS1E5bWRXVWZLWnJzcmVNcHNZdUR6VlZvekpvME1SMjltM01kOG11ZkZsWFh0M2thM3hrWC1KN0p1UzVIcG90clQ?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-07 21:10:29",
-    "source": "[글로벌급변] 엔비디아",
-    "headline": "엔비디아 (NVDA) 전일대비 -4.62% (현재 132.40 / 기준 138.81)",
-    "link": "https://finance.yahoo.com/quote/NVDA",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-07 21:40:43",
-    "source": "[업황실적·긴급악재] CNBC",
-    "headline": "번스타인이 D램 가격 정점 전망을 근거로 마이크론 투자의견을 하향 조정하여 국내 메모리 반도체 투심에 부정적 영향이 예상됩니다.",
-    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQc0VLMF8zZDhvQmctSTFxUThRQ1BHWFQyVFdaSkpiNjVUbWVlMGVTV0JHZ0dDVnhGa1p2T2RCbjBTbS1ZbFFOQ2NMSGF4TEFxeVNQN01vMlFWc0o5R2FJVnVuMGJlU2gzZVN2NmZiOE4tV0l4a0JraURGby1ZVk4zc211SXdPTmpwbWxFbkRXajlKWk44RXZfMWlwdzhYSUZwamZLbnVB?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-07 21:45:33",
-    "source": "[글로벌급변] 마이크론",
-    "headline": "마이크론 (MU) 전일대비 -5.44% (현재 687.53 / 기준 727.08)",
-    "link": "https://finance.yahoo.com/quote/MU",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-07 21:50:31",
-    "source": "[선물·피어 고점이탈] 마이크론",
-    "headline": "마이크론 최근고점 대비 -3.05% 급락 (현재 684.51 / 고점 706.06)",
-    "link": "https://finance.yahoo.com/quote/MU",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-08 02:36:01",
-    "source": "[선물·피어 고점이탈] 나스닥100선물",
-    "headline": "나스닥100선물 최근고점 대비 -0.83% 급락 (현재 26,456.25 / 고점 26,679.00)",
-    "link": "https://finance.yahoo.com/quote/NQ%3DF",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-08 02:36:09",
-    "source": "[AI수요충격·긴급호재] Bloomberg",
-    "headline": "엔비디아·OpenAI·마이크로소프트의 AI 에이전트 협력 강화 소식은 빅테크의 AI 투자 지속성을 확인시켜 주며 반도체 수요에 긍정적입니다.",
-    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNM0NCZXJ1RkNxNDQtcXpVVFVqdXVSS1NXSUlXdVViX0J1X0h3VG0yUnQ2NFhwbkN4Y05rUkJRRTVOelB1MjVLQjByMmI5R0k5b3NGUzcyM192NGJtRFV3eFh2U1JJdzhYajBWZW9oejVpcUtvc1JPZmZ3OW5IZ1A4Vk1nNWpyU2UwdTk1UDlSVFVjZlc4TUkxOHFqZjBhWm9UOG5hNHlZNFZGdkJxaHNJ?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-08 05:26:19",
-    "source": "[업황실적·긴급호재] Reuters",
-    "headline": "엔비디아·OpenAI·마이크로소프트의 AI 에이전트 연동 컨소시엄 결성은 빅테크의 AI 투자 지속성을 확인시켜 주며 반도체 수요에 긍정적입니다.",
-    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOc3RJUlU5eUV5YkNyVmMxTUVyd2FYOUh4SE1IVXp1bm9RMlB0OHQxRFJjVG1tbU9hbXBLb1JQc3ZseVBzU2p2WThsR2s5bHlIM2xNSEZMeDBYaGhvT0RUV2Q2MTU1elByb1FaWVA2QlExN2hxWU1Fc2pwS0FYLUNCWG5uTHdlUk1nQ1FOT211UTFxYU5YOURMNE94aGp6NjAyZE1xeFM3NFFQck1Fb3d4T1lGUHRKTVVsMENLNktfckM?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-08 05:26:24",
-    "source": "[업황실적·긴급호재] Reuters",
-    "headline": "미국 정부가 엔비디아의 젠슨 황 CEO가 조사를 받고 있지 않다고 공식 확인하여, 반도체 업계의 규제 리스크가 완화되었습니다.",
-    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcS03ZXV6eEgwdXNUQ0ZvUWdmM3Eza0RJTlhsWTM0cVZPdV9zdnZmNW9lOWF6TjZCN21OVXB1aGVzVk9WZUhDZzdwQ0RIaTdkTGFSUWdHd0J5V1lPeXRfX1MzcTZxRnF5WnZRdVV1Q1o0eGd1MHhnc2hkWGNpcFlUMmVtel9IbU9VMlRrbUZsem5Kc1ZBdnRHOE1LMWQwaENQMlA0YzI5eC1oanl3OUNBSA?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-08 05:26:36",
-    "source": "[매크로규제·긴급악재] CNBC",
-    "headline": "미국 정계에서 반도체 수출 통제 강화 목소리가 커지며 관련 규제 리스크가 재부각되고 있습니다.",
-    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQLWdhdDNGQmNOYUdKTVZIUm5oOG5LMlJaeXNPWDlFWkV4ZlFibXgyR0FudHExZDRXM0tQcnBEY3I0ejRPTUd6dmFBWmRrSWVXMXh2SV9WM1djTldDT1cxMV95RHQwdFc0RjRYVThnQWdPMGM2NUxMX0pCX3pJZVBEZFVSV1ZMYW_SAYwBQVVfeXFMUDFZaXVJU2pYX214M0tMUHZzeGs1TmctU1ItMFJxZGNYZGtxTUc1dlFjNFNvem1wWHFNQjB0MkZBamRvdEJmWWFiV0dYMTRYc1I3LVRKdWQyTDI2VnZqeHd0Ry1tYTQwTlp4QV9YVXJsM3htb0U3SjZQYzJ1Rm15OVM2Qk5aWnRQU1d5OUE?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-08 05:26:55",
-    "source": "[업황실적·긴급악재] SBS Biz",
-    "headline": "아니 벌써?...中 CXMT, 지난달 HBM3E 양산 시작",
-    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9OZmpBN2YwTXNNWE9RckFWQ3N3aG9kcmVrb2lJam83ZUxvQWRLdTVlMVZzNFdDc2Q0MmlUTFZpMWRoQjhfWHlfRDNiQ3ZGLVBzd25QX1lEcFfSAVhBVV95cUxPTmZqQTdmME1zTVhPUXJBVkNzd2hvZHJla29pSWpvN2VMb0FkS3U1ZTFWczRXQ3NkNDJpVExWaTFkaEI4X1h5X0QzYkN2Ri1Qc3duUF9ZRHBX?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-08 05:26:58",
-    "source": "[매크로규제·긴급악재] 동아일보",
-    "headline": "또 사퇴 위기 몰린 러트닉… 공화당서도 “수출통제권 박탈해야”",
-    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBmaHFiRGMwYXUzMUlqcjBfNVYybThlVzh3a3RpbUstYVBvNEdvaWRlWG9wMDlwOW9hY1N4TDdNQWJOcUs4NWNQTWdDMTZfcmlBVngwMVpldU1SOGtWbk5ORE9NTlBzclY0cE1renR2TDBWNGPSAWZBVV95cUxOZmV1dnQ5RmN5UWQybWgwdVRBaUQ3ZFUzbFliM3dqZGVPN3VNN202Skd5Zm1TZUJ0UWY0VmNDYVNQangwZ3oyUzVYZmJJZUxqcmRHNnFXdnNta1FsYVBxVkV0a2stOEE?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-08 06:00:58",
-    "source": "[AI수요충격·긴급악재] Reuters",
-    "headline": "월스트리트가 AI 성장 둔화 우려로 하락세를 보여 국내 반도체 투심에 부담으로 작용할 전망입니다.",
-    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSGpWN0Y1bUNFR3Y2RHEySTRFTy1JWEhVWmNXSTk2X1YtY2VXNmV5LWVMajJlNlFDQlFuQkU1Rkl1UmtEQW4zaGN0c2NDaVhHU3FfcXdhU01rSmxkQUd2ZG9xWmhhblAtWmV3c2xXczlmZ3hDQW42RWdlaW42SGVSQTRka0R6YlpQTlFKMklkV0RuM0JKMG51RHJZcXdYMGx0N3VfNFE1OUZRa3FxYkE?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-08 06:01:43",
-    "source": "[업황실적·긴급악재] 매일경제 마켓",
-    "headline": "‘대책없는 긍정왕’ 노무라마저…삼성전자 목표가 낮췄다",
-    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBCT3hlSXBRU3JpMzloR0JaaEFCNi1jLTlnT195VnIyNjVhd0VhRkJpMXIxamMwaUJlZ05BQXlvLTZQMFQyRVV4UjBPM200QnhIT1E?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-08 06:02:07",
-    "source": "[AI수요충격·긴급악재] 매일경제",
-    "headline": "차터커뮤니케이션즈, 20억달러 비용절감과 설비투자 감소 전망에 주목",
-    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1SREpPYmxDbzJWVFcyekI3a053b3lQZXItbXN2d3ViY1pTQzJlalQwTzVOZnhBOXcxNkZmY3pLTktDNXluWlgzYm9Zd3BkSk1LY0E?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-08 06:05:44",
-    "source": "[업황실적·핵심팩트] 조선비즈",
-    "headline": "SKハイニックス、演算機能付きHBMを検討　省電力狙う",
-    "link": "https://biz.chosun.com/jp/jp-it/2026/12/08/LNJ3XZ4IN5A3DGEAYSH2RYHAX4/",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-08 06:05:51",
-    "source": "[업황실적·핵심팩트] 조선비즈",
-    "headline": "SK하이닉스, ‘자체 연산 HBM’ 설계 검토… 전력효율·발열 문제 잡는다",
-    "link": "https://biz.chosun.com/it-science/ict/2026/12/08/LGTZ7GCXJRB7TOKILIRU3Y52H4/",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-08 06:35:33",
-    "source": "[업황실적·긴급악재] 연합마켓",
-    "headline": "번스타인 \"메모리값 정점 임박\"…마이크론·샌디스크 급락",
-    "link": "https://www.yna.co.kr/view/AKR20261208011700009",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-08 06:55:48",
-    "source": "[매크로규제·긴급악재] SBS Biz",
-    "headline": "엔비디아 '미국에 기술이전 금지' 中과 비밀 협약",
-    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1YR2tRTGlWUFBwYzAydEp4amVDNDllSGtMVkdiUGo5R0J2Y1FxOVdyaXU4TnN5YjBBUjd5UEdSUjRMWjZpOWJrME1DSHRwZTN0dnpj0gFYQVVfeXFMUGNsN01oZEp5ZHk4T053aks2NlVvVDA5Um45d2dQNEswcEJyemZ3cUNUWUlmdTh5Q20zOWdTM1JEUW5mdm8xNm5jOHBhSzhYVDFMU0JxTUc4eA?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-08 07:00:50",
-    "source": "[매크로규제·긴급호재] WSJ",
-    "headline": "미국 고용지표 부진으로 국채 금리가 하락하며 연방준비은행의 금리 인하 기대감이 높아져 반도체 투자 심리에 긍정적입니다.",
-    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQNUlmeUpQVndWQV9wTzV3OENoVlJzMVdpRzNnNW56eW5Vdmx4U3ZhSU00aWlHSFJPa0pQYktlYS1NWVN5dU8tcU9RVUZGSXFXYXBQSXZtZjdwb25aRERhbTMxMHY3a0xRa3FobE5xMDZ4RXpVRmJTb0J3dEpSSG9jNjVQWC0wblh2Q28tZHpIUzNiSDlNYWdGQTdyZ0tDMGt6a2ZQc0RoVTRoZWZnUEg3SW1zUXZ4MDlObUlDNjJPZDlpYVQ0bENjby1n?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-08 07:25:33",
-    "source": "[AI수요충격·핵심팩트] 연합뉴스",
-    "headline": "오픈AI·MS·엔비디아, AI에이전트간 데이터 호환 연합",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBYZWNYTjhLeDZOa2VoQ25zU2VjRmx0SnhMUW1Nd3dka2kwWkNxb2R1M0l2ZGpuRDhHV09tbXotbDZlN0QzdWVCMkhJa2hSN2RKLThzZS1pMnYwdEnSAWBBVV95cUxNVm9xNl9qX291QzRxRUkxajBoRXkxdjlTTG0xQkFKejVSZjJmSHI3a1pDSjd2VURpdjhieEdad2tHdGtySTRkZWN0anROUXFEM0x1NFpMc1R4d01ZMk5PNi0?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-08 07:40:39",
-    "source": "[AI수요충격·긴급악재] Bloomberg.com",
-    "headline": "엔비디아 임원이 미 의회 청문회에서 수출 통제 및 사업 지속성에 대해 명확한 답변을 내놓지 못해 의원들의 의구심이 증폭됨. 대중국 규제 리스크 재점화로 반도체 투심 악화 우려.",
-    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOYXp1NUl3ZlpkREdTMkZuMGJRa3EtYWVqb3E4QTZGRmlIQk9XYTBHaWtoZUZXUWwyRHNfYV8xUUdiblY0YUFVVkY3UFJZNk5saXpUUV9VVVFNTVFpYnBrak5BWWstSW9Rc21PODUzemlWZ2lZSHJYcG40V09FakNGOEVIQV96M3MtZkVZMW43cFM5OG1QQWJQU0p6MDFwczdnY2dlY3BUbWFoWF90MW5GdQ?oc=5",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-08 08:16:07",
     "source": "[AI수요충격·긴급악재] 연합마켓",
     "headline": "\"美하원 법사위 민주당 간사, 머스크의 데이터센터 조사 예고\"",
@@ -2096,6 +1851,251 @@
     "time_kst": "2026-12-10 21:41:38",
     "source": "[인포스탁]",
     "headline": "* iM증권, 레인보우로보틱스 목표가↑…\"삼성전자와 협력 공고\"",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-11 07:20:41",
+    "source": "[인포스탁]",
+    "headline": "[준회원 가입 바로가기(클릭)]",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-11 07:20:41",
+    "source": "[인포스탁]",
+    "headline": "KOSPI 종합",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-11 07:20:41",
+    "source": "[인포스탁]",
+    "headline": "KOSDAQ 종합",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-11 07:20:41",
+    "source": "[인포스탁]",
+    "headline": "KOSPI200",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-11 07:20:41",
+    "source": "[인포스탁]",
+    "headline": "KOSPI200 야간선물",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-11 07:20:41",
+    "source": "[인포스탁]",
+    "headline": "MSCI KOREA ETF (EWY)",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-11 07:20:41",
+    "source": "[인포스탁]",
+    "headline": "일본 NIKKEI 225",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-11 07:20:41",
+    "source": "[인포스탁]",
+    "headline": "중국 CSI 300",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-11 07:20:41",
+    "source": "[인포스탁]",
+    "headline": "DOW JONES",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-11 07:20:41",
+    "source": "[인포스탁]",
+    "headline": "NASDAQ 100",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-11 07:20:41",
+    "source": "[인포스탁]",
+    "headline": "필라델피아반도체",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-11 07:20:41",
+    "source": "[인포스탁]",
+    "headline": "유로스탁스 50",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-11 07:20:41",
+    "source": "[인포스탁]",
+    "headline": "영국 FTSE 100",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-11 07:20:41",
+    "source": "[인포스탁]",
+    "headline": "독일 DAX40",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-11 07:20:41",
+    "source": "[인포스탁]",
+    "headline": "프랑스 CAC40",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-11 07:20:41",
+    "source": "[인포스탁]",
+    "headline": "WTI(USD/배럴)",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-11 07:20:41",
+    "source": "[인포스탁]",
+    "headline": "구리(USD/파운드)",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-11 07:20:41",
+    "source": "[인포스탁]",
+    "headline": "금(USD/온스)",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-11 07:20:41",
+    "source": "[인포스탁]",
+    "headline": "은(USD/온스)",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-11 07:20:41",
+    "source": "[인포스탁]",
+    "headline": "韓 국고채 3년",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-11 07:20:41",
+    "source": "[인포스탁]",
+    "headline": "韓 국고채 10년",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-11 07:20:41",
+    "source": "[인포스탁]",
+    "headline": "美 국채 2년물",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-11 07:20:41",
+    "source": "[인포스탁]",
+    "headline": "美 국채 10년물",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-11 07:20:41",
+    "source": "[인포스탁]",
+    "headline": "비트코인(USD/BTC)",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-11 07:20:41",
+    "source": "[인포스탁]",
+    "headline": "1. 개장 전 주요 이슈 점검 / 주요 뉴스 클리핑",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-11 07:20:41",
+    "source": "[인포스탁]",
+    "headline": "* 美 11월 CPI 전년비 3.7%↑·근원 CPI 2.9%↑…에너지 가격 급락",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-11 07:20:41",
+    "source": "[인포스탁]",
+    "headline": "* 美 주간 신규 실업보험 청구 19만3천건…시장 전망치 상회",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-11 07:20:41",
+    "source": "[인포스탁]",
+    "headline": "* 트럼프 \"내년 1월 만료 미중 무역휴전 연장…워시, 이사회와 안 맞서\"",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-11 07:20:41",
+    "source": "[인포스탁]",
+    "headline": "* 트럼프 \"연준 금리 정책 미쳤다…증시 1천500포인트 끌어내려\"",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-11 07:20:41",
+    "source": "[인포스탁]",
+    "headline": "* 美 CPI 발표 후 페드워치서 내년 1월 25bp 인상 확률 80% 돌파",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-11 07:20:41",
+    "source": "[인포스탁]",
+    "headline": "* 11월 CPI가 주식 무너뜨린 까닭…'연준 풋' 기대 꺾은 2018년 데자뷔",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-11 07:20:41",
+    "source": "[인포스탁]",
+    "headline": "* 美 국채 30년물 입찰에 부진한 수요…수익률 예상 상회",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-11 07:20:41",
+    "source": "[인포스탁]",
+    "headline": "* 머스크 \"AI 부채 위기 이미 와\"…필리지수 1.8%↓",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-11 07:20:41",
+    "source": "[인포스탁]",
+    "headline": "* 엔비디아, 해외 데이터센터 AI칩 공급 개편…소유권 갖고 통제",
+    "link": "",
+    "priority": 4
+  },
+  {
+    "time_kst": "2026-12-11 07:20:41",
+    "source": "[인포스탁]",
+    "headline": "* 엔스케일, 앤스로픽용 데이터센터 공사 중단...\"모나크 부지 매각 검토\"",
     "link": "",
     "priority": 4
   }
