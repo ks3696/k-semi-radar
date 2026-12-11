@@ -525,7 +525,7 @@ def check_krx_algo_and_drawdown(seen_list, seen_set, logs, snaps, now_kst):
             hist = snaps.get(code, [])
             hist = [pt for pt in hist if 0 <= (now_ts - pt.get("ts", 0)) <= 720 and pt.get("day") == day_key]
 
-            window_pts = [pt for pt in hist if 40 <= (now_ts - pt["ts"]) <= 420]
+            window_pts = [pt for pt in hist if 30 <= (now_ts - pt["ts"]) <= 420]
             if window_pts:
                 ref_pt = max(window_pts, key=lambda x: x["p"])
                 ref_p = ref_pt["p"]
@@ -774,7 +774,7 @@ def check_kind(seen_list, seen_set, logs, now_kst):
 def check_sec_edgar(seen_list, seen_set, logs, now_kst):
     min_date = (now_kst.astimezone(UTC) - timedelta(days=1)).strftime("%Y-%m-%d")
     headers = {
-        "User-Agent": "KSemiRadar/6.3 (alert@ksemiradar.org)",
+        "User-Agent": "KSemiRadar/6.3.1 (alert@ksemiradar.org)",
         "Accept": "application/json",
     }
     for ticker, cik in SEC_CIKS.items():
@@ -841,7 +841,7 @@ def check_us_primary_rss(seen_list, seen_set, logs, now_kst, stats):
             raw_title = (item.findtext("title") or "").strip()
             title = raw_title.rsplit(" - ", 1)[0].strip() if " - " in raw_title else raw_title
             desc = clean_html_text(item.findtext("description") or "")
-            uid = f"US62:{title}"
+            uid = f"US63:{title}"
             if uid in seen_set:
                 continue
             stats["scanned"] += 1
@@ -873,7 +873,7 @@ def check_us_primary_rss(seen_list, seen_set, logs, now_kst, stats):
 
 
 def evaluate_kr_item(press_label, title, desc, link, seen_list, seen_set, logs, now_kst, stats, kr_budget):
-    uid = f"KR62:{title}"
+    uid = f"KR63:{title}"
     if uid in seen_set:
         return
     if has_stale_url_date(link, now_kst):
@@ -1008,8 +1008,8 @@ if __name__ == "__main__":
 
     hhmm = now_kst.hour * 100 + now_kst.minute
     if not is_test and (now_kst.weekday() < 5) and (905 <= hhmm <= 1528):
-        for _ in range(3):
-            time.sleep(45)
+        for _ in range(2):
+            time.sleep(35)
             pulse_now = datetime.now(KST)
             check_krx_algo_and_drawdown(seen_list, seen_set, logs_list, snaps, pulse_now)
 
@@ -1018,13 +1018,12 @@ if __name__ == "__main__":
     save_log(logs_list)
 
     if is_test:
-        err_note = f"\n오류참고: {stats['last_err']}" if stats["last_err"] else "\n45초 고속펄스 · 5분 순간투매 가속도 감지기 정상 가동"
+        err_note = f"\n오류참고: {stats['last_err']}" if stats["last_err"] else "\n경량모드(35초x2펄스) · Private 한도 최적화 가동"
         push_ntfy(
-            title="[K-Semi Radar v6.3] 알고리즘 투매 트리거 감지기 개통",
+            title="[K-Semi Radar v6.3.1] 경량 알고리즘 감지기 개통",
             body=f"스캔 {stats['scanned']}건 → AI심사 {stats['ai_calls']}건 → 발송 {stats['pushed']}건{err_note}",
             link="https://ntfy.sh",
             priority="5",
             tags="white_check_mark",
             record=False,
         )
-
