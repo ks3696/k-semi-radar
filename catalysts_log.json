@@ -2098,5 +2098,61 @@
     "headline": "* \"달바글로벌, 목표가 20만…저점매수 유효\"-하나",
     "link": "",
     "priority": 4
+  },
+  {
+    "time_kst": "2026-12-11 17:56:16",
+    "source": "[매크로규제·긴급악재] Reuters",
+    "headline": "미 의원들이 엔비디아의 칩 밀수 방지 대책에도 불구하고 강하게 비판하며 대중국 규제 압박을 지속했습니다.",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdkYyQkthYzV0bDdsZFROMzdEQU0xbTlCZWRCWnhwc2NDSDVMaVozMXppZm1YYXlNNEtkWFpTMkpVTi1XRlRSdTA0ZVVHcGFnY0I0ZlBSU18wRXRoV3A4VkxKNjlnNHJrOV85dTlQRGF0R0EyRE1teDNSNVdnTy1XUy1TNkh2ZDNEZjExWXZ2QVJ3MDBaTVgzWVhUOU9lV2JkT3RXalpEck9UUE0?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-11 17:56:20",
+    "source": "[업황실적·긴급호재] WSJ",
+    "headline": "브로드컴이 AI 수요 급증에 힘입어 200억 달러 규모의 자사주 매입을 승인하며 실적 호조를 입증했습니다.",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdDhYX0JsYWdSVUkxNVRpM3huZHNoc21tc1BDLW5jRGlSdl9rSmxNOGJUMDZlM0tSeDBIUW90ajJROUswdW9zdjh5Wk1YMW1ERWt0RFBBVnhQY1dLb2dyVjk0Sk5WeEFFcUFtWElqUm9KSkFBR3M0V3IzWWNmdVFGYXVqS3NVYjM0U3BUSWFqUHI0Rjlpc3FsaEJzQzVuZnhoSTlmWFpROThjY0JjeDVGSTZpOWlmQ2N5Qk8wVF9n?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-11 17:56:21",
+    "source": "[AI수요충격·긴급악재] Reuters",
+    "headline": "글로벌 증시가 AI 자금조달 우려로 하락세를 보이며 반도체 투자 심리에 악영향을 미치고 있습니다.",
+    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE15dE56NEt0ZENsY081YmJuaHhqdUlzQTFXaEg4Wmt6NWZOYzlSNklWWDM0NHVsblpsanp1aDNibDNUdnZDWFhDRmtyeDI0a21tdE9wc1lnZ3d3NTc5X25WckxmSnFxVUs4U1VwZ2dGblktWGZ2cFpyVktoTQ?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-11 17:56:23",
+    "source": "[AI수요충격·긴급악재] 매일경제",
+    "headline": "美 금리 인상에 AI 회사채도 ‘흔들’…데이터센터 투자 비상",
+    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5EUm91MGg1d2xlcU55RkFoVHhvS1J1cEhNTFJZZUJHanlicGZrZjh6RVBTOTNhWHdBdXFnUWtfTFZVVjZMSUpvSGVXUnBCWURwUmpZcg?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-11 17:56:33",
+    "source": "[AI수요충격·긴급악재] 매일경제",
+    "headline": "데이터센터 지을수록 빚더미 … AI생태계 '약한 고리' 끊어지나",
+    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBGZVQzNW16V1NyR1o3Wm90dzJkUHVFRUlkSlhZZk4wT0t0T1pfVklIaVVzLXZzeERuQVBraTdpZ2RTa0ZXRWZfV3gwekNHZw?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-11 17:56:34",
+    "source": "[업황실적·핵심팩트] 한국경제",
+    "headline": "\"판매에서 임대로\" 엔비디아, 사업모델 바꾼다",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0xWEVDaWlVenZad0JFUFhmVloxNzJpb0xYak1Lek9JZ1gtVWpSMkhhallkdXEwOFJtX3M2OFd3aGRRZFhQUmFPUERaTm9sdHpUdE5tcTFtbV9UQQ?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-11 17:56:34",
+    "source": "[Fed 통화정책]",
+    "headline": "Federal Reserve issues FOMC statement",
+    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-11 17:56:34",
+    "source": "[Fed 통화정책]",
+    "headline": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
+    "priority": 5
   }
 ]
