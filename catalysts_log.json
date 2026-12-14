@@ -2,13 +2,6 @@
   {
     "time_kst": "2026-12-09 07:20:23",
     "source": "[인포스탁]",
-    "headline": "· 세미티에스 보호예수 해제",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-09 07:20:23",
-    "source": "[인포스탁]",
     "headline": "· 페스카로 보호예수 해제",
     "link": "",
     "priority": 4
@@ -2797,6 +2790,13 @@
     "source": "[업황실적·핵심팩트] 연합국제",
     "headline": "\"SK하이닉스, 日미야기현에 반도체 후공정 공장 신설계획\"<닛케이>",
     "link": "https://www.yna.co.kr/view/AKR20261215014900073",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-15 07:45:37",
+    "source": "[업황실적·긴급악재] 연합뉴스",
+    "headline": "'AI 시금석' 오라클, 깜짝 호실적에도 수주잔고 감소",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQejktWDVjd1d5M2lGd2xneHhNd3FvWE4wQWRjTHhORWRJYVRta29pSXMwZU4zcXdacmxlcTJ4WVBONURXUzRsQmN6NkNzYUlDc0JONTF2N1lwMHV4cHJiRm5WS1RIUjFHX2E1d1pyM2hTTDFLd3ZJSVM3ejVaaGJjeEJ5QTVLdVBx?oc=5",
     "priority": 5
   }
 ]
