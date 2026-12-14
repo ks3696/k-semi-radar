@@ -2,20 +2,6 @@
   {
     "time_kst": "2026-12-08 21:01:17",
     "source": "[Fed 통화정책]",
-    "headline": "Minutes of the Board's discount rate meetings on August 17, September 9, and September 16, 2026",
-    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261013a.htm",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-08 21:01:17",
-    "source": "[Fed 통화정책]",
-    "headline": "Minutes of the Federal Open Market Committee, September 15-16, 2026",
-    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261007a.htm",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-08 21:01:17",
-    "source": "[Fed 통화정책]",
     "headline": "Federal Reserve issues FOMC statement",
     "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916a.htm",
     "priority": 5
@@ -2797,6 +2783,20 @@
     "source": "[장중고점붕괴] TIGER 반도체TOP10레버(488080)",
     "headline": "TIGER 반도체TOP10레버(488080) 당일고점 대비 -4.57% 이탈 (현재 13,360 / 장중고점 14,000 / 전일대비 +2.85%)",
     "link": "https://m.stock.naver.com/domestic/stock/488080/total",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-14 14:25:33",
+    "source": "[AI수요충격·긴급악재] 동아일보",
+    "headline": "앤트로픽 CEO “AI 브레이크 밟아야…그래도 위험하면 전면 중단할 수도”",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9pV0VUTlhheDZkUzVqMTFkS0dfV3F0VDlYRGdaQl9SbEk3ck4tdkw3RmVGZXVhc2dYTDlUYUpTUHpfUVpZRVBEeU03akRMS21YYTFkWkZ4eTNpbUJveXFNcE15TjV5bWJ2VDVOTUVjSGpwWUnSAWZBVV95cUxNZEctTTRXb0RtWklIMFVOXzVhdDJTbE13ZGpscVNYY2dJdURRZ09XNlJKOGRQeEF6Tk4wd0d3UDZlVDFIUGRSUkRnUHZiQ1E5WkZ3VHo2aGd1OC1DM0JsY1pFLWhlakE?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-14 14:26:21",
+    "source": "[장중고점붕괴] SK하이닉스",
+    "headline": "SK하이닉스 당일고점 대비 -2.53% 이탈 (현재 1,192,000 / 장중고점 1,223,000 / 전일대비 +2.32%)",
+    "link": "https://m.stock.naver.com/domestic/stock/000660/total",
     "priority": 5
   }
 ]
