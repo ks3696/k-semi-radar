@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-09 04:14:35",
-    "source": "[글로벌급변] 소프트뱅크(OpenAI풍향)",
-    "headline": "소프트뱅크(OpenAI풍향) (9984.T) 전일대비 +7.52% (현재 3,362.00 / 기준 3,127.00)",
-    "link": "https://finance.yahoo.com/quote/9984.T",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-09 04:14:48",
     "source": "[매크로규제·긴급악재] Reuters",
     "headline": "미국 정부가 중국 기업의 엔비디아 기술 우회 유출 혐의를 제기하며 대중국 반도체 수출 통제망을 한층 더 강화하고 있습니다.",
@@ -2797,6 +2790,13 @@
     "source": "[업황실적·긴급호재] WSJ",
     "headline": "시에나(Ciena)가 AI 네트워킹 수요가 공급을 초과하고 있다며 실적 전망을 상향 조정했습니다.",
     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOelRTdDdhcFBwWjVrdk9pNGRsbGlOQ0RPcnF2RXhwbVUxOHJKUFdZLTFzQml6eGtlNXowVUdDTXc1Q2h1aWVCQkRUT3duU1lyQlc5RlNWUXhTYkJIU3h1ekFqSXcxSlRubWNHUjFNS0MtM0d2dnVuQjVMWEZWMXVnb2F5RTk4eWY4aThhRkdGTHhncEtOYm5DMC14blloSmc?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-14 16:45:37",
+    "source": "[AI수요충격·긴급호재] Reuters",
+    "headline": "오만 텔레콤 컨소시엄이 15억 달러 규모의 엔비디아 칩 기반 AI 데이터센터 구축을 추진하며 AI 인프라 투자 수요를 재확인시켰습니다.",
+    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNdEQ4djFZaG1wbTE1YkxFT0NiWVVnMVpaZ0YtOXp5UkozZXB2NkJCTXA5bjZ5b1BZbzhlSTFZZ2x6VVVYRE93X3Q1Wl9Sdl9DZ1FrZkFoQVYwN3JCb2NQTVZVMVR2UzlNajNUX3RWVzBBa2ltQzFiOEtXU1lOSG5OZEhMc0Q0Sms1N0JWa0thMDE4V1hTNXpqVlBDYWxzRnE1NkVUT182alpmMUdjZXRkbHl4enh5R1BrWDdXWjJyQjh2bjJMRzlN?oc=5",
     "priority": 5
   }
 ]
