@@ -1,19 +1,5 @@
 [
   {
-    "time_kst": "2026-12-09 06:00:59",
-    "source": "[매크로규제·긴급악재] AP News",
-    "headline": "미국 정부가 엔비디아 AI 칩의 중국 우회 유출과 관련해 중국 기업 CEO를 기소하며 대중국 반도체 수출 통제망을 더욱 조였다.",
-    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOanN1LWF4TzltU0tsRW1LaG5OcHNrOXN2dVlMcG8ta2JRS3NjalVSTk1Bc0xFS09sTVRPSVAyYUc5X2xxZkxaTGlfZzY5VndRZzlSYWVsOU1XeVVBRnhfUDFkekRtclVmSlJLTzN0YVZKaS1XeDFnWHBKZnUzS3JGTHNSRmxCM0V2Yzh3UDZVSkdfR2VyeE5UR3Vya1NhN1JJNFRRSmk2MExXWDg?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-09 06:02:16",
-    "source": "[AI수요충격·긴급악재] 연합뉴스",
-    "headline": "美5개주, 앤트로픽 지수편입 연기요청…\"변동성 커 연기금 위험\"",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9iajc0VTFOWnBJc0EzN3hBUUc0SmhORXpBb2FCUG9xUFNwNXMtdzl5QmdlMlY0Nks0NEFkMDExN3h4alI1VlJsSFpfRVJBbXVxZ25KN2w4NFp1NW_SAWBBVV95cUxPSUpjSEJucXV6MUNRNHI3cmlEQ2dXMTYyT2V2bVc1Unp5d1BhQms0Y3NuYmNUZTZjT0tYRlZkZXZBX0xNQTFZbTU4d0lMaGFBbldDdGpEUVpQQzY1Y25LVHc?oc=5",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-09 06:11:04",
     "source": "[매크로규제·긴급악재] 매경속보",
     "headline": "동남아 데이터센터 30% ‘중국흔적’…美월가에서 돈까지 대줬다",
@@ -2797,6 +2783,20 @@
     "source": "[AI수요충격·긴급악재] 조선비즈",
     "headline": "메모리 수퍼사이클 변수로 떠오른 AI 데이터센터 ‘돈맥경화’… “내년 상반기 가격 정점”",
     "link": "https://biz.chosun.com/it-science/ict/2026/12/14/ZNSJNFCTUVBPRHVSOU34CUSHEU/",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-14 17:35:32",
+    "source": "[AI수요충격·긴급악재] WSJ",
+    "headline": "마이크로소프트가 4주 만에 두 번째 대규모 클라우드 장애를 겪으며 AI 인프라 안정성에 대한 우려가 커지고 있습니다.",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVmtNd2ZLR0lIODNudnlabmZWSmo5akkxaklfa1pEbU9zaDd4TUhwUVRiN2lGZ0NMOGtrS1loeFB5b3c1azgyeE5HdW9iYXNVekU5TldPaGU3ZVRDQUVGMjgyZmczMTZkS0xaUU1fV1NmNHRFN0JQTDZqV3AyeWFfQnduaDJyNkZDM2VKV1NNa2V3b2xZejgyRThJU0s2aHBDNG05M2pVRlUzWGNO?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-14 17:35:34",
+    "source": "[업황실적·핵심팩트] 매일경제",
+    "headline": "'차량용 D램' 갑자기 치고나간 美마이크론",
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9OTmRJTmQtVGR2NFdQYW4yRV9JSmRMLVNrRkhoRGR1SlZ4MV9tZkg2U0xpbTB3WEZsQ2pQdWotbjNZQ1ZKbFlyU2g4YkM5Ym1qd1o4ZXh3?oc=5",
     "priority": 5
   }
 ]
