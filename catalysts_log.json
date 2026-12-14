@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-08 21:01:17",
-    "source": "[Fed 통화정책]",
-    "headline": "Minutes of the Board's discount rate meetings on July 20 and July 29, 2026",
-    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260825a.htm",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-08 21:01:18",
     "source": "[Fed 통화정책]",
     "headline": "Minutes of the Federal Open Market Committee, July 28–29, 2026",
@@ -2797,6 +2790,13 @@
     "source": "[AI수요충격·긴급악재] 연합산업",
     "headline": "MS 클라우드 '애저', 글로벌 장애 발생…11시간만에 사실상 복구(종합)",
     "link": "https://www.yna.co.kr/view/AKR20261214053251017",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-14 15:05:43",
+    "source": "[업황실적·긴급악재] 매경속보",
+    "headline": "키움證, 삼성전자 목표가 27만원으로 하향…HBM이 반등 열쇠 [오늘, 이 종목]",
+    "link": "https://www.mk.co.kr/news/business/12233625",
     "priority": 5
   }
 ]
