@@ -2,13 +2,6 @@
   {
     "time_kst": "2026-12-08 21:01:17",
     "source": "[Fed 통화정책]",
-    "headline": "Federal Reserve Board and Federal Open Market Committee release economic projections from the September 15-16 FOMC meeting",
-    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916b.htm",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-08 21:01:17",
-    "source": "[Fed 통화정책]",
     "headline": "Minutes of the Board's discount rate meetings on July 20 and July 29, 2026",
     "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260825a.htm",
     "priority": 5
@@ -2797,6 +2790,13 @@
     "source": "[업황실적·긴급호재] 매경속보",
     "headline": "삼성전자, 리벨리온에 3000억 투자 추진…몸값 5조 ‘눈앞’",
     "link": "https://www.mk.co.kr/news/business/12233603",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-14 15:01:02",
+    "source": "[AI수요충격·긴급악재] 연합산업",
+    "headline": "MS 클라우드 '애저', 글로벌 장애 발생…11시간만에 사실상 복구(종합)",
+    "link": "https://www.yna.co.kr/view/AKR20261214053251017",
     "priority": 5
   }
 ]
