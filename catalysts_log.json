@@ -2,13 +2,6 @@
   {
     "time_kst": "2026-12-09 07:20:23",
     "source": "[인포스탁]",
-    "headline": "· 에이엘로봇 추가상장(주식매수선택권행사)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-09 07:20:23",
-    "source": "[인포스탁]",
     "headline": "· 올리패스 보호예수 해제",
     "link": "",
     "priority": 4
@@ -2797,6 +2790,13 @@
     "source": "[AI수요충격·긴급악재] WSJ",
     "headline": "메타와 마이크로소프트의 주요 서비스 장애 발생으로 AI 인프라 안정성 우려가 심화됨.",
     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVmtNd2ZLR0lIODNudnlabmZWSmo5akkxaklfa1pEbU9zaDd4TUhwUVRiN2lGZ0NMOGtrS1loeFB5b3c1azgyeE5HdW9iYXNVekU5TldPaGU3ZVRDQUVGMjgyZmczMTZkS0xaUU1fV1NmNHRFN0JQTDZqV3AyeWFfQnduaDJyNkZDM2VKV1NNa2V3b2xZejgyRThJU0s2aHBDNG05M2pVRlUzWGNO?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-14 18:25:32",
+    "source": "[업황실적·핵심팩트] 매일경제 마켓",
+    "headline": "[집중취재] 'AI 자본전쟁' 오픈AI·딥시크 상장 잰걸음…마이크론 실적 주목",
+    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9pemlKZHpmZVM1NWxJQUJ2S3Q4S0VQVGV1dEtuTS1jTWp6TmdtN20tLTNfNW0wbDRuNzlWQWxMSU9MLTBjWmxoZ0dxOUkzUWd4elE?oc=5",
     "priority": 5
   }
 ]
