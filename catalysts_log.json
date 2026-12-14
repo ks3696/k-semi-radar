@@ -2,13 +2,6 @@
   {
     "time_kst": "2026-12-09 07:20:23",
     "source": "[인포스탁]",
-    "headline": "· 美) 주간 신규 실업수당 청구건수(현지시간)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-09 07:20:23",
-    "source": "[인포스탁]",
     "headline": "· 美) 30년 만기 국채 입찰(현지시간)",
     "link": "",
     "priority": 4
@@ -2797,6 +2790,13 @@
     "source": "[AI수요충격·긴급악재] Reuters",
     "headline": "AI 인프라 기업 Nscale이 재무적 압박으로 합병을 모색하며 AI 서버 생태계 자금조달 이상 징후가 포착되었습니다.",
     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNGVnME9kNW9FUTlNQnA5U2RVMkREc3RjZjJRd1RPcmlCNElBM2IzTFE0Wl9CUkg4ZjJVVVE0dktvRFNpbm9mWE1wR1pJM3ZGY2JfT29RbnU2eElmbHkyazZONWtjLVl0WmFHTlJUNXNuQzVOeFlnZE5UNEl2MURrd1NicGdrUl9SMXNERm41ZTF1Qm9LZ1htRTdJdFhkT094UHVsbXBUN2U1T0dIT2xtbE5scjgweXQ0UFE?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-15 08:55:34",
+    "source": "[AI수요충격·긴급악재] 연합마켓",
+    "headline": "AI 투심, 엔비디아·네오클라우드 위기에 우려 심화",
+    "link": "https://www.yna.co.kr/view/AKR20261215032000009",
     "priority": 5
   }
 ]
