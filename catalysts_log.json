@@ -2,20 +2,6 @@
   {
     "time_kst": "2026-12-09 07:20:23",
     "source": "[인포스탁]",
-    "headline": "· 국제 악액질·근감소증·근육소실 학술대회(SCWD 2026) 개최(현지시간)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-09 07:20:23",
-    "source": "[인포스탁]",
-    "headline": "· 11월 금융시장 동향",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-09 07:20:23",
-    "source": "[인포스탁]",
     "headline": "· 대구백화점, 조회공시요구(현저한 시황변동)에 대한 답변 관련 재공시 기한",
     "link": "",
     "priority": 4
@@ -2797,6 +2783,20 @@
     "source": "[AI수요충격·긴급악재] 연합국제",
     "headline": "MS사장 \"AI 퍼펙트스톰…60일내 식량·물·전기 마비 가능성\"",
     "link": "https://www.yna.co.kr/view/AKR20261215008400091",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-15 06:15:41",
+    "source": "[AI수요충격·긴급악재] 한국경제",
+    "headline": "오라클, AI 인프라 매출 146% 급증…현금 유출도 4.5배로",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBpNGtPTEZIRHI1WElfRTJDRDRzcmNxYVR4MU01VmxvTVg4cGhsSGhRdlQ1Sm9wVnd3TmhDNDcycnhURkJ6N0ZVT0Yyc0pqRHhPc0tFNzVZcG5Sdw?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-15 06:15:45",
+    "source": "[AI수요충격·긴급악재] 한국경제",
+    "headline": "[속보] 필라델피아 칩지수 3% 하락…오라클·마이크론 실적 앞둔 AI불안",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5JZlV3TTlxcVhDQV9TbU8tc3FicTAtNVo1VVhjenZEU21UWWV1bkRlTXpDd3hsVlhfREt4Y0N3Z0s4OUtCdk11VldyQ2JoNU5xSmE4bVZ5WS1MQQ?oc=5",
     "priority": 5
   }
 ]
