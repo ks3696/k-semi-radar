@@ -2,62 +2,6 @@
   {
     "time_kst": "2026-12-09 07:20:23",
     "source": "[인포스탁]",
-    "headline": "· 中) 11월 생산자물가지수",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-09 07:20:23",
-    "source": "[인포스탁]",
-    "headline": "· 中) 11월 소비자물가지수",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-09 07:20:23",
-    "source": "[인포스탁]",
-    "headline": "· 日) 11월 공작기계수주(예비치)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-09 07:20:23",
-    "source": "[인포스탁]",
-    "headline": "· 대만) TSMC 11월 매출",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-09 07:20:23",
-    "source": "[인포스탁]",
-    "headline": "· 美) 11월 소비자물가지수(현지시간)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-09 07:20:23",
-    "source": "[인포스탁]",
-    "headline": "· 선물/옵션 동시 만기일",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-09 07:20:23",
-    "source": "[인포스탁]",
-    "headline": "· 美 하원 정보위원회, 젠슨 황 CEO 비공개 청문회 개최(현지시간)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-09 07:20:23",
-    "source": "[인포스탁]",
-    "headline": "· ERCOT(텍사스전력신뢰도위원회), 데이터센터 영향 검토 보고서 발표(현지시간)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-09 07:20:23",
-    "source": "[인포스탁]",
     "headline": "· 모디 인도 총리, 체코·캐나다·미국·벨기에 순방(현지시간)",
     "link": "",
     "priority": 4
@@ -2797,6 +2741,62 @@
     "source": "[AI수요충격·긴급호재] Reuters",
     "headline": "앤스로픽의 IPO 이후 월가 애널리스트들의 긍정적인 커버리지 개시가 AI 인프라 투자 심리에 호재로 작용할 전망입니다.",
     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNjlVQzZtV19yNURCWkFyU0NNbnBrTWk2UlQyWmkzMmc2a0hzSmhxY05HUVFVMUN5U1RvTzdHc0xfbVZDTnNIRWk4OVFtWUpXMlpxdWlQUkNMVmU4MFdHX1ZsSXFPblloTmlpaW9TMFN1ZzZCMUtfUU9Da3UyWi16RUZCbndDRDR6Vm1nVlBKcHdnWVFRQW9IVjUxbzVZZGxMekVMUFFIZEJiWVdoMUhpdA?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-15 06:00:50",
+    "source": "[글로벌 순간투매] 마이크론",
+    "headline": "마이크론 (MU) 10분 내 -3.81% 수직급락 (767.66 → 738.38)",
+    "link": "https://finance.yahoo.com/quote/MU",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-15 06:00:50",
+    "source": "[선물·피어 고점이탈] 마이크론",
+    "headline": "마이크론 최근고점 대비 -5.03% 급락 (현재 738.38 / 고점 777.49)",
+    "link": "https://finance.yahoo.com/quote/MU",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-15 06:00:50",
+    "source": "[글로벌급변] 소프트뱅크(OpenAI풍향)",
+    "headline": "소프트뱅크(OpenAI풍향) (9984.T) 전일대비 +5.85% (현재 3,512.00 / 기준 3,318.00)",
+    "link": "https://finance.yahoo.com/quote/9984.T",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-15 06:00:59",
+    "source": "[업황실적·핵심팩트] Bloomberg",
+    "headline": "엔비디아 젠슨 황 CEO가 G20 정상회의에서 트럼프 대통령과의 만찬에 참석할 예정입니다.",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNM0ZZY21aZ2pBUWhUUUQzT3l5M3hNTnY4MkEwWmdveHNFZFpUVm51ay1Qc3M4TDhNY21UTkZ4TTdPZi1TajNoeXNvNFBSNkk0QlhuV2Z4RnQzdEl4TE1QOUpteklUakwtVUNaUkZjajNKWHVZbl9ZbW9vRGpkcWZkTmJVbGpnUDBRZEhtek5vQ2ZLRDd0dW1YMmR2ekp5NzY0ZGlFMG5jaVJ5ZXJWOENGZXVOaw?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-15 06:01:01",
+    "source": "[업황실적·핵심팩트] Bloomberg",
+    "headline": "엔비디아가 일부 칩을 직접 대여하는 비즈니스 모델을 추진하며 향후 AI 인프라 공급 및 수익성에 미칠 영향이 주목됩니다.",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPT1RxeFhhcERiWm1Fa1R4eTh1RFNTeGNBYzNMSHh0NFpxMk5Fb21sVF9NbGZqbmQwdmZFcTNKenpjTTZ2MFZsWW5vb0JRWDJwR0tNTjNHaTh5b1BMdTJxM2xWUTJZYnhkNzFqNG5tLUJ3djFOSGZfQ0o0VDRvUEpTZWZkbFNDdjF4TGxVRw?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-15 06:01:24",
+    "source": "[업황실적·긴급호재] SBS Biz",
+    "headline": "월가, 앤트로픽 '엄지 척'...목표주가 최고 175달러",
+    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE56d2U0cy1MUGVWU1JrTEZFZjRJNFllWE5EdzJYOUdvTmVGTXNfd1NMRHRoNlRhSHJDVGRWSWNwbTBoQVZlVTFCbXp3OWo2ZU5OLWlv0gFYQVVfeXFMTThsMnN2SXloRDBmR19UQndlQXhaQmRGV3dhTjd1UDVHaE04Rm5CazdEajlCWklpT3FDaTI5bFE5T0dzTV93dWxMTk9tcUVpbmtyTFpObnR2cA?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-15 06:01:26",
+    "source": "[업황실적·긴급호재] SBS Biz",
+    "headline": "엔비디아 주춤한 사이...마이크론, 이익 성장 기여도 1위 전망",
+    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9IUEIzbnZKck1saG1oSVVQUHNaVmVoMmxBMkdobmpLZFkwU3VTVHlMQnc4bndOeU9fYVZQQnFiY1RVMUVuc0sxRlQ0UVFjSkdib2xV0gFYQVVfeXFMUHpuTlRRSVRzaGx1TVoxelpYdzM5Q1VEQmtUMnRPdm5qMVAweXNPWEZqLVJ5MV9iSFlzaERTTlJvX19Sa2hPM2p6V2lZdlpkWGVfcUJvRjNxVA?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-15 06:01:31",
+    "source": "[AI수요충격·긴급호재] 중앙일보",
+    "headline": "[단독] 오픈AI, 말로 컴퓨터 조작하는 챗GPT 기능 출시｜Global Money Club",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBxeHZSbEZhUkg4NWg4cnkxS1duZk5jSkhUM3d1LUp6c09QblVEX1EzakM4RTUxS3pQbnl3V2NSQktJSW9fOTlxcnRERG96MHJBTnZsSFJlYTZXSmc?oc=5",
     "priority": 5
   }
 ]
