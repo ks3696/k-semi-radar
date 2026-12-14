@@ -2,13 +2,6 @@
   {
     "time_kst": "2026-12-09 07:20:23",
     "source": "[인포스탁]",
-    "headline": "· 독일) 10월 무역수지(현지시간)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-09 07:20:23",
-    "source": "[인포스탁]",
     "headline": "· 中) 11월 생산자물가지수",
     "link": "",
     "priority": 4
@@ -2797,6 +2790,13 @@
     "source": "[AI수요충격·긴급악재] 매경속보",
     "headline": "비행기도 멈춰 세운 MS 클라우드…인도서 항공기 900여편 운항 차질",
     "link": "https://www.mk.co.kr/news/it/12234020",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-14 20:50:35",
+    "source": "[AI수요충격·긴급호재] Reuters",
+    "headline": "앤스로픽의 IPO 이후 월가 애널리스트들의 긍정적인 커버리지 개시가 AI 인프라 투자 심리에 호재로 작용할 전망입니다.",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNjlVQzZtV19yNURCWkFyU0NNbnBrTWk2UlQyWmkzMmc2a0hzSmhxY05HUVFVMUN5U1RvTzdHc0xfbVZDTnNIRWk4OVFtWUpXMlpxdWlQUkNMVmU4MFdHX1ZsSXFPblloTmlpaW9TMFN1ZzZCMUtfUU9Da3UyWi16RUZCbndDRDR6Vm1nVlBKcHdnWVFRQW9IVjUxbzVZZGxMekVMUFFIZEJiWVdoMUhpdA?oc=5",
     "priority": 5
   }
 ]
