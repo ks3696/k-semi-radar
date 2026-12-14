@@ -2,13 +2,6 @@
   {
     "time_kst": "2026-12-09 07:20:23",
     "source": "[인포스탁]",
-    "headline": "· EU 에너지장관회의(TTE Council – Energy)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-09 07:20:23",
-    "source": "[인포스탁]",
     "headline": "· 국제 악액질·근감소증·근육소실 학술대회(SCWD 2026) 개최(현지시간)",
     "link": "",
     "priority": 4
@@ -2797,6 +2790,13 @@
     "source": "[업황실적·핵심팩트] Chosunbiz",
     "headline": "삼성전자, 평택 P4·P5 양대 ‘메가팹’ 가동 속도… 2028년 D램 공급 과잉 변수",
     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPYjZPTnZCdFltRHA3NGQ3VzRTTEUyWTYzbHNYV1ZjeVozbDZBX1VGckYzNHpIdnJlOHMwOUFENnRSRi1BRUFTVGNZU0RIYUFYT2pWQTl6VmdlM1pKU3R6LWR3TFdRZG4wbVJ4TWNMZWNuT0hjOC0zcDlXZVMtdFJtTjd1VlR5VFdWMlhPQjl2aHV5VWVsc091SW9n?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-15 06:10:46",
+    "source": "[AI수요충격·긴급악재] 연합국제",
+    "headline": "MS사장 \"AI 퍼펙트스톰…60일내 식량·물·전기 마비 가능성\"",
+    "link": "https://www.yna.co.kr/view/AKR20261215008400091",
     "priority": 5
   }
 ]
