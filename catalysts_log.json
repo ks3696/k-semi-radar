@@ -2,13 +2,6 @@
   {
     "time_kst": "2026-12-09 07:20:23",
     "source": "[인포스탁]",
-    "headline": "· 美) 주간 원유재고(현지시간)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-09 07:20:23",
-    "source": "[인포스탁]",
     "headline": "· 독일) 10월 무역수지(현지시간)",
     "link": "",
     "priority": 4
@@ -2797,6 +2790,13 @@
     "source": "[KIND 반도체공시]",
     "headline": "[코]티에스이 [투자주의]투자경고종목 지정예고 (터치 시 원문)",
     "link": "http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261214001145&docno=",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-14 20:45:56",
+    "source": "[AI수요충격·긴급악재] 매경속보",
+    "headline": "비행기도 멈춰 세운 MS 클라우드…인도서 항공기 900여편 운항 차질",
+    "link": "https://www.mk.co.kr/news/it/12234020",
     "priority": 5
   }
 ]
