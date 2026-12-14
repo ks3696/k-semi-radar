@@ -2,41 +2,6 @@
   {
     "time_kst": "2026-12-09 07:20:23",
     "source": "[인포스탁]",
-    "headline": "· 모디 인도 총리, 체코·캐나다·미국·벨기에 순방(현지시간)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-09 07:20:23",
-    "source": "[인포스탁]",
-    "headline": "· 삼성전자, 첫 AI 스마트안경 '인텔리전트 아이웨어' 출시",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-09 07:20:23",
-    "source": "[인포스탁]",
-    "headline": "· 與, 조희대 대법원장 탄핵소추안 표결",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-09 07:20:23",
-    "source": "[인포스탁]",
-    "headline": "· 철도노조, 무기한 총파업",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-09 07:20:23",
-    "source": "[인포스탁]",
-    "headline": "· 한준호 행정안전부 장관 후보자 국회 청문회",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-09 07:20:23",
-    "source": "[인포스탁]",
     "headline": "· EU 에너지장관회의(TTE Council – Energy)",
     "link": "",
     "priority": 4
@@ -2797,6 +2762,41 @@
     "source": "[AI수요충격·긴급호재] 중앙일보",
     "headline": "[단독] 오픈AI, 말로 컴퓨터 조작하는 챗GPT 기능 출시｜Global Money Club",
     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBxeHZSbEZhUkg4NWg4cnkxS1duZk5jSkhUM3d1LUp6c09QblVEX1EzakM4RTUxS3pQbnl3V2NSQktJSW9fOTlxcnRERG96MHJBTnZsSFJlYTZXSmc?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-15 06:05:24",
+    "source": "[글로벌 순간투매] 나스닥100선물",
+    "headline": "나스닥100선물 (NQ=F) 10분 내 -0.46% 수직급락 (26,433.25 → 26,312.00)",
+    "link": "https://finance.yahoo.com/quote/NQ%3DF",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-15 06:05:24",
+    "source": "[선물·피어 고점이탈] 나스닥100선물",
+    "headline": "나스닥100선물 최근고점 대비 -0.94% 급락 (현재 26,312.00 / 고점 26,561.50)",
+    "link": "https://finance.yahoo.com/quote/NQ%3DF",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-15 06:05:24",
+    "source": "[선물·피어 고점이탈] 마이크론",
+    "headline": "마이크론 최근고점 대비 -4.12% 급락 (현재 745.42 / 고점 777.49)",
+    "link": "https://finance.yahoo.com/quote/MU",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-15 06:05:49",
+    "source": "[업황실적·긴급악재] 매일경제",
+    "headline": "삼전하닉에 밀린 만년 3등의 반전…‘세계최초’ 들고나온 마이크론",
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE14cUFKTnVNZzZCMjlYM1RDMEhXTjJlcE1YbTZ4bnBKY2NuZkpRaFllTHhUNEhDYUtmbDkwSTM0UzBONUZBNGluNkp2a3JHVm1mVmVsTE13?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-15 06:05:50",
+    "source": "[업황실적·핵심팩트] Chosunbiz",
+    "headline": "삼성전자, 평택 P4·P5 양대 ‘메가팹’ 가동 속도… 2028년 D램 공급 과잉 변수",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPYjZPTnZCdFltRHA3NGQ3VzRTTEUyWTYzbHNYV1ZjeVozbDZBX1VGckYzNHpIdnJlOHMwOUFENnRSRi1BRUFTVGNZU0RIYUFYT2pWQTl6VmdlM1pKU3R6LWR3TFdRZG4wbVJ4TWNMZWNuT0hjOC0zcDlXZVMtdFJtTjd1VlR5VFdWMlhPQjl2aHV5VWVsc091SW9n?oc=5",
     "priority": 5
   }
 ]
