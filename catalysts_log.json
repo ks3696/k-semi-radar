@@ -2,13 +2,6 @@
   {
     "time_kst": "2026-12-09 07:20:23",
     "source": "[인포스탁]",
-    "headline": "· 한화갤러리아, '한화 3남'의 파이브가이즈, 한국 상륙 2년만에 매물로 보도에 대한 답변 관련 재공시 기한",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-09 07:20:23",
-    "source": "[인포스탁]",
     "headline": "· 한울앤제주 거래정지(주식병합)",
     "link": "",
     "priority": 4
@@ -2797,6 +2790,13 @@
     "source": "[SEC 8-K 직통] ORCL",
     "headline": "ORCL 8-K 긴급공시 (항목: 원문확인 / 2026-12-14)",
     "link": "https://www.sec.gov/ix?doc=/Archives/edgar/data/1341439/000119312526495937/orcl-20261214.htm",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-15 06:25:43",
+    "source": "[업황실적·핵심팩트] 매일경제 마켓",
+    "headline": "오라클, 2분기 매출 221억 달러..전년비 38% 증가",
+    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ucHUybnYyODNxUm1PSDltZjBrcElTUGNnUlBqa2JNMEZKSERjZDJtU0xzODFzNUVGVTJVSUo0MWczRy1SM0pGN0ZxR3ZBN3NvTXc?oc=5",
     "priority": 5
   }
 ]
