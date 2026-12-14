@@ -1,11 +1,4 @@
 [
-  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261209000055&docno=",
-  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261209000058&docno=",
-  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261209000047&docno=",
-  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261209000056&docno=",
-  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261209000070&docno=",
-  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261209000065&docno=",
-  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261209000067&docno=",
   "US62:Pelosi’s farewell address caps nearly 40 years in Congress",
   "KR62:[게시판] 방사청, 무기체계 통합체계지원 발전방안 토론회",
   "KR62:[부산소식] SB선보, 7천만달러 수출의 탑 수상",
@@ -5498,5 +5491,12 @@
   "KR63:다카이치, 트럼프 편들며 中 면전 비판…핵심광물 공급망 위협",
   "KR63:[속보] 美증시 일제히 하락 마감…S&P500 -1.16%, 나스닥 -1.18%",
   "KR63:NY株下落、ダウ494ドル安　利上げ警戒で売り",
-  "KR63:뉴욕증시, 하락 마감… 76년 만에 첫 ‘연말 4개월 연속 하락’ 위기"
+  "KR63:뉴욕증시, 하락 마감… 76년 만에 첫 ‘연말 4개월 연속 하락’ 위기",
+  "US63:Nvidia’s Huang Invited to G20 Dinner But Won’t Attend",
+  "KR63:\"G20 다시 위대하게\"…이재명 발언에 트럼프 화답",
+  "KR63:'美의회 압박' 엔비디아 19개월만에 최저…반도체지수 3%↓",
+  "KR63:G20서 'AI 재앙' 경고음…미·중·러, 국제규제에 '3인3색' 셈법(종합)",
+  "KR63:트럼프 “이란·우크라戰 끝내고 싶다…中과 원유 정제 협력 추진”",
+  "KR63:‘군포 옆 규제지역’ 의왕도 들썩…집값 12.86% 뛰고 국평 14억",
+  "KR63:SK AX, 앤트로픽 ‘클로드’ 공식 리셀러 참여…‘AI 네이티브 기업’ 전환 앞당긴다"
 ]
