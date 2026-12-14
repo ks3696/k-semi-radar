@@ -2,27 +2,6 @@
   {
     "time_kst": "2026-12-09 07:20:23",
     "source": "[인포스탁]",
-    "headline": "· 한울앤제주 거래정지(주식병합)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-09 07:20:23",
-    "source": "[인포스탁]",
-    "headline": "· 파이온엑스 추가상장(유상증자)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-09 07:20:23",
-    "source": "[인포스탁]",
-    "headline": "· 카카오페이 추가상장(주식매수선택권행사)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-09 07:20:23",
-    "source": "[인포스탁]",
     "headline": "· NAVER 추가상장(주식매수선택권행사)",
     "link": "",
     "priority": 4
@@ -2797,6 +2776,27 @@
     "source": "[업황실적·핵심팩트] 매일경제 마켓",
     "headline": "오라클, 2분기 매출 221억 달러..전년비 38% 증가",
     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ucHUybnYyODNxUm1PSDltZjBrcElTUGNnUlBqa2JNMEZKSERjZDJtU0xzODFzNUVGVTJVSUo0MWczRy1SM0pGN0ZxR3ZBN3NvTXc?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-15 06:40:42",
+    "source": "[업황실적·긴급호재] Reuters",
+    "headline": "오라클이 AI 클라우드 수요 호조로 시장 예상치를 상회하는 3분기 매출 가이던스를 제시하며 AI 인프라 투자 지속성을 확인했습니다.",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMzJCNlR6ZHQyckxfOVZLMWEzUjBBR0pVaVpjSERMTGg1WjJVU2I2b3J6ZGtIS3hrV0NRcmd2NklLREQwWXJKUWozZUx4YmUta3o1MV9ZREZGME1KalB5aU1CMDIzckVaeDJyOUdVdEtRcmRMb1c0clgzT3ZfTTU1Z29XUHhlNWphRzREVlJvUi1mWWx2RmJVODdoeUpwVE1FRVZ6TE0zN180cDFqa1hsQ2J4cG1kZw?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-15 06:40:45",
+    "source": "[업황실적·핵심팩트] WSJ",
+    "headline": "오라클이 클라우드 고성장과 텍사스 데이터센터 완공을 발표하며 AI 인프라 투자 지속성을 입증했습니다.",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdUhrQXdkSmNEV0doQWxYc3V5V0x5bHRxYmF6YnJPRThWM3BCaUlIS0Z2aVJJWlJGanM0c05CeW5VSUdOalFEcGNCOENCQ2E2eWs1dTRmSEt5anA5VUM5S1Z1T3Zqb3hyMjQ4Z001M0gwZkVnZEhuNERkbnNRODE0QVVrNXJlSXU5Vkl6T3hSa3JlN1hkWVpmYVF6Yk5zaDI4RmtqY0YtU1NpenBTdzJZ?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-15 06:40:48",
+    "source": "[업황실적·긴급악재] SBS Biz",
+    "headline": "엔비디아 19개월 만에 최저가…시총 3조달러 밑으로",
+    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA1alprcng1Ny0zRE9vWVE0aFFpLUQ1ZFlHRHRTWFQ4alkxUWw5M1JUTGhiVXhOV3MtN1NQWUxJanI0RTBSZ0lxdFpfT1gwWUVWZTc40gFYQVVfeXFMT2FkMVlKRmp0YVFFZ2R6cUdObkY4NDYtOEFabDRfbTBoZ2tIYjk2bDZWV3UzRmpVNjl4aWhtdE45WFlXX1MwcTV1YVVKbUxLdjZ0YmxQNXBKNA?oc=5",
     "priority": 5
   }
 ]
