@@ -2,13 +2,6 @@
   {
     "time_kst": "2026-12-10 00:13:33",
     "source": "[인포스탁]",
-    "headline": "12월9일 중국 상해종합지수는 中 디플레이션 우려 및 美 주요 이벤트 경계감 등에 약보합 마감.",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-10 00:13:33",
-    "source": "[인포스탁]",
     "headline": "美 주요 이벤트 경계감 및 中 정책 기대감 약화 등도 증시에 부정적으로 작용.",
     "link": "",
     "priority": 4
@@ -2797,6 +2790,13 @@
     "source": "[Fed 통화정책]",
     "headline": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
     "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-15 14:01:03",
+    "source": "[글로벌급변] 나스닥100선물",
+    "headline": "나스닥100선물 (NQ=F) 전일대비 +1.48% (현재 26,372.00 / 기준 25,987.25)",
+    "link": "https://finance.yahoo.com/quote/NQ%3DF",
     "priority": 5
   }
 ]
