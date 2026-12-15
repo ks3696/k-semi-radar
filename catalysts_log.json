@@ -2,13 +2,6 @@
   {
     "time_kst": "2026-12-10 00:13:33",
     "source": "[인포스탁]",
-    "headline": "메타버스(Metaverse)/ 가상현실(VR)/ 증강현실(AR)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-10 00:13:33",
-    "source": "[인포스탁]",
     "headline": "삼성 'AI 안경' 출시를 앞두고 차세대 웨어러블 기기 시장 확대 기대감 등에 상승",
     "link": "",
     "priority": 4
@@ -2797,6 +2790,13 @@
     "source": "[AI수요충격·긴급호재] Reuters",
     "headline": "앤스로픽이 19억 달러 규모의 호주 데이터센터 15년 장기 계약을 체결하며 AI 인프라 투자 지속성을 확인했습니다.",
     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQdldvVlo0WDlINFNmZWc1bzhXSmlNUndCNW9DNFEwTC1mU2phd2wtMkR4cE9Ba2JRYUZZWE43UmdCMGRDSGw0dmx1TEJCY1pfaUNrTThjVGpydDBHVGplemtqSmVITXNLTm0yMnp2anM3SVp5U19YTzBKdmpQa2tSc0R0TEtzWFNRa25fTFJnOFZkaXdabGpXQ2Y1ODRNa2VnMlJIWm85aXlBaFgtb2hiejgxNmpQSFdpQm9UUXE1YUp3Y21BRTBnRkF0NDk1UQ?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-15 16:40:49",
+    "source": "[업황실적·핵심팩트] 한경국제",
+    "headline": "[단독] SK, 일본 정부에 'TSMC급 지원' 받나…미야기에 첫 반도체 공장",
+    "link": "https://www.hankyung.com/article/202612151390i",
     "priority": 5
   }
 ]
