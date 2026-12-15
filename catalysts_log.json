@@ -2,13 +2,6 @@
   {
     "time_kst": "2026-12-10 00:13:33",
     "source": "[인포스탁]",
-    "headline": "신송홀딩스 (006880)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-10 00:13:33",
-    "source": "[인포스탁]",
     "headline": "2.64억원 규모 자사주 취득 결정에 상승",
     "link": "",
     "priority": 4
@@ -2797,6 +2790,13 @@
     "source": "[AI수요충격·핵심팩트] Chosunbiz",
     "headline": "딥시크, 美·中 회담 직전 새 AI 공개… “엔비디아·화웨이 칩 결합\"",
     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxObFpzMkI0bHJzYWJleWFGMU1YQ2NFRUhlUVVNanE1Y0k3cUUzc01GbEM0X0hDMWNPTFJNUkNLRkNYRVBrU3E3VEVvbXhuY2RudEdUMldnamozbkRzbTNMY0YxMVc5dkZzODBlLWRKS3g2ZllsN3owOVA3QUdTN3JaM3hPbnhsZnIwZXlGQ3lUWnpyaHNuSElsU3c0XzJGUdIBsgFBVV95cUxNYnBlRzlBWU80eVE0VWVLTGYwclV1VjNyRXVKdXdTUTRhSHk3aDNBd2I1TThXejNMMjNFTV9BMWN5aTBHQXZhM0UxQnF6eV9SQVFSZVNQbE5UWk84Skl4bHZBZG90T3hVcWhVUUlkb2hYcG0yVlVwQy16bkpaUkJnc09landyMDgwRHRmRlBDM2IyQVllNnlmMi1IMkxLMHdMVkZvLTVBdXpvbllVZlVaMEZn?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-16 08:10:35",
+    "source": "[매크로규제·긴급악재] 한국경제",
+    "headline": "[밤 사이 해외뉴스] 중국 밖 가격 100배 폭등…희토류 통제에 엔비디아 '블랙웰' 공급까지 흔들리나",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5PWUlySVBFUFpSazdNVnJUU1prZ2dzMDl2Z2FpWVRiV0V1RmdOUW5ScDlHSzQ2ZC1JbXc3eEJMZVFkcl9jNDljeG85YnYteWJub0xaNE1nMVhSZw?oc=5",
     "priority": 5
   }
 ]
