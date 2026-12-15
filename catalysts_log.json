@@ -2,13 +2,6 @@
   {
     "time_kst": "2026-12-10 00:13:33",
     "source": "[인포스탁]",
-    "headline": "로봇(산업용/협동로봇 등)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-10 00:13:33",
-    "source": "[인포스탁]",
     "headline": "피지컬 AI/휴머노이드 로봇",
     "link": "",
     "priority": 4
@@ -2797,6 +2790,13 @@
     "source": "[AI수요충격·긴급악재] Bloomberg",
     "headline": "구리 가격이 AI 지출 회의론과 연준의 금리 인상 우려로 1년 내 최저치로 하락하며 반도체 인프라 투자 심리에 부담을 주고 있습니다.",
     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVVJUOHBlZ0QzTi1IVXVfaktod05WUjdSRng2ZEtvek8waUNQUi1lQzl5bHg0OTlNMlRZdDJfODJvZWtERHl5Q0J4Y3R0ck9sR09Gcy1WdWNGQUFxWTlBTVJRWjNsSFJOQmVoRmlNRGhGb1pfeXJWSnlCMEJWaTZDYkJ1S0llT29wTEpHczA3LTNIUEpuVzdoTlgyMnVXWmdqc0ZkTGhZQmI2S0JPd3BnUw?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-15 19:45:38",
+    "source": "[AI수요충격·긴급악재] 한국경제",
+    "headline": "엔비디아,결국 中시장 포기하나…수출허용 AI칩도 출하 중단",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA5WHpuYzUxOTBxMjFmRHgtSXlsa0VkRzNZOVllc0RnQ05zVkZSX0ZId3BNdDdUTktlT243RFdIQlFwZHNIV3YyUHJ5aTJDOEpDbWEtZ2RVQkRLZw?oc=5",
     "priority": 5
   }
 ]
