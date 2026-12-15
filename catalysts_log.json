@@ -2,13 +2,6 @@
   {
     "time_kst": "2026-12-10 00:13:33",
     "source": "[인포스탁]",
-    "headline": "12월9일 일본 니케이지수는 美 FOMC 경계감 속 美 반도체 관련주 하락 영향 등에 약세.",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-10 00:13:33",
-    "source": "[인포스탁]",
     "headline": "일본 니케이지수는 美 FOMC 경계감 속 美 반도체 관련주 하락 영향 등에 하락하는 모습.",
     "link": "",
     "priority": 4
@@ -2797,6 +2790,13 @@
     "source": "[업황실적·긴급호재] 연합산업",
     "headline": "메모리 품귀에 '재생 D램' 스마트폰 급증…내년 5천만대 전망",
     "link": "https://www.yna.co.kr/view/AKR20261215116000017",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-15 15:11:16",
+    "source": "[업황실적·긴급호재] 조선비즈",
+    "headline": "“SK하이닉스, 日 미야기현에 후공정 공장 추진… 수조원 투자”",
+    "link": "https://biz.chosun.com/it-science/ict/2026/12/15/2WSVEJPYQJGGNPO5LTP3D2NX2E/",
     "priority": 5
   }
 ]
