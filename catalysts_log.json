@@ -2,13 +2,6 @@
   {
     "time_kst": "2026-12-10 00:13:33",
     "source": "[인포스탁]",
-    "headline": "삼성 'AI 안경' 출시를 앞두고 차세대 웨어러블 기기 시장 확대 기대감 등에 상승",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-10 00:13:33",
-    "source": "[인포스탁]",
     "headline": "제지 가격 인상 소식에 상승",
     "link": "",
     "priority": 4
@@ -2797,6 +2790,13 @@
     "source": "[업황실적·핵심팩트] 한경국제",
     "headline": "[단독] SK, 일본 정부에 'TSMC급 지원' 받나…미야기에 첫 반도체 공장",
     "link": "https://www.hankyung.com/article/202612151390i",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-15 16:51:05",
+    "source": "[AI수요충격·긴급악재] 연합국제",
+    "headline": "\"엔비디아, 아마존·메타에 수백억달러 AI 칩 '외상 공급'\"",
+    "link": "https://www.yna.co.kr/view/AKR20261215158500009",
     "priority": 5
   }
 ]
