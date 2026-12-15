@@ -1,19 +1,5 @@
 [
   {
-    "time_kst": "2026-12-09 08:00:48",
-    "source": "[DART 1급공시] 삼성전자",
-    "headline": "유상증자결정(종속회사의주요경영사항) (터치 시 공시 원문)",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800011",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-09 08:00:56",
-    "source": "[업황실적·긴급호재] 연합산업",
-    "headline": "[1보] 삼성전자, 미국 데이터센터 냉각업체 모덱서스 19조원에 인수",
-    "link": "https://www.yna.co.kr/view/AKR20261209022000003",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-09 08:25:53",
     "source": "[업황실적·긴급호재] 연합마켓",
     "headline": "한투증권 \"삼전, 배당금 상향 여지·숏커버링 영향에 긍정적\"",
@@ -2797,6 +2783,20 @@
     "source": "[업황실적·핵심팩트] 연합마켓",
     "headline": "월가, 25일 침묵기간 풀린 앤트로픽에 일제히 '매수'",
     "link": "https://www.yna.co.kr/view/AKR20261215046100009",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-15 09:45:29",
+    "source": "[장중고점붕괴] 코스피",
+    "headline": "코스피 당일고점 대비 -1.23% 이탈 (현재 5,042.62 / 장중고점 5,105.40 / 전일대비 -1.73%)",
+    "link": "https://m.stock.naver.com/domestic/index/KOSPI/total",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-15 09:45:40",
+    "source": "[AI수요충격·긴급악재] Bloomberg.com",
+    "headline": "AI 인프라 자금조달 광풍이 20년 주식시장 구도를 뒤흔들며 AI 수요 및 자금줄 이상 징후를 심화시키고 있습니다.",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOd2RSdTgzeldkZTJaNi1Gbk9DaUFORU8xOW5CQWZha2g0VGxoVWdLaVNzTzc2c2FhUXJUNE9xVFFfYkxFSzJpeGhEd1ZoaWFDZ0ZZOFR1dzFxeU1NRFhYdjY1aVRPbmg1RkstVW90ZHlwMG1jdG1SSW9xQ2loT19rMlJ6azNiVmZTV2huSy1tTlZYbllPeEFEMzFDOW5qYjJXNVJxWkZvWW94eTk1SGVyUmVTanItc1k?oc=5",
     "priority": 5
   }
 ]
