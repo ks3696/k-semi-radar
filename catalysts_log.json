@@ -2,13 +2,6 @@
   {
     "time_kst": "2026-12-10 00:13:33",
     "source": "[인포스탁]",
-    "headline": "美 주요 이벤트 경계감 및 中 정책 기대감 약화 등도 증시에 부정적으로 작용.",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-10 00:13:33",
-    "source": "[인포스탁]",
     "headline": "다만, 여행 수요 확대 기대감은 지수의 낙폭을 제한.",
     "link": "",
     "priority": 4
@@ -2797,6 +2790,13 @@
     "source": "[글로벌급변] 나스닥100선물",
     "headline": "나스닥100선물 (NQ=F) 전일대비 +1.48% (현재 26,372.00 / 기준 25,987.25)",
     "link": "https://finance.yahoo.com/quote/NQ%3DF",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-15 14:20:46",
+    "source": "[AI수요충격·핵심팩트] Bloomberg",
+    "headline": "오픈AI가 기업공개(IPO)를 앞두고 매출 증대를 위해 중국 광고 대행사들과 협력에 나섰습니다.",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNM1NrcFd1RUVtOGxoZi1ZaWxNdTBYSjFuMWNrdDBRbC1qcmJHMU9Dc2Nob3AwOXhuSXBFbGRJc0hKQ0JJNHQ0RmNEcmJ4UDN6X3VrN0RXY2s3WmxKcExvSTgtOGtYYlEwaGxrNW9NYVhhdml2UUxiRUdBS1UtWENCVW1wQ3RCRElPS1FVOEFkT003WmxNdWN5eFF5bDk5bTJ1NDROUWtOYThnQU5GbVE?oc=5",
     "priority": 5
   }
 ]
