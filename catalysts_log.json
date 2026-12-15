@@ -1,26 +1,5 @@
 [
   {
-    "time_kst": "2026-12-09 07:20:23",
-    "source": "[인포스탁]",
-    "headline": "· 日) 4분기 대형제조업체 기업경기실사지수",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-09 07:20:23",
-    "source": "[인포스탁]",
-    "headline": "· 엔키화이트햇 신규 상장",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-09 07:35:39",
-    "source": "[매크로규제·긴급악재] 연합국제",
-    "headline": "美검찰, 앨리스황 연계 中기업인 기소…엔비디아칩 中에 빼돌려",
-    "link": "https://www.yna.co.kr/view/AKR20261209009800071",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-09 08:00:48",
     "source": "[DART 1급공시] 삼성전자",
     "headline": "유상증자결정(종속회사의주요경영사항) (터치 시 공시 원문)",
@@ -2797,6 +2776,27 @@
     "source": "[AI수요충격·긴급악재] Reuters",
     "headline": "오라클이 거액의 신규 계약에도 수주잔고가 감소하며 AI 인프라 투자 회수 및 수요 지속성에 대한 우려가 제기되었습니다.",
     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMzJCNlR6ZHQyckxfOVZLMWEzUjBBR0pVaVpjSERMTGg1WjJVU2I2b3J6ZGtIS3hrV0NRcmd2NklLREQwWXJKUWozZUx4YmUta3o1MV9ZREZGME1KalB5aU1CMDIzckVaeDJyOUdVdEtRcmRMb1c0clgzT3ZfTTU1Z29XUHhlNWphRzREVlJvUi1mWWx2RmJVODdoeUpwVE1FRVZ6TE0zN180cDFqa1hsQ2J4cG1kZw?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-15 09:40:33",
+    "source": "[순간급락 트리거] 코스피",
+    "headline": "코스피 5분 만에 -0.59% 수직낙하 (5,075.02 → 5,045.14 / 전일대비 -1.68%)",
+    "link": "https://m.stock.naver.com/domestic/index/KOSPI/total",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-15 09:40:56",
+    "source": "[매크로규제·긴급악재] 연합마켓",
+    "headline": "세인트루이스 연은 총재 \"내년 봄까지 금리 추가 인상\"",
+    "link": "https://www.yna.co.kr/view/AKR20261215049000009",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-15 09:40:59",
+    "source": "[업황실적·핵심팩트] 연합마켓",
+    "headline": "월가, 25일 침묵기간 풀린 앤트로픽에 일제히 '매수'",
+    "link": "https://www.yna.co.kr/view/AKR20261215046100009",
     "priority": 5
   }
 ]
