@@ -1,19 +1,5 @@
 [
   {
-    "time_kst": "2026-12-09 12:10:30",
-    "source": "[선물·피어 고점이탈] 나스닥100선물",
-    "headline": "나스닥100선물 최근고점 대비 -0.92% 급락 (현재 26,443.00 / 고점 26,688.25)",
-    "link": "https://finance.yahoo.com/quote/NQ%3DF",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-09 13:01:06",
-    "source": "[매크로규제·긴급악재] 한국경제",
-    "headline": "동남아 막히자 유럽으로…中 엔비디아 AI칩 밀수 경로 바뀌었다",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBhTkt5Q3dBMjRNVl9Gc3NOWlZRMlF1RTdCQlIwckkyQUJYWUk0UExJVDdxMVhnSm9tdHFYMXVwVFJDUVNNc05KSUVMd2NCTlF1ZnRhQkV4SURXUQ?oc=5",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-09 13:08:31",
     "source": "[매크로규제·긴급악재] CNBC",
     "headline": "미국 정부가 대중국 반도체 우회 수출 혐의로 메가스피드 임원진을 기소하며 수출 규제 리스크가 더욱 고조되었습니다.",
@@ -2797,6 +2783,20 @@
     "source": "[AI수요충격·긴급악재] 연합마켓",
     "headline": "'헤지펀드 거물' 빌 애크먼 \"엔비디아, 우리 투자기준 안 맞아\"",
     "link": "https://www.yna.co.kr/view/AKR20261215066900009",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-15 10:50:29",
+    "source": "[장중고점붕괴] 코스피",
+    "headline": "코스피 당일고점 대비 -2.89% 이탈 (현재 4,957.79 / 장중고점 5,105.40 / 전일대비 -3.38%)",
+    "link": "https://m.stock.naver.com/domestic/index/KOSPI/total",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-15 10:50:33",
+    "source": "[선물·피어 고점이탈] 소프트뱅크(OpenAI풍향)",
+    "headline": "소프트뱅크(OpenAI풍향) 최근고점 대비 -6.34% 급락 (현재 3,471.00 / 고점 3,706.00)",
+    "link": "https://finance.yahoo.com/quote/9984.T",
     "priority": 5
   }
 ]
