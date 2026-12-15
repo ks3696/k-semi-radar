@@ -2,13 +2,6 @@
   {
     "time_kst": "2026-12-09 07:20:23",
     "source": "[인포스탁]",
-    "headline": "· 日) 11월 생산자물가지수(PPI)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-09 07:20:23",
-    "source": "[인포스탁]",
     "headline": "· 日) 4분기 대형제조업체 기업경기실사지수",
     "link": "",
     "priority": 4
@@ -2797,6 +2790,13 @@
     "source": "[AI수요충격·핵심팩트] 연합산업",
     "headline": "국내 4개사, '클로드' 재판매 파트너로…기업 AI 시장 공략(종합)",
     "link": "https://www.yna.co.kr/view/AKR20261214152751017",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-15 09:30:47",
+    "source": "[AI수요충격·긴급악재] Reuters",
+    "headline": "오라클이 거액의 신규 계약에도 수주잔고가 감소하며 AI 인프라 투자 회수 및 수요 지속성에 대한 우려가 제기되었습니다.",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMzJCNlR6ZHQyckxfOVZLMWEzUjBBR0pVaVpjSERMTGg1WjJVU2I2b3J6ZGtIS3hrV0NRcmd2NklLREQwWXJKUWozZUx4YmUta3o1MV9ZREZGME1KalB5aU1CMDIzckVaeDJyOUdVdEtRcmRMb1c0clgzT3ZfTTU1Z29XUHhlNWphRzREVlJvUi1mWWx2RmJVODdoeUpwVE1FRVZ6TE0zN180cDFqa1hsQ2J4cG1kZw?oc=5",
     "priority": 5
   }
 ]
