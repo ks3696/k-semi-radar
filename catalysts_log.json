@@ -1,19 +1,5 @@
 [
   {
-    "time_kst": "2026-12-09 14:25:31",
-    "source": "[업황실적·긴급악재] Bloomberg.com",
-    "headline": "씨티가 실적 불확실성을 이유로 한국 코스피 목표주가를 25% 대폭 하향 조정하며 반도체 투자 심리에 악영향을 미치고 있습니다.",
-    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcEpvZC05UEdqYUllN1VVOFBFc3hCQ0hoMVRjUUI5U2JpVDRIaVRwY0VEQTUtZWJONWVyYW5pcUp1U2d6cHI0bVFHZ2ZmQWxUNUJxOXFUOXloYjhLTFhZWXpFN3NkY0xlYWFCUWxyNkV4N09hX1dNZW5EdEpUc0lqLXVERzJtWENfbEhLSWFpQktUWThDMkhjSTZLZUZxSzRsT3ZaTk11SG9HR3lDaWY0dw?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-09 14:53:24",
-    "source": "[장중고점붕괴] 코스피",
-    "headline": "코스피 당일고점 대비 -1.21% 이탈 (현재 5,245.56 / 장중고점 5,309.76 / 전일대비 -1.55%)",
-    "link": "https://m.stock.naver.com/domestic/index/KOSPI/total",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-09 14:55:34",
     "source": "[매크로규제·긴급호재] 연합마켓",
     "headline": "美국방수권법안에 반도체 3법…삼성·SK 기존 중국내 공장 예외",
@@ -2797,6 +2783,20 @@
     "source": "[AI수요충격·긴급악재] 연합국제",
     "headline": "앤트로픽 IPO후 오픈AI 주식 2차시장 찬바람…매도, 매수의 30배",
     "link": "https://www.yna.co.kr/view/AKR20261215090700091",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-15 13:02:23",
+    "source": "[장중고점붕괴] KODEX 하이닉스2배(0193T0)",
+    "headline": "KODEX 하이닉스2배(0193T0) 당일고점 대비 -9.88% 이탈 (현재 3,695 / 장중고점 4,100 / 전일대비 -10.53%)",
+    "link": "https://m.stock.naver.com/domestic/stock/0193T0/total",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-15 13:02:24",
+    "source": "[장중고점붕괴] TIGER 반도체TOP10레버(488080)",
+    "headline": "TIGER 반도체TOP10레버(488080) 당일고점 대비 -7.22% 이탈 (현재 12,400 / 장중고점 13,365 / 전일대비 -7.70%)",
+    "link": "https://m.stock.naver.com/domestic/stock/488080/total",
     "priority": 5
   }
 ]
