@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-09 13:08:31",
-    "source": "[매크로규제·긴급악재] CNBC",
-    "headline": "미국 정부가 대중국 반도체 우회 수출 혐의로 메가스피드 임원진을 기소하며 수출 규제 리스크가 더욱 고조되었습니다.",
-    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQRm9teFZOMko3MlJtSm5ZZFp6b3JISmVhTGxOLUVEWkp3X01mdmxfaVU1QmJvZm1HXzZzLWhKWlRja0RtVG1Xck1fTDY3U3d1WmYzT2swOExtR3Nrb3ZNLVJVRWR1VjA3UEdoRk92N050ZXpGV0EySEZZNFJaNFNUM1p6NHDSAYoBQVVfeXFMT05iSDRoYWlCbk1qQjExQWliMmJLeWVQaGdSUGN2U2pZcjkwb2VxTDBCT2xXamNRNUhwRG81Q0dUa0s5V05nUTE3eHZLdHpvT0VyUUJxdlAwTHRoMGpSTU91ajZJYVRtcWZ6SnZSUTNMNThjTGlKc282ak1LaW16RXlUcGtPQ3RqNFV3?oc=5",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-09 13:45:39",
     "source": "[업황실적·긴급호재] Reuters",
     "headline": "삼성전자가 데이터센터 냉각 기업 모덱서스를 145억 달러에 인수하며 AI 인프라 사업을 대폭 확장합니다.",
@@ -2797,6 +2790,13 @@
     "source": "[선물·피어 고점이탈] 소프트뱅크(OpenAI풍향)",
     "headline": "소프트뱅크(OpenAI풍향) 최근고점 대비 -6.34% 급락 (현재 3,471.00 / 고점 3,706.00)",
     "link": "https://finance.yahoo.com/quote/9984.T",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-15 11:00:52",
+    "source": "[장중고점붕괴] 삼성전자",
+    "headline": "삼성전자 당일고점 대비 -2.66% 이탈 (현재 171,700 / 장중고점 176,400 / 전일대비 -2.17%)",
+    "link": "https://m.stock.naver.com/domestic/stock/005930/total",
     "priority": 5
   }
 ]
