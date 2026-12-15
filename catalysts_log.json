@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-09 14:55:34",
-    "source": "[매크로규제·긴급호재] 연합마켓",
-    "headline": "美국방수권법안에 반도체 3법…삼성·SK 기존 중국내 공장 예외",
-    "link": "https://www.yna.co.kr/view/AKR20261209118500009",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-09 15:13:20",
     "source": "[장중고점붕괴] KODEX 하이닉스2배(0193T0)",
     "headline": "KODEX 하이닉스2배(0193T0) 당일고점 대비 -4.63% 이탈 (현재 4,425 / 장중고점 4,640 / 전일대비 -7.14%)",
@@ -2797,6 +2790,13 @@
     "source": "[장중고점붕괴] TIGER 반도체TOP10레버(488080)",
     "headline": "TIGER 반도체TOP10레버(488080) 당일고점 대비 -7.22% 이탈 (현재 12,400 / 장중고점 13,365 / 전일대비 -7.70%)",
     "link": "https://m.stock.naver.com/domestic/stock/488080/total",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-15 13:10:39",
+    "source": "[AI수요충격·긴급악재] Bloomberg",
+    "headline": "구리 가격이 AI 투자 우려와 연준 금리 인상 전망으로 1년 내 최저치로 하락하며 반도체 투자 심리에 악영향을 미치고 있습니다.",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVVJUOHBlZ0QzTi1IVXVfaktod05WUjdSRng2ZEtvek8waUNQUi1lQzl5bHg0OTlNMlRZdDJfODJvZWtERHl5Q0J4Y3R0ck9sR09Gcy1WdWNGQUFxWTlBTVJRWjNsSFJOQmVoRmlNRGhGb1pfeXJWSnlCMEJWaTZDYkJ1S0llT29wTEpHczA3LTNIUEpuVzdoTlgyMnVXWmdqc0ZkTGhZQmI2S0JPd3BnUw?oc=5",
     "priority": 5
   }
 ]
