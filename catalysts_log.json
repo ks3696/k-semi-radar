@@ -2,13 +2,6 @@
   {
     "time_kst": "2026-12-10 00:13:33",
     "source": "[인포스탁]",
-    "headline": "NHN페이코 대규모 개인정보 유출 및 호주 AI 해킹 대란 속 글로벌 사이버 보안 위협 우려 지속 등에 일부 관련주 상승",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-10 00:13:33",
-    "source": "[인포스탁]",
     "headline": "식약처, 임신중지의약품 '미프지미소정' 품목허가 소식에 상승",
     "link": "",
     "priority": 4
@@ -2797,6 +2790,13 @@
     "source": "[업황실적·핵심팩트] 조선비즈",
     "headline": "인텔 파운드리, 韓 NPU 업체 접촉… “우리 공정 안 써도 설계 지원”",
     "link": "https://biz.chosun.com/it-science/ict/2026/12/15/UVLVSOKZMBAN5K4YTQVWD4CIR4/",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-15 17:20:53",
+    "source": "[AI수요충격·긴급악재] 매경속보",
+    "headline": "앤트로픽 'AI 돈맥경화' 번지자 데이터센터 차입비용 분담한다",
+    "link": "https://www.mk.co.kr/news/stock/12234824",
     "priority": 5
   }
 ]
