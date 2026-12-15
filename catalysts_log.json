@@ -1,33 +1,5 @@
 [
   {
-    "time_kst": "2026-12-09 10:25:28",
-    "source": "[선물·피어 고점이탈] 소프트뱅크(OpenAI풍향)",
-    "headline": "소프트뱅크(OpenAI풍향) 최근고점 대비 -3.55% 급락 (현재 3,289.00 / 고점 3,410.00)",
-    "link": "https://finance.yahoo.com/quote/9984.T",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-09 10:50:39",
-    "source": "[매크로규제·긴급악재] Bloomberg.com",
-    "headline": "미국 의회 청문회 이후 새로운 대중국 반도체 수출 통제가 패스트트랙으로 추진되며 국내 반도체 전반에 불확실성 증대",
-    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQeU1ZdFlCQ3NzUFItd3lVRkdSdk8xVURaWVlEMUxoQ2JmZWx2RjhzZzB6cXNJV0dwaDFHd1pqbDJTZW5Td2xWeWZMcXVMb3pwRjAtMVd6MmZFZ0RFUkJQZVpqS3h4Z0dURmgyVS16Q3I5QklKRHEzd3JmN0xPSGo5RjlRUERPWW9lUWtGTHhzY04wVlBwaThSTFpWZm42QkNaSjQ0S1ZHNFFKYm9tT3J1OEJSZG5iZw?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-09 11:00:57",
-    "source": "[업황실적·긴급악재] SBS Biz",
-    "headline": "엔비디아, 신용등급 강등 위기…한단계 하향 가능성 커",
-    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1JQ1I5T0tyemhXTjZmNXBfUXZBMzNyZnNManV6c3d4MzB4dXNGbE1RTGhRRFd2bF9IaTRGZ3RWekpxRGRHc1d2bUw1bVU2M0xETWlFc0VKVWHSAVhBVV95cUxNSUNSOU9LcnpoV042ZjVwX1F2QTMzcmZzTGp1enN3eDMweHVzRmxNUUxoUURXdmxfSGk0Rmd0VnpKcURkR3NXdm1MNW1VNjNMRE1pRXNFSlVh?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-09 11:05:34",
-    "source": "[업황실적·긴급악재] Bloomberg.com",
-    "headline": "엔비디아가 핵심 자금조달 수단에 차질이 생길 위험으로 10-Q 보고서 조기 제출에 나서며 투자 심리에 악영향을 미치고 있습니다.",
-    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcFZIUnppNEY4YXdNRUx6UHBVNjd5Q2lvS1plRVp0RWtDb2o3WkxFLWhacXBnY1lUaV9FWi1GbmRrYng4VGI5TnJ6Y3o3U2FFQk90ZXN5aFBBTWw0ZTNFTDNKTGFYcDlNcVVQM0dsVHIzVGI0TXRGR29MOGFHVHNTeUxjRGxJdm1ReUk3d3ZpOHdqNkk1R0JwTnF1aHpaNG5lYmU5ZlRsM2JKNzg4Sm1jNQ?oc=5",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-09 11:30:46",
     "source": "[매크로규제·긴급악재] Bloomberg.com",
     "headline": "미국 정부가 중국 기업으로의 AI 반도체 우회 유출 혐의를 제기하며 대중국 수출 통제 관련 규제 불확실성이 심화되었습니다.",
@@ -2797,6 +2769,34 @@
     "source": "[장중고점붕괴] KODEX 하이닉스2배(0193T0)",
     "headline": "KODEX 하이닉스2배(0193T0) 당일고점 대비 -7.07% 이탈 (현재 3,810 / 장중고점 4,100 / 전일대비 -7.75%)",
     "link": "https://m.stock.naver.com/domestic/stock/0193T0/total",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-15 10:15:55",
+    "source": "[AI수요충격·긴급악재] SBS Biz",
+    "headline": "엔비디아·네오클라우드 동반 위기",
+    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE90YmFPRVFNODV6Sm5PaEdSYXhSaGRjU0k1MS1rRHNsZ3NkaFZNN0VkVGNiWVRCMThfOEJOYzBEWTE4djRGRDNsZllPYkZHeDVqX0dv0gFYQVVfeXFMUDNzUHN3N3JFUHl5YWV5aFhsNk1kV04xWE4wNk02ak5GWlFqOVNVZVJBNE9PVHVzWW1scHFFTXVuYjJERnhyUHNSd2M3QVozQUtJY2cteUpBRw?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-15 10:16:09",
+    "source": "[AI수요충격·핵심팩트] 동아경제",
+    "headline": "말이 끝나기도 전에 컴퓨터가 움직인다…오픈AI, ‘스카이다이브’ 출시",
+    "link": "https://www.donga.com/news/It/article/all/20261215/135201724/2",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-15 10:16:45",
+    "source": "[장중고점붕괴] SK하이닉스",
+    "headline": "SK하이닉스 당일고점 대비 -4.21% 이탈 (현재 1,137,000 / 장중고점 1,187,000 / 전일대비 -4.53%)",
+    "link": "https://m.stock.naver.com/domestic/stock/000660/total",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-15 10:16:47",
+    "source": "[장중고점붕괴] TIGER 반도체TOP10레버(488080)",
+    "headline": "TIGER 반도체TOP10레버(488080) 당일고점 대비 -5.05% 이탈 (현재 12,690 / 장중고점 13,365 / 전일대비 -5.55%)",
+    "link": "https://m.stock.naver.com/domestic/stock/488080/total",
     "priority": 5
   }
 ]
