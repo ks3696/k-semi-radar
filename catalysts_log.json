@@ -2,13 +2,6 @@
   {
     "time_kst": "2026-12-09 07:20:23",
     "source": "[인포스탁]",
-    "headline": "· 美) 30년 만기 국채 입찰(현지시간)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-09 07:20:23",
-    "source": "[인포스탁]",
     "headline": "· 美) 코스트코 홀세일 실적발표(현지시간)",
     "link": "",
     "priority": 4
@@ -2797,6 +2790,13 @@
     "source": "[AI수요충격·긴급악재] 연합마켓",
     "headline": "AI 투심, 엔비디아·네오클라우드 위기에 우려 심화",
     "link": "https://www.yna.co.kr/view/AKR20261215032000009",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-15 09:05:50",
+    "source": "[매크로규제·긴급악재] 연합마켓",
+    "headline": "\"美여야, 상무부에 엔비디아 동남아 판매허가 철회 요구\"",
+    "link": "https://www.yna.co.kr/view/AKR20261215035000009",
     "priority": 5
   }
 ]
