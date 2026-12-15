@@ -2,13 +2,6 @@
   {
     "time_kst": "2026-12-10 00:13:33",
     "source": "[인포스탁]",
-    "headline": "EU 의회, 역내 생산 우대 규정인 메이드 인 유럽 적용 대상에 한국·일본산 자동차 부품 포함 잠정 합의 소식에 상승",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-10 00:13:33",
-    "source": "[인포스탁]",
     "headline": "냉각시스템(액침냉각 등)",
     "link": "",
     "priority": 4
@@ -2797,6 +2790,13 @@
     "source": "[AI수요충격·긴급악재] Bloomberg",
     "headline": "미국 내 데이터센터 모라토륨 추진이 대외 AI 칩 수출 통제와 상충되면서 반도체 인프라 투자 불확실성이 커지고 있습니다.",
     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSVJIZTlIN21LTm5vaFA2ckQ0Q0piSlQtbEZHam5RdHc5aVpENGlUUjlQQzdOUFNGc3B5R3JOYmxzRU5ldElHWDl2QVkwWUEzLTFTNm9RcFljTWhlbjZ5Ti12YXY5NlIyeFNveDJ3X3pDX1B2dUQ3d3FkRzVLTEtyRjRjLWcxZHVYNUdCajQ3YjhjOGVVa2FMejN5LTdjTGdYalFHVWR0cHk?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-15 16:10:51",
+    "source": "[AI수요충격·긴급악재] Reuters",
+    "headline": "엔비디아의 대중국 공급 축소 여파가 오라클의 AI 실적 기대감을 상쇄하며 반도체 섹터 전반의 투자 심리 위축을 유발하고 있습니다.",
+    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9vbU1JRWtiMUNPZ3FiZkRkS0plZDR6amgzLVFmM3l3V3N0RW1Bc0FyM2RrU0w1UTdwNS0tNVBuSTRyLTFYX1lzdnpNMHVESi1ER21JMmhXSlluWWliUWNZdkU4NktSbUdlWGlfRW9LMGNSc0FnVUVVQkhYSzhoUkE?oc=5",
     "priority": 5
   }
 ]
