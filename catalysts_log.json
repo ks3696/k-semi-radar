@@ -2,27 +2,6 @@
   {
     "time_kst": "2026-12-10 00:13:33",
     "source": "[인포스탁]",
-    "headline": "렉스필드CC 매각 추진 소식에 급등",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-10 00:13:33",
-    "source": "[인포스탁]",
-    "headline": "미래산업 (025560)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-10 00:13:33",
-    "source": "[인포스탁]",
-    "headline": "136.00억원 규모 반도체 검사 장비 공급계약 체결 등에 상승",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-10 00:13:33",
-    "source": "[인포스탁]",
     "headline": "한국타이어앤테크놀로지 (161390)",
     "link": "",
     "priority": 4
@@ -2797,6 +2776,27 @@
     "source": "[AI수요충격·긴급악재] WSJ",
     "headline": "월스트리트저널이 AI 생태계 전반의 경고음을 보도하며 인프라 투자 지속성에 대한 우려를 심화시켰습니다.",
     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOenZmRjRuMFg0eDMzaEJmaFYxVnJDX21USzhUc3JfQm1STzRNc3MwMFpySW81OXE0VExRTW4xUjBHbE5TNVJaSXhjQTUxRDR3QkRYLXh5OTl0MXRfUFB1RFJhTVZvSTZUd241Wk9WU1FhOGxzS3hkVEJ2ZGFJaVVZTFQ3NUNqVU02NFJVaVltNzU2dDJ0?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-16 06:00:46",
+    "source": "[선물·피어 고점이탈] 나스닥100선물",
+    "headline": "나스닥100선물 최근고점 대비 -1.01% 급락 (현재 26,143.75 / 고점 26,410.50)",
+    "link": "https://finance.yahoo.com/quote/NQ%3DF",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-16 06:00:47",
+    "source": "[선물·피어 고점이탈] 마이크론",
+    "headline": "마이크론 최근고점 대비 -4.12% 급락 (현재 743.75 / 고점 775.73)",
+    "link": "https://finance.yahoo.com/quote/MU",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-16 06:02:20",
+    "source": "[업황실적·핵심팩트] SBS Biz",
+    "headline": "엔비디아, 아마존에 외상 줬다...파격조건 이유는?",
+    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBuNko3TkF1NnZKTTlYZktfVDJBcng3VmdWeGNPTXl1MHQ5Q3B1d3ByWmFrM3d3Y21tZW9ZZmgwYjNURWhLamtuUGZUeXdGb2dhV3VV0gFYQVVfeXFMT0JfYkZkOEZ6M1ppNl83NGRwNFhYMjdJRmd3cUl5cHMycnNZcHZHclV6NWhobVlVemVVUUxFdkdva3BEdVFNbjV0cDQ5VHNtTnRFV1RuLUdSbg?oc=5",
     "priority": 5
   }
 ]
