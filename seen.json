@@ -1,12 +1,4 @@
 [
-  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261209000351&docno=",
-  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261209000350&docno=",
-  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261209000349&docno=",
-  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261209000337&docno=",
-  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261209000330&docno=",
-  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261209000348&docno=",
-  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261209000335&docno=",
-  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261209000347&docno=",
   "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261209000331&docno=",
   "US62:Rupee drifts higher on flow support heading into Fed outcome",
   "KR62:'가족계획2' 배두나 \"류승범 없는 시즌2 부담돼…함께하지 못해 아쉬워\"",
@@ -5498,5 +5490,13 @@
   "KR63:美대법원, 교실 십계명 게시 의무화 텍사스주법에 제동 안 걸어",
   "KR63:홋카이도 미사일 배치 北 반발에…日정부 \"북핵·미사일 더위험\"",
   "KR63:DB생명·삼성카드 등 소비자보호 '양호'…토스증권 등 9개사 '미흡'",
-  "KR63:대신증권, 18일 유튜브서 '2027년 증시전망' 세미나"
+  "KR63:대신증권, 18일 유튜브서 '2027년 증시전망' 세미나",
+  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261215000433&docno=",
+  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261215000431&docno=",
+  "KR63:“출생등록은 기본권의 출발점”…유니세프, 미등록 이주아동 지원 논의",
+  "KR63:서학 초고수들, 하루 만에 반도체 지수 하락에 베팅…마이크론·엔비디아 저가 매수",
+  "KR63:정관장, 명동에 첫 플래그십 연다…외국인 관광객 정조준",
+  "KR63:“군수지원함 넘어 전투함까지”… 삼성중공업, 美 해군 정비협약 체결",
+  "KR63:앤트로픽 IPO후 오픈AI 주식 2차시장 찬바람…매도, 매수의 30배",
+  "KR63:집 사려고 중도 인출한 퇴직연금 2.2兆, 역대 최대"
 ]
