@@ -2,13 +2,6 @@
   {
     "time_kst": "2026-12-10 00:13:33",
     "source": "[인포스탁]",
-    "headline": "다만, 소프트웨어 및 사이버 보안 관련주가 상승한 점은 증시 하락을 제한.",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-10 00:13:33",
-    "source": "[인포스탁]",
     "headline": "피지컬 AI/휴머노이드 로봇/ 로봇(산업용/협동로봇 등)/ 지능형로봇/인공지능(AI)",
     "link": "",
     "priority": 4
@@ -2797,6 +2790,13 @@
     "source": "[매크로규제·긴급악재] Reuters",
     "headline": "엔비디아가 미국 수출 규제에 맞춘 대중국 AI 칩 선적을 전격 중단하며 반도체 공급망 불확실성이 급증했습니다.",
     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNmRoMWVWS1JkVGpidHRvV2FVclBnbktER1FTdUJkMXZGNlI0bDdFWExqRkZoSmUxR3RkNEJwaTEzUkNKenZzbEk4eTA1LTNFbUZSYTlLcHZkS2ZoLWhDbG1WSzE2QnVEeXNTb1ltXzdhOEZxRUNJRENkMTZnbGJiZ01icjZlR0dDdmhXeTgwRDUzWmwxc1I0ZjJsTmtZMVhHTm1WWDEzUkRSaTUwcThrME5aSEh1MVFfQlhwVTF0dmNPb3lr?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-15 15:20:50",
+    "source": "[업황실적·긴급악재] 조선비즈",
+    "headline": "[단독] 용인 SK하이닉스 반도체 팹 건설 현장서 대규모 정전… “원인 파악 중”",
+    "link": "https://biz.chosun.com/topics/topics_social/2026/12/15/7G2T5MVVYZAYNO6ADCMH2AXBS4/",
     "priority": 5
   }
 ]
