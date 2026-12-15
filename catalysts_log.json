@@ -2,20 +2,6 @@
   {
     "time_kst": "2026-12-10 00:13:33",
     "source": "[인포스탁]",
-    "headline": "* 최근(2026/12/07) 기준(거래대금은 당일기준)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-10 00:13:33",
-    "source": "[인포스탁]",
-    "headline": "* 최근(2026/12/08) 기준)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-10 00:13:33",
-    "source": "[인포스탁]",
     "headline": "12월9일 중국 상해종합지수는 中 디플레이션 우려 및 美 주요 이벤트 경계감 등에 약보합 마감.",
     "link": "",
     "priority": 4
@@ -2797,6 +2783,20 @@
     "source": "[AI수요충격·긴급호재] Reuters",
     "headline": "앤트로픽이 호주에 추가 데이터센터 구축을 위한 15년 장기 임대 계약을 체결하며 AI 인프라 투자 지속성을 확인했습니다.",
     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQdldvVlo0WDlINFNmZWc1bzhXSmlNUndCNW9DNFEwTC1mU2phd2wtMkR4cE9Ba2JRYUZZWE43UmdCMGRDSGw0dmx1TEJCY1pfaUNrTThjVGpydDBHVGplemtqSmVITXNLTm0yMnp2anM3SVp5U19YTzBKdmpQa2tSc0R0TEtzWFNRa25fTFJnOFZkaXdabGpXQ2Y1ODRNa2VnMlJIWm85aXlBaFgtb2hiejgxNmpQSFdpQm9UUXE1YUp3Y21BRTBnRkF0NDk1UQ?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-15 13:35:48",
+    "source": "[Fed 통화정책]",
+    "headline": "Federal Reserve issues FOMC statement",
+    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-15 13:35:48",
+    "source": "[Fed 통화정책]",
+    "headline": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
     "priority": 5
   }
 ]
