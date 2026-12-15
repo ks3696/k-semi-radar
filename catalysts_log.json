@@ -2,13 +2,6 @@
   {
     "time_kst": "2026-12-09 07:20:23",
     "source": "[인포스탁]",
-    "headline": "· 독일) 11월 소비자물가지수(CPI) 확정치(현지시간)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-09 07:20:23",
-    "source": "[인포스탁]",
     "headline": "· 日) 11월 생산자물가지수(PPI)",
     "link": "",
     "priority": 4
@@ -2797,6 +2790,13 @@
     "source": "[장중고점붕괴] KODEX 하이닉스2배(0193T0)",
     "headline": "KODEX 하이닉스2배(0193T0) 당일고점 대비 -5.12% 이탈 (현재 3,890 / 장중고점 4,100 / 전일대비 -5.81%)",
     "link": "https://m.stock.naver.com/domestic/stock/0193T0/total",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-15 09:25:53",
+    "source": "[AI수요충격·핵심팩트] 연합산업",
+    "headline": "국내 4개사, '클로드' 재판매 파트너로…기업 AI 시장 공략(종합)",
+    "link": "https://www.yna.co.kr/view/AKR20261214152751017",
     "priority": 5
   }
 ]
