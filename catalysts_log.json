@@ -2,20 +2,6 @@
   {
     "time_kst": "2026-12-10 00:13:33",
     "source": "[인포스탁]",
-    "headline": "동남합성 (023450)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-10 00:13:33",
-    "source": "[인포스탁]",
-    "headline": "2.32억원 규모 자사주 취득 결정에 상승",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-10 00:13:33",
-    "source": "[인포스탁]",
     "headline": "롯데웰푸드 (280360)",
     "link": "",
     "priority": 4
@@ -2797,6 +2783,20 @@
     "source": "[매크로규제·긴급악재] Chosunbiz",
     "headline": "엔비디아 규제 칼끝, 공급망으로… 삼성전자·SK하이닉스 ‘최종 사용처 추적’ 부담",
     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNbEszZkJnUXFYVjIwQ09HNkh5dmVvOEJvZFBkNzdOcnJqME5NZVNvdGZDa0hyRThaSmc3MkRYUVBaRDRPV01BVzNqSTZlR2w4b0RTVWdQOVp5U3J4VFhvam80ZUR3eVQ0QzdJQVl1UTJrOXBYQnBTZXd0U0Z0dzNKMWpR0gGWAUFVX3lxTE5ZQ1VIOGtSTml4UFVvRkhzeTJEX2J1TEFQMVBZdzFtNThhUFBzcF9HQ0o0TVRCT2E2Rm55em9ycXM5ZXZWNDM3ZUd5VkViU09oUXFkc3NRbm1xTWF4X2lFbVFDbldPM2ZrTHlsR0NBUktmS2EzeURGc2Q3YTlsb0FyZUhCZnhwQzVTZDRYTHViUVRFakRodw?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-16 06:30:52",
+    "source": "[업황실적·긴급악재] Chosunbiz",
+    "headline": "뉴욕증시, 이틀째 하락 마감… 엔비디아 52주 신저가 추락",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQeUdxV2NOMXZXRjRyNjcxZFU2NmkxTTlFVjBDUDR2UnZOT0xVWEJOTWNxUGEzbWFYejI3M2ROZVprM0lxelRjeVpBUkloekk5LXRkR3VQcWZjVzc2dXVzNGxXZ3dXWFpvUW41TXcxNjFDYXA1Nll3SFBhUFlKZlMxNkItdUhYakdZZ25nYjAzYzFEekVENnJ3SzQwR3JHd9IBsgFBVV95cUxNZE9zcXJoNkNQNGU0b1VuZkdyaVdobEJ1WFc1cklDTlp1cEtvbTlKdEpnckJObnA2R1N1QWxUY2p4d29LMXRiTnlZVGxmTXJhNElGMU0tTkY3SFBmV2FuSEx1VzRKQkkxZV9zdWxxNmh2WXlBTzdlaEZ6SUFIZkR5OHNVTnA3WjdyUk0zeVpySV9JMTN1d3NTYzRQd0xhUGxKdERWOGlzMnVBTnduN1JnSjdR?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-16 06:30:58",
+    "source": "[매크로규제·긴급악재] 연합국제",
+    "headline": "뉴욕 연은 총재 \"내년 추가 긴축 필요…관세로 물가안정 차질\"",
+    "link": "https://www.yna.co.kr/view/AKR20261216007300072",
     "priority": 5
   }
 ]
