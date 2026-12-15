@@ -2,13 +2,6 @@
   {
     "time_kst": "2026-12-10 00:13:33",
     "source": "[인포스탁]",
-    "headline": "냉각시스템(액침냉각 등)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-10 00:13:33",
-    "source": "[인포스탁]",
     "headline": "삼성전자, 美 냉각업체 모덱서스 19조원 인수 결정에 상승",
     "link": "",
     "priority": 4
@@ -2797,6 +2790,13 @@
     "source": "[AI수요충격·긴급악재] Reuters",
     "headline": "엔비디아의 대중국 공급 축소 여파가 오라클의 AI 실적 기대감을 상쇄하며 반도체 섹터 전반의 투자 심리 위축을 유발하고 있습니다.",
     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9vbU1JRWtiMUNPZ3FiZkRkS0plZDR6amgzLVFmM3l3V3N0RW1Bc0FyM2RrU0w1UTdwNS0tNVBuSTRyLTFYX1lzdnpNMHVESi1ER21JMmhXSlluWWliUWNZdkU4NktSbUdlWGlfRW9LMGNSc0FnVUVVQkhYSzhoUkE?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-15 16:20:48",
+    "source": "[AI수요충격·긴급악재] 연합마켓",
+    "headline": "\"AI 자본지출, 내년 정점 찍고 3∼4년 고원 정체\"<JP모건>",
+    "link": "https://www.yna.co.kr/view/AKR20261215133400009",
     "priority": 5
   }
 ]
