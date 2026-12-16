@@ -2,13 +2,6 @@
   {
     "time_kst": "2026-12-10 21:41:38",
     "source": "[인포스탁]",
-    "headline": "1. 장마감 주요 이슈 점검 / 주요 뉴스 클리핑",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-10 21:41:38",
-    "source": "[인포스탁]",
     "headline": "* 연준, 금리 올리고 내년 '두번 더' 시사…워시 \"인플레 악화 안돼\"",
     "link": "",
     "priority": 4
@@ -2797,6 +2790,13 @@
     "source": "[매크로규제·핵심팩트] Reuters",
     "headline": "트럼프 미 대통령이 중국의 동의를 전제로 AI 안전장치 도입 가능성을 열어두면서 미·중 반도체 규제 향방의 불확실성이 지속되고 있습니다.",
     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPY194WGZXYklnU2dUekwzNWZhSHc2RlN5cFdHbXYxOTcwMFNJR0RDbnBSSkd0dXpmdnIyZWcza1A4MEFSRmxjdHFqNWItSFhMQ2phZFNKNXg3ZGhKZTlSeGRVN2tYT3REU3JtUUJMUFVzVDk0Zy16WU8yUHJ3ZElPQkM2Y01sQXp6RnhlWVVObzR3eWpGYkR3Y2NNLWQ?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-17 08:10:39",
+    "source": "[AI수요충격·긴급악재] WSJ",
+    "headline": "오라클의 AI 사업이 한계와 리스크에 직면했다는 WSJ 진단으로, 대형 테크 기업의 AI 인프라 투자 지속성에 대한 우려가 커지며 반도체 섹터 투자 심리에 부담으로 작용할 수 있습니다.",
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5adUZVdTZ6MzNzMW94T21WSXYwR0dZZGtMb2FiUURvcVgzUGluZUdZb3BDbG9MUVFpUlgySkYxMGdpWFNrbm0zZWhUa3ZydHFmLWdncVk0MFQ5YnVnbUdQYmxtRXpuemROeGFudnpOZVRiVzJXZUJF?oc=5",
     "priority": 5
   }
 ]
