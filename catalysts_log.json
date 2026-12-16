@@ -2,13 +2,6 @@
   {
     "time_kst": "2026-12-10 00:13:33",
     "source": "[인포스탁]",
-    "headline": "종근당바이오 (063160)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-10 00:13:33",
-    "source": "[인포스탁]",
     "headline": "보툴리눔 톡신 '티엠버스' 인도네시아 품목 허가 획득 소식에 소폭 상승",
     "link": "",
     "priority": 4
@@ -2797,6 +2790,13 @@
     "source": "[AI수요충격·긴급호재] 한국경제",
     "headline": "오라클 분기 매출 38% 뛴 221억달러…인프라 매출 100억달러로 예상치 상회",
     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9WWnNfTHY4TE1fWU9XVXd3eDZ3bEUtblRfN2g0LXh0SnBSbl9EbDlDUEU5LXhtaWVnY1lyb05WN0MwajBaLURoc01vNGRTMUNESm81aWZPUUhyQQ?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-16 09:11:46",
+    "source": "[순간급락 트리거] 코스피",
+    "headline": "코스피 6분 만에 -0.62% 수직낙하 (4,894.06 → 4,863.75 / 전일대비 -2.92%)",
+    "link": "https://m.stock.naver.com/domestic/index/KOSPI/total",
     "priority": 5
   }
 ]
