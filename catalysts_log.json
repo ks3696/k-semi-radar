@@ -2,69 +2,6 @@
   {
     "time_kst": "2026-12-10 18:17:30",
     "source": "[인포스탁]",
-    "headline": "동국제약 (086450)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-10 18:17:30",
-    "source": "[인포스탁]",
-    "headline": "4분기 매출 성장 기대감 및 내년 화장품 수출 2,500억원 전망 등에 상승",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-10 18:17:30",
-    "source": "[인포스탁]",
-    "headline": "프로티나 (468530)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-10 18:17:30",
-    "source": "[인포스탁]",
-    "headline": "지아이이노베이션과 AI 기반 항체 신약 공동개발 본계약 체결 소식 등에 상승",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-10 18:17:30",
-    "source": "[인포스탁]",
-    "headline": "AP위성 (211270)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-10 18:17:30",
-    "source": "[인포스탁]",
-    "headline": "한국항공우주연구원과 210.44억원(최근 매출액대비 44%) 규모 공급계약 체결에 상승",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-10 18:17:30",
-    "source": "[인포스탁]",
-    "headline": "가격 경쟁력과 업그레이드에 따른 이익 개선 기대감 등에 상승",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-10 18:17:30",
-    "source": "[인포스탁]",
-    "headline": "브이원텍 (251630)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-10 18:17:30",
-    "source": "[인포스탁]",
-    "headline": "딥엑스와 'AI NPU 기반 엣지 디바이스' 양산협력 개발 추진 소식에 상승",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-10 18:17:30",
-    "source": "[인포스탁]",
     "headline": "씨엑스아이 (900120)",
     "link": "",
     "priority": 4
@@ -2797,6 +2734,69 @@
     "source": "[매크로규제·긴급악재] WSJ",
     "headline": "중국군이 미국의 수출 금지에도 불구하고 로봇 및 드론용 엔비디아 AI 칩을 주문한 것으로 확인되어 대중국 제재 관련 리스크가 고조되고 있습니다.",
     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYi1EdUY0bm8xMjh2MmhoTWE5SThfbG9iMWFlTXRhcHIzTFhjY0xINlVJak54aUQ3aGhtaUNSZ2hkalBTVlZWaTllcXU3eVAtZDBfc2N1YTNmVURRNUZ5eXB5eENYTHcyWElmc2RzNWdCdlNCZnlWNGxhZ3lwVGlQSWR2SndmT1NnWWNLNUpKQ3lfUTNNb2JLeFJiUWgySkJoSU1kcm1SNWRadFZ4b0I1SmZB?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-17 06:00:50",
+    "source": "[글로벌 순간투매] 브로드컴",
+    "headline": "브로드컴 (AVGO) 10분 내 -2.39% 수직급락 (368.52 → 359.73)",
+    "link": "https://finance.yahoo.com/quote/AVGO",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-17 06:00:50",
+    "source": "[글로벌급변] 소프트뱅크(OpenAI풍향)",
+    "headline": "소프트뱅크(OpenAI풍향) (9984.T) 전일대비 +7.23% (현재 3,766.00 / 기준 3,512.00)",
+    "link": "https://finance.yahoo.com/quote/9984.T",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-17 06:00:50",
+    "source": "[선물·피어 고점이탈] 소프트뱅크(OpenAI풍향)",
+    "headline": "소프트뱅크(OpenAI풍향) 최근고점 대비 -4.10% 급락 (현재 3,766.00 / 고점 3,927.00)",
+    "link": "https://finance.yahoo.com/quote/9984.T",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-17 06:00:58",
+    "source": "[업황실적·긴급악재] AP News",
+    "headline": "뉴욕주 검찰이 엔비디아에 대한 조사에 착수했다는 소식으로 반도체 전반의 투자 심리에 단기적 악재로 작용할 수 있습니다.",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNYVdIU2pQTnBKMTdvTFc2S2RGQVozUC1xV2tKd0VtYzE2TF9BV0RNRVB2WFFSNTZIUHR1VFNxZkxYVHM0LU95YjVjQURyMmtRc29mdEtzbndTRWtzU1Z0dV9vTVpvNFpySUVHY19TazlWVE51SzAzbDVYb2NDRElvWUdGRGhzREtjWDJWdHZsTlZOOEk?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-17 06:01:11",
+    "source": "[AI수요충격·긴급호재] Reuters",
+    "headline": "앤스로픽이 엔비디아 칩 구매를 위해 170억 달러 규모의 자금 조달 협상을 진행 중입니다. 대규모 AI 인프라 투자 지속 확인으로 반도체 수요 견조함이 입증되었습니다.",
+    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPY1VaeFg4RjUwaDBiQ3I1TTl2VGFXNzh0enBhbk03Vm1EUEFIcXkxazE5aG5xNnN2VmkxY19mOGh6MHVJdjU1T08wckpVek1sQ3ZHb1pWUG0xdDZPYTFMMWMyNU90MldvTHZsMFJ2b2k2VTQwc3pELUh5M3VyQTh4TWE2V2FMSjQ3a2RCYjRxTVR5UzZwU1lHYkJTNnFzNGxrTUR2SDBkTXZkekJoYnJ4MjF5aDZRUmJBaklWa2FZTnRFRjJrcHg4a3NGZS1FdDJrN1E?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-17 06:01:20",
+    "source": "[AI수요충격·긴급악재] Bloomberg.com",
+    "headline": "앤스로픽의 순환출자 형태의 변칙적 자금 조달 방식이 포착되어 대규모 AI 인프라 투자의 지속 가능성에 의문이 제기되고 있습니다.",
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPMUt4RHpyQl93Sm9obTRTbmpaSkxUZVFZVlQxX0lsX0NWaFdZcmROc3RkWUx1bGRFbDhwOC1VTmhxV0xXU083STFrMFNrdUpYNngzUEhscU94bjJiNzRpbXBGTlRCM3VfU3Jlbmt1ZWw0Z1dyend4NkJEY3FCbHN0UUt1QWpQVFJmTEZxSzBJNXpkR3dYWUJCMFc1LXFsUlBCMjVaek9kcWNsTHdUMmhQN1ZpY1NERldfNVJwZ3VIZUhTaU9n?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-17 06:01:34",
+    "source": "[업황실적·긴급호재] 연합뉴스",
+    "headline": "애플, 마이크론과 11.5조원 美반도체 동맹…5G 모뎀 메모리 공급",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBrZHVIN3d0cUtGaXU3S2kyLXVLaFdDYS1HMzN1Nl9BbWQxUHhVNUsxNDk1NDFZV2ZydlpvSjAxdjU4VkFDWXE1NGhtdWdOR1Jpd1EzUlV4X2YweGPSAWBBVV95cUxOSkFvWHFtcjBDcklqVDBVWUhiZHdNaGxvOXRTOG5WZWlPb2h5MjItMnp1WW1ocWY1UnRHMHlWZUVHUkxEbVpPRHFQejgwY2NIcmxCTkg4Z18yNzA0S3ZzNVg?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-17 06:02:08",
+    "source": "[업황실적·핵심팩트] 조선비즈",
+    "headline": "HBM 경쟁 ‘높이’에서 ‘효율’로… 삼성·SK, 빅테크 비용 절감 요구에 대응 고민",
+    "link": "https://biz.chosun.com/it-science/ict/2026/12/17/N2HPU2NDVVHHBC7POJ64EXTZ6I/",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-17 06:02:26",
+    "source": "[AI수요충격·긴급악재] 동아경제",
+    "headline": "美 연준 부의장 “AI 투자 붐, 증시 급락·신용경색 촉발할 수도”",
+    "link": "https://www.donga.com/news/Inter/article/all/20261217/135215446/1",
     "priority": 5
   }
 ]
