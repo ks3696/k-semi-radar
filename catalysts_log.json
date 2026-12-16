@@ -2,13 +2,6 @@
   {
     "time_kst": "2026-12-10 18:17:30",
     "source": "[인포스탁]",
-    "headline": "'퀀텀 세이프API'로 금융권 인증 시장 진출 소식에 급등",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-10 18:17:30",
-    "source": "[인포스탁]",
     "headline": "네오오토 (212560)",
     "link": "",
     "priority": 4
@@ -2797,6 +2790,13 @@
     "source": "[AI수요충격·핵심팩트] 매경속보",
     "headline": "브룩필드·네이버 데이터센터, 국내 첫 GPU 파이낸싱 약정 눈앞",
     "link": "https://www.mk.co.kr/news/stock/12235607",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-16 15:20:40",
+    "source": "[AI수요충격·긴급호재] Bloomberg",
+    "headline": "앤스로픽 주도하에 AI 주식 반등세가 나타나며 그간 시장을 짓눌렀던 칩 수요 우려가 완화됨.",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOaEN5QmlfdElZdGJINW02OW9GckcxTlg3b203bUZRV2JrVUtlVGRpRUlud0lRMDAydFdUSncxSHZsckFaZTQwNGtMUkhSTEpSMmZ1V3F5a2ZSNVRVSnJuTjNrME9VOHdGZS1rNDVWSDg0cjl0VlZtOVBiUVp5OUFzTFZCc3NXdXNta1VKUW5kOEVld25zZkZWZG5uYWdxS2tJTDZwMXdoQlpsQnZENEE?oc=5",
     "priority": 5
   }
 ]
