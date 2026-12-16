@@ -2,13 +2,6 @@
   {
     "time_kst": "2026-12-10 18:17:30",
     "source": "[인포스탁]",
-    "headline": "두산과 96.00억원 규모 전자재료용 소재 공급계약 체결에 소폭 상승",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-10 18:17:30",
-    "source": "[인포스탁]",
     "headline": "STX그린로지스 (465770)",
     "link": "",
     "priority": 4
@@ -2797,6 +2790,13 @@
     "source": "[매크로규제·긴급악재] 연합국제",
     "headline": "엔비디아칩 노리는 중국군…\"美수출규제에도 300차례 구매 시도\"",
     "link": "https://www.yna.co.kr/view/AKR20261216077600009",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-16 11:11:02",
+    "source": "[업황실적·긴급악재] 매경속보",
+    "headline": "삼성 파운드리 2위 흔들…中 SMIC 턱밑 추격",
+    "link": "https://www.mk.co.kr/news/business/12235426",
     "priority": 5
   }
 ]
