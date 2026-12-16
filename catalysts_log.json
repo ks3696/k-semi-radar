@@ -2,13 +2,6 @@
   {
     "time_kst": "2026-12-10 21:41:38",
     "source": "[인포스탁]",
-    "headline": "* 엔비디아, 젠슨 황 CEO 기본급 1달러…주식 보상 전액 포기",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-10 21:41:38",
-    "source": "[인포스탁]",
     "headline": "* 피치 \"AI 부채 급증으로 금융 전염 위험 커져\" 경고",
     "link": "",
     "priority": 4
@@ -2797,6 +2790,13 @@
     "source": "[AI수요충격·긴급악재] 연합마켓",
     "headline": "오픈AI, 2월말 IPO 서류 공개 논의…\"'마통' 확대는 차질\"",
     "link": "https://www.yna.co.kr/view/AKR20261217030300009",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-17 08:55:40",
+    "source": "[업황실적·긴급호재] Chosunbiz",
+    "headline": "DS證 “삼성전자, 우선주 활용해 최대 20조원 자사주 매입·소각 가능…목표가 53만원”",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRUtNa2VPS2gzNXJjNkczYVBvdHcta25rVldFWnBtcTVLNEVGaUxVWjRkQVlKMjBZcHgtU0hCUkJOaGw2MkRvekNNYXBCUTBSVU5JRVVZRHoweXgyVFBUVFZaWU13bnZUb0hTVndLQTVvVFNFc1RuMXBkcmd3cTRjcGhmMEwtM1Rm0gGcAUFVX3lxTE1sM1NnZlMycEJyNnRiUVA3elI4emhaNmZaOGZGcmRQVThyV3BLR3RnR2FzUzVpeXZTbGFHTlNQNnJES1lJYWM5SWhMRTMzdEFWLWI1TC00Sk9Zb3B0OV9lYjBueG1RZmlTaTJVYjNqd2stbU1USGwxcDBuYzhYUHV6dFB2OWJvUDRsYVpfTzlERkd4aW1YcWlva2t0Sg?oc=5",
     "priority": 5
   }
 ]
