@@ -2,13 +2,6 @@
   {
     "time_kst": "2026-12-10 18:17:30",
     "source": "[인포스탁]",
-    "headline": "광고와 자체 브랜드 동반 성장 속 내년 실적 성장 기대감 등에 급등",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-10 18:17:30",
-    "source": "[인포스탁]",
     "headline": "쓰리빌리언 (394800)",
     "link": "",
     "priority": 4
@@ -2797,6 +2790,13 @@
     "source": "[글로벌급변] 나스닥100선물",
     "headline": "나스닥100선물 (NQ=F) 전일대비 +2.00% (현재 26,264.75 / 기준 25,748.50)",
     "link": "https://finance.yahoo.com/quote/NQ%3DF",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-16 14:05:43",
+    "source": "[업황실적·핵심팩트] 연합산업",
+    "headline": "삼성전자 DX부문 임원 전원 내년 연봉 동결…\"흑자전환 결의\"",
+    "link": "https://www.yna.co.kr/view/AKR20261216109000003",
     "priority": 5
   }
 ]
