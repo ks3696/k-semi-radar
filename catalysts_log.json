@@ -2,13 +2,6 @@
   {
     "time_kst": "2026-12-10 18:17:30",
     "source": "[인포스탁]",
-    "headline": "PET 진단제 수요 확대 기대감 등에 강세",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-10 18:17:30",
-    "source": "[인포스탁]",
     "headline": "AI 유방암 예측 설루션 FDA 허가 재신청 소식에 상승",
     "link": "",
     "priority": 4
@@ -2797,6 +2790,13 @@
     "source": "[글로벌급변] 마이크론",
     "headline": "마이크론 (MU) 전일대비 +4.01% (현재 769.33 / 기준 739.65)",
     "link": "https://finance.yahoo.com/quote/MU",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-16 20:00:55",
+    "source": "[글로벌급변] 엔비디아",
+    "headline": "엔비디아 (NVDA) 전일대비 -2.85% (현재 120.10 / 기준 123.62)",
+    "link": "https://finance.yahoo.com/quote/NVDA",
     "priority": 5
   }
 ]
