@@ -2,13 +2,6 @@
   {
     "time_kst": "2026-12-10 18:17:30",
     "source": "[인포스탁]",
-    "headline": "듀켐바이오 (176750)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-10 18:17:30",
-    "source": "[인포스탁]",
     "headline": "PET 진단제 수요 확대 기대감 등에 강세",
     "link": "",
     "priority": 4
@@ -2797,6 +2790,13 @@
     "source": "[업황실적·핵심팩트] 매경속보",
     "headline": "467곳 13조 vs 삼전닉스 87조 … 자사주도 양극화",
     "link": "https://www.mk.co.kr/news/stock/12235901",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-16 18:00:45",
+    "source": "[글로벌급변] 마이크론",
+    "headline": "마이크론 (MU) 전일대비 +4.01% (현재 769.33 / 기준 739.65)",
+    "link": "https://finance.yahoo.com/quote/MU",
     "priority": 5
   }
 ]
