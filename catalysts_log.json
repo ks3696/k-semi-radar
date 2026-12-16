@@ -2,13 +2,6 @@
   {
     "time_kst": "2026-12-10 21:41:38",
     "source": "[인포스탁]",
-    "headline": "일본 NIKKEI 225",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-10 21:41:38",
-    "source": "[인포스탁]",
     "headline": "중국 CSI 300",
     "link": "",
     "priority": 4
@@ -2797,6 +2790,13 @@
     "source": "[업황실적·핵심팩트] WSJ",
     "headline": "중국 딥시크가 엔비디아와 화웨이 칩을 혼합 사용해 훈련한 신규 AI 모델 업그레이드를 출시함.",
     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdzBnOHN6Y3dVdE9FTkU3b1RlYWhSM1J2WmY1QkZkcUNvaC1oRmNzV2dMb1BQSnluUzNyMGtFX0xzcno1d0ZWLWNtRFQyTVczZ3JwcWpCTV9kM2h3QlRXREppZmhKc2NZaEczb2puZkN0cU1nRFFDNnVMalk5LTRObG9HeEc3ZHlvaFJxS1NPb1czRlRGdnU0QkJVZUZ3R0tvZ05mbXJOeUdtckpIUEE?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-17 08:01:01",
+    "source": "[매크로규제·긴급호재] Bloomberg",
+    "headline": "중국 측은 트럼프 미 대통령이 시진핑 주석과의 만찬에서 반도체 분야 협력을 약속했다고 밝혔으며, 이는 대중국 반도체 규제 완화 기대감을 높이는 요인입니다.",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSllPV1oxRzhsbU9FS29kY3NLbDdZaGowNXhUNi1lVlZ0UXdFYmMtanZ5ZndRbDBrb2RvMDBtR2JoUE1VM1J5RkRmV3RTTnN5eXFyakNQVjNGdEdiVnZjVDY0aGlCckE3NkJlbmpWYTdLN2hlRFRVSmJ5a29wQTlkTlJjRU9KWEZYMWt5VGRtUnBwTF9xMGU4blRZNk94RjNQdTVpeWhJR19ZdjNCWlJlR213?oc=5",
     "priority": 5
   }
 ]

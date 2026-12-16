@@ -1,9 +1,4 @@
 [
-  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261215001420&docno=",
-  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261215001413&docno=",
-  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261215001412&docno=",
-  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261215001378&docno=",
-  "US63:Nvidia Files Its Delayed 10-Q, Awards CFO $15 Million Retention Bonus",
   "US63:Europe's market rally faces a 2027 stress test",
   "KR63:‘블룸에너지 대박’ SKS PE, 이번엔 변압기 ‘찜’…성진종합전기 투자",
   "KR63:\"한 모금쯤은 괜찮겠지\" 부모가 권한 술, 청소년 음주 위험 높인다",
@@ -5498,5 +5493,10 @@
   "KR63:펄어비스, '도깨비' 개발 현황 5년만에 공개…2028년 출시 예고",
   "KR63:“가짜뉴스가 전 세계 모욕”…‘美정부, 삼성지분 요구’ 보도에 격분한 한미",
   "KR63:류현진 \"LA다저스 계약 마감 20초 남기고 65억 더 얹어\"...특급 조항까지 ('라스')",
-  "KR63:韓 동료 축하했을 뿐인데 화들짝...양현준, '라이벌 팀 영웅' 김민수 우승 사진에 '좋아요'→결국 취소 \"팬들 놀라게 했다\""
+  "KR63:韓 동료 축하했을 뿐인데 화들짝...양현준, '라이벌 팀 영웅' 김민수 우승 사진에 '좋아요'→결국 취소 \"팬들 놀라게 했다\"",
+  "US63:China Says Trump Vowed to ‘Cooperate’ on Chips at Xi Dinner",
+  "US63:SpaceX Developing An in-House AI Chip With Broadcom: Reuters",
+  "KR63:[마켓뷰] 美반도체·AI 관련주 급반등…코스피 반등 이어가나",
+  "KR63:트럼프 \"시진핑과 만찬서 북한 간략 논의…큰 주제는 아니었다\"",
+  "KR63:[속보] 트럼프 “시진핑과 북한 논의…큰 주제 아니었다” <로이터>"
 ]
