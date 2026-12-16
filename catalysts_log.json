@@ -2,27 +2,6 @@
   {
     "time_kst": "2026-12-10 18:17:30",
     "source": "[인포스탁]",
-    "headline": "쓰리빌리언 (394800)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-10 18:17:30",
-    "source": "[인포스탁]",
-    "headline": "美 주요 소아병원에 유전체 검사 서비스 공급 소식 등에 급등",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-10 18:17:30",
-    "source": "[인포스탁]",
-    "headline": "지니언스 (263860)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-10 18:17:30",
-    "source": "[인포스탁]",
     "headline": "공공 EDR 시장 3분기 누적 점유율 49.6% 기록 및 7년 연속 시장점유율 1위 소식에 급등",
     "link": "",
     "priority": 4
@@ -2797,6 +2776,27 @@
     "source": "[업황실적·핵심팩트] 연합산업",
     "headline": "삼성전자 DX부문 임원 전원 내년 연봉 동결…\"흑자전환 결의\"",
     "link": "https://www.yna.co.kr/view/AKR20261216109000003",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-16 14:35:36",
+    "source": "[매크로규제·핵심팩트] Bloomberg",
+    "headline": "미중 정상 만찬에서 트럼프가 반도체 분야 협력을 다짐했다고 중국 측이 발표하며 대중국 규제 불확실성이 일부 완화될 조짐이다.",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSllPV1oxRzhsbU9FS29kY3NLbDdZaGowNXhUNi1lVlZ0UXdFYmMtanZ5ZndRbDBrb2RvMDBtR2JoUE1VM1J5RkRmV3RTTnN5eXFyakNQVjNGdEdiVnZjVDY0aGlCckE3NkJlbmpWYTdLN2hlRFRVSmJ5a29wQTlkTlJjRU9KWEZYMWt5VGRtUnBwTF9xMGU4blRZNk94RjNQdTVpeWhJR19ZdjNCWlJlR213?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-16 14:35:38",
+    "source": "[AI수요충격·긴급악재] Bloomberg",
+    "headline": "글로벌 증시에서 AI 트레이드가 흔들리며 2026년 상승분을 반납할 위기에 처해 국내 반도체 전반의 투자 심리 악화가 우려된다.",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNV0hnMXZNTmdoR3ZLaHpiM3ZtSVhQdl9odDRsYUF4RkFZMDZuTXhVWlNSZlh2SERoTWRBa3hPSkdCWXl2Snc3eTF6b1pST0thSXhCVkpmWU1ybnVKekdWTzZYcTloR2N6UTdIblVQSEtYU3d0b1pvT3pmQlNBTzBRdWZ0NUpHczMxNzhqNTNzNWNpT3FHZGVwMm13NVRITWdfWWtuOFc3ZHVacnRmUWltekxLYjBOdw?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-16 14:35:57",
+    "source": "[AI수요충격·긴급악재] 연합뉴스",
+    "headline": "오라클, 美정부 수출통제로 선불금 18조원 반환 예정",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5sT1d5dTZtaWtDWjRWcnNyTWpMSDB4TC1qajh1VFhaem9vT1FrNld4VUh0SnZtd3prOGdWM3hIWldEM3R0NjlpSElsMmxwWllYbmV2ei1TcGRxcknSAWBBVV95cUxQTE1kY2VWQmFnS2tKbFMtVGRsMjZIMUV5MGhvWTdKV2hOc0lHNnRZTnVwU2pEVHBhNWN3QWs1ZmMtYzZMckYwZlRuVk1zNDJLWnNyeWszYno3VEp6S1lvbmk?oc=5",
     "priority": 5
   }
 ]
