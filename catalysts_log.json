@@ -2,20 +2,6 @@
   {
     "time_kst": "2026-12-10 18:17:30",
     "source": "[인포스탁]",
-    "headline": "보안 인프라 투자유인 증가 수혜 기대감 등에 소폭 상승",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-10 18:17:30",
-    "source": "[인포스탁]",
-    "headline": "파미셀 (005690)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-10 18:17:30",
-    "source": "[인포스탁]",
     "headline": "두산과 96.00억원 규모 전자재료용 소재 공급계약 체결에 소폭 상승",
     "link": "",
     "priority": 4
@@ -2797,6 +2783,20 @@
     "source": "[AI수요충격·긴급악재] 동아경제",
     "headline": "젠슨 황, 앨리슨 황 아닌 외국 여성들과 성관계 시인",
     "link": "https://www.donga.com/news/Inter/article/all/20261216/135209723/1",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-16 11:05:36",
+    "source": "[AI수요충격·긴급악재] SBS Biz",
+    "headline": "中알리바바 임원 업체가 엔비디아 밀수 대형고객 블룸버그",
+    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5GalQwOTY4M2VTbmdob2g0YmJRYm1FTlFKTndjTHBqaWM1LXUyTVhiNzJyZzJNMm9HYTJKRUZqd2MtTm1nWHI2WG95dUVrOHVwYm000gFYQVVfeXFMTzdYZVBySVV6VWlxX3FuMHdBSzZ5TzhyaURucEd2ZHM0Z0d5ekFCY3dfQjZqcmg5WmVxLUdmWVpWeW81czEtRWN1MVdKRVJxbVBXSkNvMGotRQ?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-16 11:05:54",
+    "source": "[매크로규제·긴급악재] 연합국제",
+    "headline": "엔비디아칩 노리는 중국군…\"美수출규제에도 300차례 구매 시도\"",
+    "link": "https://www.yna.co.kr/view/AKR20261216077600009",
     "priority": 5
   }
 ]
