@@ -2,13 +2,6 @@
   {
     "time_kst": "2026-12-10 18:17:30",
     "source": "[인포스탁]",
-    "headline": "신작 '도깨비' 기대감 등에 강세",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-10 18:17:30",
-    "source": "[인포스탁]",
     "headline": "듀켐바이오 (176750)",
     "link": "",
     "priority": 4
@@ -2797,6 +2790,13 @@
     "source": "[업황실적·핵심팩트] 연합마켓",
     "headline": "대만 TSMC, 美애리조나 이어 텍사스에 공장 건설…30.5조원 투자",
     "link": "https://www.yna.co.kr/view/AKR20261216160400089",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-16 17:41:10",
+    "source": "[업황실적·핵심팩트] 매경속보",
+    "headline": "467곳 13조 vs 삼전닉스 87조 … 자사주도 양극화",
+    "link": "https://www.mk.co.kr/news/stock/12235901",
     "priority": 5
   }
 ]
