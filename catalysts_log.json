@@ -2,13 +2,6 @@
   {
     "time_kst": "2026-12-10 18:17:30",
     "source": "[인포스탁]",
-    "headline": "JW신약 (067290)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-10 18:17:30",
-    "source": "[인포스탁]",
     "headline": "피부모발학회서 '네옵타이드 엑스퍼트' 소개 속 피부·모발 시장 공략 확대 기대감 등에 강세",
     "link": "",
     "priority": 4
@@ -2797,6 +2790,13 @@
     "source": "[매크로규제·긴급악재] 동아경제",
     "headline": "美의회, AI칩 中 우회 유출 점검…韓 등 10개국 수출 내역 요구",
     "link": "https://www.donga.com/news/Inter/article/all/20261216/135210224/1",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-16 16:05:52",
+    "source": "[매크로규제·긴급악재] WSJ",
+    "headline": "미국 국채 금리 곡선 평탄화와 연준 추가 금리 인상 대비로 글로벌 증시 변동성 및 반도체 투자 심리 악화 우려.",
+    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxONDlYMDI0d1JFaHBpU1FwZk1LZ2J5dHRuZS1JNjZIX1VIVkgzSjRXMExtcVdNZmxhSU9zTEtMamRuWm9aYU95SUNpc25aeWkzTnprU0tGUVdmYTN5NnprRnZsOTJlSmlLU0tyai1JSjFzc2NCNmowY2o1bzhJbUlCUw?oc=5",
     "priority": 5
   }
 ]
