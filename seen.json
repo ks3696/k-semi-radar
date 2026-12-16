@@ -1,12 +1,4 @@
 [
-  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261215000937&docno=",
-  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261215001019&docno=",
-  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261215001012&docno=",
-  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261215001009&docno=",
-  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261215000963&docno=",
-  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261215001006&docno=",
-  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261215000946&docno=",
-  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261215001004&docno=",
   "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261215000942&docno=",
   "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261215001003&docno=",
   "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261215001002&docno=",
@@ -5498,5 +5490,13 @@
   "KR63:TSMC, '삼성 안방' 텍사스에 반도체공장 짓는다",
   "KR63:저축銀 주식투자 규제 완화…'빅5' 투자 한도 2배로 늘려",
   "KR63:FT \"러트닉, 작년 한미회담 전 이 대통령에 삼성 지분 15% 요구\"(종합)",
-  "KR63:[속보] MC몽, 결혼한다..♥예비 신부 최초 공개"
+  "KR63:[속보] MC몽, 결혼한다..♥예비 신부 최초 공개",
+  "KR63:\"삼성 지분 15% 달라\"…트럼프도 질책한 러트닉 무리수",
+  "KR63:日, 안보 3문서에 '핵잠 검토' 명시",
+  "KR63:자문 1건에 1.3억弗…골드만 '잭팟'",
+  "KR63:[포토] 러·우크라 전쟁포로 교환",
+  "KR63:\"트럼프는 앵그리 버드\"…英대사 메모유출 파문",
+  "KR63:\"中에 더 수출 용의\"…트럼프, 반도체 통제 완화하나",
+  "KR63:中 목소리만 들린 미중 정상회담…美, 반도체 수출 확대 시사 [이상은의 워싱턴나우]",
+  "KR63:中 목소리만 들리는 美中 정상회담…'각자도생'으로 마무리한 G20 [워싱턴나우+]"
 ]
