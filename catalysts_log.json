@@ -2,27 +2,6 @@
   {
     "time_kst": "2026-12-10 18:17:30",
     "source": "[인포스탁]",
-    "headline": "STX그린로지스 (465770)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-10 18:17:30",
-    "source": "[인포스탁]",
-    "headline": "94.80억원 규모 선박(MV SUN GRACE[Handy Bulk Carrier]) 처분 결정 속 소폭 상승",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-10 18:17:30",
-    "source": "[인포스탁]",
-    "headline": "경영권 매각 난항 평가 속 급락",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-10 18:17:30",
-    "source": "[인포스탁]",
     "headline": "와이지-원 (019210)",
     "link": "",
     "priority": 4
@@ -2797,6 +2776,27 @@
     "source": "[업황실적·긴급악재] 매경속보",
     "headline": "삼성 파운드리 2위 흔들…中 SMIC 턱밑 추격",
     "link": "https://www.mk.co.kr/news/business/12235426",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-16 11:30:48",
+    "source": "[매크로규제·핵심팩트] Bloomberg",
+    "headline": "트럼프가 젠슨 황의 대중국 반도체 기술 유출에 대해 경고 메시지를 발신하며 대중국 규제 리스크가 부각됨.",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPM1N5OVU0SWJXRDlkZkdvdWxfdVVoNU0wTXBDcnNNdUJIY0JXOUZidDdKVUliZ2V1UGdxb1g2SzlVcERxaFk5R1pobVctbFl1V0JHVWZUcF9ibjBYYWNPQXN1ZEtkQVg4Y0hRZ3k5UGt2NVpoSlVyZmZuSVl4Z3p0T25uZ05YTnZSV0FsMGg5a1pMQllrS0hZdmNHUkFxeG40Z0w4anRLQU95RUJWWHhEdjAyWDc?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-16 11:30:52",
+    "source": "[업황실적·핵심팩트] WSJ",
+    "headline": "반도체 장비를 담보로 한 채권 발행이 본격화되면서 AI 인프라 투자 자금 조달에 구조적 변화가 예상된다.",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZnNiVzBYQWREM1d6cFJqNHo3RE5DTnVEdk41UndhN3JIRjRWWDRob2d0M3Z0S1RFQ2lFZ09UWFVzN2d3OTAtbmV0d29rYzY1U0gyVy1fWFc0MzJ4VFh5eU8yWXVTVTdwZ0ZFVk1Mdk9yaWdMQ0tTSFdvaFFmQ0VySVNfUHZHX1FoWEl5T3dIQnZkZmVlem9B?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-16 11:31:09",
+    "source": "[AI수요충격·핵심팩트] 동아경제",
+    "headline": "젠슨 황, 내년 CES 2027서 공식 석상 복귀… 서버 임대 확대 방안도 주목",
+    "link": "https://www.donga.com/news/Economy/article/all/20261216/135209839/1",
     "priority": 5
   }
 ]
