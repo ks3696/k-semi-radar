@@ -2,20 +2,6 @@
   {
     "time_kst": "2026-12-10 18:17:30",
     "source": "[인포스탁]",
-    "headline": "에이디테크놀로지 (200710)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-10 18:17:30",
-    "source": "[인포스탁]",
-    "headline": "Euclyd Netherlands B.V.와 273.61억원(최근 매출액대비 16.63%) 규모 공급계약 체결에 소폭 상승",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-10 18:17:30",
-    "source": "[인포스탁]",
     "headline": "대한광통신 (010170)",
     "link": "",
     "priority": 4
@@ -2797,6 +2783,20 @@
     "source": "[AI수요충격·긴급호재] Bloomberg.com",
     "headline": "텍사스주가 마이크로소프트 데이터센터 전력 공급을 위한 셰브론의 발전소 건설을 승인함. AI 데이터센터 인프라 확충이 차질 없이 진행됨을 시사하며 반도체 수요 견조함 확인.",
     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVTdBSjZLS3Y0c0Q2UzJYUEcyLXNwcW5Vbk96aFRGRDJPNFdLaWZBcThxY0c5UFkzcVY2S3IxZTRBN09jWW1LdkZlQXY0M0pxVU5fMGNyRVVYSGlUNnh0dWF6ZmRKY3kwY2tkTF9VUGc2MzdkT180eVlGSUZPWHpleGtGZ1hFbE0tTXNWNEtkNV91LWVTemNUUC05emwxZVhSSXpVQ2R4ZmM3V0x2Si1wQg?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-17 06:31:03",
+    "source": "[매크로규제·긴급악재] Bloomberg",
+    "headline": "미 상원 정보위원장이 엔비디아 칩의 대중국 밀수 문제가 예상보다 광범위하다고 지적함. 대중국 수출 통제 강화 및 추가 제재 리스크로 반도체 섹터 투자 심리에 악재로 작용할 전망.",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTXh0TXZMM1FEdDE5RkdCYTN6azQ4ZEdsaUdlSDRNakhzbk9iSWFtcWRXemZmbi1ocExwNHZhVWJyN0JIZ2VuNHFaRFV3U2ExdXlvb0tjeDhDOTFaejgzOGxrSnNkU2NvdkZidUdnblJHY0lMWVJCREg0aU5SYmxadnE5T1VSelJnc1NxV29EbXZWWGVJQWFYaEhGRmN4VzNLVmd0eHp4R0NPTVpPc3NDQ0NrU1M?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-17 06:31:16",
+    "source": "[업황실적·긴급호재] SBS Biz",
+    "headline": "삼성전자, 美텍사스에 공장 3곳 더…181조원으로 투자 확대",
+    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBqX1BmTkFVYVUtd2JfUkRTR3hmbkxVNGJGNGVzWk9qTXJsSUZFRElfZnhyVUYzR0ljMktiTG9QMHhpcWNrcU93b0lHR3R1TUpBYlZV0gFYQVVfeXFMTTAxMERkcVJOSUkxNHBCLUg3VTJudWp3TERmZTJxSTB5N1c5MlFLcUtmSVVwMXJFS0Z3ZEpfOFNpYmJ3ejZyb0JpbXRPdTNuTnE0bFdOVDFmSA?oc=5",
     "priority": 5
   }
 ]
