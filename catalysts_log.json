@@ -2,13 +2,6 @@
   {
     "time_kst": "2026-12-10 18:17:30",
     "source": "[인포스탁]",
-    "headline": "공공 EDR 시장 3분기 누적 점유율 49.6% 기록 및 7년 연속 시장점유율 1위 소식에 급등",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-10 18:17:30",
-    "source": "[인포스탁]",
     "headline": "'퀀텀 세이프API'로 금융권 인증 시장 진출 소식에 급등",
     "link": "",
     "priority": 4
@@ -2797,6 +2790,13 @@
     "source": "[AI수요충격·긴급악재] 연합뉴스",
     "headline": "오라클, 美정부 수출통제로 선불금 18조원 반환 예정",
     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5sT1d5dTZtaWtDWjRWcnNyTWpMSDB4TC1qajh1VFhaem9vT1FrNld4VUh0SnZtd3prOGdWM3hIWldEM3R0NjlpSElsMmxwWllYbmV2ei1TcGRxcknSAWBBVV95cUxQTE1kY2VWQmFnS2tKbFMtVGRsMjZIMUV5MGhvWTdKV2hOc0lHNnRZTnVwU2pEVHBhNWN3QWs1ZmMtYzZMckYwZlRuVk1zNDJLWnNyeWszYno3VEp6S1lvbmk?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-16 15:11:01",
+    "source": "[AI수요충격·핵심팩트] 매경속보",
+    "headline": "브룩필드·네이버 데이터센터, 국내 첫 GPU 파이낸싱 약정 눈앞",
+    "link": "https://www.mk.co.kr/news/stock/12235607",
     "priority": 5
   }
 ]
