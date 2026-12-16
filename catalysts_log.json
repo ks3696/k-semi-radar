@@ -2,13 +2,6 @@
   {
     "time_kst": "2026-12-10 18:17:30",
     "source": "[인포스탁]",
-    "headline": "2026. 12. 10 11:30",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-10 18:17:30",
-    "source": "[인포스탁]",
     "headline": "기준시간 : 2026년 12월 10일 11시 18분. 미국 : 10분 지연. 아시아 : 15분 지연. 대만 : 20분 지연.",
     "link": "",
     "priority": 4
@@ -2797,6 +2790,13 @@
     "source": "[매크로규제·핵심팩트] 매경속보",
     "headline": "[속보] 靑 “한미 관세 협상, 15% 틀 내에서 협의 진행 중”",
     "link": "https://www.mk.co.kr/news/politics/12235359",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-16 10:31:13",
+    "source": "[매크로규제·긴급악재] 동아경제",
+    "headline": "기름값 내려도 못 쉬는 美연준…AI가 근원 생산자물가 밀어올렸다",
+    "link": "https://www.donga.com/news/Inter/article/all/20261216/135209498/1",
     "priority": 5
   }
 ]
