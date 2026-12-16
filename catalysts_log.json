@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-10 18:17:30",
-    "source": "[인포스탁]",
-    "headline": "대한광통신 (010170)",
-    "link": "",
-    "priority": 4
-  },
-  {
     "time_kst": "2026-12-10 21:41:38",
     "source": "[인포스탁]",
     "headline": "[준회원 가입 바로가기(클릭)]",
@@ -2797,6 +2790,13 @@
     "source": "[업황실적·긴급호재] SBS Biz",
     "headline": "삼성전자, 美텍사스에 공장 3곳 더…181조원으로 투자 확대",
     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBqX1BmTkFVYVUtd2JfUkRTR3hmbkxVNGJGNGVzWk9qTXJsSUZFRElfZnhyVUYzR0ljMktiTG9QMHhpcWNrcU93b0lHR3R1TUpBYlZV0gFYQVVfeXFMTTAxMERkcVJOSUkxNHBCLUg3VTJudWp3TERmZTJxSTB5N1c5MlFLcUtmSVVwMXJFS0Z3ZEpfOFNpYmJ3ejZyb0JpbXRPdTNuTnE0bFdOVDFmSA?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-17 06:35:42",
+    "source": "[AI수요충격·긴급악재] 한국경제",
+    "headline": "오픈AI, 이르면 내년 봄 상장…연매출 47조원에도 현금 고갈 우려",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE02aVdUSWc3QlBUU0phOEYzTDRQYTZaUTRmdUtVa2NRRHdNNDBOVGlYaEFLQVhTbS1LOTRFdHR2dW4xNUN2eHZLenZkM1FTVHdyM3duU1d3c19XZw?oc=5",
     "priority": 5
   }
 ]
