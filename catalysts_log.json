@@ -2,13 +2,6 @@
   {
     "time_kst": "2026-12-10 00:13:33",
     "source": "[인포스탁]",
-    "headline": "내년 영업이익 흑자전환 전망 등에 소폭 상승",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-10 00:13:33",
-    "source": "[인포스탁]",
     "headline": "LG씨엔에스 (064400)",
     "link": "",
     "priority": 4
@@ -2797,6 +2790,13 @@
     "source": "[매크로규제·긴급악재] 매경속보",
     "headline": "젠슨 황 중국行 가능성 제시한 트럼프…“그래서 복귀시켰다”",
     "link": "https://www.mk.co.kr/news/world/12235319",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-16 09:45:46",
+    "source": "[업황실적·긴급악재] 한국경제",
+    "headline": "옴디아 \"범용 D램 가격, 2028년 12% 내릴 것…2029년엔 30% 하락 전망\"",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9RV3ZQaFBUZXhPdjJuUjY4YUM0aUVrX2kyMU5rOVhXa3g2dmo2OTNMeHJRYW43d2VkN19jaEI4TUZrZ3VEYVRhazB4bXdXcUx5TXM3RWMzaWpvdw?oc=5",
     "priority": 5
   }
 ]
