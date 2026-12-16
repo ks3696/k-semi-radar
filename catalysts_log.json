@@ -2,20 +2,6 @@
   {
     "time_kst": "2026-12-10 18:17:30",
     "source": "[인포스탁]",
-    "headline": "씨엑스아이 (900120)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-10 18:17:30",
-    "source": "[인포스탁]",
-    "headline": "시가총액 미달 사유 해소로 관리종목 해제 속 소폭 상승",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-10 18:17:30",
-    "source": "[인포스탁]",
     "headline": "세림B&G (340440)",
     "link": "",
     "priority": 4
@@ -2797,6 +2783,20 @@
     "source": "[AI수요충격·긴급악재] 동아경제",
     "headline": "美 연준 부의장 “AI 투자 붐, 증시 급락·신용경색 촉발할 수도”",
     "link": "https://www.donga.com/news/Inter/article/all/20261217/135215446/1",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-17 06:06:02",
+    "source": "[AI수요충격·긴급악재] SBS Biz",
+    "headline": "오픈AI, 기업공개 앞두고 신용한도 확대...은행은 난색",
+    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5pb2ZBU3BlMV9lb25sZS1Cb2twQkNSS2VpSHVQVkE2dk5qSG1leGFzWEtvYmFoNnYyM293ckE4cE11bDJHWV9UaW5pSGFwZFVEQ2o00gFYQVVfeXFMTTFHY2x6QXdrVk1iVEh5M2tHLS1ONmIyMXNGeDRfNXFwS2ZFMGloRVIzWEpqY251dGw3SGZzelpNSFVsWjh3OTdEZ1RxTzBpSHNBelZWMlFNcA?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-17 06:06:07",
+    "source": "[AI수요충격·핵심팩트] SBS Biz",
+    "headline": "오픈AI, 내년 봄 IPO 추진설…2월 증권신고서 공개 검토",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4ydWVidmVDZHJfYkpidWdGa3dMZmtIdVZQelRHeU5QeHZ6SnpnM2c4b1NLdHoxQjlWYnJQRG8zckhuSFk3bVFXWVZGTmY2amJaMGNYZndWOXg1LUFYZ2tZdDI4c3pNajA?oc=5",
     "priority": 5
   }
 ]
