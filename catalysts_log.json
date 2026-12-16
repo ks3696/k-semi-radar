@@ -2,69 +2,6 @@
   {
     "time_kst": "2026-12-10 18:17:30",
     "source": "[인포스탁]",
-    "headline": "기준시간 : 2026년 12월 10일 11시 18분. 미국 : 10분 지연. 아시아 : 15분 지연. 대만 : 20분 지연.",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-10 18:17:30",
-    "source": "[인포스탁]",
-    "headline": "美 필라델피아 반도체지수(+3.29%) 급등, 브로드컴 어닝 서프라이즈 및 내년 1분기 매출 전망 예상치 상회 등에 상승",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-10 18:17:30",
-    "source": "[인포스탁]",
-    "headline": "CES 2027 기대감 지속, Non-China 공급망 구축 본격화 수혜 기대감 등에 상승",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-10 18:17:30",
-    "source": "[인포스탁]",
-    "headline": "우주항공산업(누리호/인공위성 등)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-10 18:17:30",
-    "source": "[인포스탁]",
-    "headline": "1조원 규모 제2우주센터 고흥 확정 소식 등에 상승",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-10 18:17:30",
-    "source": "[인포스탁]",
-    "headline": "[인포스탁 테마분류를 통해서 상세한 기업개요 및 테마개요/관련종목 확인하시길 바랍니다.]",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-10 18:17:30",
-    "source": "[인포스탁]",
-    "headline": "MH머트리얼즈 (001080)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-10 18:17:30",
-    "source": "[인포스탁]",
-    "headline": "로봇∙영구자석 신규 사업 성장 및 기존 철강 사업 수익성 정상화 기대감 등에 급등",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-10 18:17:30",
-    "source": "[인포스탁]",
-    "headline": "SK케미칼 (285130)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-10 18:17:30",
-    "source": "[인포스탁]",
     "headline": "자기주식 매입/소각 계획 발표 등에 강세",
     "link": "",
     "priority": 4
@@ -2797,6 +2734,69 @@
     "source": "[매크로규제·긴급악재] 동아경제",
     "headline": "기름값 내려도 못 쉬는 美연준…AI가 근원 생산자물가 밀어올렸다",
     "link": "https://www.donga.com/news/Inter/article/all/20261216/135209498/1",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-16 10:40:53",
+    "source": "[업황실적·긴급악재] 매경속보",
+    "headline": "주가 반토막 난 엔비디아, 월가서 매도·저가 매수론 팽팽",
+    "link": "https://www.mk.co.kr/news/world/12235375",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-16 10:40:55",
+    "source": "[Fed 통화정책]",
+    "headline": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
+    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-16 10:40:55",
+    "source": "[Fed 통화정책]",
+    "headline": "Minutes of the Federal Open Market Committee, October 27-28, 2026",
+    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261118a.htm",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-16 10:40:55",
+    "source": "[Fed 통화정책]",
+    "headline": "Federal Reserve announces revised tentative schedule of Federal Open Market Committee meetings in 2027",
+    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-16 10:40:55",
+    "source": "[Fed 통화정책]",
+    "headline": "Federal Reserve issues FOMC statement",
+    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-16 10:40:55",
+    "source": "[Fed 통화정책]",
+    "headline": "Minutes of the Board's discount rate meetings on August 17, September 9, and September 16, 2026",
+    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261013a.htm",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-16 10:40:56",
+    "source": "[Fed 통화정책]",
+    "headline": "Minutes of the Federal Open Market Committee, September 15-16, 2026",
+    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261007a.htm",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-16 10:40:56",
+    "source": "[Fed 통화정책]",
+    "headline": "Federal Reserve issues FOMC statement",
+    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916a.htm",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-16 10:40:56",
+    "source": "[Fed 통화정책]",
+    "headline": "Federal Reserve Board and Federal Open Market Committee release economic projections from the September 15-16 FOMC meeting",
+    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916b.htm",
     "priority": 5
   }
 ]
