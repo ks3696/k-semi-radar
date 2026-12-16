@@ -2,13 +2,6 @@
   {
     "time_kst": "2026-12-10 21:41:38",
     "source": "[인포스탁]",
-    "headline": "KOSDAQ 종합",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-10 21:41:38",
-    "source": "[인포스탁]",
     "headline": "KOSPI200",
     "link": "",
     "priority": 4
@@ -2797,6 +2790,13 @@
     "source": "[업황실적·긴급호재] SBS Biz",
     "headline": "마이크론·애플, 메모리 반도체 공동개발…85억달러 규모 계약",
     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1oUzlMMmo4RFhSWVNwc3lyeFVfU3FyNlVrSDJzMW1sSWVZbElwZU5UNUN1VkREV1F1aS12RjY5TGRJc0VrV1RjdGxZNDNxZ2c2aHkw0gFYQVVfeXFMTzg4Y0duX2JBX21oVDczd3p3VmhzOXNET1ZWUlNnSF9qU2UwQlZnNzAtNGQ4LVJkTUNNUjBwZGhMdjZYZWlfTFl3TDI0cDRLTS1Yb29RdnhWNA?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-17 07:05:48",
+    "source": "[업황실적·긴급호재] 주간동아",
+    "headline": "삼성전자, 국내 AI 팹리스 리벨리온 3000억 투자 검토",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5WeHFlRzVtTFYtdWxvLUNlc3Exb2wwbUZMMG9BUUxJcVd6SkNIMHphQzdkZzJSeXJ0UVo0VzYwOFpucTFyeHp4YjZXT2E2SV9FaHJqTXBsdUdMRnR2bUdNdDlZc3M?oc=5",
     "priority": 5
   }
 ]
