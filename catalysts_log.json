@@ -2,13 +2,6 @@
   {
     "time_kst": "2026-12-10 18:17:30",
     "source": "[인포스탁]",
-    "headline": "관리종목 지정 사유 일부 해제 속 소폭 상승",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-10 18:17:30",
-    "source": "[인포스탁]",
     "headline": "에이디테크놀로지 (200710)",
     "link": "",
     "priority": 4
@@ -2797,6 +2790,13 @@
     "source": "[글로벌 순간투매] 나스닥100선물",
     "headline": "나스닥100선물 (NQ=F) 10분 내 -0.54% 수직급락 (26,641.50 → 26,497.00)",
     "link": "https://finance.yahoo.com/quote/NQ%3DF",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-17 06:20:58",
+    "source": "[AI수요충격·긴급호재] Bloomberg.com",
+    "headline": "텍사스주가 마이크로소프트 데이터센터 전력 공급을 위한 셰브론의 발전소 건설을 승인함. AI 데이터센터 인프라 확충이 차질 없이 진행됨을 시사하며 반도체 수요 견조함 확인.",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVTdBSjZLS3Y0c0Q2UzJYUEcyLXNwcW5Vbk96aFRGRDJPNFdLaWZBcThxY0c5UFkzcVY2S3IxZTRBN09jWW1LdkZlQXY0M0pxVU5fMGNyRVVYSGlUNnh0dWF6ZmRKY3kwY2tkTF9VUGc2MzdkT180eVlGSUZPWHpleGtGZ1hFbE0tTXNWNEtkNV91LWVTemNUUC05emwxZVhSSXpVQ2R4ZmM3V0x2Si1wQg?oc=5",
     "priority": 5
   }
 ]
