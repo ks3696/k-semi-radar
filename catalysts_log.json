@@ -2,13 +2,6 @@
   {
     "time_kst": "2026-12-10 00:13:33",
     "source": "[인포스탁]",
-    "headline": "보툴리눔 톡신 '티엠버스' 인도네시아 품목 허가 획득 소식에 소폭 상승",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-10 00:13:33",
-    "source": "[인포스탁]",
     "headline": "트리니티항공 (091810)",
     "link": "",
     "priority": 4
@@ -2797,6 +2790,13 @@
     "source": "[순간급락 트리거] 코스피",
     "headline": "코스피 6분 만에 -0.62% 수직낙하 (4,894.06 → 4,863.75 / 전일대비 -2.92%)",
     "link": "https://m.stock.naver.com/domestic/index/KOSPI/total",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-16 09:16:00",
+    "source": "[매크로규제·긴급악재] SBS Biz",
+    "headline": "엔비디아, 中수출 가능 저사양 AI칩 中 출하 중단 [굿모닝 마켓]",
+    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5fM3duVEk3MXRoenZrT3dLRC1CNWJ5X0YybS1VVGY0anBXM0JRTjhpSWEzOGhydXpuRGxDTXdPOFdpZThjMXVnal9Mdl9MeXpaMFpN0gFYQVVfeXFMTTQwS0hBRUc1SUVUdmJxb3kwLW1tRVhUcXVPZmtfNDc5Wlo0bjhMejkxWldOVE1QRVU2TFJ0MVdydkRGTFJEVjJXWGx2cVQyTkJEVWk2MEt2Mg?oc=5",
     "priority": 5
   }
 ]
