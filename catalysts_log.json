@@ -2,13 +2,6 @@
   {
     "time_kst": "2026-12-10 18:17:30",
     "source": "[인포스탁]",
-    "headline": "매드업 (0039P0)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-10 18:17:30",
-    "source": "[인포스탁]",
     "headline": "광고와 자체 브랜드 동반 성장 속 내년 실적 성장 기대감 등에 급등",
     "link": "",
     "priority": 4
@@ -2797,6 +2790,13 @@
     "source": "[매크로규제·긴급악재] Reuters",
     "headline": "미국 블랙리스트에 오른 인스퍼 연계 기업들이 바이트댄스에 40억 달러 규모의 서버를 우회 공급한 사실이 적발되어 대중국 수출통제 리스크가 심화됨.",
     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaEJPNzhkaF9XWFFDQXQ0R1JBcDZPS0tudV9JOGZpcTJlLXRRb21jM1lmYWRsbFlXR1UxZUlFZjQ3czhnR3ZFOTFTdHdXQUdfMFVBQW56R1UySXJlNDJGVXk0cXBpcXhXWnQ5UFNhODJiOXhfRDB1SXNBdFByZHZhaENCanVJWE9nMFlMUThfMFNoSXFFMzdjdFNEX1dvREJWX3BtMkJ0dXVXX19JZHBBSEFTeGVmNUo3UlN4OEViZw?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-16 14:00:48",
+    "source": "[글로벌급변] 나스닥100선물",
+    "headline": "나스닥100선물 (NQ=F) 전일대비 +2.00% (현재 26,264.75 / 기준 25,748.50)",
+    "link": "https://finance.yahoo.com/quote/NQ%3DF",
     "priority": 5
   }
 ]
