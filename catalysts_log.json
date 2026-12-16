@@ -2,13 +2,6 @@
   {
     "time_kst": "2026-12-10 21:41:38",
     "source": "[인포스탁]",
-    "headline": "* 美 하원, 3개월짜리 임시예산안 가결…연방정부 셧다운 회피 첫발",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-10 21:41:38",
-    "source": "[인포스탁]",
     "headline": "* 엔비디아, 지연된 분기 보고서 제출…내부통제 미비 인정",
     "link": "",
     "priority": 4
@@ -2797,6 +2790,13 @@
     "source": "[AI수요충격·긴급호재] 연합마켓",
     "headline": "IPO로도 부족했나…앤트로픽, 엔비디아칩 사려고 23조원 조달",
     "link": "https://www.yna.co.kr/view/AKR20261217027600091",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-17 08:35:31",
+    "source": "[업황실적·긴급호재] CNBC",
+    "headline": "TSMC가 22억 달러 규모의 텍사스 공장 투자 확대를 추진하며 글로벌 반도체 인프라 투자가 지속되고 있음을 확인했습니다.",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSXRySmtmYXpUcUozZjJLSkh2RVBDQ0hJX1Eza0xRUTlYSzRac3FvV0UwclUybF9ZYWowZmRiWGc4ZU1VNnZOZGhDa0otLWsyeXV2UjhEWWlIcXJjbkdvcWdCVTVkZU9OZWJxNndWeEdGWkNmUzJnU004dHNBWVJXaWxEdmJQUXQyTVNQZHJtZkxRWWtWVDBDU2tqNFJNZ1FzV1NJ0gGoAUFVX3lxTFBtWHY1eDl2andkZ0YzclQ1bHZzMGM3VV9lQnZDVi04S0tuNjJGVTc1Skk0MGlLLTNRZ2YwUFFvcFJXUVpZTVVoY0Y0MnBMSC1TLXdYTEZyOXhEWUZERkFhMHZnS2FPTU81cUtVYnAzQnd6VXE4SEZUdnRza0JlUmdHZTVFTXhjN2hSdjJwR3NlMmtqOWN0YnAybjBKelk2Q0Q5NFV1bC1zRQ?oc=5",
     "priority": 5
   }
 ]
