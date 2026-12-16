@@ -2,13 +2,6 @@
   {
     "time_kst": "2026-12-10 18:17:30",
     "source": "[인포스탁]",
-    "headline": "최대주주 변경 속 급등",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-10 18:17:30",
-    "source": "[인포스탁]",
     "headline": "더핑크퐁컴퍼니 (403850)",
     "link": "",
     "priority": 4
@@ -2797,6 +2790,13 @@
     "source": "[매크로규제·긴급악재] 연합마켓",
     "headline": "\"수출통제 강화 전 美 컴퓨터 장비 동남아 수출 급증\"",
     "link": "https://www.yna.co.kr/view/AKR20261216092600009",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-16 13:25:31",
+    "source": "[선물·피어 고점이탈] 소프트뱅크(OpenAI풍향)",
+    "headline": "소프트뱅크(OpenAI풍향) 최근고점 대비 -3.64% 급락 (현재 3,784.00 / 고점 3,927.00)",
+    "link": "https://finance.yahoo.com/quote/9984.T",
     "priority": 5
   }
 ]
