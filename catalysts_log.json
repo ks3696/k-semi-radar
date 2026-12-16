@@ -2,13 +2,6 @@
   {
     "time_kst": "2026-12-10 18:17:30",
     "source": "[인포스탁]",
-    "headline": "자기주식 매입/소각 계획 발표 등에 강세",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-10 18:17:30",
-    "source": "[인포스탁]",
     "headline": "보안 인프라 투자유인 증가 수혜 기대감 등에 소폭 상승",
     "link": "",
     "priority": 4
@@ -2797,6 +2790,13 @@
     "source": "[Fed 통화정책]",
     "headline": "Federal Reserve Board and Federal Open Market Committee release economic projections from the September 15-16 FOMC meeting",
     "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916b.htm",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-16 10:51:00",
+    "source": "[AI수요충격·긴급악재] 동아경제",
+    "headline": "젠슨 황, 앨리슨 황 아닌 외국 여성들과 성관계 시인",
+    "link": "https://www.donga.com/news/Inter/article/all/20261216/135209723/1",
     "priority": 5
   }
 ]
