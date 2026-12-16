@@ -2,13 +2,6 @@
   {
     "time_kst": "2026-12-10 21:41:38",
     "source": "[인포스탁]",
-    "headline": "KOSPI200",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-10 21:41:38",
-    "source": "[인포스탁]",
     "headline": "일본 NIKKEI 225",
     "link": "",
     "priority": 4
@@ -2797,6 +2790,13 @@
     "source": "[업황실적·긴급호재] 주간동아",
     "headline": "삼성전자, 국내 AI 팹리스 리벨리온 3000억 투자 검토",
     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5WeHFlRzVtTFYtdWxvLUNlc3Exb2wwbUZMMG9BUUxJcVd6SkNIMHphQzdkZzJSeXJ0UVo0VzYwOFpucTFyeHp4YjZXT2E2SV9FaHJqTXBsdUdMRnR2bUdNdDlZc3M?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-17 07:25:29",
+    "source": "[업황실적·핵심팩트] WSJ",
+    "headline": "중국 딥시크가 엔비디아와 화웨이 칩을 혼합 사용해 훈련한 신규 AI 모델 업그레이드를 출시함.",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdzBnOHN6Y3dVdE9FTkU3b1RlYWhSM1J2WmY1QkZkcUNvaC1oRmNzV2dMb1BQSnluUzNyMGtFX0xzcno1d0ZWLWNtRFQyTVczZ3JwcWpCTV9kM2h3QlRXREppZmhKc2NZaEczb2puZkN0cU1nRFFDNnVMalk5LTRObG9HeEc3ZHlvaFJxS1NPb1czRlRGdnU0QkJVZUZ3R0tvZ05mbXJOeUdtckpIUEE?oc=5",
     "priority": 5
   }
 ]
