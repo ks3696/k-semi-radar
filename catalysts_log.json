@@ -2,13 +2,6 @@
   {
     "time_kst": "2026-12-10 21:41:38",
     "source": "[인포스탁]",
-    "headline": "[준회원 가입 바로가기(클릭)]",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-10 21:41:38",
-    "source": "[인포스탁]",
     "headline": "KOSPI 종합",
     "link": "",
     "priority": 4
@@ -2797,6 +2790,13 @@
     "source": "[AI수요충격·긴급악재] 한국경제",
     "headline": "오픈AI, 이르면 내년 봄 상장…연매출 47조원에도 현금 고갈 우려",
     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE02aVdUSWc3QlBUU0phOEYzTDRQYTZaUTRmdUtVa2NRRHdNNDBOVGlYaEFLQVhTbS1LOTRFdHR2dW4xNUN2eHZLenZkM1FTVHdyM3duU1d3c19XZw?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-17 06:45:38",
+    "source": "[업황실적·긴급호재] Reuters",
+    "headline": "스페이스X가 브로드컴과 자체 AI 칩 개발을 추진 중인 것으로 확인되어, 대형 테크 기업들의 맞춤형 반도체 수요가 지속 확대되고 있음을 방증합니다.",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdFFINHVCZm4zcDFHbHc1UjQ5a1lrNDRVLXZXbHlzc0RQaXhNMWxVV3k2TVZIMFdWRi15aXl2dkNKa0V4U21heEZCZUpXNjg5MS1LdE1RTm5nVDVycENWY196N0NEUkcxVzhTVXlIMHZ4RlZvaWQwdmdOVl90Q0JxZGlGQTlTLWR3SW5mdFhEVzVJWndjaGkwdnFNMHAxYm1SQkdSYXJhcDdZR0ZSbVdwRWpUb0tfRVdPZ1Aw?oc=5",
     "priority": 5
   }
 ]
