@@ -2,13 +2,6 @@
   {
     "time_kst": "2026-12-10 18:17:30",
     "source": "[인포스탁]",
-    "headline": "로봇 감속기 기어 진출 및 지배구조 개편 통한 로보틱스 사업 가속화 기대감 등에 강세",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-10 18:17:30",
-    "source": "[인포스탁]",
     "headline": "JW신약 (067290)",
     "link": "",
     "priority": 4
@@ -2797,6 +2790,13 @@
     "source": "[업황실적·긴급악재] 매경속보",
     "headline": "메모리 양극화 “IT는 찬바람, AI는 품귀”… D램 현물가 2개월 연속 하락세",
     "link": "https://www.mk.co.kr/news/business/12235638",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-16 15:46:14",
+    "source": "[매크로규제·긴급악재] 동아경제",
+    "headline": "美의회, AI칩 中 우회 유출 점검…韓 등 10개국 수출 내역 요구",
+    "link": "https://www.donga.com/news/Inter/article/all/20261216/135210224/1",
     "priority": 5
   }
 ]
