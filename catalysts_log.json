@@ -2,13 +2,6 @@
   {
     "time_kst": "2026-12-10 18:17:30",
     "source": "[인포스탁]",
-    "headline": "와이지-원 (019210)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-10 18:17:30",
-    "source": "[인포스탁]",
     "headline": "최대주주 변경 속 급등",
     "link": "",
     "priority": 4
@@ -2797,6 +2790,13 @@
     "source": "[AI수요충격·핵심팩트] 동아경제",
     "headline": "젠슨 황, 내년 CES 2027서 공식 석상 복귀… 서버 임대 확대 방안도 주목",
     "link": "https://www.donga.com/news/Economy/article/all/20261216/135209839/1",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-16 11:36:26",
+    "source": "[매크로규제·긴급악재] 연합마켓",
+    "headline": "\"수출통제 강화 전 美 컴퓨터 장비 동남아 수출 급증\"",
+    "link": "https://www.yna.co.kr/view/AKR20261216092600009",
     "priority": 5
   }
 ]
