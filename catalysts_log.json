@@ -2,27 +2,6 @@
   {
     "time_kst": "2026-12-10 18:17:30",
     "source": "[인포스탁]",
-    "headline": "피부모발학회서 '네옵타이드 엑스퍼트' 소개 속 피부·모발 시장 공략 확대 기대감 등에 강세",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-10 18:17:30",
-    "source": "[인포스탁]",
-    "headline": "에이직랜드 (445090)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-10 18:17:30",
-    "source": "[인포스탁]",
-    "headline": "217.78억원(최근 매출액대비 29.9%) 규모 공급계약 체결에 강세",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-10 18:17:30",
-    "source": "[인포스탁]",
     "headline": "펄어비스 (263750)",
     "link": "",
     "priority": 4
@@ -2797,6 +2776,27 @@
     "source": "[매크로규제·긴급악재] WSJ",
     "headline": "미국 국채 금리 곡선 평탄화와 연준 추가 금리 인상 대비로 글로벌 증시 변동성 및 반도체 투자 심리 악화 우려.",
     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxONDlYMDI0d1JFaHBpU1FwZk1LZ2J5dHRuZS1JNjZIX1VIVkgzSjRXMExtcVdNZmxhSU9zTEtMamRuWm9aYU95SUNpc25aeWkzTnprU0tGUVdmYTN5NnprRnZsOTJlSmlLU0tyai1JSjFzc2NCNmowY2o1bzhJbUlCUw?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-16 16:40:53",
+    "source": "[AI수요충격·긴급악재] 매경속보",
+    "headline": "[김규식의 한눈에 보는 AI투자지도] 오픈AI에 87조원 쏟아부은 소뱅 … 손정의 신화 이어질까",
+    "link": "https://www.mk.co.kr/news/world/12235718",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-16 16:41:04",
+    "source": "[Fed 통화정책]",
+    "headline": "Federal Reserve issues FOMC statement",
+    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-16 16:41:04",
+    "source": "[Fed 통화정책]",
+    "headline": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
     "priority": 5
   }
 ]
