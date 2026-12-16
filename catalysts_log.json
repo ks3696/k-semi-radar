@@ -2,20 +2,6 @@
   {
     "time_kst": "2026-12-10 00:13:33",
     "source": "[인포스탁]",
-    "headline": "LG씨엔에스 (064400)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-10 00:13:33",
-    "source": "[인포스탁]",
-    "headline": "점진적 실적 성장 기대감 등에 소폭 상승",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-10 00:13:33",
-    "source": "[인포스탁]",
     "headline": "드림텍 (192650)",
     "link": "",
     "priority": 4
@@ -2797,6 +2783,20 @@
     "source": "[업황실적·긴급악재] 한국경제",
     "headline": "옴디아 \"범용 D램 가격, 2028년 12% 내릴 것…2029년엔 30% 하락 전망\"",
     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9RV3ZQaFBUZXhPdjJuUjY4YUM0aUVrX2kyMU5rOVhXa3g2dmo2OTNMeHJRYW43d2VkN19jaEI4TUZrZ3VEYVRhazB4bXdXcUx5TXM3RWMzaWpvdw?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-16 10:00:48",
+    "source": "[글로벌급변] 엔비디아",
+    "headline": "엔비디아 (NVDA) 전일대비 -4.78% (현재 117.72 / 기준 123.62)",
+    "link": "https://finance.yahoo.com/quote/NVDA",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-16 10:00:58",
+    "source": "[매크로규제·핵심팩트] Reuters",
+    "headline": "트럼프 미 대통령이 시진핑 중국 주석과 엔비디아 CEO 젠슨 황에 대해 논의했다고 밝혀 미중 반도체 통제 및 협상 국면에 변동성이 커질 전망입니다.",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVXBsSnZveWZtOFk3NzFlQ1NHbkFKWElER2VIZHE0MXgtRC01ZGtiaVdOLUc5NUZvTENiWTlSdDM0T2FlbklxTTNyaVpLbEhFSjk4VU40OXZoVnZsV0FqXzJrZjJnVmxIN1B1czVhUk9oV2dRSU9vRWhiT2ZnZVFOSE9Ha0VuVjN5ekdUOUNoT2NkNllzbm9RR2JsXzZzUQ?oc=5",
     "priority": 5
   }
 ]
