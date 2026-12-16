@@ -2,13 +2,6 @@
   {
     "time_kst": "2026-12-10 18:17:30",
     "source": "[인포스탁]",
-    "headline": "세림B&G (340440)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-10 18:17:30",
-    "source": "[인포스탁]",
     "headline": "관리종목 지정 사유 일부 해제 속 소폭 상승",
     "link": "",
     "priority": 4
@@ -2797,6 +2790,13 @@
     "source": "[AI수요충격·핵심팩트] SBS Biz",
     "headline": "오픈AI, 내년 봄 IPO 추진설…2월 증권신고서 공개 검토",
     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4ydWVidmVDZHJfYkpidWdGa3dMZmtIdVZQelRHeU5QeHZ6SnpnM2c4b1NLdHoxQjlWYnJQRG8zckhuSFk3bVFXWVZGTmY2amJaMGNYZndWOXg1LUFYZ2tZdDI4c3pNajA?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-17 06:10:36",
+    "source": "[글로벌 순간투매] 나스닥100선물",
+    "headline": "나스닥100선물 (NQ=F) 10분 내 -0.54% 수직급락 (26,641.50 → 26,497.00)",
+    "link": "https://finance.yahoo.com/quote/NQ%3DF",
     "priority": 5
   }
 ]
