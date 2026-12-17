@@ -2,20 +2,6 @@
   {
     "time_kst": "2026-12-11 07:20:41",
     "source": "[인포스탁]",
-    "headline": "美 국채 2년물",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-11 07:20:41",
-    "source": "[인포스탁]",
-    "headline": "美 국채 10년물",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-11 07:20:41",
-    "source": "[인포스탁]",
     "headline": "비트코인(USD/BTC)",
     "link": "",
     "priority": 4
@@ -2797,6 +2783,20 @@
     "source": "[업황실적·핵심팩트] 동아경제",
     "headline": "삼성 이어 TSMC도 美텍사스에 반도체 공장 짓는다…30조원 규모",
     "link": "https://www.donga.com/news/Economy/article/all/20261217/135218510/1",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-17 17:35:45",
+    "source": "[AI수요충격·긴급악재] 매일경제",
+    "headline": "돈줄 마른 오픈AI…내년 봄 상장 추진",
+    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE11bzhTRXpFc1U0QXZhdHl2aERIQmoxUnhEby1SU01aVjVuYnVLZVhwM3RYUm5sZzZtVDcxbDdmZmNlWmN2Q1lILUpQVUhLQQ?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-17 17:35:52",
+    "source": "[업황실적·긴급악재] 연합국제",
+    "headline": "中 CXMT, 통신장비업체 ZTE에 4천551억 투자…지분 3% 확보",
+    "link": "https://www.yna.co.kr/view/AKR20261217167900089",
     "priority": 5
   }
 ]
