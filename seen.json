@@ -1,12 +1,4 @@
 [
-  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261215001385&docno=",
-  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261215001353&docno=",
-  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261215001352&docno=",
-  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261215001351&docno=",
-  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261215001350&docno=",
-  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261215001349&docno=",
-  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261215001348&docno=",
-  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261215001347&docno=",
   "US63:Nvidia-backed Nscale halts work on Anthropic data center over funding crunch",
   "KR63:[인사] 우리금융그룹",
   "KR63:경찰, 한동훈에 미상 물체 던진 70대 여성 조사",
@@ -5498,5 +5490,13 @@
   "KR63:법무법인 율촌, 글로벌 법률 AI ‘레고라·하비’ 도입",
   "KR63:ダッソー、AI活用の化粧品開発技術をCESで披露へ",
   "KR63:韓国株、上げ幅縮小し5130台　外国人が売り越し転換",
-  "KR63:다쏘시스템, CES 2027서 AI 기반 화장품 개발 기술 공개"
+  "KR63:다쏘시스템, CES 2027서 AI 기반 화장품 개발 기술 공개",
+  "US63:Nvidia is better off keeping Jensen Huang as CEO, Dan Ives says",
+  "KR63:아직 빙산의 일각 美민주, 엔비디아 조사확대 시사",
+  "KR63:국고채 금리 일제히 상승…3년물 장중 연 3.496%",
+  "KR63:[영상] \"아듀\" 아시아나항공 역사 속으로…'통합 대한항공' 날갯짓",
+  "KR63:석유화학 고용안정에 노사정 합의…협력사·화물기사까지 지원",
+  "KR63:외식비 뛰자 접대비 올리는 日…1인당 10만원까지 인정",
+  "KR63:GC그룹, 녹십자MS 김연근 대표 해임…조직문화 전면 점검",
+  "KR63:현대엔지니어링, ‘힐스테이트 울산역리버포레’ 공급… 22일 1순위 청약"
 ]
