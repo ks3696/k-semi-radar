@@ -2,20 +2,6 @@
   {
     "time_kst": "2026-12-11 07:20:41",
     "source": "[인포스탁]",
-    "headline": "일본 NIKKEI 225",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-11 07:20:41",
-    "source": "[인포스탁]",
-    "headline": "중국 CSI 300",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-11 07:20:41",
-    "source": "[인포스탁]",
     "headline": "DOW JONES",
     "link": "",
     "priority": 4
@@ -2797,6 +2783,20 @@
     "source": "[업황실적·긴급호재] 연합마켓",
     "headline": "SK하이닉스, 20조원 규모 2차 자사주 매입 완료",
     "link": "https://www.yna.co.kr/view/AKR20261217158400003",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-17 16:55:44",
+    "source": "[AI수요충격·긴급악재] 동아경제",
+    "headline": "美 4개 주, 오픈AI·딥시크 등 9곳에 ‘고위험 AI 개발 중단’ 소송",
+    "link": "https://www.donga.com/news/Inter/article/all/20261217/135220207/1",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-17 16:55:48",
+    "source": "[업황실적·긴급호재] 동아경제",
+    "headline": "코스피, 반도체 타고 2% 상승…5153.66 마감",
+    "link": "https://www.donga.com/news/Economy/article/all/20261217/135220267/1",
     "priority": 5
   }
 ]
