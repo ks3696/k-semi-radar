@@ -2,20 +2,6 @@
   {
     "time_kst": "2026-12-11 17:47:28",
     "source": "[인포스탁]",
-    "headline": "* 오픈AI, 우버 마케팅 총괄 제프리스 CMO 영입…내년 상장 대비",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-11 17:47:28",
-    "source": "[인포스탁]",
-    "headline": "* 코스트코, 1분기 매출·EPS 시장 예상 상회…주유 수요·관세 환급이 실적 견인",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-11 17:47:28",
-    "source": "[인포스탁]",
     "headline": "* 데이터센터 제동 우려 현실화…美텍사스, 18개 사업 연기",
     "link": "",
     "priority": 4
@@ -2797,6 +2783,20 @@
     "source": "[업황실적·긴급호재] 연합마켓",
     "headline": "엔비디아 11.9% 급등…시총 MS 제치고 3위 탈환",
     "link": "https://www.yna.co.kr/view/AKR20261218013500009",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-18 06:40:31",
+    "source": "[글로벌 순간투매] 마이크론",
+    "headline": "마이크론 (MU) 10분 내 -5.84% 수직급락 (859.81 → 809.61)",
+    "link": "https://finance.yahoo.com/quote/MU",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-18 06:40:31",
+    "source": "[글로벌급변] 마이크론",
+    "headline": "마이크론 (MU) 전일대비 -5.84% (현재 809.61 / 기준 859.81)",
+    "link": "https://finance.yahoo.com/quote/MU",
     "priority": 5
   }
 ]

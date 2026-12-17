@@ -1,11 +1,4 @@
 [
-  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261216000723&docno=",
-  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261216000721&docno=",
-  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261216000722&docno=",
-  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261216000801&docno=",
-  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261216000709&docno=",
-  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261216000798&docno=",
-  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261216000704&docno=",
   "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261216000763&docno=",
   "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261216000797&docno=",
   "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261216000796&docno=",
@@ -5498,5 +5491,12 @@
   "KR63:CES 활약 기대로 질주한 '로봇주'…과거 성적표 보니 [이수의 ETF줌인]",
   "KR63:엔비디아 11.9% 급등…시총 MS 제치고 3위 탈환",
   "KR63:米国株が大幅続伸、ナスダック4%高　AI関連に買い",
-  "KR63:뉴욕증시, 이틀째 상승 마감… 나스닥 4%·S&P500 3% 급등"
+  "KR63:뉴욕증시, 이틀째 상승 마감… 나스닥 4%·S&P500 3% 급등",
+  "GLB_VEL:20261218:MU:1997270",
+  "SHOCK:20261218:MU:DN:2",
+  "US63:Exclusive | Activist Investor Elliott Ramps Up Pressure on PepsiCo",
+  "US63:Treasuries Extend Slide as Stock Rebound Saps Haven Demand",
+  "KR63:‘활동비 부당지급’ 前 선관위 사무총장…14시간반 피의자 조사",
+  "KR63:마이크론, 분기 영업익 70조9600억원 ‘사상 최대’… 영업이익률 82.9%",
+  "KR63:マイクロン、四半期業績が過去最高　AI向け需要拡大"
 ]
