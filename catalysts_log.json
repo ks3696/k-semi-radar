@@ -2,13 +2,6 @@
   {
     "time_kst": "2026-12-10 21:41:38",
     "source": "[인포스탁]",
-    "headline": "* 中 올해 석유 소비량 6.5% 감소 전망…코로나 때보다 감소폭 커",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-10 21:41:38",
-    "source": "[인포스탁]",
     "headline": "* 美하원, 中자동차 2042년까지 수입 금지안 통과…트럼프는 '노코멘트'",
     "link": "",
     "priority": 4
@@ -2797,6 +2790,13 @@
     "source": "[글로벌급변] 브로드컴",
     "headline": "브로드컴 (AVGO) 전일대비 +4.19% (현재 364.60 / 기준 349.95)",
     "link": "https://finance.yahoo.com/quote/AVGO",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-17 10:11:36",
+    "source": "[장중고점붕괴] TIGER 반도체TOP10레버(488080)",
+    "headline": "TIGER 반도체TOP10레버(488080) 당일고점 대비 -4.73% 이탈 (현재 14,195 / 장중고점 14,900 / 전일대비 +4.80%)",
+    "link": "https://m.stock.naver.com/domestic/stock/488080/total",
     "priority": 5
   }
 ]
