@@ -1,19 +1,5 @@
 [
   {
-    "time_kst": "2026-12-10 21:41:38",
-    "source": "[인포스탁]",
-    "headline": "* iM증권, 레인보우로보틱스 목표가↑…\"삼성전자와 협력 공고\"",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-11 07:20:41",
-    "source": "[인포스탁]",
-    "headline": "[준회원 가입 바로가기(클릭)]",
-    "link": "",
-    "priority": 4
-  },
-  {
     "time_kst": "2026-12-11 07:20:41",
     "source": "[인포스탁]",
     "headline": "KOSPI 종합",
@@ -2797,6 +2783,20 @@
     "source": "[업황실적·긴급호재] 조선비즈",
     "headline": "SKハイニックス、AI用途に応じたHBM設計基盤を開発",
     "link": "https://biz.chosun.com/jp/jp-it/2026/12/17/R35EXHHA6RDFDN6KC5XCPLGUN4/",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-17 15:50:41",
+    "source": "[AI수요충격·긴급악재] CNBC",
+    "headline": "월스트리트가 AI 기업들의 부채 리스크에 경계감을 높이며 자금 조달에 신중해지고 있습니다.",
+    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1YX3EtdlpOSGlJRFNkekdIWEFtN3NQUlRpYTJxR1h0a2E4QTZaZ1ZFWWpTbzVZMm9xU0VBMUhLY1JzallSZC1RbGx4RkpKWmtBM2lxYUQwWjh1eXpGcVEtU3Y4ZjhYRVkyX2xaQ0Rfd1E2YlRKd2J3aDVWcWvSAYIBQVVfeXFMT3BMQ0hBQ0RvUTktc19YZGF4TlJUNUV1cjFrd0dOalYyYllQTS1ENWJSeGdpT0lwQktTRFZTeFRsdXllcGx5cndESjd1UDIwdXRHN0R4UExrRUI1SWwwX2ktT21mSEhoZkgySWl0YS1zY0xxM2czM3dZTlNwWFZtLXg1UQ?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-17 15:50:57",
+    "source": "[업황실적·핵심팩트] 조선비즈",
+    "headline": "퍼플렉시티, 엔비디아 투자에 기업가치 47조원 평가",
+    "link": "https://biz.chosun.com/it-science/ict/2026/12/17/ISYBEZP6EBC4BIJF6RZAGKKUUY/",
     "priority": 5
   }
 ]
