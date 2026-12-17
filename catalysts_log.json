@@ -2,27 +2,6 @@
   {
     "time_kst": "2026-12-11 17:47:28",
     "source": "[인포스탁]",
-    "headline": "* 시장을 움직이는 테마, 주도주를 가장 빠르게!! 인포스탁 모바일 주식신문",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-11 17:47:28",
-    "source": "[인포스탁]",
-    "headline": "* DB증권 \"중국산 철강재 우회수입, 내년 철강업 실적 중요 요소\"",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-11 17:47:28",
-    "source": "[인포스탁]",
-    "headline": "* 대신증권 \"1월 금융주, 은행 가장 선호…하나금융지주 최선호\"",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-11 17:47:28",
-    "source": "[인포스탁]",
     "headline": "* SK증권 \"상속·증여세법 개정…지주회사 주주환원 확대 기대\"",
     "link": "",
     "priority": 4
@@ -2797,6 +2776,27 @@
     "source": "[글로벌급변] 마이크론",
     "headline": "마이크론 (MU) 전일대비 -7.81% (현재 792.69 / 기준 859.81)",
     "link": "https://finance.yahoo.com/quote/MU",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-18 08:40:27",
+    "source": "[글로벌급변] 엔비디아",
+    "headline": "엔비디아 (NVDA) 전일대비 -3.45% (현재 133.02 / 기준 137.77)",
+    "link": "https://finance.yahoo.com/quote/NVDA",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-18 08:40:27",
+    "source": "[선물·피어 고점이탈] 마이크론",
+    "headline": "마이크론 최근고점 대비 -9.39% 급락 (현재 782.66 / 고점 863.78)",
+    "link": "https://finance.yahoo.com/quote/MU",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-18 08:40:41",
+    "source": "[AI수요충격·긴급악재] 연합국제",
+    "headline": "모건스탠리 \"AI 관련 채권 발행 2027년 정점\"",
+    "link": "https://www.yna.co.kr/view/AKR20261218026900009",
     "priority": 5
   }
 ]
