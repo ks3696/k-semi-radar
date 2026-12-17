@@ -2,27 +2,6 @@
   {
     "time_kst": "2026-12-11 17:47:28",
     "source": "[인포스탁]",
-    "headline": "* 12월 초 수출 377억달러 '역대 최대'…반도체 244% 급증",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-11 17:47:28",
-    "source": "[인포스탁]",
-    "headline": "* 폴 크루그먼, '금리 대폭 인하' 트럼프에 \"확실히 이단적 주장\"",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-11 17:47:28",
-    "source": "[인포스탁]",
-    "headline": "* 블랙록 릭 리더 \"11월 CPI, 매파 우려 일부 덜어내\"",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-11 17:47:28",
-    "source": "[인포스탁]",
     "headline": "* ING \"美 10년물 금리 내년 4.75% 하회할 듯…장기채 매수는 아직\"",
     "link": "",
     "priority": 4
@@ -2797,6 +2776,27 @@
     "source": "[AI수요충격·핵심팩트] WSJ",
     "headline": "OpenAI가 연말 매출 확대를 겨냥해 신형 GPT-6.3 아스트라 AI 모델을 전격 출시하며 AI 수요 모멘텀을 자극하고 있습니다.",
     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWHpCdHJIRm0yYUFtRDF1OHpnUFg0R2xvU2xtYjQwT25UWWxBN3ptNGR3amp5YkpHdVBoLUIzRUk4aDJ3Y2c2UmN4ZTZueXFkMzBnNU1GdlRfU1p1ZjIwN0RUOHp3emFxcURENUxwMDlMeWpsUnIyTzBKbW1xbkp2WmRuSF9jbWZ4VGxsbTBuTnFTM1lJSzNlOHFHQzhEY1doSnYxUXJsTlZPZw?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-18 06:25:28",
+    "source": "[선물·피어 고점이탈] 마이크론",
+    "headline": "마이크론 최근고점 대비 -5.36% 급락 (현재 817.50 / 고점 863.78)",
+    "link": "https://finance.yahoo.com/quote/MU",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-18 06:25:38",
+    "source": "[업황실적·긴급호재] CNBC",
+    "headline": "마이크론이 시장 예상을 웃도는 실적을 발표하며 매출이 4배 이상 급증해 업황 호조를 입증했습니다.",
+    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB2UzVxZ2I0Znk5ZHVyR1ZMV3hHX1d4d3NWaWRLUVhZbEs2bVFhT0pFT1poMmJsenFwaUtHSjZCS0h1eDB2OXNITlZzZGpyQ2hTZUtEOFhLZzFaWnNneGdYTm92ZUJqUzBrVmhBejdzekpfcE54V0RNaUdB0gF_QVVfeXFMTTZzaG1qNlItenNsbjd6ZVBaU1dGRFBaNjViXzJwRlcyVTBjVjJRaUwtMkJzOXhYWVpyMERDaTdUa3Z3ajJMUkRoZG9pcURnTnE5X3hjMGZmRm5OMkpqSnJhSXFSR3I4Y0RLN2g4dzY0Q1ZCekExSmtlYjhjaDRvSQ?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-18 06:25:54",
+    "source": "[업황실적·긴급호재] 조선비즈",
+    "headline": "[속보] 마이크론, 분기 매출 85조5500억원·영업익 70조9600억원… 사상 최대",
+    "link": "https://biz.chosun.com/it-science/ict/2026/12/18/24XAGSD3FZGMBHWZLD7INWGWOU/",
     "priority": 5
   }
 ]
