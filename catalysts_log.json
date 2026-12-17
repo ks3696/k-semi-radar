@@ -2,20 +2,6 @@
   {
     "time_kst": "2026-12-11 17:47:28",
     "source": "[인포스탁]",
-    "headline": "비트코인(USD/BTC)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-11 17:47:28",
-    "source": "[인포스탁]",
-    "headline": "1. 장중 주요 이슈 / 주요 뉴스 클리핑",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-11 17:47:28",
-    "source": "[인포스탁]",
     "headline": "* 12월 초 수출 377억달러 '역대 최대'…반도체 244% 급증",
     "link": "",
     "priority": 4
@@ -2797,6 +2783,20 @@
     "source": "[글로벌급변] 마이크론",
     "headline": "마이크론 (MU) 전일대비 -3.83% (현재 826.84 / 기준 859.81)",
     "link": "https://finance.yahoo.com/quote/MU",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-18 06:15:28",
+    "source": "[글로벌 순간투매] 마이크론",
+    "headline": "마이크론 (MU) 10분 내 -1.93% 수직급락 (844.07 → 827.82)",
+    "link": "https://finance.yahoo.com/quote/MU",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-18 06:15:39",
+    "source": "[AI수요충격·핵심팩트] WSJ",
+    "headline": "OpenAI가 연말 매출 확대를 겨냥해 신형 GPT-6.3 아스트라 AI 모델을 전격 출시하며 AI 수요 모멘텀을 자극하고 있습니다.",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWHpCdHJIRm0yYUFtRDF1OHpnUFg0R2xvU2xtYjQwT25UWWxBN3ptNGR3amp5YkpHdVBoLUIzRUk4aDJ3Y2c2UmN4ZTZueXFkMzBnNU1GdlRfU1p1ZjIwN0RUOHp3emFxcURENUxwMDlMeWpsUnIyTzBKbW1xbkp2WmRuSF9jbWZ4VGxsbTBuTnFTM1lJSzNlOHFHQzhEY1doSnYxUXJsTlZPZw?oc=5",
     "priority": 5
   }
 ]
