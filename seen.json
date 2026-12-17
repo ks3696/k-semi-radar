@@ -1,15 +1,4 @@
 [
-  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261216000803&docno=",
-  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261216000785&docno=",
-  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261216000746&docno=",
-  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261216000876&docno=",
-  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261216000737&docno=",
-  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261216000873&docno=",
-  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261216000872&docno=",
-  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261216000870&docno=",
-  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261216000855&docno=",
-  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261216000867&docno=",
-  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261216000857&docno=",
   "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261216000850&docno=",
   "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261216000848&docno=",
   "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261216000860&docno=",
@@ -5498,5 +5487,16 @@
   "KR63:림바흐 홀딩스, 2분기 매출 1억7350만 달러·21.9%↑..순이익 38.8%↓",
   "KR63:엔비디아 12% 대반등 ... 추세전환인가 일시적 반등인가",
   "KR63:[전국 주요 신문 톱뉴스](18일 조간)",
-  "KR63:페루 해군기지 찾은 李대통령 \"잠수함 공동건조 지원할 것\""
+  "KR63:페루 해군기지 찾은 李대통령 \"잠수함 공동건조 지원할 것\"",
+  "GLB_PEAKDN:20261218:NQ=F:1",
+  "SHOCK:20261218:MU:DN:3",
+  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261218000024&docno=",
+  "US63:PODCAST: Congress overrides Trump's Epstein veto, Lutnick grilled, TikTok fine (Updated)",
+  "KR63:특징주, 에스티아이-HBM(고대역폭메모리) 테마 상승세에 5.12% ↑",
+  "KR63:서부산 스마트밸리 통합관제센터 구축…스마트 안전 산단 전환",
+  "KR63:서초구, 양재ICT지구 기업 재산세 3년간 50% 감면",
+  "KR63:‘급등’ 엔비디아, MS 제치고 시총 3위 탈환…러트닉 안도감, 뭐라했길래",
+  "KR63:코르티스, 반박불가 압도적 대세..美 컴플렉스 발표 '올해 최고의 K팝 앨범' 1위",
+  "KR63:'육아휴직 논란 해명' 임현주, MBC 퇴사 한 달만에 눈물 \"창업 준비\"",
+  "KR63:르세라핌, 교세라돔 입성 D-1..\"기억에 남을 추억 드리겠다\""
 ]

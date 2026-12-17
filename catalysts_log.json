@@ -2,20 +2,6 @@
   {
     "time_kst": "2026-12-11 17:47:28",
     "source": "[인포스탁]",
-    "headline": "* 다올투자증권 “AI 데이터센터 수요 견조…자금조달 경쟁력에 기업별 희비 갈릴 것”",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-11 17:47:28",
-    "source": "[인포스탁]",
-    "headline": "* \"AI 우려에도 오더컷 없다\"…IT 부품, 판가 인상 사이클 지속",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-11 17:47:28",
-    "source": "[인포스탁]",
     "headline": "* 시장을 움직이는 테마, 주도주를 가장 빠르게!! 인포스탁 모바일 주식신문",
     "link": "",
     "priority": 4
@@ -2796,6 +2782,20 @@
     "time_kst": "2026-12-18 08:10:34",
     "source": "[선물·피어 고점이탈] 마이크론",
     "headline": "마이크론 최근고점 대비 -7.26% 급락 (현재 801.03 / 고점 863.78)",
+    "link": "https://finance.yahoo.com/quote/MU",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-18 08:15:29",
+    "source": "[선물·피어 고점이탈] 나스닥100선물",
+    "headline": "나스닥100선물 최근고점 대비 -0.88% 급락 (현재 27,481.00 / 고점 27,724.25)",
+    "link": "https://finance.yahoo.com/quote/NQ%3DF",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-18 08:15:30",
+    "source": "[글로벌급변] 마이크론",
+    "headline": "마이크론 (MU) 전일대비 -7.81% (현재 792.69 / 기준 859.81)",
     "link": "https://finance.yahoo.com/quote/MU",
     "priority": 5
   }
