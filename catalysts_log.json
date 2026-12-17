@@ -2,13 +2,6 @@
   {
     "time_kst": "2026-12-11 07:20:41",
     "source": "[인포스탁]",
-    "headline": "* 트럼프 \"내년 1월 만료 미중 무역휴전 연장…워시, 이사회와 안 맞서\"",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-11 07:20:41",
-    "source": "[인포스탁]",
     "headline": "* 트럼프 \"연준 금리 정책 미쳤다…증시 1천500포인트 끌어내려\"",
     "link": "",
     "priority": 4
@@ -2797,6 +2790,13 @@
     "source": "[업황실적·긴급호재] 매일경제",
     "headline": "삼성 180조 투자…美파운드리 승부수",
     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE13N1hOOE9mSGV1VlhQcWpvbE4wcVk5aExMTnVtQmlaTlBwNjFoZnFfM2RaaUpHbnhlTVFMcG1DZ0p1YnJhaktXdTBuTkh4ZXJ2UlI2aDRR?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-17 18:10:37",
+    "source": "[업황실적·긴급호재] 한국경제",
+    "headline": "삼성, 텍사스에 AI칩 요새 구축…'초격차 턴키'로 TSMC 추격",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1LQkVCV3RlOWlSdzFQS21zUkxlZkZFR0lYcHFtQ3FhcktUdmo1Y1ZEVkhMTzB0N0p0c1NFUTQ4elZiT0xIenN6Wkp6OHBVYXVRWjByYjJBNjM4UQ?oc=5",
     "priority": 5
   }
 ]
