@@ -2,20 +2,6 @@
   {
     "time_kst": "2026-12-10 21:41:38",
     "source": "[인포스탁]",
-    "headline": "* 구글도 AI 에이전트 본격화… \"AI, 알려주는 것보다 해주는 것으로\"",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-10 21:41:38",
-    "source": "[인포스탁]",
-    "headline": "* 여천NCC로 여수 석유화학 합친다…3사 공동경영",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-10 21:41:38",
-    "source": "[인포스탁]",
     "headline": "* 산업은행 해킹에 17개국 IP 동원…고객 216명 정보 유출",
     "link": "",
     "priority": 4
@@ -2797,6 +2783,20 @@
     "source": "[업황실적·긴급호재] Bloomberg",
     "headline": "삼성전자가 미국 반도체 생산 확장을 위해 최대 1,330억 달러 규모의 투자를 단행할 예정입니다.",
     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMVFkUEE5Sm9BZHpOaVYzWGtJaWs0blFXOU9oLUZKUWxtQUVEcVVCWUlOYmZmREV0NzdTNmVFblpBZmhIMmcyZ2kydHFDbG9vV0ZlWVVfT1dSV0RqSnhPcS04R0N3QjhhamEtLVZXamxWQTJOLWFMQzBSeU5fZmVIOEd6MHZXZzlSSU10UkllcjRBRkVoV05vRkpiYmpjdkxXODhqLVp1anRqT3F0VFVlRmk0MGp1bWwyX0ltVA?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-17 11:10:57",
+    "source": "[AI수요충격·긴급악재] 조선비즈",
+    "headline": "OpenAIの融資枠拡大に銀行慎重、AIの収益性懸念",
+    "link": "https://biz.chosun.com/jp/jp-international/2026/12/17/AIN6WZ5WYZDNBG2XJKWDC2N2YY/",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-17 11:10:59",
+    "source": "[AI수요충격·긴급악재] 조선비즈",
+    "headline": "상장 앞두고 추가 자금 확보 난항 겪는 오픈AI… AI 기업 대출에 신중해진 금융권",
+    "link": "https://biz.chosun.com/international/international_general/2026/12/17/UJMNHNTPA5AXBEAOGLB4T3EHAI/",
     "priority": 5
   }
 ]
