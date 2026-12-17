@@ -2,13 +2,6 @@
   {
     "time_kst": "2026-12-11 07:20:41",
     "source": "[인포스탁]",
-    "headline": "KOSPI200",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-11 07:20:41",
-    "source": "[인포스탁]",
     "headline": "KOSPI200 야간선물",
     "link": "",
     "priority": 4
@@ -2797,6 +2790,13 @@
     "source": "[업황실적·긴급악재] WSJ",
     "headline": "월스트리트저널에 따르면 삼성전자가 부진한 사업 부서 임원들의 임금을 동결하며 실적 부진 대응에 나섰습니다.",
     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUWt5ZlZJU0FoU0NCOTlGZGdOaG13QUMwZnFiVjRCbEdQX0NoX0pFYnJGeF91aTJRU1JUNWZWQUEyVUI5N1V0SGVQd3RKUWtEUFQ4ZUVqczJMcDN3bWoya2VyYmcxYVZLOW9hdGFHY0VMUHY5N0NzcGFGSWRVRlZmWTNWSFZmZXE4ekVyejRqR0VPUnBSTHB6ZVNlZ0xaaXhuaHc?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-17 16:25:44",
+    "source": "[AI수요충격·긴급호재] Bloomberg",
+    "headline": "앤스로픽이 엔비디아 칩 조달을 위해 170억 달러 규모의 대규모 자금 조달을 추진하며 AI 인프라 투자 수요가 지속되고 있음을 증명했습니다.",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPcUc1V3gtalRSN3FjY0RKbEZvYnkwemRyVnBhMEk0VEY0dzUtX28tcjRYTWdXeFAtSEdNTV9pcG5EakhBekwtX1I4bU5iR21leDB1SmIxUldNYWczSUJKNWg4akF5R0RXZjgwb09qeFdYT2RtMUlkcWNrVVVRRFl3TmFFZERGVW8?oc=5",
     "priority": 5
   }
 ]
