@@ -1,7 +1,4 @@
 [
-  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261216000775&docno=",
-  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261216000714&docno=",
-  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261216000701&docno=",
   "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261216000694&docno=",
   "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261216000771&docno=",
   "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261216000770&docno=",
@@ -5498,5 +5495,8 @@
   "KR63:뉴욕증시, AI 반도체주 급등에 이틀째 랠리…나스닥 4.1%↑",
   "KR63:트럼프, 미중 무역휴전 연장에 \"올바른 합의하면 그럴 것\"",
   "KR63:봉쇄 나선 美, 쿠바 최대 교역국 됐다…경제 장악 시동",
-  "KR63:전인화 아들 \"식당일에 새벽 상하차 알바\"..母알고도 모른 척한 이유"
+  "KR63:전인화 아들 \"식당일에 새벽 상하차 알바\"..母알고도 모른 척한 이유",
+  "US63:The Bond Market’s Long Winter May Be Ending",
+  "US63:S&P 500 soars 3.2%, and the Dow jumps more than 1,000 points after AI stocks keep rallying",
+  "KR63:수억원 ‘예금’ 신고한 공직자…뜯어보니 삼전·닉스 담은 ETF"
 ]
