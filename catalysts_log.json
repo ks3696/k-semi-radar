@@ -2,27 +2,6 @@
   {
     "time_kst": "2026-12-10 21:41:38",
     "source": "[인포스탁]",
-    "headline": "* 구글, 제미나이에 클로드·오픈AI까지 품는다…기업 AI 시장 공략",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-10 21:41:38",
-    "source": "[인포스탁]",
-    "headline": "* 코스트코, 내일 실적발표…'멤버십 성장·마진' 검증대",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-10 21:41:38",
-    "source": "[인포스탁]",
-    "headline": "* 美 17개주 실업급여시스템 AI 공격…9개주 접속불능",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-10 21:41:38",
-    "source": "[인포스탁]",
     "headline": "* 中 올해 석유 소비량 6.5% 감소 전망…코로나 때보다 감소폭 커",
     "link": "",
     "priority": 4
@@ -2797,6 +2776,27 @@
     "source": "[매크로규제·핵심팩트] 조선비즈",
     "headline": "김정관 산업부 장관, 美 러트닉에 “한미 관세합의 수준 관세 지켜야”",
     "link": "https://biz.chosun.com/policy/policy_sub/2026/12/17/O24BRCQEDBCS5FS52ZQYBVKY7M/",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-17 10:00:48",
+    "source": "[글로벌급변] 엔비디아",
+    "headline": "엔비디아 (NVDA) 전일대비 +4.66% (현재 124.78 / 기준 119.22)",
+    "link": "https://finance.yahoo.com/quote/NVDA",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-17 10:00:49",
+    "source": "[글로벌급변] 마이크론",
+    "headline": "마이크론 (MU) 전일대비 +8.95% (현재 809.77 / 기준 743.26)",
+    "link": "https://finance.yahoo.com/quote/MU",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-17 10:00:49",
+    "source": "[글로벌급변] 브로드컴",
+    "headline": "브로드컴 (AVGO) 전일대비 +4.19% (현재 364.60 / 기준 349.95)",
+    "link": "https://finance.yahoo.com/quote/AVGO",
     "priority": 5
   }
 ]
