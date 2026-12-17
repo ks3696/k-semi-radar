@@ -2,13 +2,6 @@
   {
     "time_kst": "2026-12-11 17:47:28",
     "source": "[인포스탁]",
-    "headline": "* 한국피아이엠, 美 휴머노이드 로봇 양산 공급업체 선정",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-11 17:47:28",
-    "source": "[인포스탁]",
     "headline": "* 다올투자증권 “AI 데이터센터 수요 견조…자금조달 경쟁력에 기업별 희비 갈릴 것”",
     "link": "",
     "priority": 4
@@ -2797,6 +2790,13 @@
     "source": "[매크로규제·긴급악재] Reuters",
     "headline": "미국 정부가 반도체 유통 추적 요건 도입을 추진 중이라고 밝혀 규제 리스크가 부각되었습니다.",
     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZDRWbzlVUUcwaU5vcUNYZUFqQUwyampnZ2VCckxpLUNxOFlMem5odVVyVjJSQ3dlWXJBSnUtbEtBTmxLeDZLcFgtZDBRLXlSNVVXakNVdEx1aF9xWGdPemxoWEZrbTZqbjR0U1I5UXRRdXpoeVNiUi1JTEhFM2tJVEhyeXFNWXE3Wi1Db0t2MA?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-18 08:10:34",
+    "source": "[선물·피어 고점이탈] 마이크론",
+    "headline": "마이크론 최근고점 대비 -7.26% 급락 (현재 801.03 / 고점 863.78)",
+    "link": "https://finance.yahoo.com/quote/MU",
     "priority": 5
   }
 ]
