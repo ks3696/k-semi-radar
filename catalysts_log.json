@@ -2,48 +2,6 @@
   {
     "time_kst": "2026-12-11 17:47:28",
     "source": "[인포스탁]",
-    "headline": "[준회원 가입 바로가기(클릭)]",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-11 17:47:28",
-    "source": "[인포스탁]",
-    "headline": "KOSPI 종합",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-11 17:47:28",
-    "source": "[인포스탁]",
-    "headline": "KOSDAQ 종합",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-11 17:47:28",
-    "source": "[인포스탁]",
-    "headline": "KOSPI200",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-11 17:47:28",
-    "source": "[인포스탁]",
-    "headline": "미니 NASDAQ100 선물",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-11 17:47:28",
-    "source": "[인포스탁]",
-    "headline": "미니 S&P500 선물",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-11 17:47:28",
-    "source": "[인포스탁]",
     "headline": "일본 NIKKEI 225",
     "link": "",
     "priority": 4
@@ -2797,6 +2755,48 @@
     "source": "[업황실적·핵심팩트] SBS Biz",
     "headline": "엔비디아, GPU 임대 수익 배분 구체화…시간당 5달러 우선 수취",
     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5OaTdjNUpvR25zQ3o0SmNXV2MzX04tRDQ4cHNNU1N4eHB1b1ozcUU3d1kyNGVGV0J6VU53QXZhdUpPVkVYMnp1VDFvVGRGN2lhclBZ0gFYQVVfeXFMT2s4MkRXTURSWDdLWjI5dW5qdElLTzI1c08ySDRJMlZzV3RhTU1ud0RQOWNCd2xHVGJpVGVicVJ4NHlSSGl3Y1BlUkI1VXgzSXRYcHZSMWtibw?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-18 06:05:24",
+    "source": "[글로벌 순간투매] 마이크론",
+    "headline": "마이크론 (MU) 10분 내 -3.33% 수직급락 (863.78 → 835.03)",
+    "link": "https://finance.yahoo.com/quote/MU",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-18 06:05:24",
+    "source": "[선물·피어 고점이탈] 마이크론",
+    "headline": "마이크론 최근고점 대비 -3.33% 급락 (현재 835.03 / 고점 863.78)",
+    "link": "https://finance.yahoo.com/quote/MU",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-18 06:05:25",
+    "source": "[SEC 8-K 직통] MU",
+    "headline": "MU 8-K 긴급공시 (항목: 원문확인 / 2026-12-17)",
+    "link": "https://www.sec.gov/ix?doc=/Archives/edgar/data/723125/000072312526000042/mu-20261217.htm",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-18 06:05:48",
+    "source": "[업황실적·핵심팩트] SBS Biz",
+    "headline": "마이크론, 안방에 첫 HBM 패키징 거점 세운다",
+    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5FQzNpbXkyeWVHVEthT1FvRi15MExGNG1qTGhCdEV3c211WUIxSEd3alJ6WC1nTGY1aFFSMVFla05FQ1A0WmpRYkRfeG9IRG5TdHhz0gFYQVVfeXFMTkJDX0VIdUt5d0NRRjhMZ0ZwT1RGblVySXpWWEZtS1dCREthbnR3VHdtSUdBLWVBX1NUVEVLS1hjdXVEek4zSnpNYU9oREQ3WkNMSjR3NXFEVg?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-18 06:06:00",
+    "source": "[업황실적·핵심팩트] 동아일보",
+    "headline": "TSMC “美 반도체공장 추가… 텍사스에 226억달러 투자”",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9DbHJqNG5qUjY4YXVqUEREb3h3V1NQa3Q5MkM3Z2hFNm9ZYnJ6dUtBYzRhemZMMy1sdHhCX2VCNk44WlBsQ3ltYmFaRVdqdGZRZENMRWtTeEJGX1NLdUgycVcySzFmYlVwMlU5SjZ4a0FmbkEzZHfSAWZBVV95cUxQUFJPeloyYnVHdmxVVGhaSkZVMTRlakVwRkI5VnZBZnJLZmtIajV4WFlUVHJEOXluTmlpN0pOTFJGTUY2V2djNlNOd1VkYzJtNm5hLXFhLWJxWl8waTAzZk1peFNad0E?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-18 06:06:41",
+    "source": "[매크로규제·긴급호재] 동아경제",
+    "headline": "中 “美와 무역휴전 추가 연장할 것”",
+    "link": "https://www.donga.com/news/Inter/article/all/20261218/135222234/2",
     "priority": 5
   }
 ]
