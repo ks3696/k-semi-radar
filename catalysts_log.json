@@ -2,13 +2,6 @@
   {
     "time_kst": "2026-12-10 21:41:38",
     "source": "[인포스탁]",
-    "headline": "* 로우스 \"주택시장 둔화 상관없이 성장\"…시장점유율 확대 목표",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-10 21:41:38",
-    "source": "[인포스탁]",
     "headline": "* 네비우스, 캐너코드 목표가 190달러 제시에 급등",
     "link": "",
     "priority": 4
@@ -2797,6 +2790,13 @@
     "source": "[AI수요충격·긴급악재] Bloomberg",
     "headline": "텍사스 전력망 운영사가 데이터센터 검토를 4월까지 연기하기로 해 AI 인프라 확장에 차질이 우려됩니다.",
     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPS3pHT1FCWlVxM3lvZEdqMHZmTER4bjlYcnM0VkRhY0VUcU5CeFNZVXpJMG9KdTV0bUY3cEhhUWt5eGZEeUtnR2I1N2FVdG45SE1wdlBnZnVxVUtZcjBnMXItT3haRXQ3OUFQREIyc2NlYllvZEFwWi1fc2tzYi1FLW1XVVh4ZGxZZjE4ZzdpSEg0bVF5cTRjSlJJV3RlSmFpVGJtWmljalc4QUNR?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-17 09:25:28",
+    "source": "[글로벌 순간투매] 소프트뱅크(OpenAI풍향)",
+    "headline": "소프트뱅크(OpenAI풍향) (9984.T) 10분 내 -2.33% 수직급락 (3,986.00 → 3,893.00)",
+    "link": "https://finance.yahoo.com/quote/9984.T",
     "priority": 5
   }
 ]
