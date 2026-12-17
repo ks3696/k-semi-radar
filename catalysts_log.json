@@ -2,27 +2,6 @@
   {
     "time_kst": "2026-12-11 17:47:28",
     "source": "[인포스탁]",
-    "headline": "* 흔들리는 네오클라우드…옵션 시장선 엇갈린 베팅",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-11 17:47:28",
-    "source": "[인포스탁]",
-    "headline": "* KB證 \"美 장비 규제에 中 메모리 증설 차질…삼성·하이닉스 수혜\"",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-11 17:47:28",
-    "source": "[인포스탁]",
-    "headline": "* 무디스 \"삼성전자, 19조원 모덱서스 인수에도 재무 영향 제한적\"",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-11 17:47:28",
-    "source": "[인포스탁]",
     "headline": "* 산은, HMM 지분 가치평가 착수…매각 기대감 커진다",
     "link": "",
     "priority": 4
@@ -2797,6 +2776,27 @@
     "source": "[업황실적·긴급호재] 매일경제 마켓",
     "headline": "마이크론 매출 366%↑ 역대 최대…\"내년 HBM 완판\"",
     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1sUzZiZ2lkdjl6SnNVX2llQU9XNkxkTTctYmlEYllncUg2Z0drNWRwczZpNFFkZW0xTFR6WWp1S3NVV2FiSGQ1UEQyX2FkNVRzOEE?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-18 07:20:35",
+    "source": "[글로벌 순간투매] 엔비디아",
+    "headline": "엔비디아 (NVDA) 10분 내 -1.52% 수직급락 (137.77 → 135.67)",
+    "link": "https://finance.yahoo.com/quote/NVDA",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-18 07:20:35",
+    "source": "[글로벌 순간투매] 마이크론",
+    "headline": "마이크론 (MU) 10분 내 -5.50% 수직급락 (859.81 → 812.50)",
+    "link": "https://finance.yahoo.com/quote/MU",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-18 07:20:44",
+    "source": "[업황실적·긴급악재] SBS Biz",
+    "headline": "SK하이닉스, 20조 자사주 매입 끝…일 9천억 수급 공백 우려",
+    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9fSW9TLTNfTnJBWUIxbnRpa3BiR3p4bnZoZHYwaDdaYm5KOVJqMlFwbXVUbFEyU1N2S3F5b3Y0NE1aWS03cVhrWHQ4U0hDMkQzR1E00gFYQVVfeXFMTUlJclB4bFJoQWY2dlFGLVJTZUJCcnRvMEk0dUh2a2YwaG8yN29DS0o4ck4zQ0FkaXk2NkFWNXZEQ2Vlc3l5RWtSZE5DWmxzR25CY3czU3hndg?oc=5",
     "priority": 5
   }
 ]
