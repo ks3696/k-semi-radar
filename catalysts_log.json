@@ -2,13 +2,6 @@
   {
     "time_kst": "2026-12-10 21:41:38",
     "source": "[인포스탁]",
-    "headline": "* 美하원, 中자동차 2042년까지 수입 금지안 통과…트럼프는 '노코멘트'",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-10 21:41:38",
-    "source": "[인포스탁]",
     "headline": "* 반도체 겨울 오나…\"2029년 SK하이닉스 이익 91% 급감할 수도\"",
     "link": "",
     "priority": 4
@@ -2797,6 +2790,13 @@
     "source": "[장중고점붕괴] TIGER 반도체TOP10레버(488080)",
     "headline": "TIGER 반도체TOP10레버(488080) 당일고점 대비 -4.73% 이탈 (현재 14,195 / 장중고점 14,900 / 전일대비 +4.80%)",
     "link": "https://m.stock.naver.com/domestic/stock/488080/total",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-17 10:15:34",
+    "source": "[장중고점붕괴] SK하이닉스",
+    "headline": "SK하이닉스 당일고점 대비 -2.53% 이탈 (현재 1,212,500 / 장중고점 1,244,000 / 전일대비 +3.10%)",
+    "link": "https://m.stock.naver.com/domestic/stock/000660/total",
     "priority": 5
   }
 ]
