@@ -2,13 +2,6 @@
   {
     "time_kst": "2026-12-11 17:47:28",
     "source": "[인포스탁]",
-    "headline": "일본 NIKKEI 225",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-11 17:47:28",
-    "source": "[인포스탁]",
     "headline": "비트코인(USD/BTC)",
     "link": "",
     "priority": 4
@@ -2797,6 +2790,13 @@
     "source": "[매크로규제·긴급호재] 동아경제",
     "headline": "中 “美와 무역휴전 추가 연장할 것”",
     "link": "https://www.donga.com/news/Inter/article/all/20261218/135222234/2",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-18 06:10:32",
+    "source": "[글로벌급변] 마이크론",
+    "headline": "마이크론 (MU) 전일대비 -3.83% (현재 826.84 / 기준 859.81)",
+    "link": "https://finance.yahoo.com/quote/MU",
     "priority": 5
   }
 ]
