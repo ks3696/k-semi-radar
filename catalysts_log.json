@@ -2,13 +2,6 @@
   {
     "time_kst": "2026-12-11 07:20:41",
     "source": "[인포스탁]",
-    "headline": "비트코인(USD/BTC)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-11 07:20:41",
-    "source": "[인포스탁]",
     "headline": "1. 개장 전 주요 이슈 점검 / 주요 뉴스 클리핑",
     "link": "",
     "priority": 4
@@ -2797,6 +2790,13 @@
     "source": "[업황실적·긴급악재] 연합국제",
     "headline": "中 CXMT, 통신장비업체 ZTE에 4천551억 투자…지분 3% 확보",
     "link": "https://www.yna.co.kr/view/AKR20261217167900089",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-17 17:45:56",
+    "source": "[업황실적·긴급악재] 매경속보",
+    "headline": "'미국산 메모리' 쓰겠다는 애플 … 삼전닉스, 고객사 이탈 촉각",
+    "link": "https://www.mk.co.kr/news/business/12237015",
     "priority": 5
   }
 ]
