@@ -2,20 +2,6 @@
   {
     "time_kst": "2026-12-11 07:20:41",
     "source": "[인포스탁]",
-    "headline": "韓 국고채 3년",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-11 07:20:41",
-    "source": "[인포스탁]",
-    "headline": "韓 국고채 10년",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-11 07:20:41",
-    "source": "[인포스탁]",
     "headline": "美 국채 2년물",
     "link": "",
     "priority": 4
@@ -2797,6 +2783,20 @@
     "source": "[Fed 통화정책]",
     "headline": "Federal Reserve Board and Federal Open Market Committee release economic projections from the September 15-16 FOMC meeting",
     "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916b.htm",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-17 17:30:54",
+    "source": "[업황실적·긴급호재] SBS Biz",
+    "headline": "마이크론 매출 가이던스 615억 달러…사상 최대 예고 [뉴욕증시 전략]",
+    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9IcHhNVWtGRUtPSVNsWVItOVd3TG0tMDVqdVBmbTlmeWxCUkhjNk9lOEJaUE5FSHJRUUE2VlBTdElSakRfVmlaYUtSbWdITVJaSGNV0gFYQVVfeXFMTS1ZNlpPSHZleHBRMDBsTk5Fa1ljbHBuYkZJVndZb3NPTjVOak12MVFBYS1CaUNlUmZZRHliZGRBdWRqdFZ5ZzVwb3Flb1hEQmtPY1pBRC1YUA?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-17 17:31:07",
+    "source": "[업황실적·핵심팩트] 동아경제",
+    "headline": "삼성 이어 TSMC도 美텍사스에 반도체 공장 짓는다…30조원 규모",
+    "link": "https://www.donga.com/news/Economy/article/all/20261217/135218510/1",
     "priority": 5
   }
 ]
