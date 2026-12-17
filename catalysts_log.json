@@ -2,13 +2,6 @@
   {
     "time_kst": "2026-12-10 21:41:38",
     "source": "[인포스탁]",
-    "headline": "* 메타, 개인 AI 에이전트 '뮤즈' 한국 상륙",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-10 21:41:38",
-    "source": "[인포스탁]",
     "headline": "* 현대차그룹 ‘로봇개’ 美 의회에 떴다…보스턴다이나믹스, 中 추격 경고",
     "link": "",
     "priority": 4
@@ -2797,6 +2790,13 @@
     "source": "[매크로규제·핵심팩트] 매경속보",
     "headline": "“삼성전자 지분 15% 요구는 가짜뉴스”…한미 통상장관 동시 반박",
     "link": "https://www.mk.co.kr/news/world/12236536",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-17 11:55:43",
+    "source": "[업황실적·긴급악재] 연합뉴스",
+    "headline": "\"중국군, 비밀 기지에 엔비디아칩 배치 시도\"…군사 목적 가능성",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5uS2VscEgwc0pZcXdMMk42RlFUQlI1RVZrQ0hDbWg2Wm1uMUhXWXUzcXl5clBUZ1F3MEFQZ0RFcjdsaFRGV2c1TXFFRklKNTg4ZnVleGR0RXR3QWPSAWBBVV95cUxPMUY4ZzhMTlVEbVFRdGpadFZvM2FpX3NRR2MtMXBQa2hJSDVaOFVEQlNlOUNzNEhySU5xTmthbk1lRnVpd1JTamVJOUtMRUV0TE9vREpUbmlGbGNrQUVKaXI?oc=5",
     "priority": 5
   }
 ]
