@@ -2,13 +2,6 @@
   {
     "time_kst": "2026-12-10 21:41:38",
     "source": "[인포스탁]",
-    "headline": "* 삼성전자, 모덱서스에 152% 프리미엄…19조 몸값 정당화할까",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-10 21:41:38",
-    "source": "[인포스탁]",
     "headline": "* 이마트, 삼성생명 주식 활용해 1조 조달…동서울터미널·센터필드 지분 인수",
     "link": "",
     "priority": 4
@@ -2797,6 +2790,13 @@
     "source": "[장중고점붕괴] 삼성전자",
     "headline": "삼성전자 당일고점 대비 -2.54% 이탈 (현재 176,400 / 장중고점 181,000 / 전일대비 +1.38%)",
     "link": "https://m.stock.naver.com/domestic/stock/005930/total",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-17 10:40:45",
+    "source": "[AI수요충격·긴급호재] Reuters",
+    "headline": "트럼프 미국 대통령이 아마존과 마이크로소프트의 백악관 협약 서명을 허용하면서 AI 인프라 투자 불확실성이 해소되었습니다.",
+    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNMmk3SGxQTkt3TTJJbm1wVmpJNjVCZTNzTXljNGJjSi1BMVlrOG5fWDlBWG13N1dQRWE1M3h6bFN6UjIyemFDR2luTnNaLVozdlR6UW5mdzl1OEk4VHRfa1ZnSkJhTWJMWGhOU2RMc1RFdnlDVmZxV3pXV0Ezd00tOEdXdl91S0xmcXo1LTlqcW8yTWkySXJULVVIZmN6cWZkQVAxeV8zLXFOaThPVEhDNnFmRllBRXRQb1RaVExzcWRMek80UHJn?oc=5",
     "priority": 5
   }
 ]
