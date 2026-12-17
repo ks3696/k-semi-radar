@@ -2,13 +2,6 @@
   {
     "time_kst": "2026-12-10 21:41:38",
     "source": "[인포스탁]",
-    "headline": "* 반도체 겨울 오나…\"2029년 SK하이닉스 이익 91% 급감할 수도\"",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-10 21:41:38",
-    "source": "[인포스탁]",
     "headline": "* 삼성전자, 모덱서스에 152% 프리미엄…19조 몸값 정당화할까",
     "link": "",
     "priority": 4
@@ -2797,6 +2790,13 @@
     "source": "[장중고점붕괴] SK하이닉스",
     "headline": "SK하이닉스 당일고점 대비 -2.53% 이탈 (현재 1,212,500 / 장중고점 1,244,000 / 전일대비 +3.10%)",
     "link": "https://m.stock.naver.com/domestic/stock/000660/total",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-17 10:21:35",
+    "source": "[장중고점붕괴] 삼성전자",
+    "headline": "삼성전자 당일고점 대비 -2.54% 이탈 (현재 176,400 / 장중고점 181,000 / 전일대비 +1.38%)",
+    "link": "https://m.stock.naver.com/domestic/stock/005930/total",
     "priority": 5
   }
 ]
