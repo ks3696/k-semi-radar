@@ -2,13 +2,6 @@
   {
     "time_kst": "2026-12-11 07:20:41",
     "source": "[인포스탁]",
-    "headline": "* 美 CPI 발표 후 페드워치서 내년 1월 25bp 인상 확률 80% 돌파",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-11 07:20:41",
-    "source": "[인포스탁]",
     "headline": "* 11월 CPI가 주식 무너뜨린 까닭…'연준 풋' 기대 꺾은 2018년 데자뷔",
     "link": "",
     "priority": 4
@@ -2797,6 +2790,13 @@
     "source": "[글로벌급변] 마이크론",
     "headline": "마이크론 (MU) 전일대비 +3.21% (현재 827.50 / 기준 801.79)",
     "link": "https://finance.yahoo.com/quote/MU",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-17 19:31:06",
+    "source": "[매크로규제·핵심팩트] Reuters",
+    "headline": "미국 정부가 대중국 수출 통제 대상인 엔비디아 H200의 허용 기준을 상향 조정할 방침을 시사함. 중국향 매출 회복 가능성에 따른 반도체 섹터 변동성 요인 발생.",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQUnRCaHhrZHJjWmlhX3pJdUVGV2VyUlRxX0xIN3phQ01RNXVPeGxxcGE2a0IxNUctTmJlQUgyQlpTX3FJVU1lR2VkVjZJaHhHRTlLSHVueFJhWXBkaHdhNkxXejJYUUdrdWVmUlhoT0xmYUxmLUZGUmlybTA3dGhMM0s5UWw3R3gtZHpFdE9VVFpZS0hpOWlqdVBVNlpxMl9OSmF6Ny1nUG5hNVpqVGZCV1V0SGFHbWc0RmNxMDlmNDhCYXVLRExDdFFR?oc=5",
     "priority": 5
   }
 ]
