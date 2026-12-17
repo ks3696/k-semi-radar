@@ -2,13 +2,6 @@
   {
     "time_kst": "2026-12-11 17:47:28",
     "source": "[인포스탁]",
-    "headline": "* 월가, 앤트로픽에 잇단 매수 추천…\"향후 수년간 상승 여력\"",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-11 17:47:28",
-    "source": "[인포스탁]",
     "headline": "* 흔들리는 네오클라우드…옵션 시장선 엇갈린 베팅",
     "link": "",
     "priority": 4
@@ -2797,6 +2790,13 @@
     "source": "[업황실적·긴급호재] 매경속보",
     "headline": "매경이 전하는 세상의 지식 (매-세-지, 12월 18일)",
     "link": "https://www.mk.co.kr/news/society/12237033",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-18 07:15:44",
+    "source": "[업황실적·긴급호재] 매일경제 마켓",
+    "headline": "마이크론 매출 366%↑ 역대 최대…\"내년 HBM 완판\"",
+    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1sUzZiZ2lkdjl6SnNVX2llQU9XNkxkTTctYmlEYllncUg2Z0drNWRwczZpNFFkZW0xTFR6WWp1S3NVV2FiSGQ1UEQyX2FkNVRzOEE?oc=5",
     "priority": 5
   }
 ]
