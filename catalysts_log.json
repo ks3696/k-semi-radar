@@ -2,13 +2,6 @@
   {
     "time_kst": "2026-12-11 17:47:28",
     "source": "[인포스탁]",
-    "headline": "* 셀트리온 실적 개선 순풍…단기차입 쏠림은 '아킬레스건'",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-11 17:47:28",
-    "source": "[인포스탁]",
     "headline": "* 80달러대 유가에도 전망은 '예의주시'…항공업계도 \"대비 계속\"",
     "link": "",
     "priority": 4
@@ -2797,6 +2790,13 @@
     "source": "[업황실적·핵심팩트] 연합마켓",
     "headline": "엔비디아, 해외 클라우드 '수익공유' 조건 제시…시간당 5달러",
     "link": "https://www.yna.co.kr/view/AKR20261218017900091",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-18 07:55:51",
+    "source": "[매크로규제·긴급악재] Bloomberg.com",
+    "headline": "미국 당국이 엔비디아에 대한 제재 및 최고경영자 관련 조사 가능성을 시사하여 규제 리스크가 부각되었습니다.",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNUxBUW05M2hmbHlrSldDdUxYZHg5OXg4N1RoUVdPci1MQjRmWGZIaTV5V1dDMmNTdmRCSnpVYmstWnZLQW8yWkJfbWhGTFZoSDZGWl94V3VjZ0IxdGdlVjBZN3ozLUJUS0FYNW14cDdYbEVwTGNkWFhHRU91dThsNklxdnF5bzJGSnpoOElSeVhjSEJZZ3BXYmlzWHViSVJFWkpEODVRUGVWSHNfRko1Uzdn?oc=5",
     "priority": 5
   }
 ]
