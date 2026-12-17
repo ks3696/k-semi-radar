@@ -2,13 +2,6 @@
   {
     "time_kst": "2026-12-11 07:20:41",
     "source": "[인포스탁]",
-    "headline": "KOSPI 종합",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-11 07:20:41",
-    "source": "[인포스탁]",
     "headline": "KOSDAQ 종합",
     "link": "",
     "priority": 4
@@ -2797,6 +2790,13 @@
     "source": "[업황실적·핵심팩트] 조선비즈",
     "headline": "퍼플렉시티, 엔비디아 투자에 기업가치 47조원 평가",
     "link": "https://biz.chosun.com/it-science/ict/2026/12/17/ISYBEZP6EBC4BIJF6RZAGKKUUY/",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-17 16:01:16",
+    "source": "[업황실적·긴급호재] 조선비즈",
+    "headline": "삼성전자, 日 KDDI에 AI-RAN 공급… 일본 전역에 차세대 기지국 배치",
+    "link": "https://biz.chosun.com/it-science/ict/2026/12/17/UCYO65TY7NDW5JTDV4UIYT4XAQ/",
     "priority": 5
   }
 ]
