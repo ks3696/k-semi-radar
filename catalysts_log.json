@@ -2,13 +2,6 @@
   {
     "time_kst": "2026-12-11 07:20:41",
     "source": "[인포스탁]",
-    "headline": "* 트럼프 \"연준 금리 정책 미쳤다…증시 1천500포인트 끌어내려\"",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-11 07:20:41",
-    "source": "[인포스탁]",
     "headline": "* 美 CPI 발표 후 페드워치서 내년 1월 25bp 인상 확률 80% 돌파",
     "link": "",
     "priority": 4
@@ -2797,6 +2790,13 @@
     "source": "[업황실적·긴급호재] 한국경제",
     "headline": "삼성, 텍사스에 AI칩 요새 구축…'초격차 턴키'로 TSMC 추격",
     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1LQkVCV3RlOWlSdzFQS21zUkxlZkZFR0lYcHFtQ3FhcktUdmo1Y1ZEVkhMTzB0N0p0c1NFUTQ4elZiT0xIenN6Wkp6OHBVYXVRWjByYjJBNjM4UQ?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-17 18:20:30",
+    "source": "[글로벌급변] 마이크론",
+    "headline": "마이크론 (MU) 전일대비 +3.21% (현재 827.50 / 기준 801.79)",
+    "link": "https://finance.yahoo.com/quote/MU",
     "priority": 5
   }
 ]
