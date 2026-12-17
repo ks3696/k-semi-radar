@@ -2,13 +2,6 @@
   {
     "time_kst": "2026-12-11 07:20:41",
     "source": "[인포스탁]",
-    "headline": "MSCI KOREA ETF (EWY)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-11 07:20:41",
-    "source": "[인포스탁]",
     "headline": "일본 NIKKEI 225",
     "link": "",
     "priority": 4
@@ -2797,6 +2790,13 @@
     "source": "[업황실적·핵심팩트] 한국경제",
     "headline": "[단독]곽노정, \"D램, 낸드 현물가 빠져도 우리 계약가격 낮아진 건 아냐\"",
     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1yM0dULXlQVmRRZHRoaEpGdk9NNVJ1R1QwSEVqZ0FIdkNIMDZOUzlZeEhTNmRMeENnXzhGQU9lN0NWam1LazdVSjB2N3kzWkhiclBzR3R5OXZ1dw?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-17 16:50:44",
+    "source": "[업황실적·긴급호재] 연합마켓",
+    "headline": "SK하이닉스, 20조원 규모 2차 자사주 매입 완료",
+    "link": "https://www.yna.co.kr/view/AKR20261217158400003",
     "priority": 5
   }
 ]
