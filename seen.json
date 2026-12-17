@@ -1,15 +1,4 @@
 [
-  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261216000763&docno=",
-  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261216000797&docno=",
-  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261216000796&docno=",
-  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261216000795&docno=",
-  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261216000792&docno=",
-  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261216000784&docno=",
-  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261216000783&docno=",
-  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261216000781&docno=",
-  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261216000780&docno=",
-  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261216000733&docno=",
-  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261216000705&docno=",
   "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261216000778&docno=",
   "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261216000725&docno=",
   "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261216000777&docno=",
@@ -5498,5 +5487,16 @@
   "US63:Treasuries Extend Slide as Stock Rebound Saps Haven Demand",
   "KR63:‘활동비 부당지급’ 前 선관위 사무총장…14시간반 피의자 조사",
   "KR63:마이크론, 분기 영업익 70조9600억원 ‘사상 최대’… 영업이익률 82.9%",
-  "KR63:マイクロン、四半期業績が過去最高　AI向け需要拡大"
+  "KR63:マイクロン、四半期業績が過去最高　AI向け需要拡大",
+  "GLB_VEL:20261218:MU:1997271",
+  "KR63:美 상무장관 청문회 안도감…엔비디아 12% 가까이 폭등",
+  "KR63:700억달러 기대했는데…마이크론, 깜짝 실적에도 주가는 하락",
+  "KR63:코퍼스홀딩스, 1분기 흑자전환 성공…성능 화학 부문 고성장 견인",
+  "KR63:가덕신공항 관계기관 협력체계 개편…내년 본공사 착공 준비",
+  "KR63:‘억지 탄핵’ 역풍 맞은 민주당, 퇴로 딱 하나 있다",
+  "KR63:“무슨 취임식이냐” 친정도 싸늘…한준호 14분 취임식 비화 [현장에서]",
+  "KR63:李대통령 한-페루 FTA 성과 바탕 교역확대…방산 지속협력",
+  "KR63:\"배당 못한 53조 풀린다\"…현대해상 15% 뛰자 개미 '방긋' [종목+]",
+  "KR63:외국인, 11월 K주식 20조 던졌다…석 달째 '팔자'",
+  "KR63:\"1억 굴리려다 1600만원 증발\"…석 달 새 비명 터졌다"
 ]

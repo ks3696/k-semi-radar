@@ -2,13 +2,6 @@
   {
     "time_kst": "2026-12-11 17:47:28",
     "source": "[인포스탁]",
-    "headline": "* 데이터센터 제동 우려 현실화…美텍사스, 18개 사업 연기",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-11 17:47:28",
-    "source": "[인포스탁]",
     "headline": "* 골드만삭스, 타깃 '매도' 하향…\"비용·경쟁 압박 커져\"",
     "link": "",
     "priority": 4
@@ -2796,6 +2789,13 @@
     "time_kst": "2026-12-18 06:40:31",
     "source": "[글로벌급변] 마이크론",
     "headline": "마이크론 (MU) 전일대비 -5.84% (현재 809.61 / 기준 859.81)",
+    "link": "https://finance.yahoo.com/quote/MU",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-18 06:45:34",
+    "source": "[글로벌 순간투매] 마이크론",
+    "headline": "마이크론 (MU) 10분 내 -6.45% 수직급락 (859.81 → 804.39)",
     "link": "https://finance.yahoo.com/quote/MU",
     "priority": 5
   }
