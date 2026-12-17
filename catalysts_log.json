@@ -2,13 +2,6 @@
   {
     "time_kst": "2026-12-11 07:20:41",
     "source": "[인포스탁]",
-    "headline": "KOSDAQ 종합",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-11 07:20:41",
-    "source": "[인포스탁]",
     "headline": "KOSPI200",
     "link": "",
     "priority": 4
@@ -2797,6 +2790,13 @@
     "source": "[업황실적·긴급호재] 조선비즈",
     "headline": "삼성전자, 日 KDDI에 AI-RAN 공급… 일본 전역에 차세대 기지국 배치",
     "link": "https://biz.chosun.com/it-science/ict/2026/12/17/UCYO65TY7NDW5JTDV4UIYT4XAQ/",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-17 16:15:37",
+    "source": "[업황실적·긴급악재] WSJ",
+    "headline": "월스트리트저널에 따르면 삼성전자가 부진한 사업 부서 임원들의 임금을 동결하며 실적 부진 대응에 나섰습니다.",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUWt5ZlZJU0FoU0NCOTlGZGdOaG13QUMwZnFiVjRCbEdQX0NoX0pFYnJGeF91aTJRU1JUNWZWQUEyVUI5N1V0SGVQd3RKUWtEUFQ4ZUVqczJMcDN3bWoya2VyYmcxYVZLOW9hdGFHY0VMUHY5N0NzcGFGSWRVRlZmWTNWSFZmZXE4ekVyejRqR0VPUnBSTHB6ZVNlZ0xaaXhuaHc?oc=5",
     "priority": 5
   }
 ]
