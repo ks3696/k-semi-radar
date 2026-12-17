@@ -2,13 +2,6 @@
   {
     "time_kst": "2026-12-10 21:41:38",
     "source": "[인포스탁]",
-    "headline": "* 피치 \"AI 부채 급증으로 금융 전염 위험 커져\" 경고",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-10 21:41:38",
-    "source": "[인포스탁]",
     "headline": "* 브로드컴 AI 매출 245%↑…웨이퍼·메모리 선급금 지급",
     "link": "",
     "priority": 4
@@ -2797,6 +2790,13 @@
     "source": "[업황실적·긴급호재] Chosunbiz",
     "headline": "DS證 “삼성전자, 우선주 활용해 최대 20조원 자사주 매입·소각 가능…목표가 53만원”",
     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRUtNa2VPS2gzNXJjNkczYVBvdHcta25rVldFWnBtcTVLNEVGaUxVWjRkQVlKMjBZcHgtU0hCUkJOaGw2MkRvekNNYXBCUTBSVU5JRVVZRHoweXgyVFBUVFZaWU13bnZUb0hTVndLQTVvVFNFc1RuMXBkcmd3cTRjcGhmMEwtM1Rm0gGcAUFVX3lxTE1sM1NnZlMycEJyNnRiUVA3elI4emhaNmZaOGZGcmRQVThyV3BLR3RnR2FzUzVpeXZTbGFHTlNQNnJES1lJYWM5SWhMRTMzdEFWLWI1TC00Sk9Zb3B0OV9lYjBueG1RZmlTaTJVYjNqd2stbU1USGwxcDBuYzhYUHV6dFB2OWJvUDRsYVpfTzlERkd4aW1YcWlva2t0Sg?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-17 09:15:35",
+    "source": "[장중고점붕괴] 코스피",
+    "headline": "코스피 당일고점 대비 -1.28% 이탈 (현재 5,125.77 / 장중고점 5,192.30 / 전일대비 +1.71%)",
+    "link": "https://m.stock.naver.com/domestic/index/KOSPI/total",
     "priority": 5
   }
 ]
