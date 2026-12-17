@@ -1,9 +1,4 @@
 [
-  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261216000811&docno=",
-  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261216000809&docno=",
-  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261216000757&docno=",
-  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261216000822&docno=",
-  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261216000782&docno=",
   "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261216000821&docno=",
   "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261216000810&docno=",
   "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261216000817&docno=",
@@ -5498,5 +5493,10 @@
   "KR63:하루 문 열면 114억원어치 판다…국내 최초 ‘연매출 4조’ 찍은 백화점",
   "KR63:러트닉 \"앨리스 황 곧 기소…'상무부 책임' 베선트 주장 틀려\"",
   "KR63:米マイクロン、四半期最高益　AI向けメモリー需要拡大",
-  "KR63:水を飲むと渇きが消える仕組み解明　喉から脳に信号"
+  "KR63:水を飲むと渇きが消える仕組み解明　喉から脳に信号",
+  "GLB_PEAKDN:20261218:NVDA:1",
+  "US63:Micron warns of demand pressures even as it forecasts revenue above estimates",
+  "KR63:뉴욕증시, AI 반도체주 급등에 이틀째 랠리…나스닥 4.1%↑(종합)",
+  "KR63:韓国で広がるコスパ消費　低価格小売りやビュッフェ好調",
+  "KR63:マイクロン、四半期営業益最高　AI向けメモリー需要拡大"
 ]

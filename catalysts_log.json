@@ -2,20 +2,6 @@
   {
     "time_kst": "2026-12-11 17:47:28",
     "source": "[인포스탁]",
-    "headline": "* 골드만삭스, 타깃 '매도' 하향…\"비용·경쟁 압박 커져\"",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-11 17:47:28",
-    "source": "[인포스탁]",
-    "headline": "* 브로드컴, BofA 목표가 하향에 오름폭 줄여…2%↑",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-11 17:47:28",
-    "source": "[인포스탁]",
     "headline": "* 앤트로픽, 업무 먼저 챙기는 AI ‘클로드 듀엣’ 출시",
     "link": "",
     "priority": 4
@@ -2797,6 +2783,20 @@
     "source": "[글로벌 순간투매] 마이크론",
     "headline": "마이크론 (MU) 10분 내 -6.45% 수직급락 (859.81 → 804.39)",
     "link": "https://finance.yahoo.com/quote/MU",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-18 07:00:46",
+    "source": "[선물·피어 고점이탈] 엔비디아",
+    "headline": "엔비디아 최근고점 대비 -2.57% 급락 (현재 135.12 / 고점 138.69)",
+    "link": "https://finance.yahoo.com/quote/NVDA",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-18 07:00:56",
+    "source": "[업황실적·핵심팩트] Reuters",
+    "headline": "마이크론이 예상을 웃도는 매출을 전망했음에도 수요 압박을 경고하며 업황 불확실성을 시사했습니다.",
+    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOQjBfSTVZaGxKWTVNczluN0ZIQ09xUFNNRXlsY2JUTVFPV21PTjd3dENJaWk1X3A5UC1jMjhnTDhERENQMzVoekVrbFlwUFM2ZUhMSXJxVENLcWdUbS1rSUIyMzc2aGExTHRxOWVfSXFWUzVHbTEyNzliLS04cC1TMmRZUnoyZ05DZ0ZDcUU4Y1B1TE1KSjN6djdDd1RBaHZRdWhac0ZqTDQ2a3RSa3lzckJjdHFLcG9DbVlwdTk3VS1FdmdWdEFXbTlOQ3g5M3d2?oc=5",
     "priority": 5
   }
 ]
