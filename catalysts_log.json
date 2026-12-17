@@ -2,20 +2,6 @@
   {
     "time_kst": "2026-12-10 21:41:38",
     "source": "[인포스탁]",
-    "headline": "* 네비우스, 캐너코드 목표가 190달러 제시에 급등",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-10 21:41:38",
-    "source": "[인포스탁]",
-    "headline": "* 도이체방크 \"양자보안 선제 주자 래티스 세미컨덕터 매수\"…목표가 150달러",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-10 21:41:38",
-    "source": "[인포스탁]",
     "headline": "* 美상원 차기 은행위원장, AI 기업에 '초강력 규제' 예고",
     "link": "",
     "priority": 4
@@ -2797,6 +2783,20 @@
     "source": "[글로벌 순간투매] 소프트뱅크(OpenAI풍향)",
     "headline": "소프트뱅크(OpenAI풍향) (9984.T) 10분 내 -2.33% 수직급락 (3,986.00 → 3,893.00)",
     "link": "https://finance.yahoo.com/quote/9984.T",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-17 09:30:41",
+    "source": "[글로벌 순간투매] 소프트뱅크(OpenAI풍향)",
+    "headline": "소프트뱅크(OpenAI풍향) (9984.T) 10분 내 -2.28% 수직급락 (3,986.00 → 3,895.00)",
+    "link": "https://finance.yahoo.com/quote/9984.T",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-17 09:30:48",
+    "source": "[업황실적·핵심팩트] Bloomberg",
+    "headline": "스페이스X가 브로드컴과 자체 AI 칩 개발을 추진 중이며, 이는 AI 반도체 생태계의 다변화 및 팹리스 경쟁 심화를 시사합니다.",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcWh0X0Q3elctOHBqemlmeEczSG1DTXV3ZU9zb0dJaUY3eTBacndPRDlGanhrVU5pdDVKZ0hVeGZ0ZnhXc1dPRXEtSXhWaU1lUlFKek9OMWotYkF0ZTk1V2pfaHYwcnpiNFhhMVhKenpjMGlDWlZQcU9ZczE0N3Yya2dicGxOektVM0gtWEVKLUNfN01kMXBMUTVJVjBhYjQ3N0d5OGtFQkEzdUZNNnEydkR4czczdTRsM05v?oc=5",
     "priority": 5
   }
 ]
