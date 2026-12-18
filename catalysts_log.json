@@ -2,13 +2,6 @@
   {
     "time_kst": "2026-12-11 17:47:28",
     "source": "[인포스탁]",
-    "headline": "* IBK증권, LS에코에너지 목표가↓…\"내년 고성장세 지속 전망\"",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-11 17:47:28",
-    "source": "[인포스탁]",
     "headline": "* \"달바글로벌, 목표가 20만…저점매수 유효\"-하나",
     "link": "",
     "priority": 4
@@ -2797,6 +2790,13 @@
     "source": "[매크로규제·긴급악재] 연합국제",
     "headline": "로비비 8배 늘리고 관료 퇴출 압박…엔비디아의 수출통제 허물기",
     "link": "https://www.yna.co.kr/view/AKR20261218026100072",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-18 09:06:21",
+    "source": "[장중고점붕괴] SK하이닉스",
+    "headline": "SK하이닉스 당일고점 대비 -2.52% 이탈 (현재 1,199,000 / 장중고점 1,230,000 / 전일대비 -2.04%)",
+    "link": "https://m.stock.naver.com/domestic/stock/000660/total",
     "priority": 5
   }
 ]
