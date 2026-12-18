@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-11 20:05:29",
-    "source": "[AI수요충격·긴급악재] WSJ",
-    "headline": "오픈AI와 앤트로픽이 저렴한 중국산 모델로의 대규모 전환 위협에 직면하며 AI 생태계 수요 불확실성이 커졌습니다.",
-    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOeTEwa3lkUzBWcGNJaXRiNmJERzJuU0FWZkNMQTIwZnFYaTBMVEIyeW9GeGhXMWxlM1FuaTF0bThDVE5vSnhBU1lxeVVVN1dsUHNTWWVwY2dpZjM2aEprLTFkQ0JhRnF4RGN2NDdYNVd1d1g3cGU5eUxvaTRNNG1DU0lJeGM4bTg?oc=5",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-11 20:10:34",
     "source": "[KIND 반도체공시]",
     "headline": "[유]한미반도체 공매도 과열종목 지정(공매도 거래 금지 적용) (터치 시 원문)",
@@ -2797,6 +2790,13 @@
     "source": "[AI수요충격·긴급호재] 한국경제",
     "headline": "현대차그룹, 새만금 AI 데이터센터에 10조 투입…내년 3월 첫 삽",
     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFByeUJxWm9TSjJ0MS0wQ0lKY095TjZsbWVVTDJldUFhd25QbmVQMVQ3bGdVZWdCS3VMUXUtOVZuN1NrNEpNSW1MelNaZ29mYXl2dWR1WXo3Z2dzQQ?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-18 11:01:06",
+    "source": "[AI수요충격·긴급호재] 연합마켓",
+    "headline": "221조원 오라클 데이터센터 프로젝트에 중대 이정표",
+    "link": "https://www.yna.co.kr/view/AKR20261218069900009",
     "priority": 5
   }
 ]
