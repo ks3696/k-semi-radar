@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-14 06:20:35",
-    "source": "[AI수요충격·긴급악재] WSJ",
-    "headline": "WSJ이 2027년 AI 전력 및 인프라 부문의 심각한 위기 도래를 경고하며 AI 생태계 수요 불확실성을 높였습니다.",
-    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQWGx0RW5NYUhMQU00Y0tLYWNjVW1ZdXIwSGNTLTRob0FVZDRTZ0VBbDB6Z2NnTWpqVFN4U1l3WjA3WDVUekZMU3c1TXNIc1dCZkRJQURBSGZUS3owMFFsU2VELW45WG9pSjdHR19ta21xN1h6NnJkNWxVT3Q0Y0VoMVF3?oc=5",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-14 07:05:32",
     "source": "[업황실적·긴급호재] WSJ",
     "headline": "삼성전자가 AI 인프라 확장을 위해 모덱서스를 145억 달러에 인수하며 대규모 투자와 신사업 성장에 대한 기대감이 부각되었습니다.",
@@ -2797,6 +2790,13 @@
     "source": "[업황실적·핵심팩트] Bloomberg",
     "headline": "메이저 장기 투자사인 베일리 기포드가 앤스로픽 지분을 확대하고 엔비디아 강세 전망을 유지하여 AI 펀더멘털 신뢰를 지지했습니다.",
     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaVVjS0s5a3o5cVpSZzhTbjJxU1FCUmdDVGZHQU4tdkpXcGt4c0tIWUZ5UVo1OTB4N0RCMHc1VlRxUlJjb3g4TjByRzFYeVd1c1VkcGFwNk0tMFlCY0F4em1PN2c0VFNwanVBRjFTTlZqbjhxbThpek9VUkpOSE13NnA0VS1UUGhBNFFyN3lHeGFqV2pmNDdSaWJtVDR0V1BlOEN0LVBEbVg4bDR4RGxjNHJvOA?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-18 11:31:06",
+    "source": "[매크로규제·긴급악재] WSJ",
+    "headline": "러트닉 장관이 상원 청문회에서 엔비디아의 대중국 칩 수출과 관련해 강경한 입장을 고수하며 규제 리스크가 부각되었습니다.",
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUFJpdGYyY0lpLTliSWtLUjJOOWdrRGpoM2VmSXBSZFBYX09FZzlLMllYazI5VURZdENyX2NJSHhFOG91bXI3R2h6WC1PRzVwaWMwNzZqQWV2WlBqdFNxaHpwbkFyZnNIWElPSUg2THZ3azE3SXFzS3NwbzZPcWVEaTFKMWJzTEZRNE04OThJSlN2eXl0Mlc0RkpQbGZpOEUyN1ljQVRVZk9KYTRTMDdnb01YR0hBNEpMNGUzWDY5bkxMZGs?oc=5",
     "priority": 5
   }
 ]
