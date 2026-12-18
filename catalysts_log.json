@@ -2,13 +2,6 @@
   {
     "time_kst": "2026-12-14 07:47:44",
     "source": "[인포스탁]",
-    "headline": "· 엠디에스코리아 공모청약",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-14 07:47:44",
-    "source": "[인포스탁]",
     "headline": "· 오리엔트정공 변경상장(주식병합)",
     "link": "",
     "priority": 4
@@ -2797,6 +2790,13 @@
     "source": "[장중고점붕괴] 삼성전자",
     "headline": "삼성전자 당일고점 대비 -2.54% 이탈 (현재 176,300 / 장중고점 180,900 / 전일대비 -1.51%)",
     "link": "https://m.stock.naver.com/domestic/stock/005930/total",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-18 15:25:38",
+    "source": "[업황실적·핵심팩트] Reuters",
+    "headline": "화웨이가 2027년 AI 칩 200만 개 이상 생산을 목표로 하고 있으나, 메모리 부족 현상이 주요 걸림돌로 지목되었습니다.",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTWN3cXYxRFlmMnFaQ3JQRWRqYldjbEZJdjdGUi1pOGpxai1qMmQ2Mngya3JVbG4wY25JVnl5ZFlxYkRvRjVJeWtJSW96MGktX1RFRUhSbkdoLXR6TW9TOENiMXlnWHlONUVYZXFwQUhTWl9HZXBibEZhbm1ZM1dCdF82VC1GQVdMUGdUQ3NNRkhOb3lHNlplZjRfRmlkbk1td0tNUlBwUkdjTzBfb1V3bE5BQmVSSkI3S2hGSHQ5VQ?oc=5",
     "priority": 5
   }
 ]
