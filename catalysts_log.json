@@ -2,13 +2,6 @@
   {
     "time_kst": "2026-12-14 07:47:44",
     "source": "[인포스탁]",
-    "headline": "· 오름테라퓨틱 추가상장(주식매수선택권행사)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-14 07:47:44",
-    "source": "[인포스탁]",
     "headline": "· 아스트 추가상장(CB전환)",
     "link": "",
     "priority": 4
@@ -2797,6 +2790,13 @@
     "source": "[업황실적·긴급호재] 한국경제",
     "headline": "마이크론, 분기 영업익 역대 최대…\"2028년까지 메모리 공급부족\"",
     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE55NjN6NkZFbGtyUkh2U2tCUHhsS21YeVg3UnVPeHltakxCRVZIcFBRWTdNb05TU0JsTi01S2dnV3V1X0ZRSDdKbzhJWTVvV0JiVkh4TWwwaERTQQ?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-18 18:00:57",
+    "source": "[AI수요충격·긴급악재] 한국경제",
+    "headline": "\"엔비디아 칩 너무 비싸\"…빅테크, 자체 가성비칩 쏟아낸다",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4teHdEdExTb1RadjRyYWdkc0ZTUUtsMmF3dDBhQ0FJOU9fX0RjZUlQbU0zNnhTMktNWmZsaWtaUVhtZ0MzMHNSNU11S0pwbm9LTlhZdWJoVWI4dw?oc=5",
     "priority": 5
   }
 ]
