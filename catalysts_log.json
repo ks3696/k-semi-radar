@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-11 17:56:21",
-    "source": "[AI수요충격·긴급악재] Reuters",
-    "headline": "글로벌 증시가 AI 자금조달 우려로 하락세를 보이며 반도체 투자 심리에 악영향을 미치고 있습니다.",
-    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE15dE56NEt0ZENsY081YmJuaHhqdUlzQTFXaEg4Wmt6NWZOYzlSNklWWDM0NHVsblpsanp1aDNibDNUdnZDWFhDRmtyeDI0a21tdE9wc1lnZ3d3NTc5X25WckxmSnFxVUs4U1VwZ2dGblktWGZ2cFpyVktoTQ?oc=5",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-11 17:56:23",
     "source": "[AI수요충격·긴급악재] 매일경제",
     "headline": "美 금리 인상에 AI 회사채도 ‘흔들’…데이터센터 투자 비상",
@@ -2797,6 +2790,13 @@
     "source": "[AI수요충격·긴급악재] 연합국제",
     "headline": "\"中 빅테크, 삼성·SK 메모리 장기계약 물량 축소 추진\"",
     "link": "https://www.yna.co.kr/view/AKR20261218040800009",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-18 09:35:37",
+    "source": "[업황실적·긴급악재] Reuters",
+    "headline": "마이크론이 대중국 수출 통제와 중국 시장 수요 약세로 인한 칩 수요 압박을 공식 경고했습니다.",
+    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOQjBfSTVZaGxKWTVNczluN0ZIQ09xUFNNRXlsY2JUTVFPV21PTjd3dENJaWk1X3A5UC1jMjhnTDhERENQMzVoekVrbFlwUFM2ZUhMSXJxVENLcWdUbS1rSUIyMzc2aGExTHRxOWVfSXFWUzVHbTEyNzliLS04cC1TMmRZUnoyZ05DZ0ZDcUU4Y1B1TE1KSjN6djdDd1RBaHZRdWhac0ZqTDQ2a3RSa3lzckJjdHFLcG9DbVlwdTk3VS1FdmdWdEFXbTlOQ3g5M3d2?oc=5",
     "priority": 5
   }
 ]
