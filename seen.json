@@ -1,14 +1,4 @@
 [
-  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261216001868&docno=",
-  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261216001828&docno=",
-  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261216001843&docno=",
-  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261216001890&docno=",
-  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261216001856&docno=",
-  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261216001887&docno=",
-  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261216001831&docno=",
-  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261216001854&docno=",
-  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261216001849&docno=",
-  "US63:The Battle of New York",
   "KR63:\"차는 두고 세차장 가라\"…출시 첫날부터 박제된 '모두의 AI' 황당 답변 [이슈+]",
   "KR63:다비오, 코스닥 신규 상장…18일 거래 개시",
   "KR63:증권사 유동성 규제 강화…중소형사 포함 49곳 전체 적용",
@@ -5498,5 +5488,15 @@
   "KR63:\"3살 때 교회 어린이집서 성학대 당해” 눈물의 충격 고백 팀버레이크...모친 자책 [Oh!llywood]",
   "KR63:'남희석 딸' 하령 양, 서울대·이대 모두 합격…치과의사 母와 동문될까",
   "KR63:서울 전역·경기 12곳 ‘토허구역’ 내년 6월까지 6개월 연장",
-  "KRX_PEAKDN:20261218:005930:1"
+  "KRX_PEAKDN:20261218:005930:1",
+  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261218000459&docno=",
+  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261218000489&docno=",
+  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261218000488&docno=",
+  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261218000487&docno=",
+  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261218000485&docno=",
+  "KR63:전력기기/풍력 (Positive)",
+  "KR63:대동, 법원에 회생절차 개시 신청…\"일부 기업과 M&A 논의 중\"(종합)",
+  "KR63:대동, 법원에 회생절차 개시 신청…조만간 대표자 심문 전망(종합)",
+  "KR63:동일생활권 청주시·증평군 \"관광·먹거리·교통 등 협력하자\"",
+  "KR63:'뉴욕 중국계 폭행살해' 15세 흑인소녀 석방…불구속 재판"
 ]
