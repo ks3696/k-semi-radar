@@ -2,13 +2,6 @@
   {
     "time_kst": "2026-12-14 07:47:44",
     "source": "[인포스탁]",
-    "headline": "· 美) 오라클 실적발표(현지시간)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-14 07:47:44",
-    "source": "[인포스탁]",
     "headline": "· 日) 10월 산업생산(수정치)",
     "link": "",
     "priority": 4
@@ -2797,6 +2790,13 @@
     "source": "[업황실적·핵심팩트] 연합산업",
     "headline": "엔비디아, 삼성전기 세종 신공장 찾아 기판 샘플 투입식",
     "link": "https://www.yna.co.kr/view/AKR20261218162300003",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-18 19:05:36",
+    "source": "[AI수요충격·긴급호재] 매일경제 마켓",
+    "headline": "현대차그룹, 새만금 AI 데이터센터 10조 투자",
+    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1WcllVV09WdV8yVEZCbWVmX0pFTFcwOUl6SlhWYnF0OGFsdDZncXIzRFJqc3ZNSGRzMmdvZ0FzWG9zYXVUMF83UHJLWjhzM0lLN2c?oc=5",
     "priority": 5
   }
 ]
