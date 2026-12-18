@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-11 17:56:20",
-    "source": "[업황실적·긴급호재] WSJ",
-    "headline": "브로드컴이 AI 수요 급증에 힘입어 200억 달러 규모의 자사주 매입을 승인하며 실적 호조를 입증했습니다.",
-    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdDhYX0JsYWdSVUkxNVRpM3huZHNoc21tc1BDLW5jRGlSdl9rSmxNOGJUMDZlM0tSeDBIUW90ajJROUswdW9zdjh5Wk1YMW1ERWt0RFBBVnhQY1dLb2dyVjk0Sk5WeEFFcUFtWElqUm9KSkFBR3M0V3IzWWNmdVFGYXVqS3NVYjM0U3BUSWFqUHI0Rjlpc3FsaEJzQzVuZnhoSTlmWFpROThjY0JjeDVGSTZpOWlmQ2N5Qk8wVF9n?oc=5",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-11 17:56:21",
     "source": "[AI수요충격·긴급악재] Reuters",
     "headline": "글로벌 증시가 AI 자금조달 우려로 하락세를 보이며 반도체 투자 심리에 악영향을 미치고 있습니다.",
@@ -2797,6 +2790,13 @@
     "source": "[매크로규제·긴급악재] Chosunbiz",
     "headline": "“中, 한국 거쳐 엔비디아 칩 밀반입”… 美 동남아 단속 풍선효과",
     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZ3pBOVpvQ2ZhT3AwQ1hSWmVRMTRCSnoyZ0NkcW9GOWk2XzN4SHpQUkFwQmktbjFOZVpMbV9rVDBCWnVkNVh5X2w2N0s4OE93bWthdTVnclNlaExhMG5aOU1jSXZDcGNsUzluVDVYNHY3Y0RNT09id0pFbTY2cS1DcWtfbWh3VFF2T0xHaE9rc0luZDJacXAxcFVDZWY4UdIBsgFBVV95cUxPeTc1Ui1HSm5NZGdlejdBZzE2TnNMelUxdGhIYnNkRVAxWGhjY0FRcl91Z2lzZl9DWklCMkUzdHhlRVVCeXQ2SElEVUx2cGFwSXBCSEVMaGJYNlZqa29jLWEyZmZ2czJYb1lfcUtWRkdqem1xQnJxQU9qOUVfb3NhVDRxY3cxajNKbXpOYWJNVkdnVC1rejhRdEJYWDRZeGJ5R2xmNnBwUnJ4NVVuM3pSbkF3?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-18 09:31:39",
+    "source": "[AI수요충격·긴급악재] 연합국제",
+    "headline": "\"中 빅테크, 삼성·SK 메모리 장기계약 물량 축소 추진\"",
+    "link": "https://www.yna.co.kr/view/AKR20261218040800009",
     "priority": 5
   }
 ]
