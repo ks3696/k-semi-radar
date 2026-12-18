@@ -2,13 +2,6 @@
   {
     "time_kst": "2026-12-14 07:47:44",
     "source": "[인포스탁]",
-    "headline": "· 아스트 추가상장(CB전환)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-14 07:47:44",
-    "source": "[인포스탁]",
     "headline": "· 그리드위즈 보호예수 해제",
     "link": "",
     "priority": 4
@@ -2797,6 +2790,13 @@
     "source": "[AI수요충격·긴급악재] 한국경제",
     "headline": "\"엔비디아 칩 너무 비싸\"…빅테크, 자체 가성비칩 쏟아낸다",
     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4teHdEdExTb1RadjRyYWdkc0ZTUUtsMmF3dDBhQ0FJOU9fX0RjZUlQbU0zNnhTMktNWmZsaWtaUVhtZ0MzMHNSNU11S0pwbm9LTlhZdWJoVWI4dw?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-18 18:10:42",
+    "source": "[매크로규제·긴급악재] Bloomberg",
+    "headline": "일본은행(BOJ)이 1995년 이후 최고 수준으로 금리를 인상하고 추가 인상을 시사해 글로벌 금융시장 변동성이 확대되었습니다.",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSDd1MEducnAwdXZYVHRYQ2JQUkkwRE1ES1FOQjlMX0l5SlNwRTk1RThuM0NlQVdtSjJQdU5fR3k1YkdhSzNGNlV0OWpSNnBsQ0MwN1dJMmxvU3VxMFdUcjVVTFpSVklJdlRldERkTXoxUHRYRjB3R05QWWxUOW1kbU8zQ00yN3JJa3JFUGgzNXhPcm15MEhPdGJSdmFHZEl1RTF4RFUwNFJFQ0E?oc=5",
     "priority": 5
   }
 ]
