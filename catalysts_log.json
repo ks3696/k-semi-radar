@@ -1,19 +1,5 @@
 [
   {
-    "time_kst": "2026-12-11 17:56:23",
-    "source": "[AI수요충격·긴급악재] 매일경제",
-    "headline": "美 금리 인상에 AI 회사채도 ‘흔들’…데이터센터 투자 비상",
-    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5EUm91MGg1d2xlcU55RkFoVHhvS1J1cEhNTFJZZUJHanlicGZrZjh6RVBTOTNhWHdBdXFnUWtfTFZVVjZMSUpvSGVXUnBCWURwUmpZcg?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-11 17:56:33",
-    "source": "[AI수요충격·긴급악재] 매일경제",
-    "headline": "데이터센터 지을수록 빚더미 … AI생태계 '약한 고리' 끊어지나",
-    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBGZVQzNW16V1NyR1o3Wm90dzJkUHVFRUlkSlhZZk4wT0t0T1pfVklIaVVzLXZzeERuQVBraTdpZ2RTa0ZXRWZfV3gwekNHZw?oc=5",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-11 17:56:34",
     "source": "[업황실적·핵심팩트] 한국경제",
     "headline": "\"판매에서 임대로\" 엔비디아, 사업모델 바꾼다",
@@ -2797,6 +2783,20 @@
     "source": "[업황실적·긴급악재] Reuters",
     "headline": "마이크론이 대중국 수출 통제와 중국 시장 수요 약세로 인한 칩 수요 압박을 공식 경고했습니다.",
     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOQjBfSTVZaGxKWTVNczluN0ZIQ09xUFNNRXlsY2JUTVFPV21PTjd3dENJaWk1X3A5UC1jMjhnTDhERENQMzVoekVrbFlwUFM2ZUhMSXJxVENLcWdUbS1rSUIyMzc2aGExTHRxOWVfSXFWUzVHbTEyNzliLS04cC1TMmRZUnoyZ05DZ0ZDcUU4Y1B1TE1KSjN6djdDd1RBaHZRdWhac0ZqTDQ2a3RSa3lzckJjdHFLcG9DbVlwdTk3VS1FdmdWdEFXbTlOQ3g5M3d2?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-18 10:00:53",
+    "source": "[글로벌급변] 엔비디아",
+    "headline": "엔비디아 (NVDA) 전일대비 +9.54% (현재 135.04 / 기준 123.28)",
+    "link": "https://finance.yahoo.com/quote/NVDA",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-18 10:00:54",
+    "source": "[글로벌급변] 브로드컴",
+    "headline": "브로드컴 (AVGO) 전일대비 +6.47% (현재 384.00 / 기준 360.68)",
+    "link": "https://finance.yahoo.com/quote/AVGO",
     "priority": 5
   }
 ]
