@@ -2,13 +2,6 @@
   {
     "time_kst": "2026-12-14 07:47:44",
     "source": "[인포스탁]",
-    "headline": "인포스탁 모바일 주식 신문",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-14 07:47:44",
-    "source": "[인포스탁]",
     "headline": "2026. 12. 14 06:58 초판",
     "link": "",
     "priority": 4
@@ -2797,6 +2790,13 @@
     "source": "[매크로규제·긴급악재] Chosunbiz",
     "headline": "로이터 “中 기업, 엔비디아 AI 칩 밀반입 경로 한국까지 확대”",
     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQYm1wcFM2d2dvcmhMN1lvWXZmOWItb0hNMnVGYUFZMjg4dEJoZ3BEUFZDYjhicllZd2tHRi1WelNaemhsRUtpVlJnSkRSaXVKSEI3UzV0V1BpdFBsaVJzVUZFekVZMzYtcE51a0tVZ1NXUkZranlCU3hJZ3p5dFFxU3h30gGWAUFVX3lxTE9iM1V6ZGJMVU5zWS0yTHp0OUt6Wi14WnUwbjJiSlozblNrS3haVDJEenBxWGEwU3dhYXVRbjgtQ0h3aVFGNHMyZWMyOGlxQTJWam9zUGR3Q3dwaGowWVJabXBKMmVMM1hWVF9uSG5EM0I0cU1yampuWF9EXzdsam1raHdxTWxSSEVDMlFJaDlRcUYwaldZZw?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-18 11:50:37",
+    "source": "[업황실적·긴급악재] CNBC",
+    "headline": "마이크론이 호실적과 상향된 가이던스를 발표했음에도 주가 반응이 부진하며, 밸류에이션 부담과 AI 수요 피크아웃 우려가 확산되고 있습니다.",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUzFJLUxZTnBheUFmQTRZc0VSbHFNa1pfVEVGQklIb2JnSW8xZk9DcFZyS0EtZDU3WGNKX2EydFhUdHpIOFUzM2lTVWxhd0VIYVBtakRUVnp6ZF91dG02Nng4cEF6eHh2QkxMNXZQOV9aaFJVMU9Uamc1UGw2MXRDQ1VFSWZpdlktYm5WV2dhV3V5VE0?oc=5",
     "priority": 5
   }
 ]
