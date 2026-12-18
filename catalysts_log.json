@@ -1,13 +1,6 @@
 [
   {
     "time_kst": "2026-12-11 17:56:34",
-    "source": "[업황실적·핵심팩트] 한국경제",
-    "headline": "\"판매에서 임대로\" 엔비디아, 사업모델 바꾼다",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0xWEVDaWlVenZad0JFUFhmVloxNzJpb0xYak1Lek9JZ1gtVWpSMkhhallkdXEwOFJtX3M2OFd3aGRRZFhQUmFPUERaTm9sdHpUdE5tcTFtbV9UQQ?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-11 17:56:34",
     "source": "[Fed 통화정책]",
     "headline": "Federal Reserve issues FOMC statement",
     "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
@@ -2797,6 +2790,13 @@
     "source": "[글로벌급변] 브로드컴",
     "headline": "브로드컴 (AVGO) 전일대비 +6.47% (현재 384.00 / 기준 360.68)",
     "link": "https://finance.yahoo.com/quote/AVGO",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-18 10:05:42",
+    "source": "[업황실적·긴급호재] 매경속보",
+    "headline": "나스닥 4.14%↑…AI 투자 소식 잇따르자 산타랠리 ‘기대감’ [뉴욕증시]",
+    "link": "https://www.mk.co.kr/news/world/12237541",
     "priority": 5
   }
 ]
