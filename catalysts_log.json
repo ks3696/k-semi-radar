@@ -2,13 +2,6 @@
   {
     "time_kst": "2026-12-14 07:47:44",
     "source": "[인포스탁]",
-    "headline": "· 우리투자제1호스팩 신규 상장",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-14 07:47:44",
-    "source": "[인포스탁]",
     "headline": "· 백악관 청문회(현지시간)",
     "link": "",
     "priority": 4
@@ -2797,6 +2790,13 @@
     "source": "[Fed 통화정책]",
     "headline": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
     "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-18 14:30:56",
+    "source": "[매크로규제·긴급악재] 연합국제",
+    "headline": "대만 美대표부, '엔비디아 칩 대규모 中유입' 본국에 경고(종합)",
+    "link": "https://www.yna.co.kr/view/AKR20261218051751009",
     "priority": 5
   }
 ]
