@@ -2,20 +2,6 @@
   {
     "time_kst": "2026-12-14 07:47:44",
     "source": "[인포스탁]",
-    "headline": "· 프리티 변경상장(감자)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-14 07:47:44",
-    "source": "[인포스탁]",
-    "headline": "· 아시아나항공 거래정지(피흡수합병)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-14 07:47:44",
-    "source": "[인포스탁]",
     "headline": "· 슈피겐코리아 권리락(무상증자)",
     "link": "",
     "priority": 4
@@ -2797,6 +2783,20 @@
     "source": "[업황실적·긴급악재] 조선비즈",
     "headline": "서버용 D램 모듈 현물가 고점 대비 38% 하락… 고정거래가는 상승세",
     "link": "https://biz.chosun.com/it-science/ict/2026/12/18/HPBNSKXZFBFQFDUUONVJS23HXU/",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-18 16:15:35",
+    "source": "[DART 1급공시] 대덕전자",
+    "headline": "신규시설투자등 (터치 시 공시 원문)",
+    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800679",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-18 16:15:36",
+    "source": "[KIND 반도체공시]",
+    "headline": "[유]대덕전자 신규시설투자등 (터치 시 원문)",
+    "link": "http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261218000679&docno=",
     "priority": 5
   }
 ]
