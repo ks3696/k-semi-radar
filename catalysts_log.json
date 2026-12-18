@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-14 06:11:14",
-    "source": "[업황실적·긴급악재] 조선비즈",
-    "headline": "中国HBM量産説、性能や歩留まりに不透明さ",
-    "link": "https://biz.chosun.com/jp/jp-it/2026/12/14/XCMIXYPKVBFTTATDQV2RCIS5N4/",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-14 06:20:35",
     "source": "[AI수요충격·긴급악재] WSJ",
     "headline": "WSJ이 2027년 AI 전력 및 인프라 부문의 심각한 위기 도래를 경고하며 AI 생태계 수요 불확실성을 높였습니다.",
@@ -2797,6 +2790,13 @@
     "source": "[장중고점붕괴] SK하이닉스",
     "headline": "SK하이닉스 당일고점 대비 -4.10% 이탈 (현재 1,215,000 / 장중고점 1,267,000 / 전일대비 -0.74%)",
     "link": "https://m.stock.naver.com/domestic/stock/000660/total",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-18 11:25:35",
+    "source": "[업황실적·핵심팩트] Bloomberg",
+    "headline": "메이저 장기 투자사인 베일리 기포드가 앤스로픽 지분을 확대하고 엔비디아 강세 전망을 유지하여 AI 펀더멘털 신뢰를 지지했습니다.",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaVVjS0s5a3o5cVpSZzhTbjJxU1FCUmdDVGZHQU4tdkpXcGt4c0tIWUZ5UVo1OTB4N0RCMHc1VlRxUlJjb3g4TjByRzFYeVd1c1VkcGFwNk0tMFlCY0F4em1PN2c0VFNwanVBRjFTTlZqbjhxbThpek9VUkpOSE13NnA0VS1UUGhBNFFyN3lHeGFqV2pmNDdSaWJtVDR0V1BlOEN0LVBEbVg4bDR4RGxjNHJvOA?oc=5",
     "priority": 5
   }
 ]
