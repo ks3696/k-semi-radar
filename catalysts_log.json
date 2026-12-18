@@ -2,13 +2,6 @@
   {
     "time_kst": "2026-12-11 17:47:28",
     "source": "[인포스탁]",
-    "headline": "* SK증권 \"상속·증여세법 개정…지주회사 주주환원 확대 기대\"",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-11 17:47:28",
-    "source": "[인포스탁]",
     "headline": "* IBK증권, LS에코에너지 목표가↓…\"내년 고성장세 지속 전망\"",
     "link": "",
     "priority": 4
@@ -2797,6 +2790,13 @@
     "source": "[AI수요충격·긴급악재] 연합국제",
     "headline": "모건스탠리 \"AI 관련 채권 발행 2027년 정점\"",
     "link": "https://www.yna.co.kr/view/AKR20261218026900009",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-18 09:01:03",
+    "source": "[매크로규제·긴급악재] 연합국제",
+    "headline": "로비비 8배 늘리고 관료 퇴출 압박…엔비디아의 수출통제 허물기",
+    "link": "https://www.yna.co.kr/view/AKR20261218026100072",
     "priority": 5
   }
 ]
