@@ -2,20 +2,6 @@
   {
     "time_kst": "2026-12-14 07:47:44",
     "source": "[인포스탁]",
-    "headline": "· EU 외교장관회의(현지시간)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-14 07:47:44",
-    "source": "[인포스탁]",
-    "headline": "· OPEC 월간 보고서(현지시간)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-14 07:47:44",
-    "source": "[인포스탁]",
     "headline": "· SK하이닉스 75만주 자기주식매매 신청",
     "link": "",
     "priority": 4
@@ -2797,6 +2783,20 @@
     "source": "[업황실적·핵심팩트] 연합산업",
     "headline": "삼성전자, 올해 연간 D램 매출 1위 탈환 전망…SK하닉은 2위",
     "link": "https://www.yna.co.kr/view/AKR20261218110200003",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-18 14:50:43",
+    "source": "[업황실적·핵심팩트] 한국경제",
+    "headline": "키옥시아, 도시바 필리핀 공장 인수…AI發 낸드 수요 대응",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9YWGpWUzIwTEJOZXoyQW82dFBqMDFzSF8xdWRJRVU2YkZQamZiRHFueUFvQmN6R0NpMl9OeEExaHJETkt1UUlHOTd3VkZsZTgwSFhIQ29QWUltQQ?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-18 14:51:31",
+    "source": "[장중고점붕괴] 코스피",
+    "headline": "코스피 당일고점 대비 -2.06% 이탈 (현재 5,128.83 / 장중고점 5,236.44 / 전일대비 -0.48%)",
+    "link": "https://m.stock.naver.com/domestic/index/KOSPI/total",
     "priority": 5
   }
 ]
