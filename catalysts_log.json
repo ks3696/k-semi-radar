@@ -2,13 +2,6 @@
   {
     "time_kst": "2026-12-14 07:47:44",
     "source": "[인포스탁]",
-    "headline": "· 백악관 청문회(현지시간)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-14 07:47:44",
-    "source": "[인포스탁]",
     "headline": "· G20 정상회의(현지시간)",
     "link": "",
     "priority": 4
@@ -2797,6 +2790,13 @@
     "source": "[매크로규제·긴급악재] 연합국제",
     "headline": "대만 美대표부, '엔비디아 칩 대규모 中유입' 본국에 경고(종합)",
     "link": "https://www.yna.co.kr/view/AKR20261218051751009",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-18 14:35:45",
+    "source": "[업황실적·긴급악재] 동아경제",
+    "headline": "‘메모리 업계 풍향계’ 마이크론, 영업익 70조원 최대 실적…‘고점론’ 재점화",
+    "link": "https://www.donga.com/news/Economy/article/all/20261218/135225227/1",
     "priority": 5
   }
 ]
