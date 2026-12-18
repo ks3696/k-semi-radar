@@ -1,40 +1,5 @@
 [
   {
-    "time_kst": "2026-12-11 17:56:34",
-    "source": "[Fed 통화정책]",
-    "headline": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
-    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-11 18:13:05",
-    "source": "[AI수요충격·긴급악재] 매일경제 마켓",
-    "headline": "IPO 미룬 엔스케일…앤트로픽 데이터센터 공사 중단에 부지 매각설까지",
-    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBmVkZ2dDY3TUZKQk5vQlhvYm16OTQ5STVGVDRudmNobGc3SUVwOG90Vl91c19CNHhNZk43QjN5T0JXQW5NWkU1cHNIejJoSmdnMmc?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-11 18:13:10",
-    "source": "[AI수요충격·긴급악재] Chosunbiz",
-    "headline": "엔비디아 AI 생태계 ‘균열’… 네오클라우드 ‘돈맥경화’가 증시 덮쳤다",
-    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWU8zdWwyT0syRzJxUlZPTVZBcHdDVF92MFQ5WDVReUNwcmRrRHluUWJrN2VBVzBJWXhhSTZCV0xZX3RBN2tNeFZLd0J6SVB1YnFlQWZoNmR4U05peDlkUERLUlpmT05iX3gxcGdqUE1qdGlNVUhIYjJrVl9EU3l5U1lBNHVyWEhm?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-11 18:13:11",
-    "source": "[업황실적·핵심팩트] Chosunbiz",
-    "headline": "외인 순매도액 웃돈 SK하이닉스 매수세… 자사주 매입 종료 앞두고 ‘수급 공백’ 우려",
-    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNa2hEcXg2cWdrR1JfSU8wR0pBSVdQbjk5NFhrX0pJUkJrRFptQ0FJSU9NSGVvYTF1SWN6Q0FJY0hfb0YxQjY0ZTF2Sy1YVkUzcW5TS1NMRkVVSEpicUU5a1c0OFR2dG5vVkdpbEJlZldvQ1loT1c4dEVjZXRvd1MtMkRzbXNBYUla0gGcAUFVX3lxTE9RMm9IS01pYzBGWThMNlBsNWRVWmVoenJiSEpmc19KcUU2eXUzekwyLWpnLVhnY05pUDlwNVdnQUU0dVpRdDN5dTVNdUlnWnBWUWN5OVZWOFUzQTJpeUtma3l6R0pXYm1OXy1GUWpiUzJnYnlnQVBBbkM4WU9qbWd1VTZ2MGJxeE14U1dnWHVBbnlURUprdEZhcXk3VA?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-11 18:56:35",
-    "source": "[AI수요충격·긴급악재] 한경국제",
-    "headline": "머스크 \"데이터센터 부채 위기? 이미 왔다\"…AI 생태계 위축 경고",
-    "link": "https://www.hankyung.com/article/2026121151071",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-11 19:45:38",
     "source": "[AI수요충격·긴급악재] Reuters",
     "headline": "앤트로픽이 치명적 AI 리스크 평가를 상향하고 CEO가 테크 리더들을 비판하면서 AI 생태계 불확실성이 확대되었습니다.",
@@ -2797,6 +2762,41 @@
     "source": "[순간급락 트리거] 코스피",
     "headline": "코스피 6분 만에 -0.55% 수직낙하 (5,218.43 → 5,189.57 / 전일대비 +0.70%)",
     "link": "https://m.stock.naver.com/domestic/index/KOSPI/total",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-18 10:25:26",
+    "source": "[장중고점붕괴] 코스피",
+    "headline": "코스피 당일고점 대비 -1.40% 이탈 (현재 5,163.04 / 장중고점 5,236.44 / 전일대비 +0.18%)",
+    "link": "https://m.stock.naver.com/domestic/index/KOSPI/total",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-18 10:25:28",
+    "source": "[장중고점붕괴] KODEX 하이닉스2배(0193T0)",
+    "headline": "KODEX 하이닉스2배(0193T0) 당일고점 대비 -5.26% 이탈 (현재 4,415 / 장중고점 4,660 / 전일대비 +1.49%)",
+    "link": "https://m.stock.naver.com/domestic/stock/0193T0/total",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-18 10:25:29",
+    "source": "[순간급락 트리거] 코스피",
+    "headline": "코스피 5분 만에 -0.65% 수직낙하 (5,196.93 → 5,163.04 / 전일대비 +0.18%)",
+    "link": "https://m.stock.naver.com/domestic/index/KOSPI/total",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-18 10:26:29",
+    "source": "[장중고점붕괴] TIGER 반도체TOP10레버(488080)",
+    "headline": "TIGER 반도체TOP10레버(488080) 당일고점 대비 -4.57% 이탈 (현재 14,410 / 장중고점 15,100 / 전일대비 +0.42%)",
+    "link": "https://m.stock.naver.com/domestic/stock/488080/total",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-18 10:26:29",
+    "source": "[알고리즘 바스켓 투매 경보] 동시다발 수직낙하",
+    "headline": "프로그램 투매 시작 징후 포착 (즉시 호가·스탑 점검):",
+    "link": "https://m.stock.naver.com/domestic/stock/000660/total",
     "priority": 5
   }
 ]
