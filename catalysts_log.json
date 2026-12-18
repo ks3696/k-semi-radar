@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-14 06:01:08",
-    "source": "[AI수요충격·긴급악재] 동아일보",
-    "headline": "AI데이터센터 한 곳 뚫리자 고객사 줄줄이 털려",
-    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBBQzkyUmJkenZGQ1hoci1PMGN5VWU3WVk3SFBDTUpVYWtzeW1WS3dBMGVwRm43Mjk4cVIwZkdfN3VjY0docXpKb2JvVVZwdklWV3V0bWdqNnBnUFJHbk1yUVZBVllBTXZzdGRBVWU4cjc5enZDTGfSAWZBVV95cUxNcDluU0ZBbERFdGtmUUhMdjhMejZLRm1TOGk3UFZPTlNWTnlGVHRPTy04QnlVR3Q0WG1tOEZFcmtGU0dobU9hOFp5ZHJrN3VmeGZsTmtJYXY1a0F5UF9jcEJtNFRkcEE?oc=5",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-14 06:05:53",
     "source": "[AI수요충격·긴급악재] Chosunbiz",
     "headline": "美 데이터센터 투자 꺾이나… 전력기기 3사 “배전은 긴장, 송전은 여유”",
@@ -2797,6 +2790,13 @@
     "source": "[업황실적·긴급호재] 조선비즈",
     "headline": "‘메모리 풍향계’ 마이크론 “내년 HBM 완판, 내후년 전체 물량 절반 계약”",
     "link": "https://biz.chosun.com/it-science/ict/2026/12/18/FA6WJN6EAREDRDYWFEVAFG43YA/",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-18 11:11:05",
+    "source": "[매크로규제·긴급악재] SBS Biz",
+    "headline": "엔비디아 中밀반입 6월에 파악…美상무부 조치안해",
+    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBFUkRidXRFQlVscEN2WG5XUjBINFM2NEtvMkRUTDVMLTd4cDItSmtRMmtiNUhJRGZVVHlnYjNUbmFOa19mbFZIbFRTcFBVVkY1X2lJ0gFYQVVfeXFMT1RlY1NKdERnQVBwa0VhVFBQX2pJR1VwX05RSEI5N3Rzcy1UUTB4Qy1WcWhwWEJ6TW56UXRRbW5sRjVldjdpeVJKQk1CQjQyMnFwT21yUVE0Rw?oc=5",
     "priority": 5
   }
 ]
