@@ -1,8 +1,4 @@
 [
-  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261216001487&docno=",
-  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261216001531&docno=",
-  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261216001574&docno=",
-  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261216001411&docno=",
   "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261216001572&docno=",
   "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261216001553&docno=",
   "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261216001552&docno=",
@@ -5498,5 +5494,9 @@
   "KR63:사주에 AI 캐릭터 입혔더니…인스타·당근 제쳤다",
   "KR63:일본은행, 기준금리 1.5%로 인상…31년 만에 최고 수준(종합)",
   "KR63:韓国政府、KEPCO KPS社長候補の再推薦巡る控訴取り下げ",
-  "KR63:[단독] 기후부, ‘한전KPS 사장 교체’ 소송 항소 취하"
+  "KR63:[단독] 기후부, ‘한전KPS 사장 교체’ 소송 항소 취하",
+  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261218000324&docno=",
+  "KR63:엔씨, 김택진 단독대표 체제로…매출 3조 시대 정조준",
+  "KR63:위고비보다 80% 더 센 후속작 나온다…비만약 2라운드",
+  "KR63:\"내 주장은 여전히 손흥민\" '정식 감독' 첫발 뗀 모레노 \"36살이든 17살이든 상관없다...오직 경기력만이 발탁 기준\"[현장 인터뷰]"
 ]
