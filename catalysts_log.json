@@ -1,19 +1,5 @@
 [
   {
-    "time_kst": "2026-12-14 06:05:53",
-    "source": "[AI수요충격·긴급악재] Chosunbiz",
-    "headline": "美 데이터센터 투자 꺾이나… 전력기기 3사 “배전은 긴장, 송전은 여유”",
-    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdzEwYWZLejB2Wk1lMUxRSTdRU3FoMEJfWFRDMVg1VC1IVzFMcFlQVDZQbEkyZzZ6NUIwMDVIQ0loa1ZaR3ZjQkNSTThZOUZPQmliLTRTSkV6Q1NtOWFEc1NNQWcta1MyVjUzdjJ0Y1RVbi1EWnByRHNRbl9GNHlSOUhlQXbSAZgBQVVfeXFMTTByQlVpVkhCXzdvNmZWTEI0VGh2UF9LTkRfaXo4cTJhVThReGRTZGdNVWttc3dhM1lZcVZfOVhmSjZDekU3VVotVUxfRTEzNDh5VVc3ZjM5T3JHMzFWNDBXYmM3dGxpRGFfQTA5WnkxLTFvYkhwbGtsVHl5V3c0cVNQVXdoY2kxMk1aYnRndS1nZkVnOGdiSXA?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-14 06:10:58",
-    "source": "[매크로규제·긴급악재] SBS Biz",
-    "headline": "\"韓, 中 부품 세탁해 판매\"...美 무역대표, '표적 관세' 정조준",
-    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9JdjVKR2pfQW9KUklKYWdsQzE3Q1pvUG8yN0hXWW9TMHZBMEQxbXJrSGJEUDRZa0U0Yk5UUEZ0MDZHVFNORmJPZ1JTNHBkS2xjQllj?oc=5",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-14 06:11:14",
     "source": "[업황실적·긴급악재] 조선비즈",
     "headline": "中国HBM量産説、性能や歩留まりに不透明さ",
@@ -2797,6 +2783,20 @@
     "source": "[매크로규제·긴급악재] SBS Biz",
     "headline": "엔비디아 中밀반입 6월에 파악…美상무부 조치안해",
     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBFUkRidXRFQlVscEN2WG5XUjBINFM2NEtvMkRUTDVMLTd4cDItSmtRMmtiNUhJRGZVVHlnYjNUbmFOa19mbFZIbFRTcFBVVkY1X2lJ0gFYQVVfeXFMT1RlY1NKdERnQVBwa0VhVFBQX2pJR1VwX05RSEI5N3Rzcy1UUTB4Qy1WcWhwWEJ6TW56UXRRbW5sRjVldjdpeVJKQk1CQjQyMnFwT21yUVE0Rw?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-18 11:15:47",
+    "source": "[장중고점붕괴] KODEX 하이닉스2배(0193T0)",
+    "headline": "KODEX 하이닉스2배(0193T0) 당일고점 대비 -7.19% 이탈 (현재 4,325 / 장중고점 4,660 / 전일대비 -0.57%)",
+    "link": "https://m.stock.naver.com/domestic/stock/0193T0/total",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-18 11:17:03",
+    "source": "[장중고점붕괴] SK하이닉스",
+    "headline": "SK하이닉스 당일고점 대비 -4.10% 이탈 (현재 1,215,000 / 장중고점 1,267,000 / 전일대비 -0.74%)",
+    "link": "https://m.stock.naver.com/domestic/stock/000660/total",
     "priority": 5
   }
 ]
