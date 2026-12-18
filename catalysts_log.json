@@ -2,13 +2,6 @@
   {
     "time_kst": "2026-12-14 07:47:44",
     "source": "[인포스탁]",
-    "headline": "· 슈피겐코리아 권리락(무상증자)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-14 07:47:44",
-    "source": "[인포스탁]",
     "headline": "· 서남 추가상장(유상증자)",
     "link": "",
     "priority": 4
@@ -2797,6 +2790,13 @@
     "source": "[KIND 반도체공시]",
     "headline": "[유]대덕전자 신규시설투자등 (터치 시 원문)",
     "link": "http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261218000679&docno=",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-18 16:45:55",
+    "source": "[업황실적·긴급악재] Bloomberg",
+    "headline": "미국 선물시장이 마이크론 관련 이슈와 비트코인 급락 여파로 하락세를 보이며 메모리 업황에 부담을 주고 있습니다.",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTlByQXJJMFA5akZNRFMtdTQ4WGhFRW84anJuYmE4UmowbjZrb0R1bi1xN0RuVG1Na0tYcU5SUHhjRjdVaXRxSUxkZEVjVllnWVRmQnVuczhwM1dXNWtmZUduWTFpVXNWNGpndDB2UlZydGRCWTFPLS11Q196c3RnQ1pJeG1aMVBJdTd1cHY1NFVlREI5?oc=5",
     "priority": 5
   }
 ]
