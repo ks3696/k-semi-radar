@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-11 19:45:38",
-    "source": "[AI수요충격·긴급악재] Reuters",
-    "headline": "앤트로픽이 치명적 AI 리스크 평가를 상향하고 CEO가 테크 리더들을 비판하면서 AI 생태계 불확실성이 확대되었습니다.",
-    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdzA2Q2pEX0ZhQVV6Q1hUenV2cDRUd3lmZXhxV0VkY2xMd2luZURqQS10RnhJYWFVUFY3NGtJX3llSVBLMkhTaHRLeDdieldWdjhQbUwyRU5iOXJZV3QxblJINzVIVnh3U3hCT2NhdkQwXzRPRTdGZmdlZmxyTjJ2Y3FJeUpwQm04ZFB1d19kdWFtY2taSXJHTmd3ajg0bUs4eTZ3dllfQjdQQjNWMzFyRzIwd2d5M2hH?oc=5",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-11 20:05:29",
     "source": "[AI수요충격·긴급악재] WSJ",
     "headline": "오픈AI와 앤트로픽이 저렴한 중국산 모델로의 대규모 전환 위협에 직면하며 AI 생태계 수요 불확실성이 커졌습니다.",
@@ -2797,6 +2790,13 @@
     "source": "[알고리즘 바스켓 투매 경보] 동시다발 수직낙하",
     "headline": "프로그램 투매 시작 징후 포착 (즉시 호가·스탑 점검):",
     "link": "https://m.stock.naver.com/domestic/stock/000660/total",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-18 10:55:32",
+    "source": "[AI수요충격·긴급호재] 한국경제",
+    "headline": "현대차그룹, 새만금 AI 데이터센터에 10조 투입…내년 3월 첫 삽",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFByeUJxWm9TSjJ0MS0wQ0lKY095TjZsbWVVTDJldUFhd25QbmVQMVQ3bGdVZWdCS3VMUXUtOVZuN1NrNEpNSW1MelNaZ29mYXl2dWR1WXo3Z2dzQQ?oc=5",
     "priority": 5
   }
 ]
