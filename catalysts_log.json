@@ -2,20 +2,6 @@
   {
     "time_kst": "2026-12-14 07:47:44",
     "source": "[인포스탁]",
-    "headline": "· SK하이닉스 75만주 자기주식매매 신청",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-14 07:47:44",
-    "source": "[인포스탁]",
-    "headline": "· 데스틴파워 공모청약",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-14 07:47:44",
-    "source": "[인포스탁]",
     "headline": "· 엠디에스코리아 공모청약",
     "link": "",
     "priority": 4
@@ -2797,6 +2783,20 @@
     "source": "[장중고점붕괴] 코스피",
     "headline": "코스피 당일고점 대비 -2.06% 이탈 (현재 5,128.83 / 장중고점 5,236.44 / 전일대비 -0.48%)",
     "link": "https://m.stock.naver.com/domestic/index/KOSPI/total",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-18 14:55:26",
+    "source": "[장중고점붕괴] TIGER 반도체TOP10레버(488080)",
+    "headline": "TIGER 반도체TOP10레버(488080) 당일고점 대비 -7.19% 이탈 (현재 14,015 / 장중고점 15,100 / 전일대비 -2.33%)",
+    "link": "https://m.stock.naver.com/domestic/stock/488080/total",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-18 14:56:20",
+    "source": "[장중고점붕괴] 삼성전자",
+    "headline": "삼성전자 당일고점 대비 -2.54% 이탈 (현재 176,300 / 장중고점 180,900 / 전일대비 -1.51%)",
+    "link": "https://m.stock.naver.com/domestic/stock/005930/total",
     "priority": 5
   }
 ]
