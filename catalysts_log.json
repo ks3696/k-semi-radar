@@ -2,20 +2,6 @@
   {
     "time_kst": "2026-12-14 07:47:44",
     "source": "[인포스탁]",
-    "headline": "· 서남 추가상장(유상증자)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-14 07:47:44",
-    "source": "[인포스탁]",
-    "headline": "· 삼보산업 추가상장(유상증자)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-14 07:47:44",
-    "source": "[인포스탁]",
     "headline": "· 오름테라퓨틱 추가상장(주식매수선택권행사)",
     "link": "",
     "priority": 4
@@ -2797,6 +2783,20 @@
     "source": "[업황실적·긴급악재] Bloomberg",
     "headline": "미국 선물시장이 마이크론 관련 이슈와 비트코인 급락 여파로 하락세를 보이며 메모리 업황에 부담을 주고 있습니다.",
     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTlByQXJJMFA5akZNRFMtdTQ4WGhFRW84anJuYmE4UmowbjZrb0R1bi1xN0RuVG1Na0tYcU5SUHhjRjdVaXRxSUxkZEVjVllnWVRmQnVuczhwM1dXNWtmZUduWTFpVXNWNGpndDB2UlZydGRCWTFPLS11Q196c3RnQ1pJeG1aMVBJdTd1cHY1NFVlREI5?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-18 17:35:36",
+    "source": "[업황실적·긴급악재] WSJ",
+    "headline": "마이크론의 가이던스 부진 여파로 아시아 증시가 하락하며 반도체 투자 심리에 타격을 주고 있습니다.",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPVDZMNVFSNzRYMDAtOEY0aVhoRlp1MVMwdmNZWXplal9OQXQ2cDFmVU5xck5jQ2czVmFfd1RnOGtLLXRlQkhLck11dHlwVU9ZTFFVY0I0VXFMNWstTnQzQjBQTEpCSUlfZWwxQ1NnX1dVVjBEYXI0dnB3VEVSWktiLUx3c19aM3NYMFgxNjBDYw?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-18 17:35:53",
+    "source": "[업황실적·긴급호재] 한국경제",
+    "headline": "마이크론, 분기 영업익 역대 최대…\"2028년까지 메모리 공급부족\"",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE55NjN6NkZFbGtyUkh2U2tCUHhsS21YeVg3UnVPeHltakxCRVZIcFBRWTdNb05TU0JsTi01S2dnV3V1X0ZRSDdKbzhJWTVvV0JiVkh4TWwwaERTQQ?oc=5",
     "priority": 5
   }
 ]
