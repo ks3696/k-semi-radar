@@ -2,20 +2,6 @@
   {
     "time_kst": "2026-12-14 07:47:44",
     "source": "[인포스탁]",
-    "headline": "· 10월 통화 및 유동성",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-14 07:47:44",
-    "source": "[인포스탁]",
-    "headline": "· 11월 수출입물가지수 및 무역지수(잠정)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-14 07:47:44",
-    "source": "[인포스탁]",
     "headline": "· 앱튼 거래정지(감자)",
     "link": "",
     "priority": 4
@@ -2797,6 +2783,20 @@
     "source": "[AI수요충격·긴급악재] SBS Biz",
     "headline": "모건스탠리 AI 자금 조달 2027년 정점",
     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5YNG8zcUdGLWNlNVFlRnJuemN0WE9pcnVvOE10aW9INl96cExfYU02NE90NjdPS3hfVEFaQmZiZl8tT0JmbTRqV0FJR3ByNVYwUnpZ0gFYQVVfeXFMTnpXV1FwclEwMDRhWGVmV0k5eTc1VFhNUFUxT2RNeVA2WVRncEdVSm1ydFFpWDVwVGszb2F4MU45OXNGNm11cF82Q05fcExaMEF1QTZZT3ZuQg?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-21 06:10:43",
+    "source": "[업황실적·긴급호재] 한국경제",
+    "headline": "올해 삼전닉스 반도체 설비투자 120조대 전망…중장기 속도전",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5JRk9fdGFOc3Y2QVJLelhUSGhKeG9iRTlnSE41NWtOZnVLNnFrVlNsSEw5R2VJY25TZ2ZkQnN3YzF4dm5KZWhlYUZlR01KSmNqTEFSUy0wUTliZw?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-21 06:10:45",
+    "source": "[매크로규제·긴급악재] SBS Biz",
+    "headline": "中 첨단 AI칩 접근 막는 수출통제법, 美상원 넘었다",
+    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5oZV9KVnpCUS00TDV6SE1NV0lFYzJJUjNIWkp6WHlVUzIxZndXeXlFb0dGeFQ5SnBhN3kwdDhkTzRpQmo3Wlc1dG5ySTM5RmJfTGpr0gFYQVVfeXFMT0JpellfUzVtUDVFX1hhMWtITXRRTVBLOEdJeG8xeExYdFA2QU9SSlhKTTFONmRiYmdBYkEybWJQamx4bjJnM2I4RjNZODBDY0pVNWI4RHI5MQ?oc=5",
     "priority": 5
   }
 ]
