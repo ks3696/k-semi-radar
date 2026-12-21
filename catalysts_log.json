@@ -2,13 +2,6 @@
   {
     "time_kst": "2026-12-14 07:47:44",
     "source": "[인포스탁]",
-    "headline": "· 中) 11월 산업생산",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-14 07:47:44",
-    "source": "[인포스탁]",
     "headline": "· 中) 11월 고정자산투자",
     "link": "",
     "priority": 4
@@ -2797,6 +2790,13 @@
     "source": "[AI수요충격·긴급악재] 조선비즈",
     "headline": "대출 문턱 높아진 오픈AI…앤트로픽과 ‘실탄 확보’ 경쟁서 밀리나",
     "link": "https://biz.chosun.com/it-science/ict/2026/12/21/4FQKKT47TBGGXPDENQETJ54CXQ/",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-21 15:25:37",
+    "source": "[업황실적·긴급호재] 한국경제",
+    "headline": "[단독] 삼성, 내년 HBM4E용 D램 '월 16만장' 확충한다",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9pTDhTNUZZd2ZMek1Gb3BBdkgxcDNxb0lwTVNOSDFpQUppc2RVM3V3MzRjU1M3S2c2VTJUTjdvYmxnenhJOXp6azhGWDhLMFdycTdOdFNlLXZzQQ?oc=5",
     "priority": 5
   }
 ]
