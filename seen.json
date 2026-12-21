@@ -1,14 +1,4 @@
 [
-  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261217000504&docno=",
-  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261217000503&docno=",
-  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261217000478&docno=",
-  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261217000492&docno=",
-  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261217000477&docno=",
-  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261217000490&docno=",
-  "US63:Wall Street is growing wary of AI debt. Here’s what it will still finance",
-  "KR63:[표] 거래소 기관 순매수도 상위종목(17일)",
-  "KR63:[표] 코스닥 기관 순매수도 상위종목(17일)",
-  "KR63:[표] 코스닥 외국인 순매수도 상위종목(17일)",
   "KR63:[표] 거래소 외국인 순매수도 상위종목(17일)",
   "KR63:퍼시스, 애프터마켓서 16%대 급락",
   "KR63:삼성전자의 로봇회사 인수 정보로 주식거래 前직원 등 12명 기소",
@@ -5498,5 +5488,15 @@
   "KR63:[쇼츠] 돌 날아들자 물대포…이스라엘 반정부 시위 격화",
   "KR63:スポーツチーム価値、カウボーイズが11年連続首位",
   "KR63:레알 마드리드도 18위, 양키스는 27위… ‘몸값 23조원’ 세계 1위 구단은",
-  "KR63:韓国の障害児虐待死、牧師に懲役12年　祖母は9年"
+  "KR63:韓国の障害児虐待死、牧師に懲役12年　祖母は9年",
+  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261221000256&docno=",
+  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261221000254&docno=",
+  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261221000245&docno=",
+  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261221000244&docno=",
+  "US63:Lombardo Funeral Home Inc",
+  "US63:Canada Deposit CEO Apologizes for Confusing Post on Bank Cyberattacks",
+  "US63:Honeymooners turn accidental Olympic ambassadors",
+  "KR63:日, 조선업 지원 재원에 외국무역선 과세 활용…세수증가분 투입",
+  "KR63:아옳이, 백화점 의류 ‘택갈이’ 의혹에 “나도 당혹…마음 무겁다”",
+  "KR63:[단독] 18인치 ‘말리는’ 화면 넣는다…제네시스 더 뉴 G90, 출시 한 달 연기"
 ]
