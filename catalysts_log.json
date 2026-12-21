@@ -1,26 +1,5 @@
 [
   {
-    "time_kst": "2026-12-14 10:20:49",
-    "source": "[AI수요충격·긴급악재] 연합산업",
-    "headline": "MS 애저 스토리지 장애…국내 클라우드 서비스 지역도 영향",
-    "link": "https://www.yna.co.kr/view/AKR20261214053200017",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-14 10:35:48",
-    "source": "[AI수요충격·긴급호재] SBS Biz",
-    "headline": "오픈AI, 내년 상반기 상장 추진…앤트로픽 흥행에 고무",
-    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5BaklQT3pSX0t3aFYtU0tScVpyX29ObmxFYk4yblg1TjlxeXVlSEZ3WHRmSVpVeGJJRWVoM0NJTnNtM1lNdTBSaGx5YWVUQWpycENJ0gFYQVVfeXFMUGNiWHF0N0RrVF8zYm5EdE11eGxvSXJfYTA2RGctcE9oN3A4WVhLbkwtYUhkazdfZzJtQjZ1aUxSNlFrMUhWdzFqb0c1eWtlN191Ti0wakJxNg?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-14 10:50:35",
-    "source": "[장중고점붕괴] 코스피",
-    "headline": "코스피 당일고점 대비 -1.25% 이탈 (현재 5,127.89 / 장중고점 5,192.72 / 전일대비 +1.26%)",
-    "link": "https://m.stock.naver.com/domestic/index/KOSPI/total",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-14 11:25:43",
     "source": "[업황실적·긴급호재] 조선비즈",
     "headline": "카카오톡, 삼성전자·구글 AI 안경서 쓴다… 메시지 듣고 말로 답장",
@@ -2797,6 +2776,27 @@
     "source": "[매크로규제·긴급악재] 연합국제",
     "headline": "中, 美상원 반도체 수출통제법 통과에 반발…\"단호히 조치할 것\"",
     "link": "https://www.yna.co.kr/view/AKR20261221145300083",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-21 17:31:06",
+    "source": "[매크로규제·긴급악재] Bloomberg.com",
+    "headline": "미국의 대중국 반도체 수출 통제 강화 움직임에 중국이 '실리콘 커튼'이라며 반발하여 규제 리스크가 고조되었습니다.",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMkR4OEhrYXJHdm0xZmhUU3hJT2hBYXhrRDh3QmFJTXJWeUI2bkxodzFyWkNrYmNHM19sSS1XdXJoRUtYcVpVWmdWT0NOc3dqT21aN29WM25SSzFKTlZyY3ZKZXFuQWpDemszWWRZRnZueC1hb1l5N29sUWtBUlQ2UnVTVll6Q003QXJNQmMtZHlyZ0RZSVVVMVpHeWR0STdvREFNVlVxUjRES0ZrbWF6VzZR?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-21 17:31:10",
+    "source": "[업황실적·핵심팩트] Chosunbiz",
+    "headline": "삼성전자·SK하이닉스, 올해 반도체 설비투자 120조원대 전망",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNcDZmb1pHNlR6X1B5c1RRRHl6eUNHNjNfRW1aSWdnZE9yRW05anNaMjlRNjYxVm42M19hNzdZeHhya3B3MkZYdlNlLTFzRUpvNGFjaE1Hem9TQWVTZ2hOeWthUUxPbWpRV0VBUlZiTS15cWtWUXd1MTlySFU2Z1pqMTJn0gGWAUFVX3lxTFAxZkR6cFJ1dDVZeTNtYS1TZm83X2lOakZINzV2djRaTnloTV9EUEdEN3JqdHppaHR1c19xYXZNVkF6UjdBN3hLeW9wa3M3VC1XQmd0NnpiekdTMTZkcTY1cHBIdTZtcFpIa0NaSUZjZEpxRHFGY2pYZWpWZkkyR1JNWnhtWWFtRV9ENFc2dE8xRlpxdGdkQQ?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-21 17:31:30",
+    "source": "[매크로규제·긴급악재] 조선비즈",
+    "headline": "이찬진 “레버리지 ETF 지금도 후회... 일부 상품은 상장폐지 논의”",
+    "link": "https://biz.chosun.com/stock/stock_general/2026/12/21/GFTGMMBRGBSGKNLGMFTDMM3DGM/",
     "priority": 5
   }
 ]
