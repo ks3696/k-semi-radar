@@ -2,13 +2,6 @@
   {
     "time_kst": "2026-12-14 07:47:44",
     "source": "[인포스탁]",
-    "headline": "· 영국) 10월 실업률(현지시간)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-14 07:47:44",
-    "source": "[인포스탁]",
     "headline": "· 中) 11월 주택가격지수",
     "link": "",
     "priority": 4
@@ -2797,6 +2790,13 @@
     "source": "[AI수요충격·긴급악재] 연합국제",
     "headline": "MS CEO, AI연구소 공개 비판…\"AI 방어 비용, 영구적 세금인 셈\"",
     "link": "https://www.yna.co.kr/view/AKR20261221079500075",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-21 12:45:48",
+    "source": "[매크로규제·긴급악재] 한국경제",
+    "headline": "美, 한국산 반도체 장비까지 中 수출 옥죈다…한미반도체·주성엔지니어링 영향권",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5YSW9fY0c1MmI3akhyNEVNWVMtTUIzZlJVdlpoSHRlLUZ5c3VfUWFIcUFGcV9od1p6QV9mRHk4dWZiWmhieVp0UjBPaS1iaFkyMXM5cjFpREpEdw?oc=5",
     "priority": 5
   }
 ]
