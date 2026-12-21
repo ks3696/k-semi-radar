@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-14 17:25:40",
-    "source": "[AI수요충격·긴급악재] 조선비즈",
-    "headline": "메모리 수퍼사이클 변수로 떠오른 AI 데이터센터 ‘돈맥경화’… “내년 상반기 가격 정점”",
-    "link": "https://biz.chosun.com/it-science/ict/2026/12/14/ZNSJNFCTUVBPRHVSOU34CUSHEU/",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-14 17:35:32",
     "source": "[AI수요충격·긴급악재] WSJ",
     "headline": "마이크로소프트가 4주 만에 두 번째 대규모 클라우드 장애를 겪으며 AI 인프라 안정성에 대한 우려가 커지고 있습니다.",
@@ -2797,6 +2790,13 @@
     "source": "[AI수요충격·긴급악재] Bloomberg.com",
     "headline": "앤트로픽이 상장 이래 최악의 낙폭을 기록하며 6거래일 연속 상승세를 마감해 AI 수요 둔화 우려를 자극했습니다.",
     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbnBVaTFPbUNXMGM4MkdZOXZNd0VKcllkcXJCZGtSN2g4YUlpa1RJUi1lbm5GYUZmX24tYTB6VVYtMExkTlNRbnl3UHBBbWNOR0I2V0xMNEZUUXJpMURZaWVpS1RGa3NjY1cyWXZiOWlmVlpZcVlWbTdPMWlkN0xYdURZbG5nYkhncjEzY3htVjR1Uk1aUE9IY1p2TF9tdlZ5Q2dhbllUQ0hHUlR0NkdfQw?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-22 07:05:34",
+    "source": "[매크로규제·긴급악재] AP News",
+    "headline": "미 하원이 엔비디아 청문회 여파로 대중국 AI 칩 수출 통제 강화 법안을 통과시켜 반도체 섹터에 직접적인 규제 리스크로 작용할 전망입니다.",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOd3pydVU1bkN3RUhxZDBBUGRWcHAxc1I2endldUlhZDBxczhwdXRGbkdpMmQwdDhFVDZPa2Q3OWpST2xfcEI0T2llWjk1aDR5aHkwZTdaMUFPY0JiYUYtQWNrRnRyaF91VDRhVEhueXd2OHJqcUxYS0h5MDZidHhQemJtMmpGSFluVzlvN1VMX28xVGd1M2cwM2Nn?oc=5",
     "priority": 5
   }
 ]
