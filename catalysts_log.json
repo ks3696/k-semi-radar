@@ -2,13 +2,6 @@
   {
     "time_kst": "2026-12-14 07:47:44",
     "source": "[인포스탁]",
-    "headline": "· 독일) 12월 ZEW 경기기대지수(현지시간)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-14 07:47:44",
-    "source": "[인포스탁]",
     "headline": "· 독일) 12월 합성 PMI 예비치(현지시간)",
     "link": "",
     "priority": 4
@@ -2797,6 +2790,13 @@
     "source": "[매크로규제·긴급악재] 한국경제",
     "headline": "(유료)엔비디아·ASML, 中 매출 막힌다",
     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1TWE02eUJYb0Q5ekRBa2dEcmNHd0x3dElrazJ1bElTaktMSWJWWW02T3FycTRMSGxYbU9SQWYwZ2pMczhOR3FmZm5OZlRSM2xtcENzbHo5bXhwdw?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-21 11:10:55",
+    "source": "[AI수요충격·긴급악재] CNBC",
+    "headline": "엔비디아 주요 고객사인 메가스피드가 싱가포르에서 추가 제재 위기에 직면하며 AI 밸류체인 불확실성이 확대되었습니다.",
+    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE94b21oTU43QkhZUjF3SGZ6akJEekZJM3FkaHVHNTJOVjBZT2QyYnZhZDg2TEtpeXZwcU1jUGthQWZRLWV5U29yQlhnUUFmMzRITkpYeG12MDJuamRHMUFwWThaUXQ2SEZGR1pkLWoyb1hsUFpZV0hUNVZ30gF_QVVfeXFMUFhjVHRzQzJ3SjFlcVdXeW5NaG9YTDFnQjRlYkFySC1OV3VIZ3Y5cHMxY2YyMmpvTGxkMzAtbnp2eWlBZm5CQkZ5eHZ1elJUcjN0cXpERmpidm5Md1Q5MS1Sa1F0OHZia1ZUenBpRE03SlRFS0ZBMjhBLS10RFk3RQ?oc=5",
     "priority": 5
   }
 ]
