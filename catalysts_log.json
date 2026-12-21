@@ -2,13 +2,6 @@
   {
     "time_kst": "2026-12-14 07:47:44",
     "source": "[인포스탁]",
-    "headline": "· 中) 11월 주택가격지수",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-14 07:47:44",
-    "source": "[인포스탁]",
     "headline": "· 中) 11월 실업률",
     "link": "",
     "priority": 4
@@ -2797,6 +2790,13 @@
     "source": "[매크로규제·긴급악재] 한국경제",
     "headline": "美, 한국산 반도체 장비까지 中 수출 옥죈다…한미반도체·주성엔지니어링 영향권",
     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5YSW9fY0c1MmI3akhyNEVNWVMtTUIzZlJVdlpoSHRlLUZ5c3VfUWFIcUFGcV9od1p6QV9mRHk4dWZiWmhieVp0UjBPaS1iaFkyMXM5cjFpREpEdw?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-21 14:00:53",
+    "source": "[글로벌급변] 나스닥100선물",
+    "headline": "나스닥100선물 (NQ=F) 전일대비 +3.20% (현재 28,247.50 / 기준 27,370.68)",
+    "link": "https://finance.yahoo.com/quote/NQ%3DF",
     "priority": 5
   }
 ]
