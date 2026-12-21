@@ -2,13 +2,6 @@
   {
     "time_kst": "2026-12-14 07:47:44",
     "source": "[인포스탁]",
-    "headline": "· 中) 11월 실업률",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-14 07:47:44",
-    "source": "[인포스탁]",
     "headline": "· 中) 11월 산업생산",
     "link": "",
     "priority": 4
@@ -2797,6 +2790,13 @@
     "source": "[글로벌급변] 나스닥100선물",
     "headline": "나스닥100선물 (NQ=F) 전일대비 +3.20% (현재 28,247.50 / 기준 27,370.68)",
     "link": "https://finance.yahoo.com/quote/NQ%3DF",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-21 15:10:51",
+    "source": "[AI수요충격·긴급악재] 조선비즈",
+    "headline": "대출 문턱 높아진 오픈AI…앤트로픽과 ‘실탄 확보’ 경쟁서 밀리나",
+    "link": "https://biz.chosun.com/it-science/ict/2026/12/21/4FQKKT47TBGGXPDENQETJ54CXQ/",
     "priority": 5
   }
 ]
