@@ -2,13 +2,6 @@
   {
     "time_kst": "2026-12-14 07:47:44",
     "source": "[인포스탁]",
-    "headline": "· 영국) 12월 CIPS / S&P 글로벌 서비스업 PMI 예비치(현지시간)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-14 07:47:44",
-    "source": "[인포스탁]",
     "headline": "· 영국) 12월 CIPS / S&P 글로벌 합성 PMI 예비치(현지시간)",
     "link": "",
     "priority": 4
@@ -2797,6 +2790,13 @@
     "source": "[KIND 반도체공시]",
     "headline": "[코]유니테스트 주식소각 결정 (터치 시 원문)",
     "link": "http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261221000211&docno=",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-21 11:50:53",
+    "source": "[AI수요충격·긴급악재] 한경국제",
+    "headline": "오픈AI, 통제 벗어난 AI 에이전트 실험 '중단'",
+    "link": "https://www.hankyung.com/article/202612212476i",
     "priority": 5
   }
 ]
