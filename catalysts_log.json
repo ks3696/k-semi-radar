@@ -2,13 +2,6 @@
   {
     "time_kst": "2026-12-14 07:47:44",
     "source": "[인포스탁]",
-    "headline": "· 삼성전자, 하반기 글로벌 전략회의",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-14 07:47:44",
-    "source": "[인포스탁]",
     "headline": "· 어벤져스: 둠스데이 개봉",
     "link": "",
     "priority": 4
@@ -2797,6 +2790,13 @@
     "source": "[Fed 통화정책]",
     "headline": "Federal Reserve issues FOMC statement",
     "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-21 15:50:50",
+    "source": "[Fed 통화정책]",
+    "headline": "Minutes of the Board's discount rate meetings on August 17, September 9, and September 16, 2026",
+    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261013a.htm",
     "priority": 5
   }
 ]
