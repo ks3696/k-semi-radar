@@ -1,26 +1,5 @@
 [
   {
-    "time_kst": "2026-12-14 08:40:44",
-    "source": "[AI수요충격·긴급악재] 한국경제",
-    "headline": "엔비디아 칩 담보로 돈 빌리는 빅테크…올해만 2000억달러 이상 조달",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9jV1JLdHl5c2l4WTBtejJiSzRLZFNFeElWT29HS1UtcDMtaU1ZNl9wQUZsUFIzRVQwNV9iQjZCTE00R3VGSElnemQyVVdSdFlmYVM3OEp2MnVrQQ?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-14 08:50:45",
-    "source": "[업황실적·긴급악재] Chosunbiz",
-    "headline": "키움證 “삼성전자, 범용 메모리 가격 하락 예상보다 빨라”...목표가 27만원으로 하향",
-    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPR3daUWY3b1RkNjBqeFZZcUFLanR0V2lfNS0zVmtYdkJJUXJoLVEzMDhPR2lMbFpSU3o4ZFExWTVxaG5xNDZKMFloNVhnSmwxb2lSV0pmTXBfc3c5b1p3UG1vSk55Q0JhUnhJdWZmcWZBclVILXVwRXdWVmxsOFFWRy1idlJ1WmlJ0gGcAUFVX3lxTE1WbldJbEpMbm1MREFRc29NTHNTYXA2R2JtNlhTN2RwUkV0NU1IMDhTQW1OcEltSjFUTS0tVE1aYUFNWkF5WHEyandoa21Jbm13bC1vTjJubGJYNG5DTU11MFUwbUhkME00ZmtHakYzZGZia01aV254QXU4OGFqQWZGdVhpR2JmVjJ4OGtRSWpuOEFxMVFLelcxS0t3ZA?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-14 09:00:52",
-    "source": "[업황실적·핵심팩트] WSJ",
-    "headline": "엔비디아가 지연되었던 10-Q 보고서를 제출하고 CFO에게 1,500만 달러의 유지 보너스를 지급함.",
-    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdnNVamZyLWVMOWI4VmQ0ZDY1djZQSGVxX2lQM01sZ3lEQzE0aDZyWDJDQkgwN3A3anBJZmI1WEdlWUM2UENMM2NiNG5yYnNMTHBfYTBTWk9GZXVqY3RVcjlNUXVwVy1mNE5ENTAwbXVobUt2TlJ2NXZ2UHlhalA3MXQwRElTQ3MxMXR2RXRWUUdiXzJUdzMzeHk1X3NacnJCSnlySWh4eC1LNjZo?oc=5",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-14 09:35:25",
     "source": "[글로벌 순간투매] 소프트뱅크(OpenAI풍향)",
     "headline": "소프트뱅크(OpenAI풍향) (9984.T) 10분 내 -2.79% 수직급락 (3,692.00 → 3,589.00)",
@@ -2797,6 +2776,27 @@
     "source": "[Fed 통화정책]",
     "headline": "Federal Reserve Board and Federal Open Market Committee release economic projections from the September 15-16 FOMC meeting",
     "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916b.htm",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-21 16:05:59",
+    "source": "[매크로규제·긴급악재] Reuters",
+    "headline": "한국 금융당국이 증시 안정을 위해 증시안정펀드를 가동했습니다. 시장의 극심한 변동성과 하락 압력을 방어하기 위한 긴급 조치로 해석됩니다.",
+    "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNc2xLN09zZFppeE11b2h6eHdORjI2VkQtTkVPejdfbDh6eE4wb2VPTnlWNFJRSExNNTRkQzhCY1VUYU9aNE9GLWNtalBvRU1iZlJHMlVxS0lraS1zc3Noa3ZWTWtwOE9SRlZJUHRLME0wbzBVRml5Rzh1b2NKTHdJVFZEUmVham9YbVpsSGtzRGQ4OGZvdTFFNlJvZy1QQkVfMGxvUDdBMUtaTHV1NEdYei1ybkRHWWo5OW9WTW02eVl3ZHRhWVpvNzQxdkhlS2tlYUFXa3BQZmgwSDM1bV9lOHpsMi00Tmgt?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-21 16:06:05",
+    "source": "[AI수요충격·긴급악재] SBS Biz",
+    "headline": "오픈AI, AI기기 출시 내년으로 연기…中공급망관리 자회사 설립",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1jaWxVY2NhOFBDaEVjVl9zNzRUVXV4ODhhb0tfVHVEZjdYV0EybUM4WkxRWV9MLUpvQVNLa1JZbV8tN1I3TkdwaC1qbE5yQXZCanVDWGtYZTVnR1ZBRHZSQVJpOU1RMVV4N1MxedIBWEFVX3lxTE5LcmxMcVlOWmZVWjNUNUFlWTZqWHViQ21hckZpWkJvZFUtWTZxSVJCclJjdEhxb1lRdFFWWC1zU05IZjZoSHJibVZ6dl9QN1lYaHZhU3Ftdm8?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-21 16:06:40",
+    "source": "[매크로규제·긴급악재] 조선비즈",
+    "headline": "싱가포르, ‘엔비디아 칩 中 우회공급’ 메가스피드 재조사",
+    "link": "https://biz.chosun.com/international/international_general/2026/12/21/5MT2DIDDAFGZTLUJKDNZT6YHTE/",
     "priority": 5
   }
 ]
