@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-14 14:26:21",
-    "source": "[장중고점붕괴] SK하이닉스",
-    "headline": "SK하이닉스 당일고점 대비 -2.53% 이탈 (현재 1,192,000 / 장중고점 1,223,000 / 전일대비 +2.32%)",
-    "link": "https://m.stock.naver.com/domestic/stock/000660/total",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-14 14:40:49",
     "source": "[업황실적·긴급호재] 매경속보",
     "headline": "삼성전자, 리벨리온에 3000억 투자 추진…몸값 5조 ‘눈앞’",
@@ -2797,6 +2790,13 @@
     "source": "[KIND 반도체공시]",
     "headline": "[코]피에스케이홀딩스 [투자주의]투자경고종목 지정예고 (터치 시 원문)",
     "link": "http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261221000774&docno=",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-21 20:35:34",
+    "source": "[매크로규제·긴급악재] WSJ",
+    "headline": "엔비디아가 중국 연계 기업을 통해 동남아 매출을 급증시킨 사실이 보도되어 대중국 수출 통제 우려가 심화되었습니다.",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVVpXQ0JMWElwY2JpQXlvVXZDb09FaHVzVVdaenh4a3NOMWRoSVdGYjJCV3lTSzVQSW1tOUZmSm91YUNzOGJZVVJYZV9HZU1HVUsyVU1SMmMtdXQ5WExRaERqWlVvT01ScmxDeDlFR2I5SFpoblZIaHVLWEd1YkhQM2pvVDUySTVlTVN5azhPVkRYd0RaaFFhbGlFc3hwUmNTeEU5bmJXc0JmQQ?oc=5",
     "priority": 5
   }
 ]
