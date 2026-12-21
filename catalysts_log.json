@@ -2,13 +2,6 @@
   {
     "time_kst": "2026-12-14 07:47:44",
     "source": "[인포스탁]",
-    "headline": "· 영국) 12월 CIPS / S&P 글로벌 합성 PMI 예비치(현지시간)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-14 07:47:44",
-    "source": "[인포스탁]",
     "headline": "· 영국) 10월 실업률(현지시간)",
     "link": "",
     "priority": 4
@@ -2797,6 +2790,13 @@
     "source": "[AI수요충격·긴급악재] 한경국제",
     "headline": "오픈AI, 통제 벗어난 AI 에이전트 실험 '중단'",
     "link": "https://www.hankyung.com/article/202612212476i",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-21 12:31:00",
+    "source": "[AI수요충격·긴급악재] 연합국제",
+    "headline": "MS CEO, AI연구소 공개 비판…\"AI 방어 비용, 영구적 세금인 셈\"",
+    "link": "https://www.yna.co.kr/view/AKR20261221079500075",
     "priority": 5
   }
 ]
