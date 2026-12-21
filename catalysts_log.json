@@ -2,13 +2,6 @@
   {
     "time_kst": "2026-12-14 07:47:44",
     "source": "[인포스탁]",
-    "headline": "· 링크드 보호예수 해제",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-14 07:47:44",
-    "source": "[인포스탁]",
     "headline": "· 美) 주간 ADP취업자 변동(현지시간)",
     "link": "",
     "priority": 4
@@ -2797,6 +2790,13 @@
     "source": "[AI수요충격·긴급악재] 한국경제",
     "headline": "손정의의 AI 승부수 '흔들'…소프트뱅크 부도 위험 17년來 최고",
     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0yNndZNFpWSV9MRFNzbnAxUHkyOTFfaFJtQk4wM1RzRmRuQUhkTks4NDNEdzNLRWc3N19lUTB1cmJkbkttQVNqNFNoS2xXMXZnbDlpcE1TOENEdw?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-21 09:15:42",
+    "source": "[AI수요충격·긴급악재] 한국경제",
+    "headline": "\"오픈AI, 재무악화 우려에 까다로워진 대출조건 직면\"",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE10V2JTN3VnckEtY3p6OGdsYV9FcjJCU3NCU2pKTDE3S0F3R095cWRjR1RRM09WbHBmdGt5LWYzZVJJUnVaWUhPSXlULWZIVjlIU1hZS2k5eXVNQQ?oc=5",
     "priority": 5
   }
 ]
