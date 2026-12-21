@@ -2,20 +2,6 @@
   {
     "time_kst": "2026-12-14 07:47:44",
     "source": "[인포스탁]",
-    "headline": "· 美) 12월 합성 PMI 예비치(현지시간)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-14 07:47:44",
-    "source": "[인포스탁]",
-    "headline": "· 유로존) 10월 산업생산(현지시간)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-14 07:47:44",
-    "source": "[인포스탁]",
     "headline": "· 유로존) 12월 서비스업 PMI 예비치(현지시간)",
     "link": "",
     "priority": 4
@@ -2797,6 +2783,20 @@
     "source": "[장중고점붕괴] KODEX 하이닉스2배(0193T0)",
     "headline": "KODEX 하이닉스2배(0193T0) 당일고점 대비 -4.65% 이탈 (현재 4,305 / 장중고점 4,515 / 전일대비 -0.46%)",
     "link": "https://m.stock.naver.com/domestic/stock/0193T0/total",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-21 09:50:37",
+    "source": "[장중고점붕괴] SK하이닉스",
+    "headline": "SK하이닉스 당일고점 대비 -2.57% 이탈 (현재 1,212,000 / 장중고점 1,244,000 / 전일대비 -1.06%)",
+    "link": "https://m.stock.naver.com/domestic/stock/000660/total",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-21 09:50:40",
+    "source": "[글로벌 순간투매] 소프트뱅크(OpenAI풍향)",
+    "headline": "소프트뱅크(OpenAI풍향) (9984.T) 10분 내 -2.84% 수직급락 (4,547.00 → 4,418.00)",
+    "link": "https://finance.yahoo.com/quote/9984.T",
     "priority": 5
   }
 ]
