@@ -1,19 +1,5 @@
 [
   {
-    "time_kst": "2026-12-14 09:40:37",
-    "source": "[선물·피어 고점이탈] 소프트뱅크(OpenAI풍향)",
-    "headline": "소프트뱅크(OpenAI풍향) 최근고점 대비 -3.60% 급락 (현재 3,559.00 / 고점 3,692.00)",
-    "link": "https://finance.yahoo.com/quote/9984.T",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-14 10:01:22",
-    "source": "[AI수요충격·긴급악재] 한국경제",
-    "headline": "AI 사용량 80% 장악한 개방형 모델…中 저가 공세에 오픈AI·앤스로픽 위기",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5SUGxkSkhCS3hQQmJQZUI1dFBZQzh4bkUzLXdpLUNNZ3FNbEN4dy1HRnhYU2ozc0dWZUNMcHhEcFNsUTVkVHhXRmR6djFzVXl6S1dXbjEzZkdnQQ?oc=5",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-14 10:15:44",
     "source": "[AI수요충격·긴급악재] Bloomberg.com",
     "headline": "AI 투자 회의론이 확산되면서 국채 수요가 증가하는 등 빅테크 인프라 투자와 AI 수요에 대한 시장의 의구심이 커지고 있습니다.",
@@ -2797,6 +2783,20 @@
     "source": "[AI수요충격·핵심팩트] 조선비즈",
     "headline": "OpenAI、数学難問「BSD予想」の核心命題をAIで証明と発表",
     "link": "https://biz.chosun.com/jp/jp-science/2026/12/21/S7VSXDQDTZABDIFK7SES3WIRYY/",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-21 17:05:36",
+    "source": "[업황실적·긴급악재] WSJ",
+    "headline": "엔비디아가 컴플라이언스 우회로를 통해 중국 시장에서 수익을 올렸다는 보도로 규제 리스크가 재부각될 수 있습니다.",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0tOW92NzhORENSUVhCNHEzSXF0Z1RmYlZjYnlubVJpbTB3d1NiWmYwYzZyWjI2N2hlTklhQ2JtbXBiUWh3QXVNcHpUeFNwZFFmNFRQUzBOLXNPY0NfcWlwX1F4b1BEM2cwTEE?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-21 17:05:49",
+    "source": "[업황실적·핵심팩트] 매경속보",
+    "headline": "“삼성전자가 SK하이닉스 앞설 것”…HBM 판도 바뀌나",
+    "link": "https://www.mk.co.kr/news/business/12239452",
     "priority": 5
   }
 ]
