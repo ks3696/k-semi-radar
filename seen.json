@@ -1,14 +1,4 @@
 [
-  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261217000826&docno=",
-  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261217000659&docno=",
-  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261217000800&docno=",
-  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261217000806&docno=",
-  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261217000820&docno=",
-  "US63:BOE Rate-Rise Expectations Could Support Sterling in Near Term",
-  "KR63:오텍, 올해 데이터센터 냉각 264MW 수주",
-  "KR63:[단독] 부활 선언만 네 번…'추억은 미끼였나' 싸이월드 또 무산 [정지은의 테크킥]",
-  "KR63:마이크론 매출 가이던스 615억 달러…사상 최대 예고 [뉴욕증시 전략]",
-  "KR63:삼전·닉스 강세에 코스피 반등…외국인은 계속 팔자? [증시 인사이트]",
   "KR63:[영상] 떨어뜨린 부품도 알아서 '척척'…한단계 더 진화한 아틀라스",
   "KR63:AI利用単価7割安、GPU賃料は倍増　推論需要が拡大",
   "KR63:AI 토큰값 71% 떨어졌더니 GPU 임대료는 2배 상승… 추론이 바꾼 반도체 수급",
@@ -5498,5 +5488,15 @@
   "KR63:올리브영, 美에 세 번째 매장 열어…내년 상반기까지 7호점 목표",
   "FED:https://www.federalreserve.gov/newsevents/pressreleases/monetary20261007a.htm",
   "FED:https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916a.htm",
-  "FED:https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916b.htm"
+  "FED:https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916b.htm",
+  "KR63:삼성전자, 수출 호조에 4.2% 급등…SK하이닉스도 1.8%↑(종합)",
+  "KR63:군산 깐치멀·순창 고추장마을, 농협 '농심천심 마을' 새단장",
+  "KR63:울산 모든 버스 내년 1월 '현금결제 없는 버스' 전면 시행",
+  "KR63:“오늘 만나기로 약속했는데, 어제 두산과 계약했다더라\" 박동원 놓친 LG, \"다른 포수 영입 없다\"",
+  "KR63:\"이강인이 공 받으면 모든 게 느려져\" 韓 축구 에이스가 어쩌다...\"그리즈만 축구화 닦는 수준\" 이어 또 西 혹평 터졌다",
+  "KR63:NAVERクラウド、通信工事業を事業目的に追加　AI需要に備え",
+  "KR63:[사진]트와이스 정연, 각 잡힌 거수경례",
+  "KR63:[사진]트와이스 정연, 아찔한 핫팬츠",
+  "KR63:[비즈톡톡] 네이버클라우드, 13년 만에 사업목적 추가… ‘정보통신공사업’에 눈독 들인 이유는",
+  "KR63:ソウル清凉里の再開発、組合役員7人解任　移住に不透明感"
 ]
