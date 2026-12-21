@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-14 11:25:43",
-    "source": "[업황실적·긴급호재] 조선비즈",
-    "headline": "카카오톡, 삼성전자·구글 AI 안경서 쓴다… 메시지 듣고 말로 답장",
-    "link": "https://biz.chosun.com/it-science/ict/2026/12/14/LYSUSD66VVHLFIQF3UIUIWMWWU/",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-14 11:40:40",
     "source": "[AI수요충격·긴급악재] WSJ",
     "headline": "기업들의 AI 도입 대비 수익성 의구심이 커지며 빅테크의 인프라 투자 회의론이 심화되고 있다.",
@@ -2797,6 +2790,13 @@
     "source": "[매크로규제·긴급악재] 조선비즈",
     "headline": "이찬진 “레버리지 ETF 지금도 후회... 일부 상품은 상장폐지 논의”",
     "link": "https://biz.chosun.com/stock/stock_general/2026/12/21/GFTGMMBRGBSGKNLGMFTDMM3DGM/",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-21 17:35:55",
+    "source": "[매크로규제·긴급악재] 매경속보",
+    "headline": "젠슨 황 충격에 '일사천리'… 美 첨단칩 中수출 막고 위치추적",
+    "link": "https://www.mk.co.kr/news/world/12239535",
     "priority": 5
   }
 ]
