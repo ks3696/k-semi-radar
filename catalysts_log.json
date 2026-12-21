@@ -2,34 +2,6 @@
   {
     "time_kst": "2026-12-14 07:47:44",
     "source": "[인포스탁]",
-    "headline": "· 中) 11월 소매판매",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-14 07:47:44",
-    "source": "[인포스탁]",
-    "headline": "· 中) 11월 외국인 직접 투자",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-14 07:47:44",
-    "source": "[인포스탁]",
-    "headline": "· 美) 11월 소매판매(현지시간)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-14 07:47:44",
-    "source": "[인포스탁]",
-    "headline": "· 美) 11월 산업생산(현지시간)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-14 07:47:44",
-    "source": "[인포스탁]",
     "headline": "· 삼성전자, 하반기 글로벌 전략회의",
     "link": "",
     "priority": 4
@@ -2797,6 +2769,34 @@
     "source": "[AI수요충격·긴급악재] Reuters",
     "headline": "앤트로픽의 데이터센터 건설 현장에서 일부 붕괴 사고와 공사 중단 조치가 발생하며 AI 인프라 투자 불확실성이 커졌습니다.",
     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQczhSY3hya1A5c1o5V2ZNR3RKWDhIbmF1UTZHWkMwVEVpMG9SQVcydXQ1aWxEeWs1bkVGUFlkd1VBdWVPcHh5MWVsSWZaSEpqVkFKNGVrS01GVkVsVHE0VVlTTXE4RUphVTVNVEFXbEE5SXdZb0g2bk9DdE01aGZYWnFDcmo3aUhobHg4VlJUV1FnT09GYzhLY3FKa09OUWJvUnkxbW9CNklIMHFRNnF0RlR0dHdORW9Ya0FBS3p2OFJLdVg2RVE?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-21 15:45:54",
+    "source": "[Fed 통화정책]",
+    "headline": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
+    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-21 15:45:54",
+    "source": "[Fed 통화정책]",
+    "headline": "Minutes of the Federal Open Market Committee, October 27-28, 2026",
+    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261118a.htm",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-21 15:45:54",
+    "source": "[Fed 통화정책]",
+    "headline": "Federal Reserve announces revised tentative schedule of Federal Open Market Committee meetings in 2027",
+    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-21 15:45:54",
+    "source": "[Fed 통화정책]",
+    "headline": "Federal Reserve issues FOMC statement",
+    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
     "priority": 5
   }
 ]
