@@ -2,13 +2,6 @@
   {
     "time_kst": "2026-12-14 18:01:52",
     "source": "[Fed 통화정책]",
-    "headline": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
-    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-14 18:01:52",
-    "source": "[Fed 통화정책]",
     "headline": "Minutes of the Federal Open Market Committee, October 27-28, 2026",
     "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261118a.htm",
     "priority": 5
@@ -2797,6 +2790,13 @@
     "source": "[AI수요충격·긴급호재] MAI 에이전트",
     "headline": "트레인 테크놀러지스, BAC 67억5000만 달러 인수..데이터센터 냉각 강화 : AI해설",
     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1lY3pLMkZlcXRTRWNzenhGU2U3ZHZqTXJSSzV6UnV0RmQyTkQ0aFZzUWZDem1jallFZE5lbTgwMFBFcVhjSmg3NFZHYUMxTkVsRjRSaVBiLUxPQUJNSWY4QUpJSEZmR1Y4Z01lQg?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-22 07:40:45",
+    "source": "[AI수요충격·긴급악재] SBS Biz",
+    "headline": "앤트로픽, 나스닥100 편입 첫날 장중 12% 급락",
+    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE80TFJ2M1JFSWNmekhsZTZ0cGJzd0VJdUtRYVZXV3ZxWHBnV2lUOHp4N2hSdXRLdTBBU25DT2NDYUQ2U0hQVHVCRWg2TnFjVWVQYkNJ0gFYQVVfeXFMTnNZdnFzY011bEo5OFdaNVFNaVVna3VhTE50RXo1TGNlU1IyMVV5TW16UUFnSzNGZlFVOWJZZGFlUWVXWGsycm5Sb3JBaTR1UnRMN1ZEekpCUg?oc=5",
     "priority": 5
   }
 ]
