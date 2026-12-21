@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-14 11:40:40",
-    "source": "[AI수요충격·긴급악재] WSJ",
-    "headline": "기업들의 AI 도입 대비 수익성 의구심이 커지며 빅테크의 인프라 투자 회의론이 심화되고 있다.",
-    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE8tbnRBVUNwcWhkUWROYW1McV9qalVsTk5oTzhnMEdUMTJUZ2habUlhbHBMMXFGbDhlbkgxbXhVWVIycDM1MFF6LVU1T0Fjc09vamphRTlYX2l4N0J3X1NvdlJ0TzRlMU5NV2RTXzNUd25uRHY3dGMxRjV3dw?oc=5",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-14 12:10:39",
     "source": "[업황실적·긴급악재] CNBC",
     "headline": "클레이 그룹이 엔비디아의 2027년 가이던스 하향 조정을 통한 기대치 재설정이 필요하다고 주장했습니다.",
@@ -2797,6 +2790,13 @@
     "source": "[매크로규제·긴급악재] 매경속보",
     "headline": "젠슨 황 충격에 '일사천리'… 美 첨단칩 中수출 막고 위치추적",
     "link": "https://www.mk.co.kr/news/world/12239535",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-21 17:45:41",
+    "source": "[AI수요충격·긴급악재] 한국경제",
+    "headline": "현금 소진 빨라진 오픈AI…월가 '대출 문턱' 높였다",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBjdkJGUWlkcXk2anppMVNTaHRYUWpHTVdFRWZBcS1ranJudXlEcktyWEs5akFkVXVISXFBRUMwN3V2Z2RkcnF5T3NJdkwtU1h4dlZqOXRpVWZmUQ?oc=5",
     "priority": 5
   }
 ]
