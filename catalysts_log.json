@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-14 18:01:52",
-    "source": "[Fed 통화정책]",
-    "headline": "Federal Reserve announces revised tentative schedule of Federal Open Market Committee meetings in 2027",
-    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-14 18:01:53",
     "source": "[Fed 통화정책]",
     "headline": "Federal Reserve issues FOMC statement",
@@ -2797,6 +2790,13 @@
     "source": "[업황실적·긴급호재] 한국경제",
     "headline": "\"삼성전자, 내년 HBM 점유율 40%…SK하이닉스 추월 전망\"",
     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5wRzQ4NVVGVXhQdVdDOUxzTWIwd3J4YVpSTmEwY05hbVJTZ1lneHBnQ0s5OUQ3Zm9saTc4d3M3RE55ZWt6cEVvM09OQjZQaGFIZEI4SzlsenpsQQ?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-22 07:50:39",
+    "source": "[AI수요충격·긴급악재] Bloomberg.com",
+    "headline": "앤트로픽이 클로드 이용 한도를 완화하며 경쟁사 저가 공세에 나서 AI 생태계의 수익성 우려와 수요 둔화 리스크를 자극했습니다.",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOR3Y2bndueGxycm5aRW1OYng0ZEVNZDRrbzU0QlJSWW8wdkNIVTJmMUlfSjBndi1kdnVRNEZZZVBka09MUUJmSGRITWs0TVhIMEFuZWlVbjd4NmVYR0kwbWtuLURQZWlsS1phNXpNNFNkYTEyQm05U3J2TGduU29lVDNTa1g3ZTd6RWlvY01yWFFKeU5id2FfRlZFc21HZU0xdHlUSm94ZjlpSmlRYk5kdzhvX0czemk4RGdr?oc=5",
     "priority": 5
   }
 ]
