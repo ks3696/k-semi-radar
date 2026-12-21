@@ -1,40 +1,5 @@
 [
   {
-    "time_kst": "2026-12-14 14:40:49",
-    "source": "[업황실적·긴급호재] 매경속보",
-    "headline": "삼성전자, 리벨리온에 3000억 투자 추진…몸값 5조 ‘눈앞’",
-    "link": "https://www.mk.co.kr/news/business/12233603",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-14 15:01:02",
-    "source": "[AI수요충격·긴급악재] 연합산업",
-    "headline": "MS 클라우드 '애저', 글로벌 장애 발생…11시간만에 사실상 복구(종합)",
-    "link": "https://www.yna.co.kr/view/AKR20261214053251017",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-14 15:05:43",
-    "source": "[업황실적·긴급악재] 매경속보",
-    "headline": "키움證, 삼성전자 목표가 27만원으로 하향…HBM이 반등 열쇠 [오늘, 이 종목]",
-    "link": "https://www.mk.co.kr/news/business/12233625",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-14 16:05:29",
-    "source": "[AI수요충격·긴급악재] Bloomberg.com",
-    "headline": "앤트로픽 보호예수 해제 우려와 신형 오픈AI 모델 공개로 AI 섹터 투자 심리가 위축되고 있습니다.",
-    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOLVRvV01UcFJpcFFhamthSUVtYWtsbUNzbVFfWHlZWVE1eHM0VmlLZndsNDlCRFFyU1g4cjBkMEVlT1BpUUJmakJjRklVU0t1V2pyUU1Rejl0cEh3RVJtbTBpZk1ia3JRNF85c2Zpdm95TzItZHRTamc3Q0E1ODYySXdjbG9EY0N5TXdxZ2FhWWFhMjBocV9MdjVQQ09DcmVBNVZUR3c3dTM2ekk?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-14 16:20:37",
-    "source": "[업황실적·긴급호재] WSJ",
-    "headline": "시에나(Ciena)가 AI 네트워킹 수요가 공급을 초과하고 있다며 실적 전망을 상향 조정했습니다.",
-    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOelRTdDdhcFBwWjVrdk9pNGRsbGlOQ0RPcnF2RXhwbVUxOHJKUFdZLTFzQml6eGtlNXowVUdDTXc1Q2h1aWVCQkRUT3duU1lyQlc5RlNWUXhTYkJIU3h1ekFqSXcxSlRubWNHUjFNS0MtM0d2dnVuQjVMWEZWMXVnb2F5RTk4eWY4aThhRkdGTHhncEtOYm5DMC14blloSmc?oc=5",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-14 16:45:37",
     "source": "[AI수요충격·긴급호재] Reuters",
     "headline": "오만 텔레콤 컨소시엄이 15억 달러 규모의 엔비디아 칩 기반 AI 데이터센터 구축을 추진하며 AI 인프라 투자 수요를 재확인시켰습니다.",
@@ -2797,6 +2762,41 @@
     "source": "[매크로규제·긴급악재] WSJ",
     "headline": "엔비디아가 중국 연계 기업을 통해 동남아 매출을 급증시킨 사실이 보도되어 대중국 수출 통제 우려가 심화되었습니다.",
     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVVpXQ0JMWElwY2JpQXlvVXZDb09FaHVzVVdaenh4a3NOMWRoSVdGYjJCV3lTSzVQSW1tOUZmSm91YUNzOGJZVVJYZV9HZU1HVUsyVU1SMmMtdXQ5WExRaERqWlVvT01ScmxDeDlFR2I5SFpoblZIaHVLWEd1YkhQM2pvVDUySTVlTVN5azhPVkRYd0RaaFFhbGlFc3hwUmNTeEU5bmJXc0JmQQ?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-22 06:00:48",
+    "source": "[글로벌급변] 소프트뱅크(OpenAI풍향)",
+    "headline": "소프트뱅크(OpenAI풍향) (9984.T) 전일대비 +6.88% (현재 4,520.00 / 기준 4,229.00)",
+    "link": "https://finance.yahoo.com/quote/9984.T",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-22 06:00:59",
+    "source": "[매크로규제·긴급악재] CNBC",
+    "headline": "미국 하원, 엔비디아 스캔들 여파로 대중국 AI 칩 수출 통제 법안 표결 추진.",
+    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBLT2FwLU1QVVJndlNKZXQ1ODZBSUJCNUY0QkUzdUpGN25Hd3F0SGFuZ2hMenRjNG1XNW1aaW5VcEdqWTluTXFVN2JWZVFXMTlLaHlxczFldjdvcFRsQ2VQUkl6SDAxSV84Q1FxRnZsaXZqZnJSUThhYzE1QzjSAYIBQVVfeXFMT3J2aGtXdzZOdHBEWDVhcXlRVF9qWG04Ui12V0tzYlh5eWdIWEd3MG9hVzd5aVlKNkNmM3Z6c0RLNUlxVHpZSUxBaVpicS1teXJVMU5aNG1lVnp6UlJqSUFCa0pPQ0FSTnM1Qm9oQk1vaFh5RkxpcDRVeUR6QXBSYUdKUQ?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-22 06:01:09",
+    "source": "[매크로규제·핵심팩트] Reuters",
+    "headline": "미 연준이 통화정책 소통 방식을 개편하며 금리 전망표(점도표)의 운명이 불투명해져 향후 매크로 변동성이 확대될 전망이다.",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMTVrTHRHa014dG13al9odFAta1ZITGE2M3Ftd2EwZzh1TUxtNE9hS1I3a1lSWV9VLTdULXVOaU9vNnExZEwzSzJhTXRsYk5SRVo2TWh1anNPSmRiUWVhRzBRQ3hURDdaRFEyT1lBaUJaTFlUS05XOHhpYklSUHZOZnh3RWNBMndoVUdGcUlkT3FlS2tNN2JMQ2FTMF9Rd21pUjZRcGluSTMzV3VHcUNseVYzLXkzLXpVbUtUZjBpbWNwWU9veVNjZnZB?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-22 06:01:27",
+    "source": "[AI수요충격·긴급악재] 동아일보",
+    "headline": "[단독]전력난-주민 반대에, 데이터센터 철회 작년의 2배",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE43SUFzVjBTUi1IS2tLeDBaTHBBUXloM1ByS0cxUnNzQjNhcXpnLTdCM3o3RVc4UFdDc0FueHh3bUUxTGpFUF96UldIOFo4eXZaRzBjVmkzcmZLVmxjcFAtUlpiR0pkVlhmelQ1c0Y1Tms4LXU3RWfSAWZBVV95cUxQNHg2Y2kySnlfbHdTU2dieUlYbi1LSFg1eEpsTUs5Vms4X1JpV0RzblNrNHJJWVlFQjlxdzBDd0gxaGpad0ZtWXo5ejd5UFFSbXNnT01TN2R1bkF5aGRRZXUyUG9SNlE?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-22 06:01:28",
+    "source": "[AI수요충격·긴급악재] 동아일보",
+    "headline": "美 데이터센터도 규제-자금난에 잇따라 무산",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBUZ0ViRTBPWlF3amp3R2s2Ym1VbWhCMUoydFJqTTdmZXRRdVhQaFpFZ003ejh1c2diNzNDWHAwUnRWMjZ0enQ2ZFE5STM3b2l4RDZhcjhGT3RGVW1MdHhPem56ZXZXNGRGaVpVMzJXRFo1RS1OSmfSAWZBVV95cUxPMHdPcHNVNlIwUFlnUWV2NHZxWXVzV2p3a1ZFYVdBUnZsVXI0WS1tNlpDSHFCUFVnLWE5R3ZsRGJYVlkwUVNJUWRHUkhVMnVQVi1FYnJ0SVJUNE1zOWZMQ25OSFBZNXc?oc=5",
     "priority": 5
   }
 ]
