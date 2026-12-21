@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-14 14:22:08",
-    "source": "[장중고점붕괴] KODEX 하이닉스2배(0193T0)",
-    "headline": "KODEX 하이닉스2배(0193T0) 당일고점 대비 -4.83% 이탈 (현재 4,140 / 장중고점 4,350 / 전일대비 +4.15%)",
-    "link": "https://m.stock.naver.com/domestic/stock/0193T0/total",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-14 14:22:09",
     "source": "[장중고점붕괴] TIGER 반도체TOP10레버(488080)",
     "headline": "TIGER 반도체TOP10레버(488080) 당일고점 대비 -4.57% 이탈 (현재 13,360 / 장중고점 14,000 / 전일대비 +2.85%)",
@@ -2797,6 +2790,13 @@
     "source": "[AI수요충격·긴급악재] 한국경제",
     "headline": "AI 올인 부메랑, 벼랑 끝 손정의…소프트뱅크 부도위험 17년來 최고",
     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE56U2NyZkhWTE1QWTdXbHFaekJiOEozZkx2dlVwMTcwT0tJVFhVc0FKVGJhcVVkU1RobENFY05GcTdzUThSbWhMTTRfUzJJWXg4M1JIc2xJOHZ4UQ?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-21 18:25:27",
+    "source": "[글로벌급변] 엔비디아",
+    "headline": "엔비디아 (NVDA) 전일대비 +2.89% (현재 145.30 / 기준 141.22)",
+    "link": "https://finance.yahoo.com/quote/NVDA",
     "priority": 5
   }
 ]
