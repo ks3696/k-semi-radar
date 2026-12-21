@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-14 10:15:49",
-    "source": "[AI수요충격·긴급악재] 연합마켓",
-    "headline": "\"중국 지도부, 미국 AI 투자 붕괴 위험 경계\"",
-    "link": "https://www.yna.co.kr/view/AKR20261214054100009",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-14 10:20:49",
     "source": "[AI수요충격·긴급악재] 연합산업",
     "headline": "MS 애저 스토리지 장애…국내 클라우드 서비스 지역도 영향",
@@ -2797,6 +2790,13 @@
     "source": "[KIND 반도체공시]",
     "headline": "[유]SK하이닉스 자기주식취득결과보고서 (터치 시 원문)",
     "link": "http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261221000723&docno=",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-21 17:25:40",
+    "source": "[매크로규제·긴급악재] 연합국제",
+    "headline": "中, 美상원 반도체 수출통제법 통과에 반발…\"단호히 조치할 것\"",
+    "link": "https://www.yna.co.kr/view/AKR20261221145300083",
     "priority": 5
   }
 ]
