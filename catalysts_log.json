@@ -2,13 +2,6 @@
   {
     "time_kst": "2026-12-14 07:47:44",
     "source": "[인포스탁]",
-    "headline": "· 독일) 12월 서비스업 PMI 예비치(현지시간)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-14 07:47:44",
-    "source": "[인포스탁]",
     "headline": "· 영국) 12월 CIPS / S&P 글로벌 서비스업 PMI 예비치(현지시간)",
     "link": "",
     "priority": 4
@@ -2797,6 +2790,13 @@
     "source": "[업황실적·긴급호재] Chosunbiz",
     "headline": "“삼성전자, 내년 HBM 출하량 1위 전망… 점유율 40%로 SK하이닉스 추월”",
     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOQW9MM1RqeWIxMU9rNGlLOTZId3NDTTF6ZVlsUjQtUkFTcXZtUm94X19rLUljeFRnUjhUZ2Z6Rm9jVVN0RHAzVXdrV0JteS1vRlpxeDI3c0pIaUFTaUNnZmtqLVFYRTMyREV1djNwanFBWk5rdVhYMTRPUE5RUWhFMm9B0gGWAUFVX3lxTE5GMVRDRXVzbUw5Y0FxVl9KVzJJNXN5RS1mNGExbGRFQTMyZmJJOUotVy1ENURnUWp4V1VBSXpxQWgtdjJiTElCQ1hUR0x1VXlKTXJSMGU0ZlFwZHhSTHc4ZktHMGoyYTVJQXRuZmRQVUdZSUlrZFpNdG4yZzRGXzFBZ1p6emZ5TTFTY3FBX1dMa3ZiUlNMQQ?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-21 11:45:40",
+    "source": "[KIND 반도체공시]",
+    "headline": "[코]유니테스트 주식소각 결정 (터치 시 원문)",
+    "link": "http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261221000211&docno=",
     "priority": 5
   }
 ]
