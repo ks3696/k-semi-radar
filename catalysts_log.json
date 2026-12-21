@@ -2,13 +2,6 @@
   {
     "time_kst": "2026-12-14 07:47:44",
     "source": "[인포스탁]",
-    "headline": "· 美) 12월 제조업 PMI 예비치(현지시간)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-14 07:47:44",
-    "source": "[인포스탁]",
     "headline": "· 美) 12월 합성 PMI 예비치(현지시간)",
     "link": "",
     "priority": 4
@@ -2797,6 +2790,13 @@
     "source": "[업황실적·긴급호재] 동아경제",
     "headline": "12월 1~20일 수출 789억달러 역대 최대…반도체 393억달러",
     "link": "https://www.donga.com/news/Society/article/all/20261221/135236248/1",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-21 09:41:30",
+    "source": "[장중고점붕괴] KODEX 하이닉스2배(0193T0)",
+    "headline": "KODEX 하이닉스2배(0193T0) 당일고점 대비 -4.65% 이탈 (현재 4,305 / 장중고점 4,515 / 전일대비 -0.46%)",
+    "link": "https://m.stock.naver.com/domestic/stock/0193T0/total",
     "priority": 5
   }
 ]
