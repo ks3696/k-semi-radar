@@ -2,13 +2,6 @@
   {
     "time_kst": "2026-12-14 18:01:52",
     "source": "[Fed 통화정책]",
-    "headline": "Minutes of the Federal Open Market Committee, October 27-28, 2026",
-    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261118a.htm",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-14 18:01:52",
-    "source": "[Fed 통화정책]",
     "headline": "Federal Reserve announces revised tentative schedule of Federal Open Market Committee meetings in 2027",
     "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm",
     "priority": 5
@@ -2797,6 +2790,13 @@
     "source": "[AI수요충격·긴급악재] SBS Biz",
     "headline": "앤트로픽, 나스닥100 편입 첫날 장중 12% 급락",
     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE80TFJ2M1JFSWNmekhsZTZ0cGJzd0VJdUtRYVZXV3ZxWHBnV2lUOHp4N2hSdXRLdTBBU25DT2NDYUQ2U0hQVHVCRWg2TnFjVWVQYkNJ0gFYQVVfeXFMTnNZdnFzY011bEo5OFdaNVFNaVVna3VhTE50RXo1TGNlU1IyMVV5TW16UUFnSzNGZlFVOWJZZGFlUWVXWGsycm5Sb3JBaTR1UnRMN1ZEekpCUg?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-22 07:45:39",
+    "source": "[업황실적·긴급호재] 한국경제",
+    "headline": "\"삼성전자, 내년 HBM 점유율 40%…SK하이닉스 추월 전망\"",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5wRzQ4NVVGVXhQdVdDOUxzTWIwd3J4YVpSTmEwY05hbVJTZ1lneHBnQ0s5OUQ3Zm9saTc4d3M3RE55ZWt6cEVvM09OQjZQaGFIZEI4SzlsenpsQQ?oc=5",
     "priority": 5
   }
 ]
