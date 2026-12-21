@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-14 14:25:33",
-    "source": "[AI수요충격·긴급악재] 동아일보",
-    "headline": "앤트로픽 CEO “AI 브레이크 밟아야…그래도 위험하면 전면 중단할 수도”",
-    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9pV0VUTlhheDZkUzVqMTFkS0dfV3F0VDlYRGdaQl9SbEk3ck4tdkw3RmVGZXVhc2dYTDlUYUpTUHpfUVpZRVBEeU03akRMS21YYTFkWkZ4eTNpbUJveXFNcE15TjV5bWJ2VDVOTUVjSGpwWUnSAWZBVV95cUxNZEctTTRXb0RtWklIMFVOXzVhdDJTbE13ZGpscVNYY2dJdURRZ09XNlJKOGRQeEF6Tk4wd0d3UDZlVDFIUGRSUkRnUHZiQ1E5WkZ3VHo2aGd1OC1DM0JsY1pFLWhlakE?oc=5",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-14 14:26:21",
     "source": "[장중고점붕괴] SK하이닉스",
     "headline": "SK하이닉스 당일고점 대비 -2.53% 이탈 (현재 1,192,000 / 장중고점 1,223,000 / 전일대비 +2.32%)",
@@ -2797,6 +2790,13 @@
     "source": "[매크로규제·긴급악재] 한국경제",
     "headline": "美 반도체 수출통제법 통과…중국 뚫은 K소부장 타격 받나",
     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBfX1BXeXhEWmh6MWdCekY3Q0w1MHFHQVliLWhYUW9FQlJIdU5FOUpqcGg2ekxNU2dhdWhqZk5aMzlLamFyVk9zNnNaRUhIa0JmT1JCeHBUU3NiZw?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-21 20:00:53",
+    "source": "[KIND 반도체공시]",
+    "headline": "[코]피에스케이홀딩스 [투자주의]투자경고종목 지정예고 (터치 시 원문)",
+    "link": "http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261221000774&docno=",
     "priority": 5
   }
 ]
