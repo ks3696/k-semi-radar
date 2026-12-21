@@ -1,26 +1,5 @@
 [
   {
-    "time_kst": "2026-12-14 07:47:44",
-    "source": "[인포스탁]",
-    "headline": "· 어벤져스: 둠스데이 개봉",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-14 07:47:44",
-    "source": "[인포스탁]",
-    "headline": "· IEEE 국제 로봇 및 생체모방 학회(ROBIO)",
-    "link": "",
-    "priority": 4
-  },
-  {
-    "time_kst": "2026-12-14 08:30:46",
-    "source": "[AI수요충격·핵심팩트] WSJ",
-    "headline": "OpenAI가 연말 매출 확대를 위해 신규 AI 모델 'GPT-6.3 아스트라'를 출시하여 향후 AI 수요와 인프라 투자 확대로 이어질 전망입니다.",
-    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWHpCdHJIRm0yYUFtRDF1OHpnUFg0R2xvU2xtYjQwT25UWWxBN3ptNGR3amp5YkpHdVBoLUIzRUk4aDJ3Y2c2UmN4ZTZueXFkMzBnNU1GdlRfU1p1ZjIwN0RUOHp3emFxcURENUxwMDlMeWpsUnIyTzBKbW1xbkp2WmRuSF9jbWZ4VGxsbTBuTnFTM1lJSzNlOHFHQzhEY1doSnYxUXJsTlZPZw?oc=5",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-14 08:40:44",
     "source": "[AI수요충격·긴급악재] 한국경제",
     "headline": "엔비디아 칩 담보로 돈 빌리는 빅테크…올해만 2000억달러 이상 조달",
@@ -2797,6 +2776,27 @@
     "source": "[Fed 통화정책]",
     "headline": "Minutes of the Board's discount rate meetings on August 17, September 9, and September 16, 2026",
     "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261013a.htm",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-21 15:56:04",
+    "source": "[Fed 통화정책]",
+    "headline": "Minutes of the Federal Open Market Committee, September 15-16, 2026",
+    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261007a.htm",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-21 15:56:04",
+    "source": "[Fed 통화정책]",
+    "headline": "Federal Reserve issues FOMC statement",
+    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916a.htm",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-21 15:56:04",
+    "source": "[Fed 통화정책]",
+    "headline": "Federal Reserve Board and Federal Open Market Committee release economic projections from the September 15-16 FOMC meeting",
+    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916b.htm",
     "priority": 5
   }
 ]
