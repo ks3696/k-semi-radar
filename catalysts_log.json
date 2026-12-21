@@ -1,19 +1,5 @@
 [
   {
-    "time_kst": "2026-12-14 12:10:39",
-    "source": "[업황실적·긴급악재] CNBC",
-    "headline": "클레이 그룹이 엔비디아의 2027년 가이던스 하향 조정을 통한 기대치 재설정이 필요하다고 주장했습니다.",
-    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOM1ZHcXBFYjhhYnpmV3RTdUFJc0Z4SFQtWWJkZEIwS0lvUUthMkhGMEZ2cVN3Q3NtbGJfanEyTzhMZU9KeDZ6N1ZWVXdKMVg1Vjl0UUhXMC1nUVZpMVdmcUlWRGNicFcxVmdTQTh1cnVOWnZQT3M5ckJzTTc3Y2V1aUtXSWxrTlNDV29TMzlSX25VM002SGdLSTRNSFlIR0laYlc3VVI2dUxZOHhlb1hidA?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-14 12:30:53",
-    "source": "[매크로규제·긴급호재] 연합국제",
-    "headline": "中, 정상회담 직후 'ASML 협력' 독일기업 수출통제 대상서 제외",
-    "link": "https://www.yna.co.kr/view/AKR20261214086500089",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-14 13:10:51",
     "source": "[업황실적·긴급악재] 매경속보",
     "headline": "젠슨 황 복귀 3주 만에 퇴진설…‘우군’ 댄 아이브스도 돌아서나",
@@ -2797,6 +2783,20 @@
     "source": "[AI수요충격·긴급악재] 한국경제",
     "headline": "현금 소진 빨라진 오픈AI…월가 '대출 문턱' 높였다",
     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBjdkJGUWlkcXk2anppMVNTaHRYUWpHTVdFRWZBcS1ranJudXlEcktyWEs5akFkVXVISXFBRUMwN3V2Z2RkcnF5T3NJdkwtU1h4dlZqOXRpVWZmUQ?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-21 17:55:33",
+    "source": "[업황실적·긴급호재] 한국경제",
+    "headline": "[단독] 메모리 기술력 자신감 붙었다…삼성, AI 불확실성에도 HBM 증산",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBPOGtaOUhwY3lSY2h2QmJBcWxqNmdwbmNmU0tKQkVuWTVwdEpMY1djN2kzMHE2dGRZZVQ5NXROdHNuZHQtd3BKNnRjM1FaaUc3Ukk4b1VUZmRoUQ?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-21 17:55:34",
+    "source": "[업황실적·긴급호재] 한국경제",
+    "headline": "[단독] HBM에 20조+α…삼성, 물량 총공세",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1wdlRSYm5sWVZyV19xRHB1cV9zN1MwQW04ejhldW5SRUJOM1F1YmpSRzVrS2tDeWRpcVV4cjFjZGZ5YjV4QnVXYlM4b282U2ZRdDhGcmFwaTF1Zw?oc=5",
     "priority": 5
   }
 ]
