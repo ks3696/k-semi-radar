@@ -1,19 +1,5 @@
 [
   {
-    "time_kst": "2026-12-15 06:01:31",
-    "source": "[AI수요충격·긴급호재] 중앙일보",
-    "headline": "[단독] 오픈AI, 말로 컴퓨터 조작하는 챗GPT 기능 출시｜Global Money Club",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBxeHZSbEZhUkg4NWg4cnkxS1duZk5jSkhUM3d1LUp6c09QblVEX1EzakM4RTUxS3pQbnl3V2NSQktJSW9fOTlxcnRERG96MHJBTnZsSFJlYTZXSmc?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-15 06:05:24",
-    "source": "[글로벌 순간투매] 나스닥100선물",
-    "headline": "나스닥100선물 (NQ=F) 10분 내 -0.46% 수직급락 (26,433.25 → 26,312.00)",
-    "link": "https://finance.yahoo.com/quote/NQ%3DF",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-15 06:05:24",
     "source": "[선물·피어 고점이탈] 나스닥100선물",
     "headline": "나스닥100선물 최근고점 대비 -0.94% 급락 (현재 26,312.00 / 고점 26,561.50)",
@@ -2797,6 +2783,20 @@
     "source": "[장중고점붕괴] TIGER 반도체TOP10레버(488080)",
     "headline": "TIGER 반도체TOP10레버(488080) 당일고점 대비 -7.02% 이탈 (현재 13,840 / 장중고점 14,885 / 전일대비 -7.79%)",
     "link": "https://m.stock.naver.com/domestic/stock/488080/total",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-22 11:31:24",
+    "source": "[AI수요충격·긴급악재] 매경속보",
+    "headline": "데이터센터 넘어 칩까지…세계 금리 더 오르나",
+    "link": "https://www.mk.co.kr/news/business/12240132",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-22 11:32:03",
+    "source": "[장중고점붕괴] 코스피",
+    "headline": "코스피 당일고점 대비 -2.04% 이탈 (현재 5,182.14 / 장중고점 5,289.79 / 전일대비 -2.05%)",
+    "link": "https://m.stock.naver.com/domestic/index/KOSPI/total",
     "priority": 5
   }
 ]
