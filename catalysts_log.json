@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-15 06:05:49",
-    "source": "[업황실적·긴급악재] 매일경제",
-    "headline": "삼전하닉에 밀린 만년 3등의 반전…‘세계최초’ 들고나온 마이크론",
-    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE14cUFKTnVNZzZCMjlYM1RDMEhXTjJlcE1YbTZ4bnBKY2NuZkpRaFllTHhUNEhDYUtmbDkwSTM0UzBONUZBNGluNkp2a3JHVm1mVmVsTE13?oc=5",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-15 06:05:50",
     "source": "[업황실적·핵심팩트] Chosunbiz",
     "headline": "삼성전자, 평택 P4·P5 양대 ‘메가팹’ 가동 속도… 2028년 D램 공급 과잉 변수",
@@ -2797,6 +2790,13 @@
     "source": "[AI수요충격·긴급악재] 한국경제",
     "headline": "AI 거품 경고하는 채권시장…오라클·스페이스X 회사채 위험 프리미엄 두 배로",
     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBnRHVEdkRBWmp0blN5WVNqSDJjR0xKNWc5N2F2cmdMYnYxcXRGcS1fdlRKV25nZlJjek4zSXdaLUhPb3BYanBtckltQTcxZ2NmWmJDZU9mOTV2QQ?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-22 11:55:54",
+    "source": "[매크로규제·긴급악재] 한경증권",
+    "headline": "中에 팔았던 장비, 수리도 美허가 받나…주성엔지니어링 장중 6% 급락",
+    "link": "https://www.hankyung.com/article/202612225027i",
     "priority": 5
   }
 ]
