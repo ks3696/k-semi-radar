@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-15 10:00:50",
-    "source": "[선물·피어 고점이탈] 소프트뱅크(OpenAI풍향)",
-    "headline": "소프트뱅크(OpenAI풍향) 최근고점 대비 -3.80% 급락 (현재 3,565.00 / 고점 3,706.00)",
-    "link": "https://finance.yahoo.com/quote/9984.T",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-15 10:01:11",
     "source": "[AI수요충격·긴급악재] 매경속보",
     "headline": "AI 투자 둔화 우려에…골드만삭스, 내년 美 성장률 2.3%→2.0% 하향",
@@ -2797,6 +2790,13 @@
     "source": "[매크로규제·핵심팩트] Reuters",
     "headline": "ASML이 미국의 대중국 신규 수출통제 법안에도 불구하고 기존 확장 계획을 유지하겠다고 발표했습니다. 규제 리스크 속에서도 공급망 전략을 고수함에 따라 반도체 장비 수급 불확실성이 지속될 전망입니다.",
     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVDRHYTlNLVJGX25CZkZ4V09JLWNCNVg0ZkZ1cUM1b0xhZ2ZlamZpM25KbWpkcjA2T3RQQ0FyVEVvQmFvd3BITmlHQk5CcVd1eFlobjg0ejNaV0JBZjVCdU5UbEFaN2hObE43MmNrbUtWSmxSTmpRbWs0d1hlRk1rcjdhSzFwbENHRk9aNHlJclhZSlJ1WEhGeE5WX29kMGs?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-22 18:26:02",
+    "source": "[매크로규제·긵급악재] 연합국제",
+    "headline": "유럽, 미국 매치법 통과에 반발…ASML \"반도체 공급망 교란\"",
+    "link": "https://www.yna.co.kr/view/AKR20261222174100082",
     "priority": 5
   }
 ]
