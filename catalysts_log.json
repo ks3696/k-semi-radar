@@ -1,33 +1,5 @@
 [
   {
-    "time_kst": "2026-12-14 18:01:53",
-    "source": "[Fed 통화정책]",
-    "headline": "Minutes of the Federal Open Market Committee, September 15-16, 2026",
-    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261007a.htm",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-14 18:01:54",
-    "source": "[Fed 통화정책]",
-    "headline": "Federal Reserve issues FOMC statement",
-    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916a.htm",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-14 18:01:54",
-    "source": "[Fed 통화정책]",
-    "headline": "Federal Reserve Board and Federal Open Market Committee release economic projections from the September 15-16 FOMC meeting",
-    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916b.htm",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-14 18:05:31",
-    "source": "[AI수요충격·긴급악재] WSJ",
-    "headline": "메타와 마이크로소프트의 주요 서비스 장애 발생으로 AI 인프라 안정성 우려가 심화됨.",
-    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVmtNd2ZLR0lIODNudnlabmZWSmo5akkxaklfa1pEbU9zaDd4TUhwUVRiN2lGZ0NMOGtrS1loeFB5b3c1azgyeE5HdW9iYXNVekU5TldPaGU3ZVRDQUVGMjgyZmczMTZkS0xaUU1fV1NmNHRFN0JQTDZqV3AyeWFfQnduaDJyNkZDM2VKV1NNa2V3b2xZejgyRThJU0s2aHBDNG05M2pVRlUzWGNO?oc=5",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-14 18:25:32",
     "source": "[업황실적·핵심팩트] 매일경제 마켓",
     "headline": "[집중취재] 'AI 자본전쟁' 오픈AI·딥시크 상장 잰걸음…마이크론 실적 주목",
@@ -2797,6 +2769,34 @@
     "source": "[업황실적·긴급악재] SBS Biz",
     "headline": "엔비디아, 고객사에 '중국인 퇴출' 요구",
     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9SanF2aGRGVzVKUUxJS0R2Smw2MEZmWWdBMS0yUlBRQkFkdGNTSXFINUZFdXpiXzhTZk5CUjJhSHJyYjhBdlZaMXc4QXFwclNuMjZF0gFYQVVfeXFMTkZUOVoycVNGMHVCTTRTak0wU2J2VmpwQ2p5OWFjUGZ2Sm5yUmstT0RIZDZwUzJSMVNveGZ2bWZHTFVVZlRKdDNpTEhyM0NfaFAzVnBXME9SZQ?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-22 09:25:30",
+    "source": "[글로벌 순간투매] 소프트뱅크(OpenAI풍향)",
+    "headline": "소프트뱅크(OpenAI풍향) (9984.T) 10분 내 -3.78% 수직급락 (4,598.00 → 4,424.00)",
+    "link": "https://finance.yahoo.com/quote/9984.T",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-22 09:25:30",
+    "source": "[선물·피어 고점이탈] 소프트뱅크(OpenAI풍향)",
+    "headline": "소프트뱅크(OpenAI풍향) 최근고점 대비 -3.78% 급락 (현재 4,424.00 / 고점 4,598.00)",
+    "link": "https://finance.yahoo.com/quote/9984.T",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-22 09:25:38",
+    "source": "[매크로규제·긴급악재] Bloomberg.com",
+    "headline": "EU가 미국의 대중국 반도체 수출 통제 법안 가결에 유감을 표명하며 구제 조치 모색을 선언해 글로벌 규제 불확실성이 심화되었습니다.",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUWVSV25hQXRLWURZdk5GUUZETGVxdFplbDRlZXV3dy0yd0JpTm5IcjAzcUFKYzBaQzJfYy1PaG9lOHFZaEhuVjNiOUp3YTVUMUkxYjQ5ekROTU1NSGpxMDdhMW5sUlF0U05fQnlDODdoQmpuNG5nYkNqdDE0aWRMdkRxaEoxampCbFBPN0VCX0JCMUxNZ2RvVGFHQnMydFktVm1EZHVtMVFId2U0aXlLZjJSc1M?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-22 09:25:56",
+    "source": "[AI수요충격·긴급악재] 한국경제",
+    "headline": "\"최첨단 AI 쓰려면 1300억원\"…오픈AI·앤트로픽, 접근권 차등화",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE90aWt4dWRvU3F2NFBTb1VFZEpOdnpsa2lFOGJXZmp1UzRwc0ZBdWxIaGtyb1UycExLTVEtOVdidmNhWVRkci1YVjNTSVFjLVBKaElkV2RLLTlLUQ?oc=5",
     "priority": 5
   }
 ]
