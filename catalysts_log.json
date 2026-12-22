@@ -1,13 +1,6 @@
 [
   {
     "time_kst": "2026-12-15 06:00:50",
-    "source": "[선물·피어 고점이탈] 마이크론",
-    "headline": "마이크론 최근고점 대비 -5.03% 급락 (현재 738.38 / 고점 777.49)",
-    "link": "https://finance.yahoo.com/quote/MU",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-15 06:00:50",
     "source": "[글로벌급변] 소프트뱅크(OpenAI풍향)",
     "headline": "소프트뱅크(OpenAI풍향) (9984.T) 전일대비 +5.85% (현재 3,512.00 / 기준 3,318.00)",
     "link": "https://finance.yahoo.com/quote/9984.T",
@@ -2797,6 +2790,13 @@
     "source": "[매크로규제·긴급악재] Bloomberg.com",
     "headline": "미 상무부가 중국 기업의 미국 클라우드 접근을 차단하는 새로운 규제안을 준비 중으로 대중국 반도체 압박이 심화되고 있습니다.",
     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRE1JczlZY20zT1UxWlFkUVdwZDBHWGo4YldWdjBRS2VxejdYdjZubS0zRHFfSFpVeFA1VXBGWllKZ3lLbTVqNnBQZ21zRUtRejJfTTd1NHl4aW53ajJHbGZ1UVVxeUFybW9Ha0Z5N19IT3p1WVQ4NVJxWG5BcDZ2anRWUndzSEdwMlgtVWZSYjJLRVM1czhwcVF6MHRwaXhGWE9NVmxhdUdwOFA0czVwQ1RqTmM?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-22 10:05:31",
+    "source": "[장중고점붕괴] KODEX 하이닉스2배(0193T0)",
+    "headline": "KODEX 하이닉스2배(0193T0) 당일고점 대비 -7.13% 이탈 (현재 4,165 / 장중고점 4,485 / 전일대비 -8.06%)",
+    "link": "https://m.stock.naver.com/domestic/stock/0193T0/total",
     "priority": 5
   }
 ]
