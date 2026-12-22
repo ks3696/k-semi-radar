@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-15 06:01:24",
-    "source": "[업황실적·긴급호재] SBS Biz",
-    "headline": "월가, 앤트로픽 '엄지 척'...목표주가 최고 175달러",
-    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE56d2U0cy1MUGVWU1JrTEZFZjRJNFllWE5EdzJYOUdvTmVGTXNfd1NMRHRoNlRhSHJDVGRWSWNwbTBoQVZlVTFCbXp3OWo2ZU5OLWlv0gFYQVVfeXFMTThsMnN2SXloRDBmR19UQndlQXhaQmRGV3dhTjd1UDVHaE04Rm5CazdEajlCWklpT3FDaTI5bFE5T0dzTV93dWxMTk9tcUVpbmtyTFpObnR2cA?oc=5",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-15 06:01:26",
     "source": "[업황실적·긴급호재] SBS Biz",
     "headline": "엔비디아 주춤한 사이...마이크론, 이익 성장 기여도 1위 전망",
@@ -2797,6 +2790,13 @@
     "source": "[Fed 통화정책]",
     "headline": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
     "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-22 11:17:25",
+    "source": "[장중고점붕괴] SK하이닉스",
+    "headline": "SK하이닉스 당일고점 대비 -4.03% 이탈 (현재 1,192,000 / 장중고점 1,242,000 / 전일대비 -4.41%)",
+    "link": "https://m.stock.naver.com/domestic/stock/000660/total",
     "priority": 5
   }
 ]
