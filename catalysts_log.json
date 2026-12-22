@@ -1,40 +1,5 @@
 [
   {
-    "time_kst": "2026-12-15 10:16:45",
-    "source": "[장중고점붕괴] SK하이닉스",
-    "headline": "SK하이닉스 당일고점 대비 -4.21% 이탈 (현재 1,137,000 / 장중고점 1,187,000 / 전일대비 -4.53%)",
-    "link": "https://m.stock.naver.com/domestic/stock/000660/total",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-15 10:16:47",
-    "source": "[장중고점붕괴] TIGER 반도체TOP10레버(488080)",
-    "headline": "TIGER 반도체TOP10레버(488080) 당일고점 대비 -5.05% 이탈 (현재 12,690 / 장중고점 13,365 / 전일대비 -5.55%)",
-    "link": "https://m.stock.naver.com/domestic/stock/488080/total",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-15 10:20:57",
-    "source": "[매크로규제·긴급악재] 동아경제",
-    "headline": "김정관, 美 관세 인상 가능성에 “논의할 수 있어…오해 풀어야”",
-    "link": "https://www.donga.com/news/Economy/article/all/20261215/135202008/1",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-15 10:30:59",
-    "source": "[AI수요충격·긴급악재] 연합마켓",
-    "headline": "'헤지펀드 거물' 빌 애크먼 \"엔비디아, 우리 투자기준 안 맞아\"",
-    "link": "https://www.yna.co.kr/view/AKR20261215066900009",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-15 10:50:29",
-    "source": "[장중고점붕괴] 코스피",
-    "headline": "코스피 당일고점 대비 -2.89% 이탈 (현재 4,957.79 / 장중고점 5,105.40 / 전일대비 -3.38%)",
-    "link": "https://m.stock.naver.com/domestic/index/KOSPI/total",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-15 10:50:33",
     "source": "[선물·피어 고점이탈] 소프트뱅크(OpenAI풍향)",
     "headline": "소프트뱅크(OpenAI풍향) 최근고점 대비 -6.34% 급락 (현재 3,471.00 / 고점 3,706.00)",
@@ -2797,6 +2762,41 @@
     "source": "[매크로규제·긴급악재] WSJ",
     "headline": "미 의회의 대중국 반도체 수출 제한 움직임으로 나스닥 선물이 하락하며 국내 반도체 섹터 투자심리에 악영향을 미치고 있습니다.",
     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNW1McVhOQTR4ZFJBWmVMeXJTNWxyanZlLUtYSEZpZm1oc1g4WF9ESFZ3SmpPMWEwMk9lUXo1QTVpZXEzNmFnY2FNU0ZfdUhYTFpJY096NlplU21xWDh0ODhrR3p4Wm9VZWczaXhCbG1haU1YdTdXRWdmRXhwdERiRGpweXFEejg1U3B2X0U2T3ptbEFodGhyeVdRbkF2SzlybFVqY0taZXVLdw?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-23 06:00:54",
+    "source": "[선물·피어 고점이탈] 소프트뱅크(OpenAI풍향)",
+    "headline": "소프트뱅크(OpenAI풍향) 최근고점 대비 -4.59% 급락 (현재 4,429.00 / 고점 4,642.00)",
+    "link": "https://finance.yahoo.com/quote/9984.T",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-23 06:01:00",
+    "source": "[업황실적·긴급악재] Bloomberg.com",
+    "headline": "S&P가 경영진 실책을 이유로 엔비디아의 신용등급을 하향 조정하며 반도체 섹터 전반에 악영향이 우려됩니다.",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZmQwS2djVjJiTjg5OS1fNllGT1BaQmtINnA3UU1mQ0oxaVYwZWlSV0pZcEJrRzZTSHhIMXp0eHNJM1dsVndHdDBxMlI2Tzc3amZ3TlBPRUNybklxdEh3X0JkQ3gxTnR2SzdEa3MwVXMwX1lsalh2MENodG55c1lpVXV0VHdJTjVEOGhTNDRfbmlVT1BFcWRYbml1SFNjSjktYTVyWlBFZzJmdy1DbE1NUUw5VQ?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-23 06:01:06",
+    "source": "[매크로규제·긴급악재] SBS Biz",
+    "headline": "끝까지 막는다...美, 자국 데이터센터 中 원격접속도 차단",
+    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE95Q1NQQ0UwS0VCdXR6RnZSdmkxd1lJM2NJZUlkNF84QmlCT2xsVDgybDlkdmltaDFJRUxUYVduazlNMjl2LWlfdDRick5CTXE4UndN0gFYQVVfeXFMTXFRNUpWZWdaN2I5dm02SUdNTzdPMnlGeTlwb2JHWUY3SHo5dVJELUd5cktHbGFVQUNlWU1Ma1Z4cDB4TmdRTFRvT2pta1lJYVlnQklNSGlibA?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-23 06:01:13",
+    "source": "[업황실적·핵심팩트] SBS Biz",
+    "headline": "엔비디아 멈칫한 사이...인텔, 中서 AI칩 200만개 구매 약정 확보",
+    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4xTnROQW8zTjJnRmVnNjdBRjdvOVZydUJwSU8yV3lqM0cyYnFhSDZKRW5xWFBsQXd3QWlHYnFiS010QXhKX0psTDVwaXpSV2t5OVk00gFYQVVfeXFMTnVYbHRtSHFTTEEwT1pwbVEweG5xRzFrbmx6eldsTWRfSFJTYndOUW1RaTZ0VHR2SXZoTUE3N24xZDVtZjczWnF2VHlzbVNpaGF2LThnQWtocQ?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-23 06:01:16",
+    "source": "[AI수요충격·긴급악재] 중앙일보",
+    "headline": "나스닥100 입성 앞두고 30% 넘게 뛴 앤트로픽…편입 직후 이틀 새 13% 급락｜Global Money Club",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBVdGxxYWhKR1dBekxRZ1lzSDNlaVdSbklfbEt6Ui1lRTRhU05jMXU4ZnNJb2VnM3Z6c1B6MHR6QW5nNmFXNjA3YUlHMEEwRFRxWjB2YkNsRTB4dk0?oc=5",
     "priority": 5
   }
 ]
