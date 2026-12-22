@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-15 06:00:50",
-    "source": "[글로벌급변] 소프트뱅크(OpenAI풍향)",
-    "headline": "소프트뱅크(OpenAI풍향) (9984.T) 전일대비 +5.85% (현재 3,512.00 / 기준 3,318.00)",
-    "link": "https://finance.yahoo.com/quote/9984.T",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-15 06:00:59",
     "source": "[업황실적·핵심팩트] Bloomberg",
     "headline": "엔비디아 젠슨 황 CEO가 G20 정상회의에서 트럼프 대통령과의 만찬에 참석할 예정입니다.",
@@ -2797,6 +2790,13 @@
     "source": "[장중고점붕괴] KODEX 하이닉스2배(0193T0)",
     "headline": "KODEX 하이닉스2배(0193T0) 당일고점 대비 -7.13% 이탈 (현재 4,165 / 장중고점 4,485 / 전일대비 -8.06%)",
     "link": "https://m.stock.naver.com/domestic/stock/0193T0/total",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-22 10:10:56",
+    "source": "[매크로규제·긴급악재] Bloomberg.com",
+    "headline": "미 의회가 AI 관련 규제를 포함한 법안을 통과시켜 글로벌 반도체 불확실성이 심화되었습니다.",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWi1Vc1FMU1g2c2Y4dzJVa0pNSVF5UkVoV1FXaTM5MDZuWndWU3lJZmotd3dxSFBvVVhkbjRiMnJ4RF9rTVBLY2hfaE4xTnk4Y3hZUmMzTEZPYk1xbU1ERkQya2lNZVNMbUFoWTJBYVJHOWxWRm9ORlJ2MUtHXzJjV3hkSHoySHgtMTNIbjZ4VVEwZVpMSTZfTm5xZkRNMlNTWnY3M3plQXdET3BCUkRJbW1ETjBuTEJs?oc=5",
     "priority": 5
   }
 ]
