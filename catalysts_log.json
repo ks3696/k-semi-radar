@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-15 11:00:52",
-    "source": "[장중고점붕괴] 삼성전자",
-    "headline": "삼성전자 당일고점 대비 -2.66% 이탈 (현재 171,700 / 장중고점 176,400 / 전일대비 -2.17%)",
-    "link": "https://m.stock.naver.com/domestic/stock/005930/total",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-15 11:05:33",
     "source": "[AI수요충격·긴급악재] Reuters",
     "headline": "오라클의 실적이 AI 수요 우려를 해소하지 못하면서 아시아 증시가 3주 만에 최저치로 하락했습니다.",
@@ -2797,6 +2790,13 @@
     "source": "[AI수요충격·긴급악재] Bloomberg.com",
     "headline": "AI 인프라 투자를 위한 대규모 채무가 1조 달러 추가 예상되며 자금조달 부담 및 과도한 부채 리스크가 심화되고 있습니다.",
     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNc3FDZDVWLWZWOVExRkZrNTVuMGVmaUVKb2EzaVpyYjEtT1RkNUlOc2JYc3lMTFJTS3o2dFVIbGlJd09hMzRaaWttbnBfb0JmcmdQTUVSbEtBN1V4TDc0alhyb042MDkwSmxPQ1BJWHFWRWJFTGd0WDVMV2Z5MjVCV1FZb2NKbXZaLU9vcW1GSkN5YWZFVzJVOTdXYzY2OTFEUkRYb3lfLV9BNmswcnRmdlM0cXdTQXZJMDY0?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-23 06:50:41",
+    "source": "[매크로규제·긴급악재] Bloomberg.com",
+    "headline": "미국의 대중국 반도체 수출 규제가 동맹국과 중국의 반발을 유발하며 글로벌 공급망 리스크가 심화되고 있습니다.",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPd2NqekdENGRXYzJFby1kVUlScVhINVRfLXVVMVMtWTFya211c1QydjZuNXRNYmVLRkIwZDFiUjNoZ3dmWGJnQ1JnTWJicXFiQUZYRGcwUGpFbWtadnVIdy1RUElIdHEyVFdXS2NzdWN1b3pQVE1aTVlwYkxhNl9tbmk2LWZMb1pWcG4td1dpLWFlRFgwUTBxSDhXSUZDSTRudnprYnpHVFdHMHRjOWRpQkRXcw?oc=5",
     "priority": 5
   }
 ]
