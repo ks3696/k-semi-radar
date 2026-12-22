@@ -1,19 +1,5 @@
 [
   {
-    "time_kst": "2026-12-15 10:10:54",
-    "source": "[AI수요충격·긴급악재] 연합마켓",
-    "headline": "\"앤트로픽도 데이터센터 운영업체 자금조달에 지원 나서\"",
-    "link": "https://www.yna.co.kr/view/AKR20261215060700009",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-15 10:11:38",
-    "source": "[장중고점붕괴] 코스피",
-    "headline": "코스피 당일고점 대비 -2.03% 이탈 (현재 5,001.82 / 장중고점 5,105.40 / 전일대비 -2.52%)",
-    "link": "https://m.stock.naver.com/domestic/index/KOSPI/total",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-15 10:11:40",
     "source": "[장중고점붕괴] KODEX 하이닉스2배(0193T0)",
     "headline": "KODEX 하이닉스2배(0193T0) 당일고점 대비 -7.07% 이탈 (현재 3,810 / 장중고점 4,100 / 전일대비 -7.75%)",
@@ -2797,6 +2783,20 @@
     "source": "[글로벌급변] 엔비디아",
     "headline": "엔비디아 (NVDA) 전일대비 -4.69% (현재 134.80 / 기준 141.44)",
     "link": "https://finance.yahoo.com/quote/NVDA",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-22 19:00:55",
+    "source": "[매크로규제·긴급악재] AP News",
+    "headline": "EU와 네덜란드가 미국의 새로운 대중국 반도체 수출 통제 조치에 공식 반발하며 글로벌 반도체 공급망 규제 리스크가 심화되고 있습니다.",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcTk2UWtlMWJnUUR2RlRlMXY4dnFLWGVkYVlEUzNMRkdDUks1cUtwellYU1ZheXc4aFNKWGJqNHpKMkd1Mk5jc1Z6Z1VPSUdnR3l6RFJOTnF6RVFrblJfWThOVmNKLUVWaWU4SkNxUWc4TS1WTmJQX1ZRRWpiZXZXR01abDVDYXhwSnRZaXVDNUxLQ2FYT3lTRnpPWFpCcFhhYlFuREQ1NmxDamc?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-22 19:01:08",
+    "source": "[업황실적·긴급호재] 연합산업",
+    "headline": "SK하이닉스, 미국 실리콘밸리에 AI 칩 테스트베드 구축",
+    "link": "https://www.yna.co.kr/view/AKR20261222176900003",
     "priority": 5
   }
 ]
