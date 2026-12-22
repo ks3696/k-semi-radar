@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-15 10:01:11",
-    "source": "[AI수요충격·긴급악재] 매경속보",
-    "headline": "AI 투자 둔화 우려에…골드만삭스, 내년 美 성장률 2.3%→2.0% 하향",
-    "link": "https://www.mk.co.kr/news/world/12234376",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-15 10:10:54",
     "source": "[AI수요충격·긴급악재] 연합마켓",
     "headline": "\"앤트로픽도 데이터센터 운영업체 자금조달에 지원 나서\"",
@@ -2797,6 +2790,13 @@
     "source": "[매크로규제·긵급악재] 연합국제",
     "headline": "유럽, 미국 매치법 통과에 반발…ASML \"반도체 공급망 교란\"",
     "link": "https://www.yna.co.kr/view/AKR20261222174100082",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-22 18:50:34",
+    "source": "[글로벌급변] 엔비디아",
+    "headline": "엔비디아 (NVDA) 전일대비 -4.69% (현재 134.80 / 기준 141.44)",
+    "link": "https://finance.yahoo.com/quote/NVDA",
     "priority": 5
   }
 ]
