@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-15 06:15:45",
-    "source": "[AI수요충격·긴급악재] 한국경제",
-    "headline": "[속보] 필라델피아 칩지수 3% 하락…오라클·마이크론 실적 앞둔 AI불안",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5JZlV3TTlxcVhDQV9TbU8tc3FicTAtNVo1VVhjenZEU21UWWV1bkRlTXpDd3hsVlhfREt4Y0N3Z0s4OUtCdk11VldyQ2JoNU5xSmE4bVZ5WS1MQQ?oc=5",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-15 06:20:31",
     "source": "[SEC 8-K 직통] ORCL",
     "headline": "ORCL 8-K 긴급공시 (항목: 원문확인 / 2026-12-14)",
@@ -2797,6 +2790,13 @@
     "source": "[장중고점붕괴] KODEX 하이닉스2배(0193T0)",
     "headline": "KODEX 하이닉스2배(0193T0) 당일고점 대비 -9.59% 이탈 (현재 4,055 / 장중고점 4,485 / 전일대비 -10.49%)",
     "link": "https://m.stock.naver.com/domestic/stock/0193T0/total",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-22 13:25:42",
+    "source": "[AI수요충격·긴급호재] 한국경제",
+    "headline": "“당장 연락하라”…트럼프가 데이터센터 부지로 찍은 3곳 왜?",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4zMVFRSjBtdlpWYURCUFRRbTZlRFd6cTFNT05LX19zaUVIcERpNExrNk5Pa2stMGlTUG9GdV91MjN6cFBnME9FN3VnRW5BOThhdnE1OHY1cUM4Zw?oc=5",
     "priority": 5
   }
 ]
