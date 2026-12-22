@@ -1,26 +1,5 @@
 [
   {
-    "time_kst": "2026-12-15 09:45:40",
-    "source": "[AI수요충격·긴급악재] Bloomberg.com",
-    "headline": "AI 인프라 자금조달 광풍이 20년 주식시장 구도를 뒤흔들며 AI 수요 및 자금줄 이상 징후를 심화시키고 있습니다.",
-    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOd2RSdTgzeldkZTJaNi1Gbk9DaUFORU8xOW5CQWZha2g0VGxoVWdLaVNzTzc2c2FhUXJUNE9xVFFfYkxFSzJpeGhEd1ZoaWFDZ0ZZOFR1dzFxeU1NRFhYdjY1aVRPbmg1RkstVW90ZHlwMG1jdG1SSW9xQ2loT19rMlJ6azNiVmZTV2huSy1tTlZYbllPeEFEMzFDOW5qYjJXNVJxWkZvWW94eTk1SGVyUmVTanItc1k?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-15 09:55:28",
-    "source": "[글로벌 순간투매] 소프트뱅크(OpenAI풍향)",
-    "headline": "소프트뱅크(OpenAI풍향) (9984.T) 10분 내 -3.05% 수직급락 (3,706.00 → 3,593.00)",
-    "link": "https://finance.yahoo.com/quote/9984.T",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-15 10:00:50",
-    "source": "[글로벌급변] 엔비디아",
-    "headline": "엔비디아 (NVDA) 전일대비 -2.93% (현재 123.79 / 기준 127.53)",
-    "link": "https://finance.yahoo.com/quote/NVDA",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-15 10:00:50",
     "source": "[글로벌 순간투매] 소프트뱅크(OpenAI풍향)",
     "headline": "소프트뱅크(OpenAI풍향) (9984.T) 10분 내 -3.80% 수직급락 (3,706.00 → 3,565.00)",
@@ -2797,6 +2776,27 @@
     "source": "[매크로규제·긴급악재] SBS Biz",
     "headline": "中상무부, 美 반도체 수출통제법 반드시 반격할 것",
     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBOVDhrMkx6dTFSWDIzMDA4cEM4bXd4NWNHUk4xSkpvZFlURnlkaVA3MElTMllqSGZSRGVhZFNTd0lvNUZqbUVSajI1NVVNaEhVZ1Ew0gFYQVVfeXFMTnRyc1NYSXVXMk5OVlg1RVg4MkxldmJ4VVBWVkdYUDgtRGtEWkxSTlNtNHdWS2MtX2NWai10X3FERzBEUWhyR3dWZ3FRcE1tT2llTkhTOVZwUg?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-22 18:00:54",
+    "source": "[글로벌급변] 엔비디아",
+    "headline": "엔비디아 (NVDA) 전일대비 -4.16% (현재 135.55 / 기준 141.44)",
+    "link": "https://finance.yahoo.com/quote/NVDA",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-22 18:00:54",
+    "source": "[글로벌급변] 마이크론",
+    "headline": "마이크론 (MU) 전일대비 -3.51% (현재 771.94 / 기준 800.00)",
+    "link": "https://finance.yahoo.com/quote/MU",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-22 18:00:54",
+    "source": "[글로벌급변] 브로드컴",
+    "headline": "브로드컴 (AVGO) 전일대비 -3.40% (현재 386.19 / 기준 399.79)",
+    "link": "https://finance.yahoo.com/quote/AVGO",
     "priority": 5
   }
 ]
