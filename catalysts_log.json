@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-15 09:25:53",
-    "source": "[AI수요충격·핵심팩트] 연합산업",
-    "headline": "국내 4개사, '클로드' 재판매 파트너로…기업 AI 시장 공략(종합)",
-    "link": "https://www.yna.co.kr/view/AKR20261214152751017",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-15 09:30:47",
     "source": "[AI수요충격·긴급악재] Reuters",
     "headline": "오라클이 거액의 신규 계약에도 수주잔고가 감소하며 AI 인프라 투자 회수 및 수요 지속성에 대한 우려가 제기되었습니다.",
@@ -2797,6 +2790,13 @@
     "source": "[업황실적·긴급호재] 조선비즈",
     "headline": "[비즈톡톡] 스페이스X, 우주·통신 기업서 AI 컴퓨팅 인프라 기업으로 재평가… JP모건 ‘500달러’ 목표주가의 근거",
     "link": "https://biz.chosun.com/it-science/ict/2026/12/22/DCZP5JBJM5F4BOPQ27A6BPRRTM/",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-22 16:21:04",
+    "source": "[업황실적·긴급악재] 한국경제",
+    "headline": "엔비디아 약점 파고든 인텔... 중국서 26조원 AI 칩 구매 약정 확보",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5rZFBfaGZ0VE53MHNKOHJuQ20yT0V6dGhmaHVCX1FKQ29vV01JdkxsWFA4aDZJamptMVRjbjZhYTlqT0RCQm9Ra256LUY0UlZuZjVBVnNzYko2QQ?oc=5",
     "priority": 5
   }
 ]
