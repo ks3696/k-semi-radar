@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-15 09:21:32",
-    "source": "[장중고점붕괴] KODEX 하이닉스2배(0193T0)",
-    "headline": "KODEX 하이닉스2배(0193T0) 당일고점 대비 -5.12% 이탈 (현재 3,890 / 장중고점 4,100 / 전일대비 -5.81%)",
-    "link": "https://m.stock.naver.com/domestic/stock/0193T0/total",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-15 09:25:53",
     "source": "[AI수요충격·핵심팩트] 연합산업",
     "headline": "국내 4개사, '클로드' 재판매 파트너로…기업 AI 시장 공략(종합)",
@@ -2797,6 +2790,13 @@
     "source": "[매크로규제·긴급악재] 연합국제",
     "headline": "\"中, 미 반도체장비 추가 수출통제에 양대 메모리사 소집\"",
     "link": "https://www.yna.co.kr/view/AKR20261222126300009",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-22 15:31:10",
+    "source": "[업황실적·긴급호재] 조선비즈",
+    "headline": "[비즈톡톡] 스페이스X, 우주·통신 기업서 AI 컴퓨팅 인프라 기업으로 재평가… JP모건 ‘500달러’ 목표주가의 근거",
+    "link": "https://biz.chosun.com/it-science/ict/2026/12/22/DCZP5JBJM5F4BOPQ27A6BPRRTM/",
     "priority": 5
   }
 ]
