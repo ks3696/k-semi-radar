@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-15 06:25:43",
-    "source": "[업황실적·핵심팩트] 매일경제 마켓",
-    "headline": "오라클, 2분기 매출 221억 달러..전년비 38% 증가",
-    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ucHUybnYyODNxUm1PSDltZjBrcElTUGNnUlBqa2JNMEZKSERjZDJtU0xzODFzNUVGVTJVSUo0MWczRy1SM0pGN0ZxR3ZBN3NvTXc?oc=5",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-15 06:40:42",
     "source": "[업황실적·긴급호재] Reuters",
     "headline": "오라클이 AI 클라우드 수요 호조로 시장 예상치를 상회하는 3분기 매출 가이던스를 제시하며 AI 인프라 투자 지속성을 확인했습니다.",
@@ -2797,6 +2790,13 @@
     "source": "[매크로규제·긴급악재] 연합마켓",
     "headline": "美상무부, 자국 데이터센터 中 원격접속도 차단",
     "link": "https://www.yna.co.kr/view/AKR20261222103100009",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-22 14:10:54",
+    "source": "[매크로규제·긴급악재] Bloomberg.com",
+    "headline": "미 연준 선호 물가 지표 발표를 앞두고 긴축 기조 강화 전망이 확산됨. 금리 인하 기대감 후퇴로 인한 기술주 투자 심리 위축 및 반도체 섹터 밸류에이션 조정 압력 발생.",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORGJFUENsSmtnSVZobzRtMVk1bEFSS1dQSXJqcmJNTk5lT1V2Sm5PUVpIY2xRMWZiMXQyLXlBdW1WUlpNRUhLZmRzbWVrX3BjTmQ1S1pUUG5FQVo4Z3ZYaEdvM0otclRieEpLX2VwYm1yX0NkRFJWUTN2bk0zT05aRkVYSjUza2s2TUVGdEZXR2I2YVlXSDFhdHgxMFl1eGFwT2xNa1YwVmlXS2FHNVhGdg?oc=5",
     "priority": 5
   }
 ]
