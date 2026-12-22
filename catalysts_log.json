@@ -1,19 +1,5 @@
 [
   {
-    "time_kst": "2026-12-15 06:00:59",
-    "source": "[업황실적·핵심팩트] Bloomberg",
-    "headline": "엔비디아 젠슨 황 CEO가 G20 정상회의에서 트럼프 대통령과의 만찬에 참석할 예정입니다.",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNM0ZZY21aZ2pBUWhUUUQzT3l5M3hNTnY4MkEwWmdveHNFZFpUVm51ay1Qc3M4TDhNY21UTkZ4TTdPZi1TajNoeXNvNFBSNkk0QlhuV2Z4RnQzdEl4TE1QOUpteklUakwtVUNaUkZjajNKWHVZbl9ZbW9vRGpkcWZkTmJVbGpnUDBRZEhtek5vQ2ZLRDd0dW1YMmR2ekp5NzY0ZGlFMG5jaVJ5ZXJWOENGZXVOaw?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-15 06:01:01",
-    "source": "[업황실적·핵심팩트] Bloomberg",
-    "headline": "엔비디아가 일부 칩을 직접 대여하는 비즈니스 모델을 추진하며 향후 AI 인프라 공급 및 수익성에 미칠 영향이 주목됩니다.",
-    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPT1RxeFhhcERiWm1Fa1R4eTh1RFNTeGNBYzNMSHh0NFpxMk5Fb21sVF9NbGZqbmQwdmZFcTNKenpjTTZ2MFZsWW5vb0JRWDJwR0tNTjNHaTh5b1BMdTJxM2xWUTJZYnhkNzFqNG5tLUJ3djFOSGZfQ0o0VDRvUEpTZWZkbFNDdjF4TGxVRw?oc=5",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-15 06:01:24",
     "source": "[업황실적·긴급호재] SBS Biz",
     "headline": "월가, 앤트로픽 '엄지 척'...목표주가 최고 175달러",
@@ -2797,6 +2783,20 @@
     "source": "[매크로규제·긴급악재] Bloomberg.com",
     "headline": "미 의회가 AI 관련 규제를 포함한 법안을 통과시켜 글로벌 반도체 불확실성이 심화되었습니다.",
     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWi1Vc1FMU1g2c2Y4dzJVa0pNSVF5UkVoV1FXaTM5MDZuWndWU3lJZmotd3dxSFBvVVhkbjRiMnJ4RF9rTVBLY2hfaE4xTnk4Y3hZUmMzTEZPYk1xbU1ERkQya2lNZVNMbUFoWTJBYVJHOWxWRm9ORlJ2MUtHXzJjV3hkSHoySHgtMTNIbjZ4VVEwZVpMSTZfTm5xZkRNMlNTWnY3M3plQXdET3BCUkRJbW1ETjBuTEJs?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-22 10:46:00",
+    "source": "[Fed 통화정책]",
+    "headline": "Federal Reserve issues FOMC statement",
+    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-22 10:46:00",
+    "source": "[Fed 통화정책]",
+    "headline": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
     "priority": 5
   }
 ]
