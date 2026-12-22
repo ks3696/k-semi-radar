@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-15 08:55:34",
-    "source": "[AI수요충격·긴급악재] 연합마켓",
-    "headline": "AI 투심, 엔비디아·네오클라우드 위기에 우려 심화",
-    "link": "https://www.yna.co.kr/view/AKR20261215032000009",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-15 09:05:50",
     "source": "[매크로규제·긴급악재] 연합마켓",
     "headline": "\"美여야, 상무부에 엔비디아 동남아 판매허가 철회 요구\"",
@@ -2797,6 +2790,13 @@
     "source": "[매크로규제·긴급악재] Bloomberg.com",
     "headline": "유럽연합이 미국의 대중국 반도체 수출 통제 조치에 강한 유감을 표명하며 공식 대응을 예고해 글로벌 규제 리스크가 확대됨.",
     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUWVSV25hQXRLWURZdk5GUUZETGVxdFplbDRlZXV3dy0yd0JpTm5IcjAzcUFKYzBaQzJfYy1PaG9lOHFZaEhuVjNiOUp3YTVUMUkxYjQ5ekROTU1NSGpxMDdhMW5sUlF0U05fQnlDODdoQmpuNG5nYkNqdDE0aWRMdkRxaEoxampCbFBPN0VCX0JCMUxNZ2RvVGFHQnMydFktVm1EZHVtMVFId2U0aXlLZjJSc1M?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-22 14:56:31",
+    "source": "[AI수요충격·긴급악재] 연합산업",
+    "headline": "앤트로픽 \"AI 개발 속도조절 법제화해야…안전 검증 시간 필요\"",
+    "link": "https://www.yna.co.kr/view/AKR20261222121000017",
     "priority": 5
   }
 ]
