@@ -1,26 +1,5 @@
 [
   {
-    "time_kst": "2026-12-14 18:25:32",
-    "source": "[업황실적·핵심팩트] 매일경제 마켓",
-    "headline": "[집중취재] 'AI 자본전쟁' 오픈AI·딥시크 상장 잰걸음…마이크론 실적 주목",
-    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9pemlKZHpmZVM1NWxJQUJ2S3Q4S0VQVGV1dEtuTS1jTWp6TmdtN20tLTNfNW0wbDRuNzlWQWxMSU9MLTBjWmxoZ0dxOUkzUWd4elE?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-14 19:00:54",
-    "source": "[AI수요충격·긴급호재] Bloomberg.com",
-    "headline": "오픈AI의 신규 모델 아스트라 6.3이 초기 흥행에 성공하며 AI 인프라 수요 회복 기대감을 높였습니다.",
-    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORm1wbmtGRV9CUTE1WnhlR3pIc0htTi1NMnE2VmxWaGdieEFrSFJuSlhEeVdWVGszeVdlSXlQbE0zMlIwQ1drU3NNZGd6Nk4yNXJZaExiQThUZkxWT3hnZ1IwUVhMSmMzd2h6TTkzUGlVZWpac09WdEt0UnJ1VC0zUjBXVHgwNEt5aW1EMnNabDBBU29GMF9JNi1oYnFwSzBrLVQ0WjFsRmVFNGowMGJxNlBTSzN1Zw?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-14 19:10:37",
-    "source": "[매크로규제·긴급악재] WSJ",
-    "headline": "미 연준 추가 금리 인상 전망으로 2년-10년 국채 금리 역전폭이 2년 내 최저로 축소되며 매크로 불확실성이 확대되었습니다.",
-    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdFpLSko1elFWcGx0Z2FKazVaWl9ad1FuMWhwaE9oclFaQzUtSkdudXhSUXR1eGl5SlkyUHRESzlBcFhaY0VicWViX09oLVlGNWVjQmpNNnA4Vk5qWGFuc2FyZ0lHSjRwQ0FGbGVTWWdYMEx2UzRwTkNVMHVoUHBQUk8yZERZNGhEZHgzV2RTbTVxWDVLSEhkQUhJQ3NHWVY2aDUxaTc0bkJ4eEdwN1p1WXU4emNBWWNLQVR4SjNwOA?oc=5",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-14 19:35:22",
     "source": "[선물·피어 고점이탈] 나스닥100선물",
     "headline": "나스닥100선물 최근고점 대비 -0.86% 급락 (현재 26,332.50 / 고점 26,560.00)",
@@ -2797,6 +2776,27 @@
     "source": "[AI수요충격·긴급악재] 한국경제",
     "headline": "\"최첨단 AI 쓰려면 1300억원\"…오픈AI·앤트로픽, 접근권 차등화",
     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE90aWt4dWRvU3F2NFBTb1VFZEpOdnpsa2lFOGJXZmp1UzRwc0ZBdWxIaGtyb1UycExLTVEtOVdidmNhWVRkci1YVjNTSVFjLVBKaElkV2RLLTlLUQ?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-22 09:30:54",
+    "source": "[글로벌 순간투매] 소프트뱅크(OpenAI풍향)",
+    "headline": "소프트뱅크(OpenAI풍향) (9984.T) 10분 내 -2.35% 수직급락 (4,598.00 → 4,490.00)",
+    "link": "https://finance.yahoo.com/quote/9984.T",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-22 09:32:30",
+    "source": "[장중고점붕괴] KODEX 하이닉스2배(0193T0)",
+    "headline": "KODEX 하이닉스2배(0193T0) 당일고점 대비 -4.57% 이탈 (현재 4,280 / 장중고점 4,485 / 전일대비 -5.52%)",
+    "link": "https://m.stock.naver.com/domestic/stock/0193T0/total",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-22 09:33:06",
+    "source": "[장중고점붕괴] 코스피",
+    "headline": "코스피 당일고점 대비 -1.20% 이탈 (현재 5,226.29 / 장중고점 5,289.79 / 전일대비 -1.21%)",
+    "link": "https://m.stock.naver.com/domestic/index/KOSPI/total",
     "priority": 5
   }
 ]
