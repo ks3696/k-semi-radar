@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-15 10:50:33",
-    "source": "[선물·피어 고점이탈] 소프트뱅크(OpenAI풍향)",
-    "headline": "소프트뱅크(OpenAI풍향) 최근고점 대비 -6.34% 급락 (현재 3,471.00 / 고점 3,706.00)",
-    "link": "https://finance.yahoo.com/quote/9984.T",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-15 11:00:52",
     "source": "[장중고점붕괴] 삼성전자",
     "headline": "삼성전자 당일고점 대비 -2.66% 이탈 (현재 171,700 / 장중고점 176,400 / 전일대비 -2.17%)",
@@ -2797,6 +2790,13 @@
     "source": "[AI수요충격·긴급악재] 중앙일보",
     "headline": "나스닥100 입성 앞두고 30% 넘게 뛴 앤트로픽…편입 직후 이틀 새 13% 급락｜Global Money Club",
     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBVdGxxYWhKR1dBekxRZ1lzSDNlaVdSbklfbEt6Ui1lRTRhU05jMXU4ZnNJb2VnM3Z6c1B6MHR6QW5nNmFXNjA3YUlHMEEwRFRxWjB2YkNsRTB4dk0?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-23 06:05:52",
+    "source": "[AI수요충격·긴급악재] Bloomberg.com",
+    "headline": "AI 인프라 투자를 위한 대규모 채무가 1조 달러 추가 예상되며 자금조달 부담 및 과도한 부채 리스크가 심화되고 있습니다.",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNc3FDZDVWLWZWOVExRkZrNTVuMGVmaUVKb2EzaVpyYjEtT1RkNUlOc2JYc3lMTFJTS3o2dFVIbGlJd09hMzRaaWttbnBfb0JmcmdQTUVSbEtBN1V4TDc0alhyb042MDkwSmxPQ1BJWHFWRWJFTGd0WDVMV2Z5MjVCV1FZb2NKbXZaLU9vcW1GSkN5YWZFVzJVOTdXYzY2OTFEUkRYb3lfLV9BNmswcnRmdlM0cXdTQXZJMDY0?oc=5",
     "priority": 5
   }
 ]
