@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-14 19:35:22",
-    "source": "[선물·피어 고점이탈] 나스닥100선물",
-    "headline": "나스닥100선물 최근고점 대비 -0.86% 급락 (현재 26,332.50 / 고점 26,560.00)",
-    "link": "https://finance.yahoo.com/quote/NQ%3DF",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-14 20:00:56",
     "source": "[KIND 반도체공시]",
     "headline": "[코]티에스이 [투자주의]투자경고종목 지정예고 (터치 시 원문)",
@@ -2797,6 +2790,13 @@
     "source": "[장중고점붕괴] 코스피",
     "headline": "코스피 당일고점 대비 -1.20% 이탈 (현재 5,226.29 / 장중고점 5,289.79 / 전일대비 -1.21%)",
     "link": "https://m.stock.naver.com/domestic/index/KOSPI/total",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-22 09:35:43",
+    "source": "[매크로규제·긴급악재] Bloomberg.com",
+    "headline": "미국 상원이 대중국 반도체 수출 통제 법안을 최종 가결하며 글로벌 규제 불확실성이 심화되었습니다.",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRDhlU2tjU1lwQkUwcF92MWVycmpLWUhsM2c1RGtZZ2xqSnJEZm5UbnJJSmRycTQtdXRCQ19jQVp1Q2IzMW1VZ29keXNoWUp5cmc0bVU4MU1kOWtXZlFHT3ZMaF81NW1mMGNoLTlTOGlXNVhIanotLVVwUF9iNjlWaFRvVFRIdllUazZnc0VqUEx4cTY0TkEwTWlqTFR4cTNRbGQyUDNnX1JWUQ?oc=5",
     "priority": 5
   }
 ]
