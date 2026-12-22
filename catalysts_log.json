@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-15 06:40:48",
-    "source": "[업황실적·긴급악재] SBS Biz",
-    "headline": "엔비디아 19개월 만에 최저가…시총 3조달러 밑으로",
-    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA1alprcng1Ny0zRE9vWVE0aFFpLUQ1ZFlHRHRTWFQ4alkxUWw5M1JUTGhiVXhOV3MtN1NQWUxJanI0RTBSZ0lxdFpfT1gwWUVWZTc40gFYQVVfeXFMT2FkMVlKRmp0YVFFZ2R6cUdObkY4NDYtOEFabDRfbTBoZ2tIYjk2bDZWV3UzRmpVNjl4aWhtdE45WFlXX1MwcTV1YVVKbUxLdjZ0YmxQNXBKNA?oc=5",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-15 07:10:40",
     "source": "[업황실적·긴급호재] Bloomberg.com",
     "headline": "클라우드플레어가 주요 AI 랩과 86억 달러 규모의 컴퓨팅 계약을 체결하며 AI 인프라 수요의 지속성을 입증했습니다.",
@@ -2797,6 +2790,13 @@
     "source": "[장중고점붕괴] TIGER 반도체TOP10레버(488080)",
     "headline": "TIGER 반도체TOP10레버(488080) 당일고점 대비 -9.77% 이탈 (현재 13,430 / 장중고점 14,885 / 전일대비 -10.53%)",
     "link": "https://m.stock.naver.com/domestic/stock/488080/total",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-22 14:35:28",
+    "source": "[장중고점붕괴] 삼성전자",
+    "headline": "삼성전자 당일고점 대비 -4.04% 이탈 (현재 178,100 / 장중고점 185,600 / 전일대비 -4.04%)",
+    "link": "https://m.stock.naver.com/domestic/stock/005930/total",
     "priority": 5
   }
 ]
