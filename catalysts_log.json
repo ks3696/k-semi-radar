@@ -1,13 +1,6 @@
 [
   {
     "time_kst": "2026-12-15 06:05:24",
-    "source": "[선물·피어 고점이탈] 나스닥100선물",
-    "headline": "나스닥100선물 최근고점 대비 -0.94% 급락 (현재 26,312.00 / 고점 26,561.50)",
-    "link": "https://finance.yahoo.com/quote/NQ%3DF",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-15 06:05:24",
     "source": "[선물·피어 고점이탈] 마이크론",
     "headline": "마이크론 최근고점 대비 -4.12% 급락 (현재 745.42 / 고점 777.49)",
     "link": "https://finance.yahoo.com/quote/MU",
@@ -2797,6 +2790,13 @@
     "source": "[장중고점붕괴] 코스피",
     "headline": "코스피 당일고점 대비 -2.04% 이탈 (현재 5,182.14 / 장중고점 5,289.79 / 전일대비 -2.05%)",
     "link": "https://m.stock.naver.com/domestic/index/KOSPI/total",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-22 11:36:10",
+    "source": "[업황실적·긴급호재] Chosunbiz",
+    "headline": "삼성전자, 딥엑스와 파운드리 협업 성공 사례로 게재…5나노 이어 2나노 동맹",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNWktpbzZHOHZqR29ZXzN2c3JsNDRxWDd1d0tqUEtSM29VUnFxaGh0WnJiTnBTWWRWSDdRWkZfWW9ZTUZqWllrZUNyOXpyZ1NoNm1hTExkRmdidFRZU1BCRmRtTmdTLXZ6b00xZHgtNkdrWTRuRE00YklnZjIxYlRhYmRn0gGWAUFVX3lxTFA2b0lNa2FYWUlMZVVqVGNnSVhLS2RnR2VqRzA4WS1GUjBmN3hLWXJramcxbkZNUEVfenFxekV4ZmtsRHJxRzVWOHh4bS1VUk9TT1hwelVodFBlcW9SZUQwcUctZWd5bnIwTjVIeFF4bExKV1BWZG5DRlJkc056WlBIYkJYOEk2aXkyQ0ZmNmgzMzY5QVFSQQ?oc=5",
     "priority": 5
   }
 ]
