@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-15 06:15:41",
-    "source": "[AI수요충격·긴급악재] 한국경제",
-    "headline": "오라클, AI 인프라 매출 146% 급증…현금 유출도 4.5배로",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBpNGtPTEZIRHI1WElfRTJDRDRzcmNxYVR4MU01VmxvTVg4cGhsSGhRdlQ1Sm9wVnd3TmhDNDcycnhURkJ6N0ZVT0Yyc0pqRHhPc0tFNzVZcG5Sdw?oc=5",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-15 06:15:45",
     "source": "[AI수요충격·긴급악재] 한국경제",
     "headline": "[속보] 필라델피아 칩지수 3% 하락…오라클·마이크론 실적 앞둔 AI불안",
@@ -2797,6 +2790,13 @@
     "source": "[매크로규제·긴급악재] 조선비즈",
     "headline": "통상본부장, 美 USTR 대표 만나 “15% 관세합의 유지해야”",
     "link": "https://biz.chosun.com/policy/policy_sub/2026/12/22/RJ6MQQXBCJFEVFG5Y6LQHBDSKM/",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-22 13:12:12",
+    "source": "[장중고점붕괴] KODEX 하이닉스2배(0193T0)",
+    "headline": "KODEX 하이닉스2배(0193T0) 당일고점 대비 -9.59% 이탈 (현재 4,055 / 장중고점 4,485 / 전일대비 -10.49%)",
+    "link": "https://m.stock.naver.com/domestic/stock/0193T0/total",
     "priority": 5
   }
 ]
