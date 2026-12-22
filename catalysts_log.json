@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-14 20:00:56",
-    "source": "[KIND 반도체공시]",
-    "headline": "[코]티에스이 [투자주의]투자경고종목 지정예고 (터치 시 원문)",
-    "link": "http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261214001145&docno=",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-14 20:45:56",
     "source": "[AI수요충격·긴급악재] 매경속보",
     "headline": "비행기도 멈춰 세운 MS 클라우드…인도서 항공기 900여편 운항 차질",
@@ -2797,6 +2790,13 @@
     "source": "[매크로규제·긴급악재] Bloomberg.com",
     "headline": "미국 상원이 대중국 반도체 수출 통제 법안을 최종 가결하며 글로벌 규제 불확실성이 심화되었습니다.",
     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRDhlU2tjU1lwQkUwcF92MWVycmpLWUhsM2c1RGtZZ2xqSnJEZm5UbnJJSmRycTQtdXRCQ19jQVp1Q2IzMW1VZ29keXNoWUp5cmc0bVU4MU1kOWtXZlFHT3ZMaF81NW1mMGNoLTlTOGlXNVhIanotLVVwUF9iNjlWaFRvVFRIdllUazZnc0VqUEx4cTY0TkEwTWlqTFR4cTNRbGQyUDNnX1JWUQ?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-22 09:42:30",
+    "source": "[장중고점붕괴] SK하이닉스",
+    "headline": "SK하이닉스 당일고점 대비 -2.54% 이탈 (현재 1,210,500 / 장중고점 1,242,000 / 전일대비 -2.93%)",
+    "link": "https://m.stock.naver.com/domestic/stock/000660/total",
     "priority": 5
   }
 ]
