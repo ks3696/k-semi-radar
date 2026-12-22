@@ -1,26 +1,5 @@
 [
   {
-    "time_kst": "2026-12-15 07:10:40",
-    "source": "[업황실적·긴급호재] Bloomberg.com",
-    "headline": "클라우드플레어가 주요 AI 랩과 86억 달러 규모의 컴퓨팅 계약을 체결하며 AI 인프라 수요의 지속성을 입증했습니다.",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPX0VaX19hZGVIVXBaX0tTV192d1hCS1BUM0lsSVVMWXNwM0V1LWs5RldLaG1jNlpXQ3lKNVVKNHI4ZVZLeHkwcVlzYm1iaDYwamVlRTFVeXh6RjRYSlpvOFUyQ2dMTVdXVEVaSE1rUElqV1NOQjhpakRWcUJaRk9tYllHSk9MbzdnVUJTdWhxcXJyUkcxVlp3Z1dDdFJGRFE5dk1RUWpHdi1QWkFVLVNiSmZB?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-15 07:20:47",
-    "source": "[업황실적·핵심팩트] 연합국제",
-    "headline": "\"SK하이닉스, 日미야기현에 반도체 후공정 공장 신설계획\"<닛케이>",
-    "link": "https://www.yna.co.kr/view/AKR20261215014900073",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-15 07:45:37",
-    "source": "[업황실적·긴급악재] 연합뉴스",
-    "headline": "'AI 시금석' 오라클, 깜짝 호실적에도 수주잔고 감소",
-    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQejktWDVjd1d5M2lGd2xneHhNd3FvWE4wQWRjTHhORWRJYVRta29pSXMwZU4zcXdacmxlcTJ4WVBONURXUzRsQmN6NkNzYUlDc0JONTF2N1lwMHV4cHJiRm5WS1RIUjFHX2E1d1pyM2hTTDFLd3ZJSVM3ejVaaGJjeEJ5QTVLdVBx?oc=5",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-15 07:50:36",
     "source": "[AI수요충격·긴급악재] Reuters",
     "headline": "AI 인프라 기업 Nscale이 재무적 압박으로 합병을 모색하며 AI 서버 생태계 자금조달 이상 징후가 포착되었습니다.",
@@ -2797,6 +2776,27 @@
     "source": "[장중고점붕괴] 삼성전자",
     "headline": "삼성전자 당일고점 대비 -4.04% 이탈 (현재 178,100 / 장중고점 185,600 / 전일대비 -4.04%)",
     "link": "https://m.stock.naver.com/domestic/stock/005930/total",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-22 14:45:48",
+    "source": "[AI수요충격·긴급악재] SBS Biz",
+    "headline": "앤트로픽, 나스닥100 입성하자마자 급락…2조 달러 신화 흔들리나",
+    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBQMlluWVN2OWtRS2diLVNvTjRTdVMtbWV5WXR1NlZhUWlsalpxN0ZmSV96blBFVDVXaEFyRE14bUJLa3RydXMyQXhXSkpSdzJLYzh30gFYQVVfeXFMT3JtMGJfNWFmUl95Ym9NSjRkRU9SNTY0ZDh3M2JyVUtvVkJ1bEgxd0RiR25QNk5hTFBwbTVNUFl1R3lUc1I0SS0xeV8zMEY4dXBPUnVnVG1qWg?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-22 14:45:55",
+    "source": "[AI수요충격·긴급악재] SBS Biz",
+    "headline": "오픈AI, 투자 유치 목표 100억달러 낮췄다…AI 최강자에 무슨 일이",
+    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBwVG9MX05YTjM5NUNfMlRCTlpVbFlieDhubS1xdEVGNzFjSU83WkRpTFJBT3BEZzlvZFo3REl5d19WVGdQOVc4TDlwbHpJTmRfTk440gFYQVVfeXFMT2g4b1JaUjRPV2dxV0dKdUJBVnhPSkluYkkyZHh6OURmNjZmOUgybHZ5aVptdHN2Q29idHFDMTVWSFh0OVZWdF9nS0dfbzBkRVRLYngzMlRGVg?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-22 14:46:17",
+    "source": "[업황실적·긴급호재] 연합산업",
+    "headline": "삼성전자 하반기 성과급, 반도체 최대 100%…모바일은 25%",
+    "link": "https://www.yna.co.kr/view/AKR20261222074500003",
     "priority": 5
   }
 ]
