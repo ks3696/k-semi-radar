@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-15 09:40:59",
-    "source": "[업황실적·핵심팩트] 연합마켓",
-    "headline": "월가, 25일 침묵기간 풀린 앤트로픽에 일제히 '매수'",
-    "link": "https://www.yna.co.kr/view/AKR20261215046100009",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-15 09:45:29",
     "source": "[장중고점붕괴] 코스피",
     "headline": "코스피 당일고점 대비 -1.23% 이탈 (현재 5,042.62 / 장중고점 5,105.40 / 전일대비 -1.73%)",
@@ -2797,6 +2790,13 @@
     "source": "[매크로규제·긴급악재] CNBC",
     "headline": "미 하원, AI 수출 통제 강화 법안 통과 여파로 ASML 주가 하락하며 글로벌 반도체 규제 리스크 심화.",
     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNX3Y2bTB3NE5BZ1FYOXpXRTZZZldSVkZfa1c3QWI1VGQ0bUhENnJNbW8xaTdmTENkSnAwQkRWOEhTS3hIMkxJNnhDeVFXeDd3bzBHQmlibUhjWG1jSWVhTXdHRnB0MkxFbl83VjA4NmdpUl9QZjBYOXBSdlZ2Q2VtN3JkeDM?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-22 17:31:36",
+    "source": "[AI수요충격·긴급악재] 동아경제",
+    "headline": "엔비디아 주주들, 젠슨황 겨냥…“이사 해임 정족수 낮춰야”",
+    "link": "https://www.donga.com/news/Economy/article/all/20261222/135247710/1",
     "priority": 5
   }
 ]
