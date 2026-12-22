@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-15 06:40:45",
-    "source": "[업황실적·핵심팩트] WSJ",
-    "headline": "오라클이 클라우드 고성장과 텍사스 데이터센터 완공을 발표하며 AI 인프라 투자 지속성을 입증했습니다.",
-    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdUhrQXdkSmNEV0doQWxYc3V5V0x5bHRxYmF6YnJPRThWM3BCaUlIS0Z2aVJJWlJGanM0c05CeW5VSUdOalFEcGNCOENCQ2E2eWs1dTRmSEt5anA5VUM5S1Z1T3Zqb3hyMjQ4Z001M0gwZkVnZEhuNERkbnNRODE0QVVrNXJlSXU5Vkl6T3hSa3JlN1hkWVpmYVF6Yk5zaDI4RmtqY0YtU1NpenBTdzJZ?oc=5",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-15 06:40:48",
     "source": "[업황실적·긴급악재] SBS Biz",
     "headline": "엔비디아 19개월 만에 최저가…시총 3조달러 밑으로",
@@ -2797,6 +2790,13 @@
     "source": "[매크로규제·긴급악재] 동아일보",
     "headline": "대중 반도체 수출통제법, 만장일치로 美하원도 통과…中 “불법 제재”",
     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBJVEdqZmxWVlRiOW1BbHJna09SNzVibTZzSnJyOHRMVEc5WXB1V2Jmbk9OUWdkV0xVLUh0RHBlbGlzYlotU09ESTBZUkIwVkE5YnVIYjNsUXM3bmRIWE9JaFQwR3F3Zm9rRGluY2pZanNxdWvSAWZBVV95cUxOV0YyOGpRRnVyQThzR2xKTjVEMlJ1WjRva3FjLUJ6QjhBQXAzd1BJRE5QZ1llZ2g0STNBSEFoaTV4V3RiTVdBYzl2WEZvMkxyS2UycjNEYjQ1Wmp3S2VZMkMyc05WdXc?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-22 14:30:47",
+    "source": "[장중고점붕괴] TIGER 반도체TOP10레버(488080)",
+    "headline": "TIGER 반도체TOP10레버(488080) 당일고점 대비 -9.77% 이탈 (현재 13,430 / 장중고점 14,885 / 전일대비 -10.53%)",
+    "link": "https://m.stock.naver.com/domestic/stock/488080/total",
     "priority": 5
   }
 ]
