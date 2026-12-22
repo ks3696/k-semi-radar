@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-15 10:11:40",
-    "source": "[장중고점붕괴] KODEX 하이닉스2배(0193T0)",
-    "headline": "KODEX 하이닉스2배(0193T0) 당일고점 대비 -7.07% 이탈 (현재 3,810 / 장중고점 4,100 / 전일대비 -7.75%)",
-    "link": "https://m.stock.naver.com/domestic/stock/0193T0/total",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-15 10:15:55",
     "source": "[AI수요충격·긴급악재] SBS Biz",
     "headline": "엔비디아·네오클라우드 동반 위기",
@@ -2797,6 +2790,13 @@
     "source": "[업황실적·긴급호재] 연합산업",
     "headline": "SK하이닉스, 미국 실리콘밸리에 AI 칩 테스트베드 구축",
     "link": "https://www.yna.co.kr/view/AKR20261222176900003",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-22 19:50:42",
+    "source": "[업황실적·핵심팩트] 한국경제",
+    "headline": "엔비디아 빈자리 노리는 인텔…中서 27조원 AI칩 주문 기대",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBCZXNIUHlJUUR0eWJidXAwNXBQTmFtOVRGaVlvT1Rzay16REFiaTJmZXBMMTRPeHlrejhqbWhvNUkxbTU2UEFsYWdxVUhibUNQSVhUdTBjZ1VNUQ?oc=5",
     "priority": 5
   }
 ]
