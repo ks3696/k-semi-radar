@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-15 06:05:24",
-    "source": "[선물·피어 고점이탈] 마이크론",
-    "headline": "마이크론 최근고점 대비 -4.12% 급락 (현재 745.42 / 고점 777.49)",
-    "link": "https://finance.yahoo.com/quote/MU",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-15 06:05:49",
     "source": "[업황실적·긴급악재] 매일경제",
     "headline": "삼전하닉에 밀린 만년 3등의 반전…‘세계최초’ 들고나온 마이크론",
@@ -2797,6 +2790,13 @@
     "source": "[업황실적·긴급호재] Chosunbiz",
     "headline": "삼성전자, 딥엑스와 파운드리 협업 성공 사례로 게재…5나노 이어 2나노 동맹",
     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNWktpbzZHOHZqR29ZXzN2c3JsNDRxWDd1d0tqUEtSM29VUnFxaGh0WnJiTnBTWWRWSDdRWkZfWW9ZTUZqWllrZUNyOXpyZ1NoNm1hTExkRmdidFRZU1BCRmRtTmdTLXZ6b00xZHgtNkdrWTRuRE00YklnZjIxYlRhYmRn0gGWAUFVX3lxTFA2b0lNa2FYWUlMZVVqVGNnSVhLS2RnR2VqRzA4WS1GUjBmN3hLWXJramcxbkZNUEVfenFxekV4ZmtsRHJxRzVWOHh4bS1VUk9TT1hwelVodFBlcW9SZUQwcUctZWd5bnIwTjVIeFF4bExKV1BWZG5DRlJkc056WlBIYkJYOEk2aXkyQ0ZmNmgzMzY5QVFSQQ?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-22 11:40:58",
+    "source": "[AI수요충격·긴급악재] 한국경제",
+    "headline": "AI 거품 경고하는 채권시장…오라클·스페이스X 회사채 위험 프리미엄 두 배로",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBnRHVEdkRBWmp0blN5WVNqSDJjR0xKNWc5N2F2cmdMYnYxcXRGcS1fdlRKV25nZlJjek4zSXdaLUhPb3BYanBtckltQTcxZ2NmWmJDZU9mOTV2QQ?oc=5",
     "priority": 5
   }
 ]
