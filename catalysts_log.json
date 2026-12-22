@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-15 09:45:29",
-    "source": "[장중고점붕괴] 코스피",
-    "headline": "코스피 당일고점 대비 -1.23% 이탈 (현재 5,042.62 / 장중고점 5,105.40 / 전일대비 -1.73%)",
-    "link": "https://m.stock.naver.com/domestic/index/KOSPI/total",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-15 09:45:40",
     "source": "[AI수요충격·긴급악재] Bloomberg.com",
     "headline": "AI 인프라 자금조달 광풍이 20년 주식시장 구도를 뒤흔들며 AI 수요 및 자금줄 이상 징후를 심화시키고 있습니다.",
@@ -2797,6 +2790,13 @@
     "source": "[AI수요충격·긴급악재] 동아경제",
     "headline": "엔비디아 주주들, 젠슨황 겨냥…“이사 해임 정족수 낮춰야”",
     "link": "https://www.donga.com/news/Economy/article/all/20261222/135247710/1",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-22 17:55:38",
+    "source": "[매크로규제·긴급악재] SBS Biz",
+    "headline": "中상무부, 美 반도체 수출통제법 반드시 반격할 것",
+    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBOVDhrMkx6dTFSWDIzMDA4cEM4bXd4NWNHUk4xSkpvZFlURnlkaVA3MElTMllqSGZSRGVhZFNTd0lvNUZqbUVSajI1NVVNaEhVZ1Ew0gFYQVVfeXFMTnRyc1NYSXVXMk5OVlg1RVg4MkxldmJ4VVBWVkdYUDgtRGtEWkxSTlNtNHdWS2MtX2NWai10X3FERzBEUWhyR3dWZ3FRcE1tT2llTkhTOVZwUg?oc=5",
     "priority": 5
   }
 ]
