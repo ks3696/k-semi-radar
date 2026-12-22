@@ -1,19 +1,5 @@
 [
   {
-    "time_kst": "2026-12-14 20:45:56",
-    "source": "[AI수요충격·긴급악재] 매경속보",
-    "headline": "비행기도 멈춰 세운 MS 클라우드…인도서 항공기 900여편 운항 차질",
-    "link": "https://www.mk.co.kr/news/it/12234020",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-14 20:50:35",
-    "source": "[AI수요충격·긴급호재] Reuters",
-    "headline": "앤스로픽의 IPO 이후 월가 애널리스트들의 긍정적인 커버리지 개시가 AI 인프라 투자 심리에 호재로 작용할 전망입니다.",
-    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNjlVQzZtV19yNURCWkFyU0NNbnBrTWk2UlQyWmkzMmc2a0hzSmhxY05HUVFVMUN5U1RvTzdHc0xfbVZDTnNIRWk4OVFtWUpXMlpxdWlQUkNMVmU4MFdHX1ZsSXFPblloTmlpaW9TMFN1ZzZCMUtfUU9Da3UyWi16RUZCbndDRDR6Vm1nVlBKcHdnWVFRQW9IVjUxbzVZZGxMekVMUFFIZEJiWVdoMUhpdA?oc=5",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-15 06:00:50",
     "source": "[글로벌 순간투매] 마이크론",
     "headline": "마이크론 (MU) 10분 내 -3.81% 수직급락 (767.66 → 738.38)",
@@ -2797,6 +2783,20 @@
     "source": "[장중고점붕괴] SK하이닉스",
     "headline": "SK하이닉스 당일고점 대비 -2.54% 이탈 (현재 1,210,500 / 장중고점 1,242,000 / 전일대비 -2.93%)",
     "link": "https://m.stock.naver.com/domestic/stock/000660/total",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-22 09:45:38",
+    "source": "[장중고점붕괴] TIGER 반도체TOP10레버(488080)",
+    "headline": "TIGER 반도체TOP10레버(488080) 당일고점 대비 -4.57% 이탈 (현재 14,205 / 장중고점 14,885 / 전일대비 -5.36%)",
+    "link": "https://m.stock.naver.com/domestic/stock/488080/total",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-22 09:46:42",
+    "source": "[장중고점붕괴] 삼성전자",
+    "headline": "삼성전자 당일고점 대비 -2.59% 이탈 (현재 180,800 / 장중고점 185,600 / 전일대비 -2.59%)",
+    "link": "https://m.stock.naver.com/domestic/stock/005930/total",
     "priority": 5
   }
 ]
