@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-15 06:05:50",
-    "source": "[업황실적·핵심팩트] Chosunbiz",
-    "headline": "삼성전자, 평택 P4·P5 양대 ‘메가팹’ 가동 속도… 2028년 D램 공급 과잉 변수",
-    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPYjZPTnZCdFltRHA3NGQ3VzRTTEUyWTYzbHNYV1ZjeVozbDZBX1VGckYzNHpIdnJlOHMwOUFENnRSRi1BRUFTVGNZU0RIYUFYT2pWQTl6VmdlM1pKU3R6LWR3TFdRZG4wbVJ4TWNMZWNuT0hjOC0zcDlXZVMtdFJtTjd1VlR5VFdWMlhPQjl2aHV5VWVsc091SW9n?oc=5",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-15 06:10:46",
     "source": "[AI수요충격·긴급악재] 연합국제",
     "headline": "MS사장 \"AI 퍼펙트스톰…60일내 식량·물·전기 마비 가능성\"",
@@ -2797,6 +2790,13 @@
     "source": "[매크로규제·긴급악재] 한경증권",
     "headline": "中에 팔았던 장비, 수리도 美허가 받나…주성엔지니어링 장중 6% 급락",
     "link": "https://www.hankyung.com/article/202612225027i",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-22 12:40:56",
+    "source": "[업황실적·긴급악재] 중앙일보",
+    "headline": "젠슨 황 사태 후폭풍, 삼성·SK하이닉스까지…中공장 장비 반입 ‘빨간불’",
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8yWVVrdHRCQncwdG5SeUFtN3ZiNFpFY0tkZ2dTejk1dWx1WjBPeXlkbjVfT1Q3RXpGTW5oc09GaERKeWEtS0tNbThOdjJDQTA1OWxQN29B?oc=5",
     "priority": 5
   }
 ]
