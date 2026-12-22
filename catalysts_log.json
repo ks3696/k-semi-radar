@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-15 09:40:56",
-    "source": "[매크로규제·긴급악재] 연합마켓",
-    "headline": "세인트루이스 연은 총재 \"내년 봄까지 금리 추가 인상\"",
-    "link": "https://www.yna.co.kr/view/AKR20261215049000009",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-15 09:40:59",
     "source": "[업황실적·핵심팩트] 연합마켓",
     "headline": "월가, 25일 침묵기간 풀린 앤트로픽에 일제히 '매수'",
@@ -2797,6 +2790,13 @@
     "source": "[매크로규제·긴급악재] CNBC",
     "headline": "ASML이 미국의 대중국 수출 통제가 글로벌 반도체 공급 부족을 심화시키고 중국의 장비 자립화를 가속할 것이라 경고하며 규제 리스크를 재점화했습니다.",
     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNX3Y2bTB3NE5BZ1FYOXpXRTZZZldSVkZfa1c3QWI1VGQ0bUhENnJNbW8xaTdmTENkSnAwQkRWOEhTS3hIMkxJNnhDeVFXeDd3bzBHQmlibUhjWG1jSWVhTXdHRnB0MkxFbl83VjA4NmdpUl9QZjBYOXBSdlZ2Q2VtN3JkeDPSAYoBQVVfeXFMTk9WQ2lCeU5fem9VOHRmZ25VNWk3M09oRDdQZ2pfaGNscUowUVR0SnB5Q2lsc0VjTm1oNElkMl85S0NVUVp3VDB0STMwV0picnpITnhScmNYM3N0a3hHMnJYNHdkTkZnNmhodnh5OWtHeUN4ZjVDV1I2NzdsS1JpeWIwZVdPZmVpQkJ3?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-22 17:20:41",
+    "source": "[매크로규제·긴급악재] CNBC",
+    "headline": "미 하원, AI 수출 통제 강화 법안 통과 여파로 ASML 주가 하락하며 글로벌 반도체 규제 리스크 심화.",
+    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNX3Y2bTB3NE5BZ1FYOXpXRTZZZldSVkZfa1c3QWI1VGQ0bUhENnJNbW8xaTdmTENkSnAwQkRWOEhTS3hIMkxJNnhDeVFXeDd3bzBHQmlibUhjWG1jSWVhTXdHRnB0MkxFbl83VjA4NmdpUl9QZjBYOXBSdlZ2Q2VtN3JkeDM?oc=5",
     "priority": 5
   }
 ]
