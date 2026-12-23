@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-15 15:20:50",
-    "source": "[업황실적·긴급악재] 조선비즈",
-    "headline": "[단독] 용인 SK하이닉스 반도체 팹 건설 현장서 대규모 정전… “원인 파악 중”",
-    "link": "https://biz.chosun.com/topics/topics_social/2026/12/15/7G2T5MVVYZAYNO6ADCMH2AXBS4/",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-15 15:30:50",
     "source": "[AI수요충격·핵심팩트] WSJ",
     "headline": "중국 딥시크가 엔비디아와 화웨이 칩을 모두 활용해 훈련한 신규 AI 모델을 공개하며 향후 AI 칩 수요 다변화에 미칠 영향을 주시하고 있습니다.",
@@ -2797,6 +2790,13 @@
     "source": "[업황실적·긴급악재] 동아경제",
     "headline": "엔비디아, 역대 최대 실적에도 신용등급 ‘AA-’로 강등…추가 하향 가능성도",
     "link": "https://www.donga.com/news/Economy/article/all/20261223/135253185/1",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-23 11:10:52",
+    "source": "[장중고점붕괴] 코스피",
+    "headline": "코스피 당일고점 대비 -2.08% 이탈 (현재 5,202.00 / 장중고점 5,312.77 / 전일대비 +0.55%)",
+    "link": "https://m.stock.naver.com/domestic/index/KOSPI/total",
     "priority": 5
   }
 ]
