@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-16 10:05:36",
-    "source": "[업황실적·긴급호재] Bloomberg",
-    "headline": "TSMC가 226억 달러 규모의 텍사스 신규 팹 부지를 확정하며 대규모 투자와 반도체 인프라 확장 가시화.",
-    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPd0s4dVh1VXlpbXFKc0ljMmd3aDZXemVYOUFodHVLaVdDVVl3VmVoY21pQ1IzdnFTOTRHN29WbnFwekFia3JaZjd2ZXlac0Mzdk9LMmNnV3lHcWhGLTMyalJJNThCY1dRZlgtNTB3T0tBbWNaN0l1eWg4Zk5sMmE0anYyc3pMdzZWaG56LUxOYVBWYnphMGxIeWx4OUEzdU5NMjBLTEJfQmtKTVNKVlE?oc=5",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-16 10:21:08",
     "source": "[매크로규제·핵심팩트] 매경속보",
     "headline": "[속보] 靑 “한미 관세 협상, 15% 틀 내에서 협의 진행 중”",
@@ -2797,6 +2790,13 @@
     "source": "[AI수요충격·긴급호재] 연합마켓",
     "headline": "\"스페이스X, 내년 엔비디아칩 334조원 구매\"<NYT>",
     "link": "https://www.yna.co.kr/view/AKR20261224008200009",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-24 06:40:59",
+    "source": "[매크로규제·긴급호재] 매일경제",
+    "headline": "미·중 무역휴전 6개월 연장 합의…내년 7월까지 관세 갈등 유예",
+    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9Ub2JvZU04eEtOMXNhYTZkQWNVVTFabFNLZ1FwOTcyWEJnR3dWM1BEdmY4bUhpQ016SE9fNHJCYmk1eFpTTXJDWllLY1QzXzlXN3c?oc=5",
     "priority": 5
   }
 ]
