@@ -2,13 +2,6 @@
   {
     "time_kst": "2026-12-16 10:40:55",
     "source": "[Fed 통화정책]",
-    "headline": "Minutes of the Federal Open Market Committee, October 27-28, 2026",
-    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261118a.htm",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-16 10:40:55",
-    "source": "[Fed 통화정책]",
     "headline": "Federal Reserve announces revised tentative schedule of Federal Open Market Committee meetings in 2027",
     "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm",
     "priority": 5
@@ -2797,6 +2790,13 @@
     "source": "[매크로규제·핵심팩트] 연합마켓",
     "headline": "\"美매치법, 中 SMIC·화웨이 생산능력 확장 늦출 수 있다\"",
     "link": "https://www.yna.co.kr/view/AKR20261224023400009",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-24 08:45:38",
+    "source": "[AI수요충격·긴급호재] 한국경제",
+    "headline": "앤트로픽, 하루 새 11% 급반등…\"내년 최선호주 꼽힐 것\"",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE41dVRNU0dWWm1HSlp2V0dmUlNyM2NFcUd4VkppV2hkYkd3R2VYTE1KVlUwZ3hOUDVPbHNEaDVvSDA0LTk0SWpUZlkzOXlDMXctY21RaWF2MkVJdw?oc=5",
     "priority": 5
   }
 ]
