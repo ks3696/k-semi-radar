@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-15 15:15:39",
-    "source": "[매크로규제·긴급악재] Reuters",
-    "headline": "엔비디아가 미국 수출 규제에 맞춘 대중국 AI 칩 선적을 전격 중단하며 반도체 공급망 불확실성이 급증했습니다.",
-    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNmRoMWVWS1JkVGpidHRvV2FVclBnbktER1FTdUJkMXZGNlI0bDdFWExqRkZoSmUxR3RkNEJwaTEzUkNKenZzbEk4eTA1LTNFbUZSYTlLcHZkS2ZoLWhDbG1WSzE2QnVEeXNTb1ltXzdhOEZxRUNJRENkMTZnbGJiZ01icjZlR0dDdmhXeTgwRDUzWmwxc1I0ZjJsTmtZMVhHTm1WWDEzUkRSaTUwcThrME5aSEh1MVFfQlhwVTF0dmNPb3lr?oc=5",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-15 15:20:50",
     "source": "[업황실적·긴급악재] 조선비즈",
     "headline": "[단독] 용인 SK하이닉스 반도체 팹 건설 현장서 대규모 정전… “원인 파악 중”",
@@ -2797,6 +2790,13 @@
     "source": "[장중고점붕괴] 삼성전자",
     "headline": "삼성전자 당일고점 대비 -2.64% 이탈 (현재 180,800 / 장중고점 185,700 / 전일대비 +1.06%)",
     "link": "https://m.stock.naver.com/domestic/stock/005930/total",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-23 11:05:55",
+    "source": "[업황실적·긴급악재] 동아경제",
+    "headline": "엔비디아, 역대 최대 실적에도 신용등급 ‘AA-’로 강등…추가 하향 가능성도",
+    "link": "https://www.donga.com/news/Economy/article/all/20261223/135253185/1",
     "priority": 5
   }
 ]
