@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-16 10:00:58",
-    "source": "[매크로규제·핵심팩트] Reuters",
-    "headline": "트럼프 미 대통령이 시진핑 중국 주석과 엔비디아 CEO 젠슨 황에 대해 논의했다고 밝혀 미중 반도체 통제 및 협상 국면에 변동성이 커질 전망입니다.",
-    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVXBsSnZveWZtOFk3NzFlQ1NHbkFKWElER2VIZHE0MXgtRC01ZGtiaVdOLUc5NUZvTENiWTlSdDM0T2FlbklxTTNyaVpLbEhFSjk4VU40OXZoVnZsV0FqXzJrZjJnVmxIN1B1czVhUk9oV2dRSU9vRWhiT2ZnZVFOSE9Ha0VuVjN5ekdUOUNoT2NkNllzbm9RR2JsXzZzUQ?oc=5",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-16 10:05:36",
     "source": "[업황실적·긴급호재] Bloomberg",
     "headline": "TSMC가 226억 달러 규모의 텍사스 신규 팹 부지를 확정하며 대규모 투자와 반도체 인프라 확장 가시화.",
@@ -2797,6 +2790,13 @@
     "source": "[매크로규제·긴급악재] WSJ",
     "headline": "트럼프 당선인이 반도체 지원법(CHIPS Act)의 운명을 불확실하게 언급하며 정책 리스크가 급증했습니다. 보조금 축소 및 규제 불확실성으로 삼성전자와 SK하이닉스의 미국 투자 전략에 차질이 예상됩니다.",
     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNUVOZTlBMGwzRHczaTkyTktxMHBaT09nR3pSMi1tUHI0STRRRXFpS3R0UHl6RzJROUtRSUptcDJrb05xSXpHTzFncDZycjFRWEx4NDhqcTJzR1pJWnIySFY0NWJqTk1Rd0htV2Y0a1psZUczVFQ3SERWUHJELVBLVWYxX1o4OUFucUhfREdTVEo2cFBEUG9oX1JQWTBVU1lpbGc?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-24 06:25:43",
+    "source": "[AI수요충격·긴급호재] 연합마켓",
+    "headline": "\"스페이스X, 내년 엔비디아칩 334조원 구매\"<NYT>",
+    "link": "https://www.yna.co.kr/view/AKR20261224008200009",
     "priority": 5
   }
 ]
