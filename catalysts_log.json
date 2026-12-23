@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-15 13:10:39",
-    "source": "[AI수요충격·긴급악재] Bloomberg",
-    "headline": "구리 가격이 AI 투자 우려와 연준 금리 인상 전망으로 1년 내 최저치로 하락하며 반도체 투자 심리에 악영향을 미치고 있습니다.",
-    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVVJUOHBlZ0QzTi1IVXVfaktod05WUjdSRng2ZEtvek8waUNQUi1lQzl5bHg0OTlNMlRZdDJfODJvZWtERHl5Q0J4Y3R0ck9sR09Gcy1WdWNGQUFxWTlBTVJRWjNsSFJOQmVoRmlNRGhGb1pfeXJWSnlCMEJWaTZDYkJ1S0llT29wTEpHczA3LTNIUEpuVzdoTlgyMnVXWmdqc0ZkTGhZQmI2S0JPd3BnUw?oc=5",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-15 13:15:30",
     "source": "[장중고점붕괴] 코스피",
     "headline": "코스피 당일고점 대비 -3.77% 이탈 (현재 4,912.89 / 장중고점 5,105.40 / 전일대비 -4.26%)",
@@ -2797,6 +2790,13 @@
     "source": "[매크로규제·긴급악재] 연합국제",
     "headline": "미군 공격한 이란 드론에 엔비디아칩…\"中·동남아서 밀수\"",
     "link": "https://www.yna.co.kr/view/AKR20261223031300009",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-23 09:55:39",
+    "source": "[AI수요충격·긴급악재] Bloomberg.com",
+    "headline": "미국 최대 전력망 감시 기관이 전력 부족을 이유로 데이터센터 신규 연결 중단을 요구하여 AI 인프라 확장에 제동이 걸렸다.",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQV0lQb1p3eXNCbURxTS1SQUlfWTNPXzdqaUNTdWQyTlVYc1EzODN0MklqYll6QkpIbnZ1T2FxOWkxM0tqVUJSVklxNTdKMmVXUHc0YURnWjNnX3IzZjR6Ujdxd3lDODlwNGxpRUl5ZUVkVTJXVDJYOHRiSkFadVVnWjZDT29rZzJEV1h0TkpYcUZ3alFlT1N1dVQ0bndCWjVuS1pBYjRIU19ZMUU0Z3d1b2Zkbw?oc=5",
     "priority": 5
   }
 ]
