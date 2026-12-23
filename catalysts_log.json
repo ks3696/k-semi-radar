@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-16 09:45:46",
-    "source": "[업황실적·긴급악재] 한국경제",
-    "headline": "옴디아 \"범용 D램 가격, 2028년 12% 내릴 것…2029년엔 30% 하락 전망\"",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9RV3ZQaFBUZXhPdjJuUjY4YUM0aUVrX2kyMU5rOVhXa3g2dmo2OTNMeHJRYW43d2VkN19jaEI4TUZrZ3VEYVRhazB4bXdXcUx5TXM3RWMzaWpvdw?oc=5",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-16 10:00:48",
     "source": "[글로벌급변] 엔비디아",
     "headline": "엔비디아 (NVDA) 전일대비 -4.78% (현재 117.72 / 기준 123.62)",
@@ -2797,6 +2790,13 @@
     "source": "[Fed 통화정책]",
     "headline": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
     "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-23 20:40:55",
+    "source": "[업황실적·핵심팩트] WSJ",
+    "headline": "삼성전자가 미국 내 반도체 투자 계획을 1,330억 달러로 대폭 상향 조정했습니다. 대규모 자본 지출 확대에 따른 파운드리 경쟁력 강화 및 현지 생산 거점 확보가 주가 변곡점이 될 전망입니다.",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTXBMQVA3MlVzT0lqTDlNdV93aWhURHREUmk4TEhhd0k4ZUhnMTVkLWdjek9QLTUyMHA5R2JzQjItdkhpQlNuaDNXRk9FVXlEYlZPNGhEa1ZLTkc0SEFzaWZTTUw2blN4Z09kRTJoX0ljMTRhWlRaVDBhNVNBN01aZ2U5c0M3UVdLdFBWX0hhQ1FTbDRHYU1JU05ZVHZ2WG8?oc=5",
     "priority": 5
   }
 ]
