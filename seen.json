@@ -1,15 +1,4 @@
 [
-  "KRX_PEAKDN:20261222:0193T0:3",
-  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261222000239&docno=",
-  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261222000233&docno=",
-  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261222000246&docno=",
-  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261222000228&docno=",
-  "KR63:'붉은 양의 해' 앞두고…식품·주류업계, 한정판 잇따라 출시",
-  "KR63:결혼식 올리고 '딸'까지 만든 오픈AI 에이전트",
-  "KR63:韓国主要金融7社、企業融資・投資残高が1年で114兆ウォン増",
-  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261222000248&docno=",
-  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261222000243&docno=",
-  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261222000244&docno=",
   "US63:South Korea to cut industrial electricity rates, with bigger cuts away from Seoul",
   "KR63:-40도 북극 한기 내려온다…성탄절 연휴, 올겨울 최강 한파",
   "KR63:“내가 사람 죽였다”…경매 낙찰 32평 아파트, 시신이 나왔다",
@@ -5498,5 +5487,16 @@
   "KR63:뉴욕증시, 기술주 강세에 반등…엔비디아 4%↑·앤트로픽 11%↑(종합)",
   "KR63:스페이스X, 우크라 대러 공격 드론 스타링크 접속 차단 인정",
   "KR63:고은아 월세 훔쳐간 여배우, 4년만 추측 난무 \"러블리한 분\"..\"도둑X\" [Oh!쎈 이슈]",
-  "US63:U.S. Stocks Rise as AI Optimism Returns"
+  "US63:U.S. Stocks Rise as AI Optimism Returns",
+  "DART:20261224800001",
+  "DART:20261224800004",
+  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261224000004&docno=",
+  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261224000001&docno=",
+  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261224000002&docno=",
+  "KR63:뉴욕 증시, 기술주 강세에 반등… 나스닥 1.14%↑",
+  "KR63:집값 상승 기대 9개월 만에 최대폭 하락…소비심리 8개월 만에 최저",
+  "KR63:소비심리 석 달째 악화…집값 상승 기대 9개월 만에 최대폭 하락",
+  "KR63:오나라, 얼굴에 뭐했나? 확 달라진 얼굴…도드라진 광대[핫피플]",
+  "KR63:米株反発、米中貿易休戦の延長で半導体株高",
+  "KR63:'돌싱맘' 한그루, 서혜부 탈장 수술 앞두고 요염하게 운동 중…\"가슴 열기 힘들어\""
 ]
