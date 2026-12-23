@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-16 06:05:52",
-    "source": "[매크로규제·핵심팩트] Bloomberg.com",
-    "headline": "미중 정상 간 AI 가드레일 논의 예정 소식으로 관련 규제 리스크가 부각되고 있습니다.",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPc1ljRkJqWjZVc1RkWVEyZllMS2FyakphV0hoUnRZTFJXUXdCUHlaRkdDMTRNTFkzYm45d1ZtdjVkRlVmRG0yeU13SmhDY254MUIwLWRsWVpEMm15NXIxc0RTQkRsc3NOaDhibnN2S1pjRkNPR0p3Y1c5SG9PLWJGTnVzQjRUdUpQT0xPV3JaRDM3akdXWER5V0lPS0FMSEEzMlpRODBZQ0lpdzlvaGpkYzFjdw?oc=5",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-16 06:05:55",
     "source": "[매크로규제·긴급악재] Chosunbiz",
     "headline": "엔비디아 규제 칼끝, 공급망으로… 삼성전자·SK하이닉스 ‘최종 사용처 추적’ 부담",
@@ -2797,6 +2790,13 @@
     "source": "[업황실적·긴급악재] 조선비즈",
     "headline": "인텔, 중국서 AI칩 200만개 구매약정… 엔비디아 빈자리 파고든다",
     "link": "https://biz.chosun.com/it-science/ict/2026/12/23/6CJRCMHCHZA4VDTONW36PF7OPM/",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-23 15:05:39",
+    "source": "[업황실적·핵심팩트] CNBC",
+    "headline": "엔비디아가 2026년에 700억 달러를 투자하며 AI 기업들의 칩메이커 의존도를 심화시키고 있습니다.",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1BR21aVHV4dExpV3ppaUo0TGZPWmpCclY5Z3ZHbXJzZ0pOb215MjlvN2I1ZVR4RE9fY2xTYlRWaDBDSDZ0WWtzRWZGYWdUeEp3clhucjY2TnlQU3NkNnFkUVZjT0FVbW1NY2FaeE9tU2hlUnfSAXhBVV95cUxOZXBtY2pTZzNxeHZOTy1nVjQxUUFiZFJqeG5uaElSaFZyZmoyNVBsbnQwREcyZnc3Q292TTg2NnNHd1FBVVdhWXNWWnVhR2ZJc2s5RE9lbzNDQ05OTjdPTUppLWdwUGMwZ1oyLUlJUlVRZnZQVFhxTkQ?oc=5",
     "priority": 5
   }
 ]
