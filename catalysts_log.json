@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-15 20:15:32",
-    "source": "[AI수요충격·긴급호재] Bloomberg.com",
-    "headline": "오라클의 실적 호조에 힘입어 미 증시 선물 호조, AI 인프라 수요 지속성 확인",
-    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOOEVNcDZxRU5hQnFRMHBiWUI4Q0poQThjNW45UVV2UWJGX2hNTnNSQXpXMHFyT3Q4bHBVRndWTHJnTDhPNkVSazlXQXJrYmVYeWlpeTVGNTU1WWhEaXB5SUVLMk5HMnh3SjlkMkxaNmttM09KSlVNd1BCNzBPdmVxYVBzRzRUTEhITWRiRGpmVnFjWkRT?oc=5",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-15 20:50:40",
     "source": "[AI수요충격·긴급악재] WSJ",
     "headline": "월스트리트저널이 AI 생태계 전반의 경고음을 보도하며 인프라 투자 지속성에 대한 우려를 심화시켰습니다.",
@@ -2797,6 +2790,13 @@
     "source": "[AI수요충격·긴급호재] 조선비즈",
     "headline": "앤트로픽 “AI가 AI 개발하는 ‘재귀적 자기개선’ 내년 여름 가능”",
     "link": "https://biz.chosun.com/it-science/ict/2026/12/23/5QC2AENIHRGUVMKROPGJAYIV3M/",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-23 14:10:44",
+    "source": "[KIND 반도체공시]",
+    "headline": "[코]유니테스트 [정정]주식소각 결정 (터치 시 원문)",
+    "link": "http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261223000308&docno=",
     "priority": 5
   }
 ]
