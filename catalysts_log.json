@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-15 13:15:30",
-    "source": "[장중고점붕괴] SK하이닉스",
-    "headline": "SK하이닉스 당일고점 대비 -5.64% 이탈 (현재 1,120,000 / 장중고점 1,187,000 / 전일대비 -5.96%)",
-    "link": "https://m.stock.naver.com/domestic/stock/000660/total",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-15 13:20:44",
     "source": "[업황실적·긴급호재] Chosunbiz",
     "headline": "‘주가 반토막’ 오라클, 깜짝 호실적… 클라우드 매출 80% 급증",
@@ -2797,6 +2790,13 @@
     "source": "[글로벌급변] 엔비디아",
     "headline": "엔비디아 (NVDA) 전일대비 -3.93% (현재 135.88 / 기준 141.44)",
     "link": "https://finance.yahoo.com/quote/NVDA",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-23 10:10:34",
+    "source": "[장중고점붕괴] 코스피",
+    "headline": "코스피 당일고점 대비 -1.23% 이탈 (현재 5,247.36 / 장중고점 5,312.77 / 전일대비 +1.43%)",
+    "link": "https://m.stock.naver.com/domestic/index/KOSPI/total",
     "priority": 5
   }
 ]
