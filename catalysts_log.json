@@ -1,19 +1,5 @@
 [
   {
-    "time_kst": "2026-12-16 10:40:53",
-    "source": "[업황실적·긴급악재] 매경속보",
-    "headline": "주가 반토막 난 엔비디아, 월가서 매도·저가 매수론 팽팽",
-    "link": "https://www.mk.co.kr/news/world/12235375",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-16 10:40:55",
-    "source": "[Fed 통화정책]",
-    "headline": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
-    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-16 10:40:55",
     "source": "[Fed 통화정책]",
     "headline": "Minutes of the Federal Open Market Committee, October 27-28, 2026",
@@ -2797,6 +2783,20 @@
     "source": "[업황실적·긴급호재] 연합마켓",
     "headline": "SK하이닉스, 내년 AI·반도체 펀드에 13조4천억 출자 결정",
     "link": "https://www.yna.co.kr/view/AKR20261224018000003",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-24 08:40:45",
+    "source": "[매크로규제·긴급악재] Reuters",
+    "headline": "미국 고물가 지속으로 연준의 2027년 금리 인상 기조가 유지되면서 글로벌 유동성 축소 우려가 커지고 있습니다.",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVDRRWHVwVV9YWWJHc1FpQ0JiMWx2M1hSS2xIbkc5dVdqaDYzeGc4XzRMUVozMTBpZWdGc0E3TWVCdEtzSkpNZ3VDNTJBandZZzNPOC0zanc5MVNkc3VGZFI0aTdELU9TVTNreE5vVUY0MUZzWnNIMjI1SHRFcEwtdEc1a0FZYjVnb05RMnhaS3g3R2c5?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-24 08:40:54",
+    "source": "[매크로규제·핵심팩트] 연합마켓",
+    "headline": "\"美매치법, 中 SMIC·화웨이 생산능력 확장 늦출 수 있다\"",
+    "link": "https://www.yna.co.kr/view/AKR20261224023400009",
     "priority": 5
   }
 ]
