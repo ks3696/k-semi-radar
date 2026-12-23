@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-16 10:21:08",
-    "source": "[매크로규제·핵심팩트] 매경속보",
-    "headline": "[속보] 靑 “한미 관세 협상, 15% 틀 내에서 협의 진행 중”",
-    "link": "https://www.mk.co.kr/news/politics/12235359",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-16 10:31:13",
     "source": "[매크로규제·긴급악재] 동아경제",
     "headline": "기름값 내려도 못 쉬는 美연준…AI가 근원 생산자물가 밀어올렸다",
@@ -2797,6 +2790,13 @@
     "source": "[매크로규제·긴급호재] 매일경제",
     "headline": "미·중 무역휴전 6개월 연장 합의…내년 7월까지 관세 갈등 유예",
     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9Ub2JvZU04eEtOMXNhYTZkQWNVVTFabFNLZ1FwOTcyWEJnR3dWM1BEdmY4bUhpQ016SE9fNHJCYmk1eFpTTXJDWllLY1QzXzlXN3c?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-24 06:45:43",
+    "source": "[AI수요충격·긴급악재] Bloomberg.com",
+    "headline": "미국 상원이 AI 붐의 이면에 숨겨진 금융 안정성 리스크를 정조준하며 투자 심리에 부담으로 작용할 전망입니다.",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPbGFEbHVNX2FqVXhXdWVZRkRWOFg5cnBKRE4xdWZqSmNLYlNxSmdMSFI2am9ZOVNpX09mYWZvYWVqSHRaTGxicVpEWmo5Ui1CTFRXY2VPRFBUbElhcDc3YXJUVHpFQ01uU2R5STNTamNyQlJMWVZFYnNoYWlTQW1GbzBRbjNYdld2SFhsNlFMekhLMVVsNnFCSDRSNDVZWHRyUkgwMkNJUzNYejhiUTZ5cVIwYUFJRlkwNnNvTGgwRQ?oc=5",
     "priority": 5
   }
 ]
