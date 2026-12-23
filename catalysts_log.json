@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-15 17:30:58",
-    "source": "[업황실적·긴급호재] 매경속보",
-    "headline": "韓 반도체기업 첫 日공장 세우나 … \"하이닉스, 미야기에 후공정 팹\"",
-    "link": "https://www.mk.co.kr/news/business/12234868",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-15 17:45:36",
     "source": "[AI수요충격·긴급악재] Bloomberg",
     "headline": "구리 가격이 AI 지출 회의론과 연준의 금리 인상 우려로 1년 내 최저치로 하락하며 반도체 인프라 투자 심리에 부담을 주고 있습니다.",
@@ -2797,6 +2790,13 @@
     "source": "[AI수요충격·긴급악재] WSJ",
     "headline": "월스트리트저널(WSJ)이 빅테크의 과도한 AI 투자(CapEx)가 재무적 부담으로 돌아오고 있다고 보도하며 AI 수요 둔화 우려를 자극했습니다.",
     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0wOVNJWnpBSGdGZk9jQ1ZwUHlzRkRaSHFFZnJnRkJEcHJmTGJSc0dmclBVVi1MQTIwZFhBZ1lTcVIzWVNWN2VUbFFoMEhQb3pzQ3ktc2ZlREx0S2FlUW5GOEl3QVFBVjZ4SFktVFcySnptSVJ6bzJJSDR4QmtlZw?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-23 11:50:43",
+    "source": "[매크로규제·긴급악재] Bloomberg.com",
+    "headline": "미국의 새로운 반도체 관련 입법 움직임에 영향받아 증시가 하락세를 보였습니다.",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOT0lkTVk4clFxVVJOTGpzTWxELXQzam9RV011dlJwNnVwMXVrU3NJSHFUbUFQNVFoOGR5OXg5bE4zSVl2YjRVR1VPTlRfTGNsRkFVeng4TFNBa0ZxZXJVOExnX2hWZ05TX1Byb2dMNEtjODduN0E5MmJ4UVZCWmplNmNIMTJEd29LX2xQUlg0R20tT3hhUFhBd3B1cTRGWFZwS1lqV0sxQ0prbWFfWHlYM2pWNExPQQ?oc=5",
     "priority": 5
   }
 ]
