@@ -1,33 +1,5 @@
 [
   {
-    "time_kst": "2026-12-15 13:35:48",
-    "source": "[Fed 통화정책]",
-    "headline": "Federal Reserve issues FOMC statement",
-    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-15 13:35:48",
-    "source": "[Fed 통화정책]",
-    "headline": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
-    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-15 14:01:03",
-    "source": "[글로벌급변] 나스닥100선물",
-    "headline": "나스닥100선물 (NQ=F) 전일대비 +1.48% (현재 26,372.00 / 기준 25,987.25)",
-    "link": "https://finance.yahoo.com/quote/NQ%3DF",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-15 14:20:46",
-    "source": "[AI수요충격·핵심팩트] Bloomberg",
-    "headline": "오픈AI가 기업공개(IPO)를 앞두고 매출 증대를 위해 중국 광고 대행사들과 협력에 나섰습니다.",
-    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNM1NrcFd1RUVtOGxoZi1ZaWxNdTBYSjFuMWNrdDBRbC1qcmJHMU9Dc2Nob3AwOXhuSXBFbGRJc0hKQ0JJNHQ0RmNEcmJ4UDN6X3VrN0RXY2s3WmxKcExvSTgtOGtYYlEwaGxrNW9NYVhhdml2UUxiRUdBS1UtWENCVW1wQ3RCRElPS1FVOEFkT003WmxNdWN5eFF5bDk5bTJ1NDROUWtOYThnQU5GbVE?oc=5",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-15 14:30:58",
     "source": "[업황실적·긴급호재] 연합산업",
     "headline": "메모리 품귀에 '재생 D램' 스마트폰 급증…내년 5천만대 전망",
@@ -2797,6 +2769,34 @@
     "source": "[매크로규제·긴급악재] 한경국제",
     "headline": "트럼프 \"AI 칩 수출통제법, 반도체株 크게 끌어내릴 수도\"",
     "link": "https://www.hankyung.com/article/202612237004i",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-23 10:35:30",
+    "source": "[장중고점붕괴] SK하이닉스",
+    "headline": "SK하이닉스 당일고점 대비 -2.63% 이탈 (현재 1,183,000 / 장중고점 1,215,000 / 전일대비 +0.08%)",
+    "link": "https://m.stock.naver.com/domestic/stock/000660/total",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-23 10:35:31",
+    "source": "[장중고점붕괴] KODEX 하이닉스2배(0193T0)",
+    "headline": "KODEX 하이닉스2배(0193T0) 당일고점 대비 -5.14% 이탈 (현재 4,060 / 장중고점 4,280 / 전일대비 +0.37%)",
+    "link": "https://m.stock.naver.com/domestic/stock/0193T0/total",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-23 10:35:38",
+    "source": "[AI수요충격·긴급악재] 한국경제",
+    "headline": "AI 데이터센터 얼마나 지었길래…美수도 워싱턴마저 정전 위기",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBOZzhPNlAxLUE2bW1yVEVwWHNhZG9QN3U0RzVCWVB2QTB4bzg5MmJzdHRzcjFmTjBQZS1tZlV0Z2RQQVU3WnRxNS0tTWg4b2JpaDAwMnNlLXQ0UQ?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-23 10:37:02",
+    "source": "[순간급락 트리거] 코스피",
+    "headline": "코스피 6분 만에 -0.59% 수직낙하 (5,243.31 → 5,212.18 / 전일대비 +0.75%)",
+    "link": "https://m.stock.naver.com/domestic/index/KOSPI/total",
     "priority": 5
   }
 ]
