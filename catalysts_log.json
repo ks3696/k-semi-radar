@@ -1,33 +1,5 @@
 [
   {
-    "time_kst": "2026-12-15 15:30:50",
-    "source": "[AI수요충격·핵심팩트] WSJ",
-    "headline": "중국 딥시크가 엔비디아와 화웨이 칩을 모두 활용해 훈련한 신규 AI 모델을 공개하며 향후 AI 칩 수요 다변화에 미칠 영향을 주시하고 있습니다.",
-    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdzBnOHN6Y3dVdE9FTkU3b1RlYWhSM1J2WmY1QkZkcUNvaC1oRmNzV2dMb1BQSnluUzNyMGtFX0xzcno1d0ZWLWNtRFQyTVczZ3JwcWpCTV9kM2h3QlRXREppZmhKc2NZaEczb2puZkN0cU1nRFFDNnVMalk5LTRObG9HeEc3ZHlvaFJxS1NPb1czRlRGdnU0QkJVZUZ3R0tvZ05mbXJOeUdtckpIUEE?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-15 15:35:32",
-    "source": "[업황실적·핵심팩트] Reuters",
-    "headline": "엔비디아가 아마존에 AI 칩 대금 지급 유예를 최대 1년까지 허용하기로 해 AI 하드웨어 수요 둔화 우려 및 재고 부담 여부를 주시해야 합니다.",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZWFmMmVRSFFHQVhoWVdwenplb2xZZUN0ZHdOcXZXbkxEWEdValdnQzBIZW41M1IzcnlTejk4STRHQWFHX2daZ09rNGFnNmVTcnZXRE0xdVpxV014WnZCekg0S2s5dzVlS2F5NS1EdUVVNnAtVmNnakhZSjZaN1ZRUEFtemJIYS1ZLVlSdnVBMC00RmhYUWRtN1ZqNDBXX3ZnUVo2QVZfXzBoNTR3OEN3cG9UNA?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-15 15:40:36",
-    "source": "[AI수요충격·긴급악재] Bloomberg",
-    "headline": "미국 내 데이터센터 모라토륨 추진이 대외 AI 칩 수출 통제와 상충되면서 반도체 인프라 투자 불확실성이 커지고 있습니다.",
-    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSVJIZTlIN21LTm5vaFA2ckQ0Q0piSlQtbEZHam5RdHc5aVpENGlUUjlQQzdOUFNGc3B5R3JOYmxzRU5ldElHWDl2QVkwWUEzLTFTNm9RcFljTWhlbjZ5Ti12YXY5NlIyeFNveDJ3X3pDX1B2dUQ3d3FkRzVLTEtyRjRjLWcxZHVYNUdCajQ3YjhjOGVVa2FMejN5LTdjTGdYalFHVWR0cHk?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-15 16:10:51",
-    "source": "[AI수요충격·긴급악재] Reuters",
-    "headline": "엔비디아의 대중국 공급 축소 여파가 오라클의 AI 실적 기대감을 상쇄하며 반도체 섹터 전반의 투자 심리 위축을 유발하고 있습니다.",
-    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9vbU1JRWtiMUNPZ3FiZkRkS0plZDR6amgzLVFmM3l3V3N0RW1Bc0FyM2RrU0w1UTdwNS0tNVBuSTRyLTFYX1lzdnpNMHVESi1ER21JMmhXSlluWWliUWNZdkU4NktSbUdlWGlfRW9LMGNSc0FnVUVVQkhYSzhoUkE?oc=5",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-15 16:20:48",
     "source": "[AI수요충격·긴급악재] 연합마켓",
     "headline": "\"AI 자본지출, 내년 정점 찍고 3∼4년 고원 정체\"<JP모건>",
@@ -2797,6 +2769,34 @@
     "source": "[장중고점붕괴] 코스피",
     "headline": "코스피 당일고점 대비 -2.08% 이탈 (현재 5,202.00 / 장중고점 5,312.77 / 전일대비 +0.55%)",
     "link": "https://m.stock.naver.com/domestic/index/KOSPI/total",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-23 11:15:58",
+    "source": "[Fed 통화정책]",
+    "headline": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
+    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-23 11:15:58",
+    "source": "[Fed 통화정책]",
+    "headline": "Minutes of the Federal Open Market Committee, October 27-28, 2026",
+    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261118a.htm",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-23 11:15:58",
+    "source": "[Fed 통화정책]",
+    "headline": "Federal Reserve announces revised tentative schedule of Federal Open Market Committee meetings in 2027",
+    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-23 11:15:59",
+    "source": "[Fed 통화정책]",
+    "headline": "Federal Reserve issues FOMC statement",
+    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
     "priority": 5
   }
 ]
