@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-16 10:31:13",
-    "source": "[매크로규제·긴급악재] 동아경제",
-    "headline": "기름값 내려도 못 쉬는 美연준…AI가 근원 생산자물가 밀어올렸다",
-    "link": "https://www.donga.com/news/Inter/article/all/20261216/135209498/1",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-16 10:40:53",
     "source": "[업황실적·긴급악재] 매경속보",
     "headline": "주가 반토막 난 엔비디아, 월가서 매도·저가 매수론 팽팽",
@@ -2797,6 +2790,13 @@
     "source": "[AI수요충격·긴급악재] Bloomberg.com",
     "headline": "미국 상원이 AI 붐의 이면에 숨겨진 금융 안정성 리스크를 정조준하며 투자 심리에 부담으로 작용할 전망입니다.",
     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPbGFEbHVNX2FqVXhXdWVZRkRWOFg5cnBKRE4xdWZqSmNLYlNxSmdMSFI2am9ZOVNpX09mYWZvYWVqSHRaTGxicVpEWmo5Ui1CTFRXY2VPRFBUbElhcDc3YXJUVHpFQ01uU2R5STNTamNyQlJMWVZFYnNoYWlTQW1GbzBRbjNYdld2SFhsNlFMekhLMVVsNnFCSDRSNDVZWHRyUkgwMkNJUzNYejhiUTZ5cVIwYUFJRlkwNnNvTGgwRQ?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-24 07:50:44",
+    "source": "[업황실적·긴급호재] 연합마켓",
+    "headline": "SK하이닉스, 내년 AI·반도체 펀드에 13조4천억 출자 결정",
+    "link": "https://www.yna.co.kr/view/AKR20261224018000003",
     "priority": 5
   }
 ]
