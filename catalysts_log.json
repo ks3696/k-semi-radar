@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-15 19:45:38",
-    "source": "[AI수요충격·긴급악재] 한국경제",
-    "headline": "엔비디아,결국 中시장 포기하나…수출허용 AI칩도 출하 중단",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA5WHpuYzUxOTBxMjFmRHgtSXlsa0VkRzNZOVllc0RnQ05zVkZSX0ZId3BNdDdUTktlT243RFdIQlFwZHNIV3YyUHJ5aTJDOEpDbWEtZ2RVQkRLZw?oc=5",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-15 20:00:53",
     "source": "[AI수요충격·긴급악재] Reuters",
     "headline": "엔비디아가 지원하는 엔스케일이 자금난으로 앤스로픽 데이터센터 공사를 중단하며 AI 인프라 투자 심리에 악영향을 미치고 있습니다.",
@@ -2797,6 +2790,13 @@
     "source": "[매크로규제·긴급호재] Reuters",
     "headline": "트럼프 당선인이 포괄적인 반도체 규제에 회의적인 입장을 표명하며 아시아 증시가 상승세를 보였습니다.",
     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZkVpNUNmLWpGYWNOQzdMQ29vOHptMjRhZ011bTZkc0pjbVVCaENwTTV2X1cybC1xSFc3SDRXMS1SZGVCc2s0V0xzLVBzd0Q3TzFHcnEzcElWdzBLclVRY1dCd1VVSy1RQkVPTUZRc1c2N045OHdFV1pIWE5pRjZlNVlMbw?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-23 12:10:50",
+    "source": "[매크로규제·핵심팩트] WSJ",
+    "headline": "미 상무부가 메가스피드를 포함한 수십 개 기업의 블랙리스트 지정을 보류했습니다.",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNcGM1NlBQQTlKaEdGYW9WdmZ5OHVWOUFEM2NDUi16bmxzNU1PaVppNDB4NjhJbjhXVm9pcWswTlBUaF9WbGhOS1VUNXNUTVJJR09LZUJsUi1jbWZCSXhON09kUEtzUGI5TlY3Y01XbzFERkhzcG9TamNuWEFSamxIWERRUy00RWhqRlpNX01zTmhqcWxUSzFfVGxLTFJCWVJkMWNCVGxMM2Z5czVMUXRRZy1nTzZMTkRzcUhCaWpON0w?oc=5",
     "priority": 5
   }
 ]
