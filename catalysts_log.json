@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-15 14:30:58",
-    "source": "[업황실적·긴급호재] 연합산업",
-    "headline": "메모리 품귀에 '재생 D램' 스마트폰 급증…내년 5천만대 전망",
-    "link": "https://www.yna.co.kr/view/AKR20261215116000017",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-15 15:11:16",
     "source": "[업황실적·긴급호재] 조선비즈",
     "headline": "“SK하이닉스, 日 미야기현에 후공정 공장 추진… 수조원 투자”",
@@ -2797,6 +2790,13 @@
     "source": "[순간급락 트리거] 코스피",
     "headline": "코스피 6분 만에 -0.59% 수직낙하 (5,243.31 → 5,212.18 / 전일대비 +0.75%)",
     "link": "https://m.stock.naver.com/domestic/index/KOSPI/total",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-23 10:40:38",
+    "source": "[장중고점붕괴] TIGER 반도체TOP10레버(488080)",
+    "headline": "TIGER 반도체TOP10레버(488080) 당일고점 대비 -4.62% 이탈 (현재 13,735 / 장중고점 14,400 / 전일대비 +2.42%)",
+    "link": "https://m.stock.naver.com/domestic/stock/488080/total",
     "priority": 5
   }
 ]
