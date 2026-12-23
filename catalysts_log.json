@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-15 15:11:16",
-    "source": "[업황실적·긴급호재] 조선비즈",
-    "headline": "“SK하이닉스, 日 미야기현에 후공정 공장 추진… 수조원 투자”",
-    "link": "https://biz.chosun.com/it-science/ict/2026/12/15/2WSVEJPYQJGGNPO5LTP3D2NX2E/",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-15 15:15:39",
     "source": "[매크로규제·긴급악재] Reuters",
     "headline": "엔비디아가 미국 수출 규제에 맞춘 대중국 AI 칩 선적을 전격 중단하며 반도체 공급망 불확실성이 급증했습니다.",
@@ -2797,6 +2790,13 @@
     "source": "[장중고점붕괴] TIGER 반도체TOP10레버(488080)",
     "headline": "TIGER 반도체TOP10레버(488080) 당일고점 대비 -4.62% 이탈 (현재 13,735 / 장중고점 14,400 / 전일대비 +2.42%)",
     "link": "https://m.stock.naver.com/domestic/stock/488080/total",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-23 10:50:48",
+    "source": "[장중고점붕괴] 삼성전자",
+    "headline": "삼성전자 당일고점 대비 -2.64% 이탈 (현재 180,800 / 장중고점 185,700 / 전일대비 +1.06%)",
+    "link": "https://m.stock.naver.com/domestic/stock/005930/total",
     "priority": 5
   }
 ]
