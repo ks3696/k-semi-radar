@@ -1,19 +1,5 @@
 [
   {
-    "time_kst": "2026-12-16 09:16:00",
-    "source": "[매크로규제·긴급악재] SBS Biz",
-    "headline": "엔비디아, 中수출 가능 저사양 AI칩 中 출하 중단 [굿모닝 마켓]",
-    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5fM3duVEk3MXRoenZrT3dLRC1CNWJ5X0YybS1VVGY0anBXM0JRTjhpSWEzOGhydXpuRGxDTXdPOFdpZThjMXVnal9Mdl9MeXpaMFpN0gFYQVVfeXFMTTQwS0hBRUc1SUVUdmJxb3kwLW1tRVhUcXVPZmtfNDc5Wlo0bjhMejkxWldOVE1QRVU2TFJ0MVdydkRGTFJEVjJXWGx2cVQyTkJEVWk2MEt2Mg?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-16 09:40:49",
-    "source": "[매크로규제·긴급악재] 매경속보",
-    "headline": "젠슨 황 중국行 가능성 제시한 트럼프…“그래서 복귀시켰다”",
-    "link": "https://www.mk.co.kr/news/world/12235319",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-16 09:45:46",
     "source": "[업황실적·긴급악재] 한국경제",
     "headline": "옴디아 \"범용 D램 가격, 2028년 12% 내릴 것…2029년엔 30% 하락 전망\"",
@@ -2797,6 +2783,20 @@
     "source": "[글로벌급변] 엔비디아",
     "headline": "엔비디아 (NVDA) 전일대비 -4.90% (현재 134.51 / 기준 141.44)",
     "link": "https://finance.yahoo.com/quote/NVDA",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-23 20:06:01",
+    "source": "[Fed 통화정책]",
+    "headline": "Federal Reserve issues FOMC statement",
+    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-23 20:06:01",
+    "source": "[Fed 통화정책]",
+    "headline": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
     "priority": 5
   }
 ]
