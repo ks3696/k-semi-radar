@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-16 06:30:58",
-    "source": "[매크로규제·긴급악재] 연합국제",
-    "headline": "뉴욕 연은 총재 \"내년 추가 긴축 필요…관세로 물가안정 차질\"",
-    "link": "https://www.yna.co.kr/view/AKR20261216007300072",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-16 07:01:04",
     "source": "[업황실적·긴급호재] Bloomberg.com",
     "headline": "오라클의 실적 호조로 AI 인프라 수요 지속성에 대한 시장 신뢰가 회복되며 미 증시 선물 상승 중입니다.",
@@ -2797,6 +2790,13 @@
     "source": "[매크로규제·긴급악재] 동아경제",
     "headline": "美 반도체 제재법에 EU-日 등 동맹국 반발…중국은 보복 경고",
     "link": "https://www.donga.com/news/Economy/article/all/20261223/135256029/1",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-23 17:45:44",
+    "source": "[업황실적·긴급호재] 한국경제",
+    "headline": "삼성 파운드리, '1.4나노 원팀' 꾸렸다",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9nb1VBSzVIaFowdzdZUkYtaURENm0wT2NWRVhiWHYwZkNxME5SQ3dyMFl0X09rOXk2RnVod2UzREFETDlrRUlnZ1lFZHF5ZE9PRm0xU2dsOHV3dw?oc=5",
     "priority": 5
   }
 ]
