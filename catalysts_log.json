@@ -1,19 +1,5 @@
 [
   {
-    "time_kst": "2026-12-16 08:10:35",
-    "source": "[매크로규제·긴급악재] 한국경제",
-    "headline": "[밤 사이 해외뉴스] 중국 밖 가격 100배 폭등…희토류 통제에 엔비디아 '블랙웰' 공급까지 흔들리나",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5PWUlySVBFUFpSazdNVnJUU1prZ2dzMDl2Z2FpWVRiV0V1RmdOUW5ScDlHSzQ2ZC1JbXc3eEJMZVFkcl9jNDljeG85YnYteWJub0xaNE1nMVhSZw?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-16 08:30:53",
-    "source": "[AI수요충격·긴급호재] 한국경제",
-    "headline": "오라클 분기 매출 38% 뛴 221억달러…인프라 매출 100억달러로 예상치 상회",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9WWnNfTHY4TE1fWU9XVXd3eDZ3bEUtblRfN2g0LXh0SnBSbl9EbDlDUEU5LXhtaWVnY1lyb05WN0MwajBaLURoc01vNGRTMUNESm81aWZPUUhyQQ?oc=5",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-16 09:11:46",
     "source": "[순간급락 트리거] 코스피",
     "headline": "코스피 6분 만에 -0.62% 수직낙하 (4,894.06 → 4,863.75 / 전일대비 -2.92%)",
@@ -2797,6 +2783,20 @@
     "source": "[업황실적·긴급악재] 한국경제",
     "headline": "엔비디아 신용등급 강등…\"경영진 감독체계에 결함\"",
     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1GamFQSnpDZVFZb2VJWnhWNkRzcHpRTWhVTGx1bFFyQ3pqTGFpVnhPQnoteVpCTldKZnRhTUl6TF9vZ0Zla0hmc05yWloyOWJRTi1ZTllUdVh5dw?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-23 18:10:42",
+    "source": "[매크로규제·긴급악재] WSJ",
+    "headline": "트럼프가 대중국 반도체 수출 제한 법안이 무역 전쟁을 촉발할 가능성이 높다고 경고하며 지정학적 리스크가 급증했습니다.",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUVhGQ0trY05yMXh0d3lLUUJZSGZIa25HWlloUXBQWlNBZmJIcWh2WFBMZlFwZzV2cjlpTzhaMEVFRndFdkxFTEZDSFZJbk9Zekg2SEIyR3NuVktOVnBrWVFSZzB3bVBYaW9Wa3ZfbnQxZ21qZHN0WXVUOFltNDlGdDVHVURoQzhfTlZlaDVjY0ZmM1pBak5vSDBMMldUSnZ3Qk9weU9mM3ZWVjNxV3c?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-23 18:10:43",
+    "source": "[매크로규제·긴급악재] Reuters",
+    "headline": "중국이 미국의 대중 반도체 수출 통제 법안에 맞서 희토류 수출 전면 제한 검토에 착수하며 공급망 리스크가 급증했습니다.",
+    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQ3BseWtsOFN5NzhOcW1UMzVnMXE4RmlUWHluSlhweWtDMGNpOUQxaGRnYkJNUHpid2JmSldSeUV1SDBkWFVDZ1JfNnBWOGFCMzJwS1k4UHJjY2YwR3BaN3EweU9FbnVhSXl5SW9YMGNoamdhV3BvNE9JWjF0WVdXaDhLR1cwbEJrcjNEVVFZWDFIeGMzYlFJTDhEUzhwak9odEtBYno4akY0TGtmQTA1NWZRUl9MUWlCbjZCalFraTJGd19hMnc?oc=5",
     "priority": 5
   }
 ]
