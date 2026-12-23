@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-15 16:20:48",
-    "source": "[AI수요충격·긴급악재] 연합마켓",
-    "headline": "\"AI 자본지출, 내년 정점 찍고 3∼4년 고원 정체\"<JP모건>",
-    "link": "https://www.yna.co.kr/view/AKR20261215133400009",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-15 16:30:45",
     "source": "[AI수요충격·긴급호재] Reuters",
     "headline": "앤스로픽이 19억 달러 규모의 호주 데이터센터 15년 장기 계약을 체결하며 AI 인프라 투자 지속성을 확인했습니다.",
@@ -2797,6 +2790,13 @@
     "source": "[Fed 통화정책]",
     "headline": "Federal Reserve issues FOMC statement",
     "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-23 11:20:38",
+    "source": "[선물·피어 고점이탈] 나스닥100선물",
+    "headline": "나스닥100선물 최근고점 대비 -0.84% 급락 (현재 27,679.50 / 고점 27,913.25)",
+    "link": "https://finance.yahoo.com/quote/NQ%3DF",
     "priority": 5
   }
 ]
