@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-16 09:11:46",
-    "source": "[순간급락 트리거] 코스피",
-    "headline": "코스피 6분 만에 -0.62% 수직낙하 (4,894.06 → 4,863.75 / 전일대비 -2.92%)",
-    "link": "https://m.stock.naver.com/domestic/index/KOSPI/total",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-16 09:16:00",
     "source": "[매크로규제·긴급악재] SBS Biz",
     "headline": "엔비디아, 中수출 가능 저사양 AI칩 中 출하 중단 [굿모닝 마켓]",
@@ -2797,6 +2790,13 @@
     "source": "[매크로규제·긴급악재] Reuters",
     "headline": "중국이 미국의 대중 반도체 수출 통제 법안에 맞서 희토류 수출 전면 제한 검토에 착수하며 공급망 리스크가 급증했습니다.",
     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQ3BseWtsOFN5NzhOcW1UMzVnMXE4RmlUWHluSlhweWtDMGNpOUQxaGRnYkJNUHpid2JmSldSeUV1SDBkWFVDZ1JfNnBWOGFCMzJwS1k4UHJjY2YwR3BaN3EweU9FbnVhSXl5SW9YMGNoamdhV3BvNE9JWjF0WVdXaDhLR1cwbEJrcjNEVVFZWDFIeGMzYlFJTDhEUzhwak9odEtBYno4akY0TGtmQTA1NWZRUl9MUWlCbjZCalFraTJGd19hMnc?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-23 18:30:46",
+    "source": "[글로벌급변] 엔비디아",
+    "headline": "엔비디아 (NVDA) 전일대비 -4.90% (현재 134.51 / 기준 141.44)",
+    "link": "https://finance.yahoo.com/quote/NVDA",
     "priority": 5
   }
 ]
