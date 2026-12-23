@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-15 17:45:36",
-    "source": "[AI수요충격·긴급악재] Bloomberg",
-    "headline": "구리 가격이 AI 지출 회의론과 연준의 금리 인상 우려로 1년 내 최저치로 하락하며 반도체 인프라 투자 심리에 부담을 주고 있습니다.",
-    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVVJUOHBlZ0QzTi1IVXVfaktod05WUjdSRng2ZEtvek8waUNQUi1lQzl5bHg0OTlNMlRZdDJfODJvZWtERHl5Q0J4Y3R0ck9sR09Gcy1WdWNGQUFxWTlBTVJRWjNsSFJOQmVoRmlNRGhGb1pfeXJWSnlCMEJWaTZDYkJ1S0llT29wTEpHczA3LTNIUEpuVzdoTlgyMnVXWmdqc0ZkTGhZQmI2S0JPd3BnUw?oc=5",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-15 19:45:38",
     "source": "[AI수요충격·긴급악재] 한국경제",
     "headline": "엔비디아,결국 中시장 포기하나…수출허용 AI칩도 출하 중단",
@@ -2797,6 +2790,13 @@
     "source": "[매크로규제·긴급악재] Bloomberg.com",
     "headline": "미국의 새로운 반도체 관련 입법 움직임에 영향받아 증시가 하락세를 보였습니다.",
     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOT0lkTVk4clFxVVJOTGpzTWxELXQzam9RV011dlJwNnVwMXVrU3NJSHFUbUFQNVFoOGR5OXg5bE4zSVl2YjRVR1VPTlRfTGNsRkFVeng4TFNBa0ZxZXJVOExnX2hWZ05TX1Byb2dMNEtjODduN0E5MmJ4UVZCWmplNmNIMTJEd29LX2xQUlg0R20tT3hhUFhBd3B1cTRGWFZwS1lqV0sxQ0prbWFfWHlYM2pWNExPQQ?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-23 12:05:38",
+    "source": "[매크로규제·긴급호재] Reuters",
+    "headline": "트럼프 당선인이 포괄적인 반도체 규제에 회의적인 입장을 표명하며 아시아 증시가 상승세를 보였습니다.",
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZkVpNUNmLWpGYWNOQzdMQ29vOHptMjRhZ011bTZkc0pjbVVCaENwTTV2X1cybC1xSFc3SDRXMS1SZGVCc2s0V0xzLVBzd0Q3TzFHcnEzcElWdzBLclVRY1dCd1VVSy1RQkVPTUZRc1c2N045OHdFV1pIWE5pRjZlNVlMbw?oc=5",
     "priority": 5
   }
 ]
