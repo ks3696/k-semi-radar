@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-15 17:30:57",
-    "source": "[업황실적·핵심팩트] 매경속보",
-    "headline": "평면에서 수직으로 … 삼성 '3D D램' 기술 공개",
-    "link": "https://www.mk.co.kr/news/business/12234871",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-15 17:30:58",
     "source": "[업황실적·긴급호재] 매경속보",
     "headline": "韓 반도체기업 첫 日공장 세우나 … \"하이닉스, 미야기에 후공정 팹\"",
@@ -2797,6 +2790,13 @@
     "source": "[Fed 통화정책]",
     "headline": "Federal Reserve Board and Federal Open Market Committee release economic projections from the September 15-16 FOMC meeting",
     "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916b.htm",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-23 11:40:48",
+    "source": "[AI수요충격·긴급악재] WSJ",
+    "headline": "월스트리트저널(WSJ)이 빅테크의 과도한 AI 투자(CapEx)가 재무적 부담으로 돌아오고 있다고 보도하며 AI 수요 둔화 우려를 자극했습니다.",
+    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0wOVNJWnpBSGdGZk9jQ1ZwUHlzRkRaSHFFZnJnRkJEcHJmTGJSc0dmclBVVi1MQTIwZFhBZ1lTcVIzWVNWN2VUbFFoMEhQb3pzQ3ktc2ZlREx0S2FlUW5GOEl3QVFBVjZ4SFktVFcySnptSVJ6bzJJSDR4QmtlZw?oc=5",
     "priority": 5
   }
 ]
