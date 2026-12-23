@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-16 10:00:48",
-    "source": "[글로벌급변] 엔비디아",
-    "headline": "엔비디아 (NVDA) 전일대비 -4.78% (현재 117.72 / 기준 123.62)",
-    "link": "https://finance.yahoo.com/quote/NVDA",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-16 10:00:58",
     "source": "[매크로규제·핵심팩트] Reuters",
     "headline": "트럼프 미 대통령이 시진핑 중국 주석과 엔비디아 CEO 젠슨 황에 대해 논의했다고 밝혀 미중 반도체 통제 및 협상 국면에 변동성이 커질 전망입니다.",
@@ -2797,6 +2790,13 @@
     "source": "[업황실적·핵심팩트] WSJ",
     "headline": "삼성전자가 미국 내 반도체 투자 계획을 1,330억 달러로 대폭 상향 조정했습니다. 대규모 자본 지출 확대에 따른 파운드리 경쟁력 강화 및 현지 생산 거점 확보가 주가 변곡점이 될 전망입니다.",
     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTXBMQVA3MlVzT0lqTDlNdV93aWhURHREUmk4TEhhd0k4ZUhnMTVkLWdjek9QLTUyMHA5R2JzQjItdkhpQlNuaDNXRk9FVXlEYlZPNGhEa1ZLTkc0SEFzaWZTTUw2blN4Z09kRTJoX0ljMTRhWlRaVDBhNVNBN01aZ2U5c0M3UVdLdFBWX0hhQ1FTbDRHYU1JU05ZVHZ2WG8?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-24 06:06:06",
+    "source": "[매크로규제·긴급악재] WSJ",
+    "headline": "트럼프 당선인이 반도체 지원법(CHIPS Act)의 운명을 불확실하게 언급하며 정책 리스크가 급증했습니다. 보조금 축소 및 규제 불확실성으로 삼성전자와 SK하이닉스의 미국 투자 전략에 차질이 예상됩니다.",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNUVOZTlBMGwzRHczaTkyTktxMHBaT09nR3pSMi1tUHI0STRRRXFpS3R0UHl6RzJROUtRSUptcDJrb05xSXpHTzFncDZycjFRWEx4NDhqcTJzR1pJWnIySFY0NWJqTk1Rd0htV2Y0a1psZUczVFQ3SERWUHJELVBLVWYxX1o4OUFucUhfREdTVEo2cFBEUG9oX1JQWTBVU1lpbGc?oc=5",
     "priority": 5
   }
 ]
