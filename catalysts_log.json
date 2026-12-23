@@ -2,20 +2,6 @@
   {
     "time_kst": "2026-12-16 10:40:55",
     "source": "[Fed 통화정책]",
-    "headline": "Federal Reserve announces revised tentative schedule of Federal Open Market Committee meetings in 2027",
-    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-16 10:40:55",
-    "source": "[Fed 통화정책]",
-    "headline": "Federal Reserve issues FOMC statement",
-    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-16 10:40:55",
-    "source": "[Fed 통화정책]",
     "headline": "Minutes of the Board's discount rate meetings on August 17, September 9, and September 16, 2026",
     "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261013a.htm",
     "priority": 5
@@ -2797,6 +2783,20 @@
     "source": "[AI수요충격·긴급호재] 한국경제",
     "headline": "앤트로픽, 하루 새 11% 급반등…\"내년 최선호주 꼽힐 것\"",
     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE41dVRNU0dWWm1HSlp2V0dmUlNyM2NFcUd4VkppV2hkYkd3R2VYTE1KVlUwZ3hOUDVPbHNEaDVvSDA0LTk0SWpUZlkzOXlDMXctY21RaWF2MkVJdw?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-24 08:55:41",
+    "source": "[업황실적·긴급호재] Reuters",
+    "headline": "SK하이닉스가 AI와 반도체 부문에 100억 달러 규모의 신규 투자를 단행한다고 밝혔습니다.",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNczZlUjlKajdLaWZrQmN2QXh3WjFLcFM5cnZhQ21vN3pMaEZVbmEyRjBOSGtwWDhsRTRJSmVlTlMyVl9MZEJqUjR3cTBobmhDdXQtelAteG5tcmE3Tm8zc3VEZE9yQjhuNHJ2QjJMbFZ3TVN4YUQ2Qm1JNU45aFJ3MVlkRVZveUFzTVIxRlVxUWNrbC11MnQ2SWtaQTFfUEFheXBSdjVaUQ?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-24 08:55:55",
+    "source": "[매크로규제·긴급호재] 조선비즈",
+    "headline": "내년부터 자사주 소각도 배당소득 분리과세 실적 반영...‘삼전닉스’ 재평가 기대",
+    "link": "https://biz.chosun.com/stock/stock_general/2026/12/24/GA4DAMBYHFRTGMZUHBSWKOJRGU/",
     "priority": 5
   }
 ]
