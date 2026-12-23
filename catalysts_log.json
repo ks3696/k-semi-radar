@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-15 13:02:24",
-    "source": "[장중고점붕괴] TIGER 반도체TOP10레버(488080)",
-    "headline": "TIGER 반도체TOP10레버(488080) 당일고점 대비 -7.22% 이탈 (현재 12,400 / 장중고점 13,365 / 전일대비 -7.70%)",
-    "link": "https://m.stock.naver.com/domestic/stock/488080/total",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-15 13:10:39",
     "source": "[AI수요충격·긴급악재] Bloomberg",
     "headline": "구리 가격이 AI 투자 우려와 연준 금리 인상 전망으로 1년 내 최저치로 하락하며 반도체 투자 심리에 악영향을 미치고 있습니다.",
@@ -2797,6 +2790,13 @@
     "source": "[AI수요충격·긴급악재] 연합국제",
     "headline": "\"앤트로픽 안전 시스템, 에이전트의 이탈 탐지 불충분\"",
     "link": "https://www.yna.co.kr/view/AKR20261223033700009",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-23 09:21:03",
+    "source": "[매크로규제·긴급악재] 연합국제",
+    "headline": "미군 공격한 이란 드론에 엔비디아칩…\"中·동남아서 밀수\"",
+    "link": "https://www.yna.co.kr/view/AKR20261223031300009",
     "priority": 5
   }
 ]
