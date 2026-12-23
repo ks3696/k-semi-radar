@@ -1,19 +1,5 @@
 [
   {
-    "time_kst": "2026-12-15 17:11:01",
-    "source": "[업황실적·핵심팩트] 조선비즈",
-    "headline": "인텔 파운드리, 韓 NPU 업체 접촉… “우리 공정 안 써도 설계 지원”",
-    "link": "https://biz.chosun.com/it-science/ict/2026/12/15/UVLVSOKZMBAN5K4YTQVWD4CIR4/",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-15 17:20:53",
-    "source": "[AI수요충격·긴급악재] 매경속보",
-    "headline": "앤트로픽 'AI 돈맥경화' 번지자 데이터센터 차입비용 분담한다",
-    "link": "https://www.mk.co.kr/news/stock/12234824",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-15 17:30:57",
     "source": "[업황실적·핵심팩트] 매경속보",
     "headline": "평면에서 수직으로 … 삼성 '3D D램' 기술 공개",
@@ -2797,6 +2783,20 @@
     "source": "[Fed 통화정책]",
     "headline": "Federal Reserve issues FOMC statement",
     "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916a.htm",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-23 11:30:55",
+    "source": "[매크로규제·긴급악재] 한국경제",
+    "headline": "동남아 수요 부족하자 中으로…엔비디아, 수출규제 우회 의혹",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5xc3BlVVl4c3YzTkNyYmlfSTJ5ZUx0VDBPY3V4XzhOXzBTN2tRbGl4MDJxamFLaGd6WW1QRGpxNjZ1Ukg4WEZpYldGenFnOTRwQlY4cTFMNzAydw?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-23 11:31:05",
+    "source": "[Fed 통화정책]",
+    "headline": "Federal Reserve Board and Federal Open Market Committee release economic projections from the September 15-16 FOMC meeting",
+    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916b.htm",
     "priority": 5
   }
 ]
