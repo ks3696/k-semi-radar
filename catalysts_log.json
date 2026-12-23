@@ -1,19 +1,5 @@
 [
   {
-    "time_kst": "2026-12-16 06:00:47",
-    "source": "[선물·피어 고점이탈] 마이크론",
-    "headline": "마이크론 최근고점 대비 -4.12% 급락 (현재 743.75 / 고점 775.73)",
-    "link": "https://finance.yahoo.com/quote/MU",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-16 06:02:20",
-    "source": "[업황실적·핵심팩트] SBS Biz",
-    "headline": "엔비디아, 아마존에 외상 줬다...파격조건 이유는?",
-    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBuNko3TkF1NnZKTTlYZktfVDJBcng3VmdWeGNPTXl1MHQ5Q3B1d3ByWmFrM3d3Y21tZW9ZZmgwYjNURWhLamtuUGZUeXdGb2dhV3VV0gFYQVVfeXFMT0JfYkZkOEZ6M1ppNl83NGRwNFhYMjdJRmd3cUl5cHMycnNZcHZHclV6NWhobVlVemVVUUxFdkdva3BEdVFNbjV0cDQ5VHNtTnRFV1RuLUdSbg?oc=5",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-16 06:05:52",
     "source": "[매크로규제·핵심팩트] Bloomberg.com",
     "headline": "미중 정상 간 AI 가드레일 논의 예정 소식으로 관련 규제 리스크가 부각되고 있습니다.",
@@ -2797,6 +2783,20 @@
     "source": "[AI수요충격·긴급악재] 한국경제",
     "headline": "\"수년간 만든 제품, 오픈AI가 죽였다\"…스타트업 덮친 'AI 공포'",
     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1xS2UxNzVHbWh1bUZvSExXM0FBRjdfWW9FUDRxRHc5Mlg5bktJUkhYOFo0Si1aRmQyMXBzOVkzNTJFVlcwRFNBUjM0OFdGSDVuRmRzN3NPbVJwUQ?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-23 15:01:12",
+    "source": "[매크로규제·긴급악재] 연합마켓",
+    "headline": "\"엔비디아 서버, '고장 난 폐기물'로 위장해 중국 밀수\"",
+    "link": "https://www.yna.co.kr/view/AKR20261223119600009",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-23 15:01:20",
+    "source": "[업황실적·긴급악재] 조선비즈",
+    "headline": "인텔, 중국서 AI칩 200만개 구매약정… 엔비디아 빈자리 파고든다",
+    "link": "https://biz.chosun.com/it-science/ict/2026/12/23/6CJRCMHCHZA4VDTONW36PF7OPM/",
     "priority": 5
   }
 ]
