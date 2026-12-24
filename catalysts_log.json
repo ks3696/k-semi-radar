@@ -1,19 +1,5 @@
 [
   {
-    "time_kst": "2026-12-16 16:05:52",
-    "source": "[매크로규제·긴급악재] WSJ",
-    "headline": "미국 국채 금리 곡선 평탄화와 연준 추가 금리 인상 대비로 글로벌 증시 변동성 및 반도체 투자 심리 악화 우려.",
-    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxONDlYMDI0d1JFaHBpU1FwZk1LZ2J5dHRuZS1JNjZIX1VIVkgzSjRXMExtcVdNZmxhSU9zTEtMamRuWm9aYU95SUNpc25aeWkzTnprU0tGUVdmYTN5NnprRnZsOTJlSmlLU0tyai1JSjFzc2NCNmowY2o1bzhJbUlCUw?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-16 16:40:53",
-    "source": "[AI수요충격·긴급악재] 매경속보",
-    "headline": "[김규식의 한눈에 보는 AI투자지도] 오픈AI에 87조원 쏟아부은 소뱅 … 손정의 신화 이어질까",
-    "link": "https://www.mk.co.kr/news/world/12235718",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-16 16:41:04",
     "source": "[Fed 통화정책]",
     "headline": "Federal Reserve issues FOMC statement",
@@ -2797,6 +2783,20 @@
     "source": "[업황실적·긴급악재] 매일경제",
     "headline": "돈 퍼줘도 못 사던 GPU, 이젠 1년 외상까지? … 엔비디아가 삼전닉스에 던진 ‘경고’",
     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0wNkFjMXFhY0djV2JkaHBUQkg4WWVSM0M2NFZlakV5QXVidnRfaXhxX0VKdHpSTm85MjhVTjBxbTlybFRjckRHaFY2ekE3alg3d2lCbg?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-25 06:05:37",
+    "source": "[매크로규제·긴급악재] WSJ",
+    "headline": "미국 의회의 대중국 AI 칩 제재 강화로 지정학적 리스크가 고조되어 반도체 섹터의 투자 심리 위축이 예상됩니다.",
+    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQT0REX1AyNWNPUDlCUzJYNU5TTm1wZ1VWWTIxaWpNeVB6R1NTWUF3WUNaTExXek9TeTVvZDBySVpMejBscXZPQTEwa1dNb3ZhYXBoT1QtVTJXendvRTZrY0o4aTc1NnY5d04tWXZQNXpaLTR1V1lJN0tHeEFKdUdQNA?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-25 06:05:50",
+    "source": "[AI수요충격·긴급악재] WSJ",
+    "headline": "AI 인프라 투자 자금 조달의 불확실성이 커지며 빅테크의 CAPEX 지속성에 의문 제기. AI 거품론 재점화로 인한 반도체 수요 둔화 우려가 투자 심리를 압박함.",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBMLU9iek5UYjhfRkZ5Z0RoTTY0VDcxWHF5eWxGRFc0WXQtd25aTU4zNExfc01DQ1N4ZGgwaW9adXQwOENldGluN19lVXV4UGthS1MxbE44TU1HMWNvSjh3S3hJTEZiTkhiUmFPQlFlOTNrX0xC?oc=5",
     "priority": 5
   }
 ]
