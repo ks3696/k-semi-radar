@@ -1,33 +1,5 @@
 [
   {
-    "time_kst": "2026-12-16 15:11:01",
-    "source": "[AI수요충격·핵심팩트] 매경속보",
-    "headline": "브룩필드·네이버 데이터센터, 국내 첫 GPU 파이낸싱 약정 눈앞",
-    "link": "https://www.mk.co.kr/news/stock/12235607",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-16 15:20:40",
-    "source": "[AI수요충격·긴급호재] Bloomberg",
-    "headline": "앤스로픽 주도하에 AI 주식 반등세가 나타나며 그간 시장을 짓눌렀던 칩 수요 우려가 완화됨.",
-    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOaEN5QmlfdElZdGJINW02OW9GckcxTlg3b203bUZRV2JrVUtlVGRpRUlud0lRMDAydFdUSncxSHZsckFaZTQwNGtMUkhSTEpSMmZ1V3F5a2ZSNVRVSnJuTjNrME9VOHdGZS1rNDVWSDg0cjl0VlZtOVBiUVp5OUFzTFZCc3NXdXNta1VKUW5kOEVld25zZkZWZG5uYWdxS2tJTDZwMXdoQlpsQnZENEE?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-16 15:40:55",
-    "source": "[업황실적·긴급악재] 매경속보",
-    "headline": "메모리 양극화 “IT는 찬바람, AI는 품귀”… D램 현물가 2개월 연속 하락세",
-    "link": "https://www.mk.co.kr/news/business/12235638",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-16 15:46:14",
-    "source": "[매크로규제·긴급악재] 동아경제",
-    "headline": "美의회, AI칩 中 우회 유출 점검…韓 등 10개국 수출 내역 요구",
-    "link": "https://www.donga.com/news/Inter/article/all/20261216/135210224/1",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-16 16:05:52",
     "source": "[매크로규제·긴급악재] WSJ",
     "headline": "미국 국채 금리 곡선 평탄화와 연준 추가 금리 인상 대비로 글로벌 증시 변동성 및 반도체 투자 심리 악화 우려.",
@@ -2797,6 +2769,34 @@
     "source": "[업황실적·긴급악재] WSJ",
     "headline": "엔비디아의 전 파트너사 메가스피드가 싱가포르에서 형사 기소됨. 공급망 리스크 및 엔비디아 관련 불확실성 증대로 단기 투자 심리 위축 가능성.",
     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPOG5Id19kVWoxeEUtX3VkWVdfOU9GTTJ3MklIQXBHUlR0aG5aUzFOMUlsZG9qWjd2ak9kXzg4TVdCSVlJRzFpQ2hSZ1YwY3VyUmFhQktxcjVGYVhVSExnSFFRdWNqSlZnUmZEdy1BSER4anJHcUo1QmZlYUQ2andkbldGYUdJVk9GWDktel9oNW1oZEstSmN4S0xnTlZkeHBObUpUa0dIUE81SXM?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-25 06:01:02",
+    "source": "[AI수요충격·긴급악재] Bloomberg.com",
+    "headline": "구글이 검색 매출 압박 속에서도 자체 칩 투자를 대폭 확대하기로 해 빅테크의 AI 인프라 비용 부담과 수익성 우려가 고조되고 있습니다.",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPREtjZWZVQmliNVRSbTRBaWlLUHFtYWhqRnZJQWlZUW9OLVBDNTRhdjdMUzllZXJvOFF3MUY0VnpLWUhNNURWa1R0bGpNQTdBWlVFbE05Z1BVNnl5Z1NRSENGaGhyX2xOaUlESGp0ZFZsQmFUVmgwRlRFM3FtS0JTRldKSDZDODVsNU9yVDZvM1AtSW1PRWM5NmtrSEpBRmN6UVZ0azZCaENSV2oxLVZwajVB?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-25 06:01:04",
+    "source": "[매크로규제·긴급악재] Reuters",
+    "headline": "트럼프 미국 대통령이 중국의 보복 경고에도 불구하고 대중국 AI 반도체 제재 법안에 서명할 예정으로 지정학적 리스크가 고조되고 있습니다.",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-25 06:01:08",
+    "source": "[매크로규제·긴급악재] Reuters",
+    "headline": "트럼프 대통령의 대중국 반도체 제재 법안 서명 임박으로 지정학적 리스크가 고조되었습니다. 공급망 불확실성 확대에 따른 반도체 섹터 투자 심리 위축이 예상됩니다.",
+    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5xUTFCaXFpbEhvRjl1TjE1MGR3c2tRVm5IeFlIaVctanoxbk1rYlBsVXYtcnUyWnBwbGJrUXlVb1hmMnU5MUZ2UWlJRXl3d0lDYWFTQXNaeDVqY2d2RTlyWDAwV0Y0aDlrYUJPWHZfeWRsbGptRzJzUy1pWQ?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-25 06:01:12",
+    "source": "[업황실적·긴급악재] 매일경제",
+    "headline": "돈 퍼줘도 못 사던 GPU, 이젠 1년 외상까지? … 엔비디아가 삼전닉스에 던진 ‘경고’",
+    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0wNkFjMXFhY0djV2JkaHBUQkg4WWVSM0M2NFZlakV5QXVidnRfaXhxX0VKdHpSTm85MjhVTjBxbTlybFRjckRHaFY2ekE3alg3d2lCbg?oc=5",
     "priority": 5
   }
 ]
