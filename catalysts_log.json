@@ -1,19 +1,5 @@
 [
   {
-    "time_kst": "2026-12-16 11:11:02",
-    "source": "[업황실적·긴급악재] 매경속보",
-    "headline": "삼성 파운드리 2위 흔들…中 SMIC 턱밑 추격",
-    "link": "https://www.mk.co.kr/news/business/12235426",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-16 11:30:48",
-    "source": "[매크로규제·핵심팩트] Bloomberg",
-    "headline": "트럼프가 젠슨 황의 대중국 반도체 기술 유출에 대해 경고 메시지를 발신하며 대중국 규제 리스크가 부각됨.",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPM1N5OVU0SWJXRDlkZkdvdWxfdVVoNU0wTXBDcnNNdUJIY0JXOUZidDdKVUliZ2V1UGdxb1g2SzlVcERxaFk5R1pobVctbFl1V0JHVWZUcF9ibjBYYWNPQXN1ZEtkQVg4Y0hRZ3k5UGt2NVpoSlVyZmZuSVl4Z3p0T25uZ05YTnZSV0FsMGg5a1pMQllrS0hZdmNHUkFxeG40Z0w4anRLQU95RUJWWHhEdjAyWDc?oc=5",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-16 11:30:52",
     "source": "[업황실적·핵심팩트] WSJ",
     "headline": "반도체 장비를 담보로 한 채권 발행이 본격화되면서 AI 인프라 투자 자금 조달에 구조적 변화가 예상된다.",
@@ -2797,6 +2783,20 @@
     "source": "[장중고점붕괴] SK하이닉스",
     "headline": "SK하이닉스 당일고점 대비 -2.57% 이탈 (현재 1,177,000 / 장중고점 1,208,000 / 전일대비 +0.00%)",
     "link": "https://m.stock.naver.com/domestic/stock/000660/total",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-24 10:00:50",
+    "source": "[글로벌급변] 엔비디아",
+    "headline": "엔비디아 (NVDA) 전일대비 +3.42% (현재 139.54 / 기준 134.93)",
+    "link": "https://finance.yahoo.com/quote/NVDA",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-24 10:01:01",
+    "source": "[AI수요충격·긴급호재] 연합마켓",
+    "headline": "오픈AI에 상장 압박…\"내년 컴퓨팅 비용만 120조원\"",
+    "link": "https://www.yna.co.kr/view/AKR20261224046400009",
     "priority": 5
   }
 ]
