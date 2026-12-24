@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-16 11:31:09",
-    "source": "[AI수요충격·핵심팩트] 동아경제",
-    "headline": "젠슨 황, 내년 CES 2027서 공식 석상 복귀… 서버 임대 확대 방안도 주목",
-    "link": "https://www.donga.com/news/Economy/article/all/20261216/135209839/1",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-16 11:36:26",
     "source": "[매크로규제·긴급악재] 연합마켓",
     "headline": "\"수출통제 강화 전 美 컴퓨터 장비 동남아 수출 급증\"",
@@ -2797,6 +2790,13 @@
     "source": "[AI수요충격·긴급악재] 연합마켓",
     "headline": "美 설비투자 둔화하나…11월 핵심자본재 신규수주 예상밖 감소",
     "link": "https://www.yna.co.kr/view/AKR20261224055400009",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-24 11:35:37",
+    "source": "[매크로규제·긴급악재] Bloomberg.com",
+    "headline": "중국이 미국의 최신 대중국 반도체 기술 통제에 맞서 보복 조치를 예고하며 지정학적 리스크가 고조되었습니다.",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPa3VxNEJJODl4NDVwZ3NHa0YzcmdFZWJtX09KckFwb0tuMEJNeHItdEJBeEdaRF9fbkVzal9YQXRPZXpBM01OamlXQTRzVDZ4em1BT2NQZ21KNEdzTmJ5SVFJeWVHTTE0ZklGd2VzRkZGeHExN2ZlNEN3elhMNmhJNi1DWmZuTWFWLVZucmJYZXlqc0xOY0RVeDJWVEV5UmtMQ2hKbTEzQVpEU1NGM0RvVnNnaw?oc=5",
     "priority": 5
   }
 ]
