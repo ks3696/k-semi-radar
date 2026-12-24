@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-16 11:30:52",
-    "source": "[업황실적·핵심팩트] WSJ",
-    "headline": "반도체 장비를 담보로 한 채권 발행이 본격화되면서 AI 인프라 투자 자금 조달에 구조적 변화가 예상된다.",
-    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZnNiVzBYQWREM1d6cFJqNHo3RE5DTnVEdk41UndhN3JIRjRWWDRob2d0M3Z0S1RFQ2lFZ09UWFVzN2d3OTAtbmV0d29rYzY1U0gyVy1fWFc0MzJ4VFh5eU8yWXVTVTdwZ0ZFVk1Mdk9yaWdMQ0tTSFdvaFFmQ0VySVNfUHZHX1FoWEl5T3dIQnZkZmVlem9B?oc=5",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-16 11:31:09",
     "source": "[AI수요충격·핵심팩트] 동아경제",
     "headline": "젠슨 황, 내년 CES 2027서 공식 석상 복귀… 서버 임대 확대 방안도 주목",
@@ -2797,6 +2790,13 @@
     "source": "[AI수요충격·긴급호재] 연합마켓",
     "headline": "오픈AI에 상장 압박…\"내년 컴퓨팅 비용만 120조원\"",
     "link": "https://www.yna.co.kr/view/AKR20261224046400009",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-24 10:25:46",
+    "source": "[AI수요충격·긴급악재] 연합마켓",
+    "headline": "美 설비투자 둔화하나…11월 핵심자본재 신규수주 예상밖 감소",
+    "link": "https://www.yna.co.kr/view/AKR20261224055400009",
     "priority": 5
   }
 ]
