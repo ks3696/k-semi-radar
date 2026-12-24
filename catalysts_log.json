@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-16 14:05:43",
-    "source": "[업황실적·핵심팩트] 연합산업",
-    "headline": "삼성전자 DX부문 임원 전원 내년 연봉 동결…\"흑자전환 결의\"",
-    "link": "https://www.yna.co.kr/view/AKR20261216109000003",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-16 14:35:36",
     "source": "[매크로규제·핵심팩트] Bloomberg",
     "headline": "미중 정상 만찬에서 트럼프가 반도체 분야 협력을 다짐했다고 중국 측이 발표하며 대중국 규제 불확실성이 일부 완화될 조짐이다.",
@@ -2797,6 +2790,13 @@
     "source": "[업황실적·긴급호재] 한국경제",
     "headline": "스페이스X, 내년 엔비디아 칩 2500억달러어치 산다",
     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5rUml1bmJFSEpJVnhFcmFuZVVkN0JiUEc1MTVaU2NPcmxnZzVJN2o3Nk5QUDdhc0tueTBJd29GQlF3VWNPamtHbTV0VWRDY1hJUXEzU21zZ0Vmdw?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-24 15:45:42",
+    "source": "[매크로규제·핵심팩트] AP News",
+    "headline": "미국과 중국이 무역 휴전을 내년 7월까지 6개월 연장하기로 합의하여 지정학적 리스크가 완화되었습니다.",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbW11dGdaMVZWZWx5bmdBUHFwZnFuMTE0MEpvd3B2OVVPNVh4TTdYdGdaSnpKVlNTSVQzMzhpUzYzZGtYVEo3dmxjUUhaVTZQcDNxb1JKcldJeGk3TFBObkFzUVptdjQ5Qk8zZ0JlZTJWdzZsR3BPdGt4MHRiUHFGTzNDR1ZrTS1hdmJiaTBraw?oc=5",
     "priority": 5
   }
 ]
