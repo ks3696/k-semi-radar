@@ -1,19 +1,5 @@
 [
   {
-    "time_kst": "2026-12-16 11:05:36",
-    "source": "[AI수요충격·긴급악재] SBS Biz",
-    "headline": "中알리바바 임원 업체가 엔비디아 밀수 대형고객 블룸버그",
-    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5GalQwOTY4M2VTbmdob2g0YmJRYm1FTlFKTndjTHBqaWM1LXUyTVhiNzJyZzJNMm9HYTJKRUZqd2MtTm1nWHI2WG95dUVrOHVwYm000gFYQVVfeXFMTzdYZVBySVV6VWlxX3FuMHdBSzZ5TzhyaURucEd2ZHM0Z0d5ekFCY3dfQjZqcmg5WmVxLUdmWVpWeW81czEtRWN1MVdKRVJxbVBXSkNvMGotRQ?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-16 11:05:54",
-    "source": "[매크로규제·긴급악재] 연합국제",
-    "headline": "엔비디아칩 노리는 중국군…\"美수출규제에도 300차례 구매 시도\"",
-    "link": "https://www.yna.co.kr/view/AKR20261216077600009",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-16 11:11:02",
     "source": "[업황실적·긴급악재] 매경속보",
     "headline": "삼성 파운드리 2위 흔들…中 SMIC 턱밑 추격",
@@ -2797,6 +2783,20 @@
     "source": "[업황실적·긵급호재] 매일경제",
     "headline": "엔비디아 최대 고객 된 ‘이 회사’…내년 AI 칩만 334조원어치 쓸어 담는다",
     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1jU25HQS1CSzFxa3Rma1VPNm5RcmU0akFRSHdLRGZrSWkydklpVzhvZUtuOFFVV3dOUUVhVThGNEVPUTdKODgxVnp1aGxKQ05FbGc?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-24 09:55:29",
+    "source": "[장중고점붕괴] KODEX 하이닉스2배(0193T0)",
+    "headline": "KODEX 하이닉스2배(0193T0) 당일고점 대비 -4.61% 이탈 (현재 4,035 / 장중고점 4,230 / 전일대비 +0.00%)",
+    "link": "https://m.stock.naver.com/domestic/stock/0193T0/total",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-24 09:57:14",
+    "source": "[장중고점붕괴] SK하이닉스",
+    "headline": "SK하이닉스 당일고점 대비 -2.57% 이탈 (현재 1,177,000 / 장중고점 1,208,000 / 전일대비 +0.00%)",
+    "link": "https://m.stock.naver.com/domestic/stock/000660/total",
     "priority": 5
   }
 ]
