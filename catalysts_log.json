@@ -1,19 +1,5 @@
 [
   {
-    "time_kst": "2026-12-16 17:41:10",
-    "source": "[업황실적·핵심팩트] 매경속보",
-    "headline": "467곳 13조 vs 삼전닉스 87조 … 자사주도 양극화",
-    "link": "https://www.mk.co.kr/news/stock/12235901",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-16 18:00:45",
-    "source": "[글로벌급변] 마이크론",
-    "headline": "마이크론 (MU) 전일대비 +4.01% (현재 769.33 / 기준 739.65)",
-    "link": "https://finance.yahoo.com/quote/MU",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-16 20:00:55",
     "source": "[글로벌급변] 엔비디아",
     "headline": "엔비디아 (NVDA) 전일대비 -2.85% (현재 120.10 / 기준 123.62)",
@@ -2797,6 +2783,20 @@
     "source": "[Fed 통화정책]",
     "headline": "Minutes of the Federal Open Market Committee, October 27-28, 2026",
     "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261118a.htm",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-25 07:01:05",
+    "source": "[Fed 통화정책]",
+    "headline": "Federal Reserve announces revised tentative schedule of Federal Open Market Committee meetings in 2027",
+    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-25 07:01:05",
+    "source": "[Fed 통화정책]",
+    "headline": "Federal Reserve issues FOMC statement",
+    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
     "priority": 5
   }
 ]
