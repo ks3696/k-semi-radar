@@ -1,19 +1,5 @@
 [
   {
-    "time_kst": "2026-12-16 16:41:04",
-    "source": "[Fed 통화정책]",
-    "headline": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
-    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-16 17:25:43",
-    "source": "[업황실적·핵심팩트] 연합마켓",
-    "headline": "대만 TSMC, 美애리조나 이어 텍사스에 공장 건설…30.5조원 투자",
-    "link": "https://www.yna.co.kr/view/AKR20261216160400089",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-16 17:41:10",
     "source": "[업황실적·핵심팩트] 매경속보",
     "headline": "467곳 13조 vs 삼전닉스 87조 … 자사주도 양극화",
@@ -2797,6 +2783,20 @@
     "source": "[업황실적·긴급악재] WSJ",
     "headline": "엔비디아의 대중국 매출이 규제 우회 및 관리 소홀에 의존했다는 WSJ 보도. 공급망 불확실성 및 규제 리스크 재점화로 반도체 섹터 투자 심리 위축 가능성.",
     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQSVdVMlZQUURnVTEtR0xiOWNLU3BrdlJsUHFQY241RW82d1pfNHdSQjl0Y1preXJUZmNIWTVQOUxHNkxxT19JRGc2aThVcVlMSFlYdndaVVpKZ0RucG1NaHhQVFM1MEpuSDNYZy02QVlFcU53Z0hhM0NtRDl3eVZ1emxvV2sxQlgxYU1NQW53QTAzNFNLVWc5TXlMUzN3SXR2bXhFN0JpUkxsMVZJc2JDeFJHR0htNEpoWEF1WDdsenlPX08wODdoWlcwN1p0eWRKZjRNc252RQ?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-25 06:55:44",
+    "source": "[Fed 통화정책]",
+    "headline": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
+    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-25 06:55:44",
+    "source": "[Fed 통화정책]",
+    "headline": "Minutes of the Federal Open Market Committee, October 27-28, 2026",
+    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261118a.htm",
     "priority": 5
   }
 ]

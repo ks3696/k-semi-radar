@@ -1,7 +1,4 @@
 [
-  "FED:https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm",
-  "FED:https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
-  "GLB_PEAKDN:20261223:NQ=F:1",
   "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261223000197&docno=",
   "US63:Clint Eastwood has died, aged 96, New York Times reports",
   "KR63:노션·오픈AI “2027년 기업 AI 경쟁력, 업무 맥락 관리가 관건”",
@@ -5498,5 +5495,8 @@
   "US63:UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
   "KR63:\"차세대 투타겸업 선두주자\"...19세 '한국의 오타니' 평가 실화? 텍사스가 설렌다",
   "KR63:키보드·마우스 없이 움직이는 컴퓨터…역대급 AI 신기능에 “미쳤다” 환호 : AI해설",
-  "KR63:동아에스티, 릴리 AI 신약개발 플랫폼 참여…국내 전통 제약사 중 처음 : AI해설"
+  "KR63:동아에스티, 릴리 AI 신약개발 플랫폼 참여…국내 전통 제약사 중 처음 : AI해설",
+  "KR63:빅테크가 줄 서서 사가는 AI기판…삼성전기·LG이노텍 주목할 이유 [반도체플러스] : AI해설",
+  "FED:https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
+  "FED:https://www.federalreserve.gov/newsevents/pressreleases/monetary20261118a.htm"
 ]
