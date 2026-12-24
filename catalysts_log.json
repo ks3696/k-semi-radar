@@ -1,26 +1,5 @@
 [
   {
-    "time_kst": "2026-12-16 20:00:55",
-    "source": "[글로벌급변] 엔비디아",
-    "headline": "엔비디아 (NVDA) 전일대비 -2.85% (현재 120.10 / 기준 123.62)",
-    "link": "https://finance.yahoo.com/quote/NVDA",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-16 20:25:30",
-    "source": "[매크로규제·긴급악재] WSJ",
-    "headline": "중국군이 미국의 수출 금지에도 불구하고 로봇 및 드론용 엔비디아 AI 칩을 주문한 것으로 확인되어 대중국 제재 관련 리스크가 고조되고 있습니다.",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYi1EdUY0bm8xMjh2MmhoTWE5SThfbG9iMWFlTXRhcHIzTFhjY0xINlVJak54aUQ3aGhtaUNSZ2hkalBTVlZWaTllcXU3eVAtZDBfc2N1YTNmVURRNUZ5eXB5eENYTHcyWElmc2RzNWdCdlNCZnlWNGxhZ3lwVGlQSWR2SndmT1NnWWNLNUpKQ3lfUTNNb2JLeFJiUWgySkJoSU1kcm1SNWRadFZ4b0I1SmZB?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-17 06:00:50",
-    "source": "[글로벌 순간투매] 브로드컴",
-    "headline": "브로드컴 (AVGO) 10분 내 -2.39% 수직급락 (368.52 → 359.73)",
-    "link": "https://finance.yahoo.com/quote/AVGO",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-17 06:00:50",
     "source": "[글로벌급변] 소프트뱅크(OpenAI풍향)",
     "headline": "소프트뱅크(OpenAI풍향) (9984.T) 전일대비 +7.23% (현재 3,766.00 / 기준 3,512.00)",
@@ -2797,6 +2776,27 @@
     "source": "[Fed 통화정책]",
     "headline": "Federal Reserve issues FOMC statement",
     "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-25 07:45:48",
+    "source": "[Fed 통화정책]",
+    "headline": "Minutes of the Board's discount rate meetings on August 17, September 9, and September 16, 2026",
+    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261013a.htm",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-25 07:45:48",
+    "source": "[Fed 통화정책]",
+    "headline": "Minutes of the Federal Open Market Committee, September 15-16, 2026",
+    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261007a.htm",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-25 07:45:48",
+    "source": "[Fed 통화정책]",
+    "headline": "Federal Reserve issues FOMC statement",
+    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916a.htm",
     "priority": 5
   }
 ]
