@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-16 11:36:26",
-    "source": "[매크로규제·긴급악재] 연합마켓",
-    "headline": "\"수출통제 강화 전 美 컴퓨터 장비 동남아 수출 급증\"",
-    "link": "https://www.yna.co.kr/view/AKR20261216092600009",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-16 13:25:31",
     "source": "[선물·피어 고점이탈] 소프트뱅크(OpenAI풍향)",
     "headline": "소프트뱅크(OpenAI풍향) 최근고점 대비 -3.64% 급락 (현재 3,784.00 / 고점 3,927.00)",
@@ -2797,6 +2790,13 @@
     "source": "[매크로규제·긴급악재] Bloomberg.com",
     "headline": "중국이 미국의 최신 대중국 반도체 기술 통제에 맞서 보복 조치를 예고하며 지정학적 리스크가 고조되었습니다.",
     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPa3VxNEJJODl4NDVwZ3NHa0YzcmdFZWJtX09KckFwb0tuMEJNeHItdEJBeEdaRF9fbkVzal9YQXRPZXpBM01OamlXQTRzVDZ4em1BT2NQZ21KNEdzTmJ5SVFJeWVHTTE0ZklGd2VzRkZGeHExN2ZlNEN3elhMNmhJNi1DWmZuTWFWLVZucmJYZXlqc0xOY0RVeDJWVEV5UmtMQ2hKbTEzQVpEU1NGM0RvVnNnaw?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-24 14:07:02",
+    "source": "[장중고점붕괴] 코스피",
+    "headline": "코스피 당일고점 대비 -1.27% 이탈 (현재 5,230.48 / 장중고점 5,297.60 / 전일대비 +0.13%)",
+    "link": "https://m.stock.naver.com/domestic/index/KOSPI/total",
     "priority": 5
   }
 ]
