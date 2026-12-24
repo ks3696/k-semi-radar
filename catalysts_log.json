@@ -1,19 +1,5 @@
 [
   {
-    "time_kst": "2026-12-16 10:40:55",
-    "source": "[Fed 통화정책]",
-    "headline": "Minutes of the Board's discount rate meetings on August 17, September 9, and September 16, 2026",
-    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261013a.htm",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-16 10:40:56",
-    "source": "[Fed 통화정책]",
-    "headline": "Minutes of the Federal Open Market Committee, September 15-16, 2026",
-    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261007a.htm",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-16 10:40:56",
     "source": "[Fed 통화정책]",
     "headline": "Federal Reserve issues FOMC statement",
@@ -2797,6 +2783,20 @@
     "source": "[매크로규제·긴급호재] 조선비즈",
     "headline": "내년부터 자사주 소각도 배당소득 분리과세 실적 반영...‘삼전닉스’ 재평가 기대",
     "link": "https://biz.chosun.com/stock/stock_general/2026/12/24/GA4DAMBYHFRTGMZUHBSWKOJRGU/",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-24 09:05:40",
+    "source": "[매크로규제·긴급악재] SBS Biz",
+    "headline": "中, 토종칩으로 美 수출통제 반격…韓 데이터센터도 쓴다?",
+    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE96UWE2YVNQMTJoaFpQS0gtem16MDQ1cnNybVFyVGFiLVNJeDl6RlkyTG9BZkFlMjh2VVRkdzdWV2NiSm9wdUJyZ3dQZm5SVHVSNFg40gFYQVVfeXFMTVdRT1JJa1VPMnM4QXpnblV2ekxEanpCTWdGY01EZ2dHVE9UVElJaS1JSldFWHVSZlcwSkJ5VnNpRHhiRDVnNkxCZGVjSGFvcm41UVV1dWIzUw?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-24 09:05:42",
+    "source": "[매크로규제·핵심팩트] 한국경제",
+    "headline": "中 눈치보는 트럼프 \"반도체 수출통제법이 美 농업 위협\" 주장 [이상은의 워싱턴나우]",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB1UTRCaWN0a09laUNpbFNNb3dsa1lHUEFBZGNBa21ENXBZdDdwVWRMYU5YV0tjTGFZUTgySEJZT1A4WHVmVGx6Sk5Zemppd0VYMEE4UV9vaVVlZw?oc=5",
     "priority": 5
   }
 ]
