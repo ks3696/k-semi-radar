@@ -2,13 +2,6 @@
   {
     "time_kst": "2026-12-16 10:40:56",
     "source": "[Fed 통화정책]",
-    "headline": "Federal Reserve issues FOMC statement",
-    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916a.htm",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-16 10:40:56",
-    "source": "[Fed 통화정책]",
     "headline": "Federal Reserve Board and Federal Open Market Committee release economic projections from the September 15-16 FOMC meeting",
     "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916b.htm",
     "priority": 5
@@ -2797,6 +2790,13 @@
     "source": "[매크로규제·핵심팩트] 한국경제",
     "headline": "中 눈치보는 트럼프 \"반도체 수출통제법이 美 농업 위협\" 주장 [이상은의 워싱턴나우]",
     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB1UTRCaWN0a09laUNpbFNNb3dsa1lHUEFBZGNBa21ENXBZdDdwVWRMYU5YV0tjTGFZUTgySEJZT1A4WHVmVGx6Sk5Zemppd0VYMEE4UV9vaVVlZw?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-24 09:20:45",
+    "source": "[매크로규제·긴급악재] Bloomberg.com",
+    "headline": "트럼프가 대중국 반도체 수출통제법에 거부권 가능성을 시사하며 미·중 반도체 정책의 불확실성이 급증했습니다.",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQeFdJT3lSY3VUT1lNN3ptMUc1ZzJFRkdrdnQ1TXF5NWtwTTBHdjM2Yndqd1YwcG1vWU1TMmZIVC1jQWZ4YVN3ZjFDZVBNQWQwV1Bhd05PakdWYmJ5WG9EVXQxU3dNZHh1R0dWcFZDV0R3RktrczNMcnVtak45bWFZWU9teWNjeFBoeWt1VGhmVW0wU1VZY01FWWIwQzNhUXRYZ3RWRXp2cVdZajFwd1VNa0hyZW1Idw?oc=5",
     "priority": 5
   }
 ]
