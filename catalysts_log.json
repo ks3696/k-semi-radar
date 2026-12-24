@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-16 14:35:57",
-    "source": "[AI수요충격·긴급악재] 연합뉴스",
-    "headline": "오라클, 美정부 수출통제로 선불금 18조원 반환 예정",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5sT1d5dTZtaWtDWjRWcnNyTWpMSDB4TC1qajh1VFhaem9vT1FrNld4VUh0SnZtd3prOGdWM3hIWldEM3R0NjlpSElsMmxwWllYbmV2ei1TcGRxcknSAWBBVV95cUxQTE1kY2VWQmFnS2tKbFMtVGRsMjZIMUV5MGhvWTdKV2hOc0lHNnRZTnVwU2pEVHBhNWN3QWs1ZmMtYzZMckYwZlRuVk1zNDJLWnNyeWszYno3VEp6S1lvbmk?oc=5",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-16 15:11:01",
     "source": "[AI수요충격·핵심팩트] 매경속보",
     "headline": "브룩필드·네이버 데이터센터, 국내 첫 GPU 파이낸싱 약정 눈앞",
@@ -2797,6 +2790,13 @@
     "source": "[KIND 반도체공시]",
     "headline": "[유]삼성전기 변경상장(주식소각) (터치 시 원문)",
     "link": "http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261224000099&docno=",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-24 20:55:46",
+    "source": "[업황실적·긴급악재] WSJ",
+    "headline": "엔비디아의 전 파트너사 메가스피드가 싱가포르에서 형사 기소됨. 공급망 리스크 및 엔비디아 관련 불확실성 증대로 단기 투자 심리 위축 가능성.",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPOG5Id19kVWoxeEUtX3VkWVdfOU9GTTJ3MklIQXBHUlR0aG5aUzFOMUlsZG9qWjd2ak9kXzg4TVdCSVlJRzFpQ2hSZ1YwY3VyUmFhQktxcjVGYVhVSExnSFFRdWNqSlZnUmZEdy1BSER4anJHcUo1QmZlYUQ2andkbldGYUdJVk9GWDktel9oNW1oZEstSmN4S0xnTlZkeHBObUpUa0dIUE81SXM?oc=5",
     "priority": 5
   }
 ]
