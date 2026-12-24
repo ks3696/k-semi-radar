@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-16 14:35:36",
-    "source": "[매크로규제·핵심팩트] Bloomberg",
-    "headline": "미중 정상 만찬에서 트럼프가 반도체 분야 협력을 다짐했다고 중국 측이 발표하며 대중국 규제 불확실성이 일부 완화될 조짐이다.",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSllPV1oxRzhsbU9FS29kY3NLbDdZaGowNXhUNi1lVlZ0UXdFYmMtanZ5ZndRbDBrb2RvMDBtR2JoUE1VM1J5RkRmV3RTTnN5eXFyakNQVjNGdEdiVnZjVDY0aGlCckE3NkJlbmpWYTdLN2hlRFRVSmJ5a29wQTlkTlJjRU9KWEZYMWt5VGRtUnBwTF9xMGU4blRZNk94RjNQdTVpeWhJR19ZdjNCWlJlR213?oc=5",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-16 14:35:38",
     "source": "[AI수요충격·긴급악재] Bloomberg",
     "headline": "글로벌 증시에서 AI 트레이드가 흔들리며 2026년 상승분을 반납할 위기에 처해 국내 반도체 전반의 투자 심리 악화가 우려된다.",
@@ -2797,6 +2790,13 @@
     "source": "[매크로규제·핵심팩트] AP News",
     "headline": "미국과 중국이 무역 휴전을 내년 7월까지 6개월 연장하기로 합의하여 지정학적 리스크가 완화되었습니다.",
     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbW11dGdaMVZWZWx5bmdBUHFwZnFuMTE0MEpvd3B2OVVPNVh4TTdYdGdaSnpKVlNTSVQzMzhpUzYzZGtYVEo3dmxjUUhaVTZQcDNxb1JKcldJeGk3TFBObkFzUVptdjQ5Qk8zZ0JlZTJWdzZsR3BPdGt4MHRiUHFGTzNDR1ZrTS1hdmJiaTBraw?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-24 16:41:02",
+    "source": "[AI수요충격·긴급악재] 한국경제",
+    "headline": "전력난에 美 떠나는 AI 데이터센터…메타·MS, 캐나다行",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8wTEZhRUdGb2FvOXAwQ1NvbWFpUHk1SmYxWkIzb2N2TVZIZGU4WDFFdTN3NHZZWWdjNDRVZ2M1aUwtREhBTF8wSTJrdzVNcGNlOXlNb0JTZnd6UQ?oc=5",
     "priority": 5
   }
 ]
