@@ -2,13 +2,6 @@
   {
     "time_kst": "2026-12-16 16:41:04",
     "source": "[Fed 통화정책]",
-    "headline": "Federal Reserve issues FOMC statement",
-    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-16 16:41:04",
-    "source": "[Fed 통화정책]",
     "headline": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
     "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
     "priority": 5
@@ -2797,6 +2790,13 @@
     "source": "[AI수요충격·긴급악재] WSJ",
     "headline": "AI 인프라 투자 자금 조달의 불확실성이 커지며 빅테크의 CAPEX 지속성에 의문 제기. AI 거품론 재점화로 인한 반도체 수요 둔화 우려가 투자 심리를 압박함.",
     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBMLU9iek5UYjhfRkZ5Z0RoTTY0VDcxWHF5eWxGRFc0WXQtd25aTU4zNExfc01DQ1N4ZGgwaW9adXQwOENldGluN19lVXV4UGthS1MxbE44TU1HMWNvSjh3S3hJTEZiTkhiUmFPQlFlOTNrX0xC?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-25 06:40:52",
+    "source": "[업황실적·긴급악재] WSJ",
+    "headline": "엔비디아의 대중국 매출이 규제 우회 및 관리 소홀에 의존했다는 WSJ 보도. 공급망 불확실성 및 규제 리스크 재점화로 반도체 섹터 투자 심리 위축 가능성.",
+    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQSVdVMlZQUURnVTEtR0xiOWNLU3BrdlJsUHFQY241RW82d1pfNHdSQjl0Y1preXJUZmNIWTVQOUxHNkxxT19JRGc2aThVcVlMSFlYdndaVVpKZ0RucG1NaHhQVFM1MEpuSDNYZy02QVlFcU53Z0hhM0NtRDl3eVZ1emxvV2sxQlgxYU1NQW53QTAzNFNLVWc5TXlMUzN3SXR2bXhFN0JpUkxsMVZJc2JDeFJHR0htNEpoWEF1WDdsenlPX08wODdoWlcwN1p0eWRKZjRNc252RQ?oc=5",
     "priority": 5
   }
 ]
