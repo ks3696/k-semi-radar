@@ -1,19 +1,5 @@
 [
   {
-    "time_kst": "2026-12-17 06:02:26",
-    "source": "[AI수요충격·긴급악재] 동아경제",
-    "headline": "美 연준 부의장 “AI 투자 붐, 증시 급락·신용경색 촉발할 수도”",
-    "link": "https://www.donga.com/news/Inter/article/all/20261217/135215446/1",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-17 06:06:02",
-    "source": "[AI수요충격·긴급악재] SBS Biz",
-    "headline": "오픈AI, 기업공개 앞두고 신용한도 확대...은행은 난색",
-    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5pb2ZBU3BlMV9lb25sZS1Cb2twQkNSS2VpSHVQVkE2dk5qSG1leGFzWEtvYmFoNnYyM293ckE4cE11bDJHWV9UaW5pSGFwZFVEQ2o00gFYQVVfeXFMTTFHY2x6QXdrVk1iVEh5M2tHLS1ONmIyMXNGeDRfNXFwS2ZFMGloRVIzWEpqY251dGw3SGZzelpNSFVsWjh3OTdEZ1RxTzBpSHNBelZWMlFNcA?oc=5",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-17 06:06:07",
     "source": "[AI수요충격·핵심팩트] SBS Biz",
     "headline": "오픈AI, 내년 봄 IPO 추진설…2월 증권신고서 공개 검토",
@@ -2797,6 +2783,20 @@
     "source": "[매크로규제·긴급호재] Bloomberg.com",
     "headline": "중국이 미국과의 무역 휴전을 연장하고 반도체 규제 관련 갈등을 유예하면서 지정학적 불확실성이 완화될 것으로 기대됩니다.",
     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOX2tKMkhLYVhiUU1udmxvVGh5bXlYM1J5LWtaaDZXOGFfcWRUV09RQ1pZVktyMW9WRmdBYk9XaEtBcU5WZEtnVVhTa1FkakxMTEtJV1l4Q09nVkswWFNQSU4zU0ZET3JwY1ZHMlpWakt2aU03WEpoaG5rUU5acmRtZzBMaUJQVVFBLThCU1RyQ2dZYWVJRW9KSVQ3WFo3SHdnUktKMy1BeFJQWVg1UHByTWhEeEVWVFU?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-25 09:05:28",
+    "source": "[장중고점붕괴] SK하이닉스",
+    "headline": "SK하이닉스 당일고점 대비 -2.73% 이탈 (현재 1,175,000 / 장중고점 1,208,000 / 전일대비 -0.17%)",
+    "link": "https://m.stock.naver.com/domestic/stock/000660/total",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-25 09:05:29",
+    "source": "[장중고점붕괴] KODEX 하이닉스2배(0193T0)",
+    "headline": "KODEX 하이닉스2배(0193T0) 당일고점 대비 -4.96% 이탈 (현재 4,020 / 장중고점 4,230 / 전일대비 -0.37%)",
+    "link": "https://m.stock.naver.com/domestic/stock/0193T0/total",
     "priority": 5
   }
 ]
