@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-17 06:10:36",
-    "source": "[글로벌 순간투매] 나스닥100선물",
-    "headline": "나스닥100선물 (NQ=F) 10분 내 -0.54% 수직급락 (26,641.50 → 26,497.00)",
-    "link": "https://finance.yahoo.com/quote/NQ%3DF",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-17 06:20:58",
     "source": "[AI수요충격·긴급호재] Bloomberg.com",
     "headline": "텍사스주가 마이크로소프트 데이터센터 전력 공급을 위한 셰브론의 발전소 건설을 승인함. AI 데이터센터 인프라 확충이 차질 없이 진행됨을 시사하며 반도체 수요 견조함 확인.",
@@ -2797,6 +2790,13 @@
     "source": "[매크로규제·긴급악재] 한경국제",
     "headline": "트럼프 \"수출통제 현대화법 서명하겠다...거부권 행사 안해\"[워싱턴나우+]",
     "link": "https://www.hankyung.com/article/202612251864i",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-25 09:45:46",
+    "source": "[업황실적·핵심팩트] 뷰타임즈",
+    "headline": "SK하이닉스, 美웨스트라피엣 HBM 공장 대기질 허가 초안 공개 | 더구루",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE94WTVZa1hrSWk3N0hTdFpMblhsaVdYWERITUtqX2RkdHNRVFpkelZzeHItX1dxQVNDS1hTYVEyT3FINUk2SW01VmRzeHdnT243czF0WWlKYU5OQdIBX0FVX3lxTFBTUjQ1cFdPRFJwdmxmLVliV0JGVGlsaXpjSzBXRGNxa1B4cjZWcVlad1k0ZXJ6MmhOSkpfTG5pU0gzUWtIVl9MYUVXVzFMSVRBVVcwSkVBUU1wMjJuaUJV?oc=5",
     "priority": 5
   }
 ]
