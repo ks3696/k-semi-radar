@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-17 07:05:48",
-    "source": "[업황실적·긴급호재] 주간동아",
-    "headline": "삼성전자, 국내 AI 팹리스 리벨리온 3000억 투자 검토",
-    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5WeHFlRzVtTFYtdWxvLUNlc3Exb2wwbUZMMG9BUUxJcVd6SkNIMHphQzdkZzJSeXJ0UVo0VzYwOFpucTFyeHp4YjZXT2E2SV9FaHJqTXBsdUdMRnR2bUdNdDlZc3M?oc=5",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-17 07:25:29",
     "source": "[업황실적·핵심팩트] WSJ",
     "headline": "중국 딥시크가 엔비디아와 화웨이 칩을 혼합 사용해 훈련한 신규 AI 모델 업그레이드를 출시함.",
@@ -2797,6 +2790,13 @@
     "source": "[업황실적·핵심팩트] 매일경제",
     "headline": "[단독] SK하이닉스, 대만협업 강화…핵심 메모리 인재 현지 투입",
     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1jSU41Z1ZnVThMVDI4M29DZE1iV2s3VEoxcUQ1M0Q5bExoVmZOTEdicUlVcWUzR2NnZ3huRHZCYkI3OTctc0dNdGRodkFXYUFJUG5PMENB?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-25 18:05:39",
+    "source": "[업황실적·긴급호재] 한국경제",
+    "headline": "[단독] 삼성전기, 부산 MLCC 라인에 8천억 투입",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1JS09GeWV2enNybHhqQ0Z3dWVJS1h2dVNXQlcySDJabWJneDhSTjN4cTZnRWg3SVRKMHJBc1ZOQTItUWxBTlRUUGZqN3d3RGZTOUYycEZIT3V1UQ?oc=5",
     "priority": 5
   }
 ]
