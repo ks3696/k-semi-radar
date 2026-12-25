@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-17 07:01:05",
-    "source": "[업황실적·긴급호재] SBS Biz",
-    "headline": "마이크론·애플, 메모리 반도체 공동개발…85억달러 규모 계약",
-    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1oUzlMMmo4RFhSWVNwc3lyeFVfU3FyNlVrSDJzMW1sSWVZbElwZU5UNUN1VkREV1F1aS12RjY5TGRJc0VrV1RjdGxZNDNxZ2c2aHkw0gFYQVVfeXFMTzg4Y0duX2JBX21oVDczd3p3VmhzOXNET1ZWUlNnSF9qU2UwQlZnNzAtNGQ4LVJkTUNNUjBwZGhMdjZYZWlfTFl3TDI0cDRLTS1Yb29RdnhWNA?oc=5",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-17 07:05:48",
     "source": "[업황실적·긴급호재] 주간동아",
     "headline": "삼성전자, 국내 AI 팹리스 리벨리온 3000억 투자 검토",
@@ -2797,6 +2790,13 @@
     "source": "[업황실적·긴급호재] 연합국제",
     "headline": "\"中 DUV 장비 선두업체, 부품 부족에 올해 제조량 목표치 미달\"",
     "link": "https://www.yna.co.kr/view/AKR20261225040900089",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-25 17:25:37",
+    "source": "[업황실적·핵심팩트] 매일경제",
+    "headline": "[단독] SK하이닉스, 대만협업 강화…핵심 메모리 인재 현지 투입",
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1jSU41Z1ZnVThMVDI4M29DZE1iV2s3VEoxcUQ1M0Q5bExoVmZOTEdicUlVcWUzR2NnZ3huRHZCYkI3OTctc0dNdGRodkFXYUFJUG5PMENB?oc=5",
     "priority": 5
   }
 ]
