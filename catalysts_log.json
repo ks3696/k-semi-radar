@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-17 06:06:07",
-    "source": "[AI수요충격·핵심팩트] SBS Biz",
-    "headline": "오픈AI, 내년 봄 IPO 추진설…2월 증권신고서 공개 검토",
-    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4ydWVidmVDZHJfYkpidWdGa3dMZmtIdVZQelRHeU5QeHZ6SnpnM2c4b1NLdHoxQjlWYnJQRG8zckhuSFk3bVFXWVZGTmY2amJaMGNYZndWOXg1LUFYZ2tZdDI4c3pNajA?oc=5",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-17 06:10:36",
     "source": "[글로벌 순간투매] 나스닥100선물",
     "headline": "나스닥100선물 (NQ=F) 10분 내 -0.54% 수직급락 (26,641.50 → 26,497.00)",
@@ -2797,6 +2790,13 @@
     "source": "[장중고점붕괴] KODEX 하이닉스2배(0193T0)",
     "headline": "KODEX 하이닉스2배(0193T0) 당일고점 대비 -4.96% 이탈 (현재 4,020 / 장중고점 4,230 / 전일대비 -0.37%)",
     "link": "https://m.stock.naver.com/domestic/stock/0193T0/total",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-25 09:40:57",
+    "source": "[매크로규제·긴급악재] 한경국제",
+    "headline": "트럼프 \"수출통제 현대화법 서명하겠다...거부권 행사 안해\"[워싱턴나우+]",
+    "link": "https://www.hankyung.com/article/202612251864i",
     "priority": 5
   }
 ]
