@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-17 06:02:08",
-    "source": "[업황실적·핵심팩트] 조선비즈",
-    "headline": "HBM 경쟁 ‘높이’에서 ‘효율’로… 삼성·SK, 빅테크 비용 절감 요구에 대응 고민",
-    "link": "https://biz.chosun.com/it-science/ict/2026/12/17/N2HPU2NDVVHHBC7POJ64EXTZ6I/",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-17 06:02:26",
     "source": "[AI수요충격·긴급악재] 동아경제",
     "headline": "美 연준 부의장 “AI 투자 붐, 증시 급락·신용경색 촉발할 수도”",
@@ -2797,6 +2790,13 @@
     "source": "[매크로규제·긴급악재] WSJ",
     "headline": "트럼프 당선인이 반도체 수출통제법 서명을 공식화하며 대중국 규제 리스크가 현실화되었습니다.",
     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUEJCeFNUVXBXcEwwSUxBVjNRMGdRUE5JTE9KaC1NU1k5OWZmZkQ3UzZ1cUtkV3pUYTVpNVZSNnB3MGFYSkxyS3VxdFNpenZRUGJocVREVXlRaEdnaERZbVpfV1dUTllPZGdrZDJPVmhENlJpR2dlNUlyamZZMVo5X3FQRlJpbG16?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-25 09:00:58",
+    "source": "[매크로규제·긴급호재] Bloomberg.com",
+    "headline": "중국이 미국과의 무역 휴전을 연장하고 반도체 규제 관련 갈등을 유예하면서 지정학적 불확실성이 완화될 것으로 기대됩니다.",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOX2tKMkhLYVhiUU1udmxvVGh5bXlYM1J5LWtaaDZXOGFfcWRUV09RQ1pZVktyMW9WRmdBYk9XaEtBcU5WZEtnVVhTa1FkakxMTEtJV1l4Q09nVkswWFNQSU4zU0ZET3JwY1ZHMlpWakt2aU03WEpoaG5rUU5acmRtZzBMaUJQVVFBLThCU1RyQ2dZYWVJRW9KSVQ3WFo3SHdnUktKMy1BeFJQWVg1UHByTWhEeEVWVFU?oc=5",
     "priority": 5
   }
 ]
