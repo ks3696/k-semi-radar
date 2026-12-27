@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-17 08:30:57",
-    "source": "[AI수요충격·긴급호재] 연합마켓",
-    "headline": "IPO로도 부족했나…앤트로픽, 엔비디아칩 사려고 23조원 조달",
-    "link": "https://www.yna.co.kr/view/AKR20261217027600091",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-17 08:35:31",
     "source": "[업황실적·긴급호재] CNBC",
     "headline": "TSMC가 22억 달러 규모의 텍사스 공장 투자 확대를 추진하며 글로벌 반도체 인프라 투자가 지속되고 있음을 확인했습니다.",
@@ -2797,6 +2790,13 @@
     "source": "[매크로규제·긴급호재] 연합국제",
     "headline": "[속보] 트럼프 \"대중 반도체 수출통제법 서명 않겠다…미중관계 타격\"",
     "link": "https://www.yna.co.kr/view/AKR20261228007700071",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-28 06:45:45",
+    "source": "[매크로규제·핵심팩트] Reuters",
+    "headline": "트럼프 대통령이 대중 반도체 수출통제법에 서명하지 않고 법안이 자동 발효되도록 두겠다고 밝혔습니다.",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMlI1em1EMVhDMS1PYVhCSktsS0hUQUNaSHdIeUw5dTQyUTlHOF8tRlc3ZG1JRnFHNnBGallLSERvYnJNT1VHeWJNajBsUFhSaExGeXBYdGx0UnlIZE5fQVRRX0d1anBkbkVGdTZSbjhCejdIM2NUUjBlV3dhaDlPbGFydFRqUDd6cC1oWTl5RUQwSDd6eHNRZm9uVzNLM2VYOC1nTjlOV1lUaUpLMmh2RlJBa0tQUnZ2WXVEag?oc=5",
     "priority": 5
   }
 ]
