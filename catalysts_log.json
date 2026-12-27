@@ -1,19 +1,5 @@
 [
   {
-    "time_kst": "2026-12-17 08:35:31",
-    "source": "[업황실적·긴급호재] CNBC",
-    "headline": "TSMC가 22억 달러 규모의 텍사스 공장 투자 확대를 추진하며 글로벌 반도체 인프라 투자가 지속되고 있음을 확인했습니다.",
-    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSXRySmtmYXpUcUozZjJLSkh2RVBDQ0hJX1Eza0xRUTlYSzRac3FvV0UwclUybF9ZYWowZmRiWGc4ZU1VNnZOZGhDa0otLWsyeXV2UjhEWWlIcXJjbkdvcWdCVTVkZU9OZWJxNndWeEdGWkNmUzJnU004dHNBWVJXaWxEdmJQUXQyTVNQZHJtZkxRWWtWVDBDU2tqNFJNZ1FzV1NJ0gGoAUFVX3lxTFBtWHY1eDl2andkZ0YzclQ1bHZzMGM3VV9lQnZDVi04S0tuNjJGVTc1Skk0MGlLLTNRZ2YwUFFvcFJXUVpZTVVoY0Y0MnBMSC1TLXdYTEZyOXhEWUZERkFhMHZnS2FPTU81cUtVYnAzQnd6VXE4SEZUdnRza0JlUmdHZTVFTXhjN2hSdjJwR3NlMmtqOWN0YnAybjBKelk2Q0Q5NFV1bC1zRQ?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-17 08:50:38",
-    "source": "[AI수요충격·긴급악재] 연합마켓",
-    "headline": "오픈AI, 2월말 IPO 서류 공개 논의…\"'마통' 확대는 차질\"",
-    "link": "https://www.yna.co.kr/view/AKR20261217030300009",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-17 08:55:40",
     "source": "[업황실적·긴급호재] Chosunbiz",
     "headline": "DS證 “삼성전자, 우선주 활용해 최대 20조원 자사주 매입·소각 가능…목표가 53만원”",
@@ -2797,6 +2783,20 @@
     "source": "[매크로규제·핵심팩트] Reuters",
     "headline": "트럼프 대통령이 대중 반도체 수출통제법에 서명하지 않고 법안이 자동 발효되도록 두겠다고 밝혔습니다.",
     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMlI1em1EMVhDMS1PYVhCSktsS0hUQUNaSHdIeUw5dTQyUTlHOF8tRlc3ZG1JRnFHNnBGallLSERvYnJNT1VHeWJNajBsUFhSaExGeXBYdGx0UnlIZE5fQVRRX0d1anBkbkVGdTZSbjhCejdIM2NUUjBlV3dhaDlPbGFydFRqUDd6cC1oWTl5RUQwSDd6eHNRZm9uVzNLM2VYOC1nTjlOV1lUaUpLMmh2RlJBa0tQUnZ2WXVEag?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-28 06:55:47",
+    "source": "[매크로규제·긴급악재] WSJ",
+    "headline": "트럼프 대통령이 반도체 수출통제법 통과 직후 대중의 대만 침공이 불가피하다고 경고하며 지정학적 리스크가 급증했습니다.",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOREJRNHRtRFUtZlJPOUI0YUxTTzFaU1RuRkgxQTMzVUhQRlI3MjJZXzAxY2xQVDNtOUFWalZWOWdVR2NrQm5zbmhWeW5fNjZGLThHYWpUd29CVWFMUFNsS21hSUVhNmQ3cW1SNUE4S01ValcyZzhNWUdqZWxTamZYUnJtWGFQMUtRblFCOXJWcXJuV1ZZNlZ4cFdXVEwwV2NsTTRqSGVyOEZYTU1ZWk1VZ2x4UloyOVJ4MFU4dVpqVQ?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-28 06:55:57",
+    "source": "[매크로규제·긴급악재] 연합국제",
+    "headline": "[속보] 트럼프 \"대중 반도체 수출통제법 발효는 허용\"…거부권 안쓸듯",
+    "link": "https://www.yna.co.kr/view/AKR20261228008200071",
     "priority": 5
   }
 ]
