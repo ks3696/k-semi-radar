@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-17 09:15:35",
-    "source": "[장중고점붕괴] 코스피",
-    "headline": "코스피 당일고점 대비 -1.28% 이탈 (현재 5,125.77 / 장중고점 5,192.30 / 전일대비 +1.71%)",
-    "link": "https://m.stock.naver.com/domestic/index/KOSPI/total",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-17 09:20:48",
     "source": "[AI수요충격·긴급악재] Bloomberg",
     "headline": "텍사스 전력망 운영사가 데이터센터 검토를 4월까지 연기하기로 해 AI 인프라 확장에 차질이 우려됩니다.",
@@ -2797,6 +2790,13 @@
     "source": "[AI수요충격·긴급악재] SBS Biz",
     "headline": "中기업들, 美앤트로픽의 中소프트웨어·자료 접근 잇따라 제한",
     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1nRV9RbUtoci1PaUtJNFRGMV9UaHJibERNNzJnYllxcF93NHFTMmdTV2p3VERCVmNrR3ZrNjJZbmFnaUZNZXM4NmpfbG95WFM1RXkw0gFYQVVfeXFMUDZkV2EtNmlyaDZNN3pYbTZIZERITFl6UGRuajdpNTVsZHpwZWczaUgzZEU2UTNvdWJ0dDVrZGE4TlJzcU9ITWtzY3Z1c01fWmZSOEtBUHMtMQ?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-28 08:25:48",
+    "source": "[매크로규제·긴급악재] 한경국제",
+    "headline": "트럼프 \"對中 AI칩 수출통제법 서명 안 해\"…거부권 대신 '무서명 발효'",
+    "link": "https://www.hankyung.com/article/202612284718i",
     "priority": 5
   }
 ]
