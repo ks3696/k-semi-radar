@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-17 08:05:31",
-    "source": "[매크로규제·핵심팩트] Reuters",
-    "headline": "트럼프 미 대통령이 중국의 동의를 전제로 AI 안전장치 도입 가능성을 열어두면서 미·중 반도체 규제 향방의 불확실성이 지속되고 있습니다.",
-    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPY194WGZXYklnU2dUekwzNWZhSHc2RlN5cFdHbXYxOTcwMFNJR0RDbnBSSkd0dXpmdnIyZWcza1A4MEFSRmxjdHFqNWItSFhMQ2phZFNKNXg3ZGhKZTlSeGRVN2tYT3REU3JtUUJMUFVzVDk0Zy16WU8yUHJ3ZElPQkM2Y01sQXp6RnhlWVVObzR3eWpGYkR3Y2NNLWQ?oc=5",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-17 08:10:39",
     "source": "[AI수요충격·긴급악재] WSJ",
     "headline": "오라클의 AI 사업이 한계와 리스크에 직면했다는 WSJ 진단으로, 대형 테크 기업의 AI 인프라 투자 지속성에 대한 우려가 커지며 반도체 섹터 투자 심리에 부담으로 작용할 수 있습니다.",
@@ -2797,6 +2790,13 @@
     "source": "[매크로규제·긴급악재] 연합국제",
     "headline": "\"트럼프, 與의원들에 '칩통제법으로 中 대만공격 불가피' 경고\"",
     "link": "https://www.yna.co.kr/view/AKR20261228002900071",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-28 06:35:47",
+    "source": "[업황실적·핵심팩트] MAI 에이전트",
+    "headline": "하이닉스 HBM4E 승부수 … 12단 대신 8단 '조기 양산' : AI해설",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBsWDVEVk1sblNxV01IZ1F1cHNwWTIyQ2xTSnI2emJSTnB4LUlOa2FWemVNR1FkYXBnUmlMcmNHVXFHeUtPZlhSUXpvYzJBSlZMZHpxZ2tjS0I1YnM3TENzVDFVRHBlZWQzWnBKcTFnbw?oc=5",
     "priority": 5
   }
 ]
