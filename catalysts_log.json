@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-17 08:10:39",
-    "source": "[AI수요충격·긴급악재] WSJ",
-    "headline": "오라클의 AI 사업이 한계와 리스크에 직면했다는 WSJ 진단으로, 대형 테크 기업의 AI 인프라 투자 지속성에 대한 우려가 커지며 반도체 섹터 투자 심리에 부담으로 작용할 수 있습니다.",
-    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5adUZVdTZ6MzNzMW94T21WSXYwR0dZZGtMb2FiUURvcVgzUGluZUdZb3BDbG9MUVFpUlgySkYxMGdpWFNrbm0zZWhUa3ZydHFmLWdncVk0MFQ5YnVnbUdQYmxtRXpuemROeGFudnpOZVRiVzJXZUJF?oc=5",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-17 08:30:57",
     "source": "[AI수요충격·긴급호재] 연합마켓",
     "headline": "IPO로도 부족했나…앤트로픽, 엔비디아칩 사려고 23조원 조달",
@@ -2797,6 +2790,13 @@
     "source": "[업황실적·핵심팩트] MAI 에이전트",
     "headline": "하이닉스 HBM4E 승부수 … 12단 대신 8단 '조기 양산' : AI해설",
     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBsWDVEVk1sblNxV01IZ1F1cHNwWTIyQ2xTSnI2emJSTnB4LUlOa2FWemVNR1FkYXBnUmlMcmNHVXFHeUtPZlhSUXpvYzJBSlZMZHpxZ2tjS0I1YnM3TENzVDFVRHBlZWQzWnBKcTFnbw?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-28 06:40:47",
+    "source": "[매크로규제·긴급호재] 연합국제",
+    "headline": "[속보] 트럼프 \"대중 반도체 수출통제법 서명 않겠다…미중관계 타격\"",
+    "link": "https://www.yna.co.kr/view/AKR20261228007700071",
     "priority": 5
   }
 ]
