@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-17 08:01:01",
-    "source": "[매크로규제·긴급호재] Bloomberg",
-    "headline": "중국 측은 트럼프 미 대통령이 시진핑 주석과의 만찬에서 반도체 분야 협력을 약속했다고 밝혔으며, 이는 대중국 반도체 규제 완화 기대감을 높이는 요인입니다.",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSllPV1oxRzhsbU9FS29kY3NLbDdZaGowNXhUNi1lVlZ0UXdFYmMtanZ5ZndRbDBrb2RvMDBtR2JoUE1VM1J5RkRmV3RTTnN5eXFyakNQVjNGdEdiVnZjVDY0aGlCckE3NkJlbmpWYTdLN2hlRFRVSmJ5a29wQTlkTlJjRU9KWEZYMWt5VGRtUnBwTF9xMGU4blRZNk94RjNQdTVpeWhJR19ZdjNCWlJlR213?oc=5",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-17 08:05:31",
     "source": "[매크로규제·핵심팩트] Reuters",
     "headline": "트럼프 미 대통령이 중국의 동의를 전제로 AI 안전장치 도입 가능성을 열어두면서 미·중 반도체 규제 향방의 불확실성이 지속되고 있습니다.",
@@ -2797,6 +2790,13 @@
     "source": "[매크로규제·긴급악재] 한경국제",
     "headline": "하루 만에 입장 뒤집은 트럼프 \"AI칩 수출통제법 서명하겠다\"",
     "link": "https://www.hankyung.com/article/2026122524241",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-28 06:01:16",
+    "source": "[매크로규제·긴급악재] 연합국제",
+    "headline": "\"트럼프, 與의원들에 '칩통제법으로 中 대만공격 불가피' 경고\"",
+    "link": "https://www.yna.co.kr/view/AKR20261228002900071",
     "priority": 5
   }
 ]
