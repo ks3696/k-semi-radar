@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-17 10:50:43",
-    "source": "[업황실적·긴급호재] Bloomberg",
-    "headline": "삼성전자가 미국 반도체 생산 확장을 위해 최대 1,330억 달러 규모의 투자를 단행할 예정입니다.",
-    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMVFkUEE5Sm9BZHpOaVYzWGtJaWs0blFXOU9oLUZKUWxtQUVEcVVCWUlOYmZmREV0NzdTNmVFblpBZmhIMmcyZ2kydHFDbG9vV0ZlWVVfT1dSV0RqSnhPcS04R0N3QjhhamEtLVZXamxWQTJOLWFMQzBSeU5fZmVIOEd6MHZXZzlSSU10UkllcjRBRkVoV05vRkpiYmpjdkxXODhqLVp1anRqT3F0VFVlRmk0MGp1bWwyX0ltVA?oc=5",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-17 11:10:57",
     "source": "[AI수요충격·긴급악재] 조선비즈",
     "headline": "OpenAIの融資枠拡大に銀行慎重、AIの収益性懸念",
@@ -2797,6 +2790,13 @@
     "source": "[장중고점붕괴] 코스피",
     "headline": "코스피 당일고점 대비 -2.04% 이탈 (현재 5,128.00 / 장중고점 5,234.55 / 전일대비 -2.26%)",
     "link": "https://m.stock.naver.com/domestic/index/KOSPI/total",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-28 14:40:37",
+    "source": "[선물·피어 고점이탈] 소프트뱅크(OpenAI풍향)",
+    "headline": "소프트뱅크(OpenAI풍향) 최근고점 대비 -3.86% 급락 (현재 4,307.00 / 고점 4,480.00)",
+    "link": "https://finance.yahoo.com/quote/9984.T",
     "priority": 5
   }
 ]
