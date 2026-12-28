@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-17 11:55:43",
-    "source": "[업황실적·긴급악재] 연합뉴스",
-    "headline": "\"중국군, 비밀 기지에 엔비디아칩 배치 시도\"…군사 목적 가능성",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5uS2VscEgwc0pZcXdMMk42RlFUQlI1RVZrQ0hDbWg2Wm1uMUhXWXUzcXl5clBUZ1F3MEFQZ0RFcjdsaFRGV2c1TXFFRklKNTg4ZnVleGR0RXR3QWPSAWBBVV95cUxPMUY4ZzhMTlVEbVFRdGpadFZvM2FpX3NRR2MtMXBQa2hJSDVaOFVEQlNlOUNzNEhySU5xTmthbk1lRnVpd1JTamVJOUtMRUV0TE9vREpUbmlGbGNrQUVKaXI?oc=5",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-17 14:00:48",
     "source": "[글로벌급변] 나스닥100선물",
     "headline": "나스닥100선물 (NQ=F) 전일대비 +2.08% (현재 26,794.00 / 기준 26,249.00)",
@@ -2797,6 +2790,13 @@
     "source": "[업황실적·긴급호재] 동아경제",
     "headline": "100주면 60만 원 넘게 받는다?…삼성전자, ‘작년 10배’ 역대급 배당 전망",
     "link": "https://www.donga.com/news/Economy/article/all/20261228/135276893/1",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-28 17:15:57",
+    "source": "[AI수요충격·긴급악재] 조선비즈",
+    "headline": "“AI가 인터넷 암호 뚫을라”…앤트로픽·오픈AI 이어 구글도 AI 해독 연구 제한",
+    "link": "https://biz.chosun.com/it-science/ict/2026/12/28/23SBILZ45FFDFA7WUDBE5TWDAM/",
     "priority": 5
   }
 ]
