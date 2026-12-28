@@ -1,19 +1,5 @@
 [
   {
-    "time_kst": "2026-12-17 16:55:48",
-    "source": "[업황실적·긴급호재] 동아경제",
-    "headline": "코스피, 반도체 타고 2% 상승…5153.66 마감",
-    "link": "https://www.donga.com/news/Economy/article/all/20261217/135220267/1",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-17 17:10:37",
-    "source": "[업황실적·긴급호재] 매일경제 마켓",
-    "headline": "애플-마이크론과 미국 반도체 동맹…\"스페이스X, 브로드컴와 AI칩 개발\"",
-    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBQTW9hRjVfbEVuOEV4clpzNXRjWnVKNFN1UEhqT05SV1RwdjBMUHZWQ2tyVkduUXI0TTVpM3V4SjBLN3l3TGE3QUlGNktQbTE1QXc?oc=5",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-17 17:10:48",
     "source": "[Fed 통화정책]",
     "headline": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
@@ -2797,6 +2783,20 @@
     "source": "[AI수요충격·긴급악재] 한국경제",
     "headline": "손정의 어쩌나…소프트뱅크 ‘부도 위험’ 경고음, 금융위기 후 최고",
     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9mWmRiV1JkaU0wc01iay1IVTN2bHY0TXJCTnVBU05CZ295R21RT2E5MDlhQ3FTdWMwUzNxdWJ5enQ2aERBTEo4Yy12NFBvLW96cFMtdnc2SXFiZw?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-29 08:20:42",
+    "source": "[AI수요충격·긴급악재] 매일경제",
+    "headline": "또 불거진 오픈AI 매출 논란 ... 코어위브 주가는 선방했다",
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE15Mm15NHgxbUxCNVZGV0RuZ0JqblNGMFRnanVKYVI3RndWWTRiNFBGamhHckM0RzBjRXdPdVVGSUNxOXlzNHdxdkZWM1VxLTMxamlWcFRR?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-29 08:20:46",
+    "source": "[AI수요충격·긴급악재] 연합마켓",
+    "headline": "빅테크 재무건전성 우려 가중…오픈AI 매출 미달에 IPO 부담",
+    "link": "https://www.yna.co.kr/view/AKR20261229017200009",
     "priority": 5
   }
 ]
