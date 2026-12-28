@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-17 16:50:44",
-    "source": "[업황실적·긴급호재] 연합마켓",
-    "headline": "SK하이닉스, 20조원 규모 2차 자사주 매입 완료",
-    "link": "https://www.yna.co.kr/view/AKR20261217158400003",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-17 16:55:44",
     "source": "[AI수요충격·긴급악재] 동아경제",
     "headline": "美 4개 주, 오픈AI·딥시크 등 9곳에 ‘고위험 AI 개발 중단’ 소송",
@@ -2797,6 +2790,13 @@
     "source": "[매크로규제·긴급악재] 연합마켓",
     "headline": "美국방부, CXMT 中군사기업 명단서 제외…메모리주 약세",
     "link": "https://www.yna.co.kr/view/AKR20261229010200009",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-29 07:50:46",
+    "source": "[AI수요충격·긴급악재] 연합마켓",
+    "headline": "AI 투자 '빚의 역습'…빅테크 부도보험료 사상 최고",
+    "link": "https://www.yna.co.kr/view/AKR20261229017200009",
     "priority": 5
   }
 ]
