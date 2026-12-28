@@ -2,13 +2,6 @@
   {
     "time_kst": "2026-12-17 17:10:48",
     "source": "[Fed 통화정책]",
-    "headline": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
-    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-17 17:10:48",
-    "source": "[Fed 통화정책]",
     "headline": "Minutes of the Federal Open Market Committee, October 27-28, 2026",
     "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261118a.htm",
     "priority": 5
@@ -2797,6 +2790,13 @@
     "source": "[AI수요충격·긴급악재] 연합마켓",
     "headline": "빅테크 재무건전성 우려 가중…오픈AI 매출 미달에 IPO 부담",
     "link": "https://www.yna.co.kr/view/AKR20261229017200009",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-29 08:50:54",
+    "source": "[업황실적·긴급호재] Chosunbiz",
+    "headline": "교보證 “삼성전자, 4분기 영업익 126조 전망…목표가 50만원 유지”",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPaENQa1FVNEluVkVXZEF4S2RmS1hwMDEzUV9CZEpmM3RyeUk2b2R6anllZFZlVlFHU3p2VTRJZURNcWNlU0t2RFYyQVpsVkE5cFJZdXpFai0tRmpEMk5HYmpLeHUwbWMtUGJ3U2dCZXFiVjl1VG0zV0Q2LWtNTmFkMDMzTThSd01V0gGcAUFVX3lxTFBUdUI2cEdvU0wxWnhPUnJ0MVJIT3FDZEgyTUhtVHBCMDZpQU93cW5aS2dfdGRnZGVqXzRndTJ4RkpwZlpyRkZxNVlrTlR3RG5tbUFPSFd3R1p2emgxUnAzMUtVSGtZUXBlcFZ3RG5zeDZBd3FwQnJuNndrNmRJaWJYWWp3cXVJNUE0eUhwN1BsWHZZTDNqT1RRUk1uWQ?oc=5",
     "priority": 5
   }
 ]
