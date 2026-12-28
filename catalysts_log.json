@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-17 10:11:36",
-    "source": "[장중고점붕괴] TIGER 반도체TOP10레버(488080)",
-    "headline": "TIGER 반도체TOP10레버(488080) 당일고점 대비 -4.73% 이탈 (현재 14,195 / 장중고점 14,900 / 전일대비 +4.80%)",
-    "link": "https://m.stock.naver.com/domestic/stock/488080/total",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-17 10:15:34",
     "source": "[장중고점붕괴] SK하이닉스",
     "headline": "SK하이닉스 당일고점 대비 -2.53% 이탈 (현재 1,212,500 / 장중고점 1,244,000 / 전일대비 +3.10%)",
@@ -2797,6 +2790,13 @@
     "source": "[AI수요충격·긴급악재] AP News",
     "headline": "미국의 대중국 반도체 수출 규제와 아시아 증시 하락으로 AI 거품 붕괴 우려가 고조되며 투자자들의 불안이 가중되고 있습니다.",
     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRnBxMlF2OVg5bm44ZWIwYjlLSzVkM0RqUE1taFJNbVRpMFRrbzZ3NVgxNnpubnZhOURZT1JLZS01SEVtbzhsR1ppRUs2dldhakt4MXlwdjRpYlNLbFo2ZFVfVW0xTHRlZXhleGJ3ZlFuNXY3TnM3eUhZM0VCM210YW9TaEh3Vll6M0E?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-28 13:46:00",
+    "source": "[매크로규제·긴급호재] 매경속보",
+    "headline": "“중국과 싸우면 3차 세계대전 일어날 수도”…사흘 만에 말 바꾼 트럼프",
+    "link": "https://www.mk.co.kr/news/world/12244081",
     "priority": 5
   }
 ]
