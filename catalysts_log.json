@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-17 16:55:44",
-    "source": "[AI수요충격·긴급악재] 동아경제",
-    "headline": "美 4개 주, 오픈AI·딥시크 등 9곳에 ‘고위험 AI 개발 중단’ 소송",
-    "link": "https://www.donga.com/news/Inter/article/all/20261217/135220207/1",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-17 16:55:48",
     "source": "[업황실적·긴급호재] 동아경제",
     "headline": "코스피, 반도체 타고 2% 상승…5153.66 마감",
@@ -2797,6 +2790,13 @@
     "source": "[AI수요충격·긴급악재] 연합마켓",
     "headline": "AI 투자 '빚의 역습'…빅테크 부도보험료 사상 최고",
     "link": "https://www.yna.co.kr/view/AKR20261229017200009",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-29 08:10:40",
+    "source": "[AI수요충격·긴급악재] 한국경제",
+    "headline": "손정의 어쩌나…소프트뱅크 ‘부도 위험’ 경고음, 금융위기 후 최고",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9mWmRiV1JkaU0wc01iay1IVTN2bHY0TXJCTnVBU05CZ295R21RT2E5MDlhQ3FTdWMwUzNxdWJ5enQ2aERBTEo4Yy12NFBvLW96cFMtdnc2SXFiZw?oc=5",
     "priority": 5
   }
 ]
