@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-17 14:21:00",
-    "source": "[매크로규제·긴급호재] 매경속보",
-    "headline": "“중국에도 AI칩 팔자”…누그러진 미국 ‘매파’",
-    "link": "https://www.mk.co.kr/news/world/12236634",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-17 14:50:51",
     "source": "[업황실적·긴급호재] 조선비즈",
     "headline": "SKハイニックス、AI用途に応じたHBM設計基盤を開発",
@@ -2797,6 +2790,13 @@
     "source": "[매크로규제·긴급악재] 연합국제",
     "headline": "中 \"美칩통제법, 미중 합의 심각히 위배…시행시 단호히 반격\"",
     "link": "https://www.yna.co.kr/view/AKR20261228142900083",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-28 18:10:35",
+    "source": "[글로벌급변] 마이크론",
+    "headline": "마이크론 (MU) 전일대비 -3.28% (현재 735.25 / 기준 760.19)",
+    "link": "https://finance.yahoo.com/quote/MU",
     "priority": 5
   }
 ]
