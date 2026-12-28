@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-17 09:35:33",
-    "source": "[업황실적·핵심팩트] WSJ",
-    "headline": "AWS와 ST마이크로일렉트로닉스가 AI 데이터센터를 위한 수십억 달러 규모의 공급 계약을 확대하며 AI 인프라 투자가 지속되고 있음을 시사했습니다.",
-    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNT3MwN0lRRVN4SUY4ak8talk3SjBxUjR1T0RMVWZuZnlLTWw5NzhPSmItQUxkWDA1MVJrdGdzeF80RUlqeDNDVENGSXV3bGZoY1BXQWNBS19lQ3haZ1NpaTR1bnA2MklfYzBQVTAwYkg3cWFyREVweG1hRXJIYThfR2J1V01RZVNOa054Q2kwdkZzRnhGZGFPTjBSekNLdW1ySkY5eU1JSVNaRF9fUXNjR0VLc2lBdw?oc=5",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-17 09:55:47",
     "source": "[매크로규제·핵심팩트] 조선비즈",
     "headline": "김정관 산업부 장관, 美 러트닉에 “한미 관세합의 수준 관세 지켜야”",
@@ -2797,6 +2790,13 @@
     "source": "[장중고점붕괴] KODEX 하이닉스2배(0193T0)",
     "headline": "KODEX 하이닉스2배(0193T0) 당일고점 대비 -4.56% 이탈 (현재 3,770 / 장중고점 3,950 / 전일대비 -6.22%)",
     "link": "https://m.stock.naver.com/domestic/stock/0193T0/total",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-28 10:40:41",
+    "source": "[선물·피어 고점이탈] 나스닥100선물",
+    "headline": "나스닥100선물 최근고점 대비 -0.80% 급락 (현재 28,055.50 / 고점 28,283.00)",
+    "link": "https://finance.yahoo.com/quote/NQ%3DF",
     "priority": 5
   }
 ]
