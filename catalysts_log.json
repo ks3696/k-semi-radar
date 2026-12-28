@@ -1,13 +1,6 @@
 [
   {
     "time_kst": "2026-12-17 10:00:49",
-    "source": "[글로벌급변] 마이크론",
-    "headline": "마이크론 (MU) 전일대비 +8.95% (현재 809.77 / 기준 743.26)",
-    "link": "https://finance.yahoo.com/quote/MU",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-17 10:00:49",
     "source": "[글로벌급변] 브로드컴",
     "headline": "브로드컴 (AVGO) 전일대비 +4.19% (현재 364.60 / 기준 349.95)",
     "link": "https://finance.yahoo.com/quote/AVGO",
@@ -2797,6 +2790,13 @@
     "source": "[Fed 통화정책]",
     "headline": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
     "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-28 11:15:58",
+    "source": "[업황실적·핵심팩트] 매경속보",
+    "headline": "“SK하닉, 280만원 간다”...하나증권 “주주환원 기대감” [오늘, 이 종목]",
+    "link": "https://www.mk.co.kr/news/economy/12244011",
     "priority": 5
   }
 ]
