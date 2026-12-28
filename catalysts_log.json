@@ -1,19 +1,5 @@
 [
   {
-    "time_kst": "2026-12-17 09:55:47",
-    "source": "[매크로규제·핵심팩트] 조선비즈",
-    "headline": "김정관 산업부 장관, 美 러트닉에 “한미 관세합의 수준 관세 지켜야”",
-    "link": "https://biz.chosun.com/policy/policy_sub/2026/12/17/O24BRCQEDBCS5FS52ZQYBVKY7M/",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-17 10:00:48",
-    "source": "[글로벌급변] 엔비디아",
-    "headline": "엔비디아 (NVDA) 전일대비 +4.66% (현재 124.78 / 기준 119.22)",
-    "link": "https://finance.yahoo.com/quote/NVDA",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-17 10:00:49",
     "source": "[글로벌급변] 마이크론",
     "headline": "마이크론 (MU) 전일대비 +8.95% (현재 809.77 / 기준 743.26)",
@@ -2797,6 +2783,20 @@
     "source": "[선물·피어 고점이탈] 나스닥100선물",
     "headline": "나스닥100선물 최근고점 대비 -0.80% 급락 (현재 28,055.50 / 고점 28,283.00)",
     "link": "https://finance.yahoo.com/quote/NQ%3DF",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-28 11:05:53",
+    "source": "[Fed 통화정책]",
+    "headline": "Federal Reserve issues FOMC statement",
+    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-28 11:05:53",
+    "source": "[Fed 통화정책]",
+    "headline": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
     "priority": 5
   }
 ]
