@@ -1,19 +1,5 @@
 [
   {
-    "time_kst": "2026-12-17 10:15:34",
-    "source": "[장중고점붕괴] SK하이닉스",
-    "headline": "SK하이닉스 당일고점 대비 -2.53% 이탈 (현재 1,212,500 / 장중고점 1,244,000 / 전일대비 +3.10%)",
-    "link": "https://m.stock.naver.com/domestic/stock/000660/total",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-17 10:21:35",
-    "source": "[장중고점붕괴] 삼성전자",
-    "headline": "삼성전자 당일고점 대비 -2.54% 이탈 (현재 176,400 / 장중고점 181,000 / 전일대비 +1.38%)",
-    "link": "https://m.stock.naver.com/domestic/stock/005930/total",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-17 10:40:45",
     "source": "[AI수요충격·긴급호재] Reuters",
     "headline": "트럼프 미국 대통령이 아마존과 마이크로소프트의 백악관 협약 서명을 허용하면서 AI 인프라 투자 불확실성이 해소되었습니다.",
@@ -2797,6 +2783,20 @@
     "source": "[매크로규제·긴급호재] 매경속보",
     "headline": "“중국과 싸우면 3차 세계대전 일어날 수도”…사흘 만에 말 바꾼 트럼프",
     "link": "https://www.mk.co.kr/news/world/12244081",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-28 14:10:49",
+    "source": "[장중고점붕괴] SK하이닉스",
+    "headline": "SK하이닉스 당일고점 대비 -2.66% 이탈 (현재 1,134,000 / 장중고점 1,165,000 / 전일대비 -3.74%)",
+    "link": "https://m.stock.naver.com/domestic/stock/000660/total",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-28 14:10:51",
+    "source": "[장중고점붕괴] TIGER 반도체TOP10레버(488080)",
+    "headline": "TIGER 반도체TOP10레버(488080) 당일고점 대비 -4.51% 이탈 (현재 12,910 / 장중고점 13,520 / 전일대비 -6.18%)",
+    "link": "https://m.stock.naver.com/domestic/stock/488080/total",
     "priority": 5
   }
 ]
