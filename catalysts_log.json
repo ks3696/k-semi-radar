@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-17 16:35:37",
-    "source": "[업황실적·핵심팩트] 한국경제",
-    "headline": "[단독]곽노정, \"D램, 낸드 현물가 빠져도 우리 계약가격 낮아진 건 아냐\"",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1yM0dULXlQVmRRZHRoaEpGdk9NNVJ1R1QwSEVqZ0FIdkNIMDZOUzlZeEhTNmRMeENnXzhGQU9lN0NWam1LazdVSjB2N3kzWkhiclBzR3R5OXZ1dw?oc=5",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-17 16:50:44",
     "source": "[업황실적·긴급호재] 연합마켓",
     "headline": "SK하이닉스, 20조원 규모 2차 자사주 매입 완료",
@@ -2797,6 +2790,13 @@
     "source": "[매크로규제·긴급악재] 중앙일보",
     "headline": "美 AI 칩 추가 규제에 中 보복 예고…희토류 넘어 AI 공급망·ASML까지 사정권｜Global Money Club",
     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5aTzRwSHI0NUpqd2VOY0I1bDhPZ0VhNFhWYVJBRlZZQno0V3lZUm5fbWh3SUJ6Q3dtTTZFSGlwcmQ1Y1lQR2w3eTZtZ08tajZSOGlVUVo3UWF0SGc?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-29 06:30:58",
+    "source": "[매크로규제·긴급악재] 연합마켓",
+    "headline": "美국방부, CXMT 中군사기업 명단서 제외…메모리주 약세",
+    "link": "https://www.yna.co.kr/view/AKR20261229010200009",
     "priority": 5
   }
 ]
