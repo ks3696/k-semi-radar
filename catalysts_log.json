@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-17 11:20:45",
-    "source": "[매크로규제·핵심팩트] 매경속보",
-    "headline": "“삼성전자 지분 15% 요구는 가짜뉴스”…한미 통상장관 동시 반박",
-    "link": "https://www.mk.co.kr/news/world/12236536",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-17 11:55:43",
     "source": "[업황실적·긴급악재] 연합뉴스",
     "headline": "\"중국군, 비밀 기지에 엔비디아칩 배치 시도\"…군사 목적 가능성",
@@ -2797,6 +2790,13 @@
     "source": "[업황실적·핵심팩트] 한국경제",
     "headline": "[단독] SK하이닉스, ‘3D 적층 디램’ 넥스트 HBM으로 낙점..삼성과 정면 승부",
     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE52WUlwR3hfeno2bjBQdUhMU2pVWUN3aTMtdHRjUEFpaWFqajVTdWFMWGFHNjlXel94TkZ1MG9mWllkd252ankwT2JIUTMwMnJBVExNWmVoLXcyZw?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-28 15:31:16",
+    "source": "[업황실적·긴급호재] 동아경제",
+    "headline": "100주면 60만 원 넘게 받는다?…삼성전자, ‘작년 10배’ 역대급 배당 전망",
+    "link": "https://www.donga.com/news/Economy/article/all/20261228/135276893/1",
     "priority": 5
   }
 ]
