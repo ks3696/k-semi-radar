@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-17 11:10:57",
-    "source": "[AI수요충격·긴급악재] 조선비즈",
-    "headline": "OpenAIの融資枠拡大に銀行慎重、AIの収益性懸念",
-    "link": "https://biz.chosun.com/jp/jp-international/2026/12/17/AIN6WZ5WYZDNBG2XJKWDC2N2YY/",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-17 11:10:59",
     "source": "[AI수요충격·긴급악재] 조선비즈",
     "headline": "상장 앞두고 추가 자금 확보 난항 겪는 오픈AI… AI 기업 대출에 신중해진 금융권",
@@ -2797,6 +2790,13 @@
     "source": "[선물·피어 고점이탈] 소프트뱅크(OpenAI풍향)",
     "headline": "소프트뱅크(OpenAI풍향) 최근고점 대비 -3.86% 급락 (현재 4,307.00 / 고점 4,480.00)",
     "link": "https://finance.yahoo.com/quote/9984.T",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-28 14:51:00",
+    "source": "[매크로규제·긴급악재] AP News",
+    "headline": "싱가포르 당국이 엔비디아 AI 칩의 불법 이전 혐의로 메가스피드를 기소하며 대중국 수출 통제 리스크가 심화되었습니다.",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcXFtWTB6LUh2OWpMeXFMUXJYRVdROGdUbnAyOUZLOTByc2dJQ2pPaUJXd0lEdU15YjI0SDQ1U3Y4TVpseG1CaS1kZG5mamY2bEN2d2RaX2VMYjc1dWtVal9hTkRZSGVTMDU1S2lWd2NfdGFLd2t2NWVFYXNTLUxFOWE4eTU0M1NLWDFfVkI0X2NZY3dKS3p4ZlA4UlBDMXBmTUVHaC1qa1VMMkVZa1lj?oc=5",
     "priority": 5
   }
 ]
