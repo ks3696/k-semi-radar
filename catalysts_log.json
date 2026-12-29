@@ -2,13 +2,6 @@
   {
     "time_kst": "2026-12-17 17:10:48",
     "source": "[Fed 통화정책]",
-    "headline": "Federal Reserve issues FOMC statement",
-    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-17 17:10:48",
-    "source": "[Fed 통화정책]",
     "headline": "Minutes of the Board's discount rate meetings on August 17, September 9, and September 16, 2026",
     "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261013a.htm",
     "priority": 5
@@ -2797,6 +2790,13 @@
     "source": "[AI수요충격·긴급악재] 한국경제",
     "headline": "4분기 매출 목표 밑도는 오픈AI…광고 확대·자체 칩 판매 검토",
     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBBV1U4ZDlEMEZ5cmlHZ1pQMndyYlFoek5Xa2FVUTVnSXc0a1A1MkpEelZaYk9SNHY2b1VvU1BXMXpyLWY4ekQwQTVmaGRFWng0eERVQlBTU01BUQ?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-29 10:30:57",
+    "source": "[업황실적·핵심팩트] 한국경제",
+    "headline": "엔비디아, AI칩 검사조직 개편…복잡해진 GPU 품질 검증 강화",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1yaGptY1N0V2t1a3N1YWhKelp1QkNaWVdGS01CN1dTNGRUa0xDVEtQd1dLbFV2Uk5wTGZ4dmNUX1dwNW15TVRhZmJqWUhqdVE3OWF3bFktc0V2Zw?oc=5",
     "priority": 5
   }
 ]
