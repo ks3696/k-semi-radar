@@ -2,13 +2,6 @@
   {
     "time_kst": "2026-12-17 17:10:48",
     "source": "[Fed 통화정책]",
-    "headline": "Federal Reserve announces revised tentative schedule of Federal Open Market Committee meetings in 2027",
-    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-17 17:10:48",
-    "source": "[Fed 통화정책]",
     "headline": "Federal Reserve issues FOMC statement",
     "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
     "priority": 5
@@ -2797,6 +2790,13 @@
     "source": "[AI수요충격·긴급악재] SBS Biz",
     "headline": "바클레이스, 앤트로픽 4분기 매출 증가율 14%로 둔화",
     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5FdDI4WUZPYUdyZUlLUnpHdU1rVUxzYjRCLV96NW82MEp5amJ1NWN1OWI3WE1JNEFXTlZPYjV2ZFFRRk82bGx1NVdUQnNVV2RMU3E4RlJrcDjSAVhBVV95cUxORXQyOFlGT2FHcmVJS1J6R3VNa1VMc2I0Qi1fejVvNjBKeWpidTVjdTliN1hNSTRBV05WT2I1dmRRUUZPNmxsdTVXVEJzVVdkTFNxOEZSa3A4?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-29 09:35:50",
+    "source": "[AI수요충격·긴급악재] 한국경제",
+    "headline": "4분기 매출 목표 밑도는 오픈AI…광고 확대·자체 칩 판매 검토",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBBV1U4ZDlEMEZ5cmlHZ1pQMndyYlFoek5Xa2FVUTVnSXc0a1A1MkpEelZaYk9SNHY2b1VvU1BXMXpyLWY4ekQwQTVmaGRFWng0eERVQlBTU01BUQ?oc=5",
     "priority": 5
   }
 ]
