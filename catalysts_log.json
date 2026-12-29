@@ -1,19 +1,5 @@
 [
   {
-    "time_kst": "2026-12-17 18:00:47",
-    "source": "[글로벌급변] 엔비디아",
-    "headline": "엔비디아 (NVDA) 전일대비 +4.02% (현재 128.24 / 기준 123.28)",
-    "link": "https://finance.yahoo.com/quote/NVDA",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-17 18:01:03",
-    "source": "[업황실적·긴급호재] 매일경제",
-    "headline": "삼성 180조 투자…美파운드리 승부수",
-    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE13N1hOOE9mSGV1VlhQcWpvbE4wcVk5aExMTnVtQmlaTlBwNjFoZnFfM2RaaUpHbnhlTVFMcG1DZ0p1YnJhaktXdTBuTkh4ZXJ2UlI2aDRR?oc=5",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-17 18:10:37",
     "source": "[업황실적·긴급호재] 한국경제",
     "headline": "삼성, 텍사스에 AI칩 요새 구축…'초격차 턴키'로 TSMC 추격",
@@ -2797,6 +2783,20 @@
     "source": "[매크로규제·긴급악재] CNBC",
     "headline": "미국의 대중국 반도체 규제 강화로 미·중 무역 휴전이 시험대에 올랐으며, 국내 반도체 수출에 불확실성 확대.",
     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE54TnFtNXc2MFhSUG4waFh4QTl3MGJ2SEJTYl9tV0tXX1NDX3NKdnM2emhmOEdLNUpsTTRXNlVwSkt4NlBpNFZlclBjemtJWmp3VVc3NGtCcmlQdzVubTZDY3Z2OEMxWGFFREZvMFZ3Y9IBdEFVX3lxTE5SUUZ3M3hFTXB5czhaaTRuVnlSVVdEXzh6WER4OGdpQTNIOU9GdHhWbEZ6OGJLREY1Slc0Zl9keDJPcGhmUXZEN3FaanRXYzE4NG9sZWtzSGhpUXJDYTNpZjhDbGJKOU1JOXhSS2M1Ymh6Y1I1?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-29 13:26:40",
+    "source": "[장중고점붕괴] SK하이닉스",
+    "headline": "SK하이닉스 당일고점 대비 -2.54% 이탈 (현재 1,153,000 / 장중고점 1,183,000 / 전일대비 +1.68%)",
+    "link": "https://m.stock.naver.com/domestic/stock/000660/total",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-29 13:26:41",
+    "source": "[장중고점붕괴] KODEX 하이닉스2배(0193T0)",
+    "headline": "KODEX 하이닉스2배(0193T0) 당일고점 대비 -4.71% 이탈 (현재 3,840 / 장중고점 4,030 / 전일대비 +3.23%)",
+    "link": "https://m.stock.naver.com/domestic/stock/0193T0/total",
     "priority": 5
   }
 ]
