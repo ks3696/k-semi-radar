@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-17 17:10:48",
-    "source": "[Fed 통화정책]",
-    "headline": "Minutes of the Board's discount rate meetings on August 17, September 9, and September 16, 2026",
-    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261013a.htm",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-17 17:15:34",
     "source": "[DART 1급공시] SK하이닉스",
     "headline": "조회공시요구(풍문또는보도)에대한답변(미확정) (터치 시 공시 원문)",
@@ -2797,6 +2790,13 @@
     "source": "[업황실적·핵심팩트] 한국경제",
     "headline": "엔비디아, AI칩 검사조직 개편…복잡해진 GPU 품질 검증 강화",
     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1yaGptY1N0V2t1a3N1YWhKelp1QkNaWVdGS01CN1dTNGRUa0xDVEtQd1dLbFV2Uk5wTGZ4dmNUX1dwNW15TVRhZmJqWUhqdVE3OWF3bFktc0V2Zw?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-29 10:40:43",
+    "source": "[업황실적·긴급호재] 연합뉴스",
+    "headline": "주문형 칩 HBM 수요, 2028년까지 35배↑…다음 승부처는 '용량'",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9JaFJVTTN3d2YwbDBJdjVjVGkzcjRPSm5FMHhSTmd3VEc0RldQRm9LRFVhQWNuYWZGdHdnRnlhQm5DSnNTcWtYZGdpN0lITlNNWFFHdUltSDNoUXfSAWBBVV95cUxOUm0ybHRORkx0RHNsR0RucG54bVZoNkR2WmRES0pOTExDaks1Q09YU1NoMWRsSC1PbHdzRGc3WTJBS3RJSjNtZzZrc2FQcmlOcnB3UFBWU3pYRWEzU2VNSHA?oc=5",
     "priority": 5
   }
 ]
