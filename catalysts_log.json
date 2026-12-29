@@ -1,26 +1,5 @@
 [
   {
-    "time_kst": "2026-12-18 06:05:24",
-    "source": "[글로벌 순간투매] 마이크론",
-    "headline": "마이크론 (MU) 10분 내 -3.33% 수직급락 (863.78 → 835.03)",
-    "link": "https://finance.yahoo.com/quote/MU",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-18 06:05:24",
-    "source": "[선물·피어 고점이탈] 마이크론",
-    "headline": "마이크론 최근고점 대비 -3.33% 급락 (현재 835.03 / 고점 863.78)",
-    "link": "https://finance.yahoo.com/quote/MU",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-18 06:05:25",
-    "source": "[SEC 8-K 직통] MU",
-    "headline": "MU 8-K 긴급공시 (항목: 원문확인 / 2026-12-17)",
-    "link": "https://www.sec.gov/ix?doc=/Archives/edgar/data/723125/000072312526000042/mu-20261217.htm",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-18 06:05:48",
     "source": "[업황실적·핵심팩트] SBS Biz",
     "headline": "마이크론, 안방에 첫 HBM 패키징 거점 세운다",
@@ -2797,6 +2776,27 @@
     "source": "[매크로규제·긴급악재] wsj.com",
     "headline": "중국의 신규 무역 제한 조치로 인해 반도체 공급망 불확실성이 확대되며 삼성전자 및 SK하이닉스의 대중국 사업 리스크가 즉각적으로 고조되었습니다.",
     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQN0FoeDM0UEgtSk9rYVRMQWtpWjdNMWVHZ2tTb0lEcFZXSks1cHBlY1VTc0RYWnFwdFJEcEt6Yy0yRnNFdV8zaHRFYVMyV0V1RDhhTFhuNzlZcnl1amxlcjNBQnJsRXBSWnZzMXFYQkhyNDlWcVE4bkpVVm5ld2RmVnRmQkpGZXFmalBid1BkMERiQQ?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-30 06:01:19",
+    "source": "[AI수요충격·긴급악재] Reuters",
+    "headline": "월스트리트에서 AI 관련 우려와 국채 금리 상승으로 투자 심리가 위축되며 국내 반도체 주가에 하방 압력으로 작용할 수 있습니다.",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVzVIY2VFOGlvR29YLS1CTVRMMjhWNEFZS0dmQmU2OWZidGZEcTB3TDVLdUdJZUZnYnpRSE5sX01QRlVZWmM2SGoxMXBEZDd4VGhyeVJZYTF1bER0TmpBNnpLSzhHUUxCbFhqU05HWFdBWkdQV2pBa0lfTzN6aUR2RFkxbnFycGpORFh2RkNZZEc0elZJeWd5X3VkQkhfTzBMQndmUl9lLWlmOWF2?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-30 06:01:29",
+    "source": "[AI수요충격·긴급악재] Bloomberg.com",
+    "headline": "미 의회의 회의적 시선과 AI 투자자들의 경계감으로 엔비디아가 압박을 받으며 국내 반도체 주가에 하방 압력으로 작용할 수 있습니다.",
+    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPS2lCdDFmYkY0aFRUNURzUWo2dTFTVHAyeTdKOUd0Q3pWSFpUOXZpYmV1MG1YeVBUTlRCRnFhX1I4eFRPSUJlRlZYeDM4ZXRTM2NXOUdwcGwySFlESUwzWkxEalpKNjVqS1U2QXN4Q0pjZzVOTHpSa2VBckdjV1djTDEtYWhreUFFQkdBWF9YOGt1RWhERDNiSTJaWUJDYWl6ZjRWWTVfWXg4b3V4MVVSTGc1RWpIUHlsMDdVTW9HQm42VHBFUEE?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-30 06:01:40",
+    "source": "[업황실적·긴급호재] SBS Biz",
+    "headline": "새해 월가 톱픽은?...마이크론 71% 추가상승 여력",
+    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE42LWlfZ0x0RUVwS000cm92VTFqZjNVMjlTMXU3MmMyZ21fZmRRWmJIRVYxSS12OXRZSzh6LTktXzNBVWhzc2lOUFkxbEpibDdBbzVB0gFYQVVfeXFMT0JLYkstLU9GWXk4eFlFOTd3QjQ3QjNzQVM3R2dLaW5Ia0hOSWxSQWx5cWhHdUJ3TEk3VjNIc29zLW1IbFVjLU5sRndld0EtUDR5QUJGaFM0SQ?oc=5",
     "priority": 5
   }
 ]
