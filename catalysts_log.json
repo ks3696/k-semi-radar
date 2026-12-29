@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-18 06:25:28",
-    "source": "[선물·피어 고점이탈] 마이크론",
-    "headline": "마이크론 최근고점 대비 -5.36% 급락 (현재 817.50 / 고점 863.78)",
-    "link": "https://finance.yahoo.com/quote/MU",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-18 06:25:38",
     "source": "[업황실적·긴급호재] CNBC",
     "headline": "마이크론이 시장 예상을 웃도는 실적을 발표하며 매출이 4배 이상 급증해 업황 호조를 입증했습니다.",
@@ -2797,6 +2790,13 @@
     "source": "[업황실적·긴급호재] 한국경제",
     "headline": "\"삼성전자, 내년 주주환원 확대·HBM 1위 탈환 기대…목표가 32만원\"",
     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBnUG0wbklaN2dKUFFBdjJicmVoY1lpcklWT0VoNkNpR3dqTmJlQjZXWWJSMnhsdU1nMGlFTDNIZDQzRUZ4azhlcV94b2gtYXhDWHNBbkVWdi1QQQ?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-30 08:35:35",
+    "source": "[업황실적·긴급호재] 한국경제",
+    "headline": "삼성전자 4분기 영업익 '사상 최대' 찍는다. \"주당 50만원 갈 수 있어\"",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBBc0xsQUkzWF9xVlgwNVNxUFZDLXgxNF9qREN3RE5uSDRHa2RvYUdodGtVMFB5Z0xLdnNKZm5lbXhkVHM3Zk1tZnFHNElSQzZ3cjJtWlZHSFROUQ?oc=5",
     "priority": 5
   }
 ]
