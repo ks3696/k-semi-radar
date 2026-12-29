@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-18 06:15:39",
-    "source": "[AI수요충격·핵심팩트] WSJ",
-    "headline": "OpenAI가 연말 매출 확대를 겨냥해 신형 GPT-6.3 아스트라 AI 모델을 전격 출시하며 AI 수요 모멘텀을 자극하고 있습니다.",
-    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWHpCdHJIRm0yYUFtRDF1OHpnUFg0R2xvU2xtYjQwT25UWWxBN3ptNGR3amp5YkpHdVBoLUIzRUk4aDJ3Y2c2UmN4ZTZueXFkMzBnNU1GdlRfU1p1ZjIwN0RUOHp3emFxcURENUxwMDlMeWpsUnIyTzBKbW1xbkp2WmRuSF9jbWZ4VGxsbTBuTnFTM1lJSzNlOHFHQzhEY1doSnYxUXJsTlZPZw?oc=5",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-18 06:25:28",
     "source": "[선물·피어 고점이탈] 마이크론",
     "headline": "마이크론 최근고점 대비 -5.36% 급락 (현재 817.50 / 고점 863.78)",
@@ -2797,6 +2790,13 @@
     "source": "[업황실적·긴급악재] 한국경제",
     "headline": "\"SK하이닉스, 中 데이터센터 증설 차질 영향…목표가 190만원으로 하향\"-신한",
     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBmdHMzTHhDSDJIb0VKdmdDUDZBOWlfcGtQTUlEN0E0cTdnVXZFNWtWcXg3Z1RxTWNGWHBLbTEyUjNDMGpfU05RSVdnMGlxS0tfZHF5TVdXVFJiQQ?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-30 08:25:39",
+    "source": "[업황실적·긴급호재] 한국경제",
+    "headline": "\"삼성전자, 내년 주주환원 확대·HBM 1위 탈환 기대…목표가 32만원\"",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBnUG0wbklaN2dKUFFBdjJicmVoY1lpcklWT0VoNkNpR3dqTmJlQjZXWWJSMnhsdU1nMGlFTDNIZDQzRUZ4azhlcV94b2gtYXhDWHNBbkVWdi1QQQ?oc=5",
     "priority": 5
   }
 ]
