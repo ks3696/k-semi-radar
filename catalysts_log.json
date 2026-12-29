@@ -1,19 +1,5 @@
 [
   {
-    "time_kst": "2026-12-18 06:05:48",
-    "source": "[업황실적·핵심팩트] SBS Biz",
-    "headline": "마이크론, 안방에 첫 HBM 패키징 거점 세운다",
-    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5FQzNpbXkyeWVHVEthT1FvRi15MExGNG1qTGhCdEV3c211WUIxSEd3alJ6WC1nTGY1aFFSMVFla05FQ1A0WmpRYkRfeG9IRG5TdHhz0gFYQVVfeXFMTkJDX0VIdUt5d0NRRjhMZ0ZwT1RGblVySXpWWEZtS1dCREthbnR3VHdtSUdBLWVBX1NUVEVLS1hjdXVEek4zSnpNYU9oREQ3WkNMSjR3NXFEVg?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-18 06:06:00",
-    "source": "[업황실적·핵심팩트] 동아일보",
-    "headline": "TSMC “美 반도체공장 추가… 텍사스에 226억달러 투자”",
-    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9DbHJqNG5qUjY4YXVqUEREb3h3V1NQa3Q5MkM3Z2hFNm9ZYnJ6dUtBYzRhemZMMy1sdHhCX2VCNk44WlBsQ3ltYmFaRVdqdGZRZENMRWtTeEJGX1NLdUgycVcySzFmYlVwMlU5SjZ4a0FmbkEzZHfSAWZBVV95cUxQUFJPeloyYnVHdmxVVGhaSkZVMTRlakVwRkI5VnZBZnJLZmtIajV4WFlUVHJEOXluTmlpN0pOTFJGTUY2V2djNlNOd1VkYzJtNm5hLXFhLWJxWl8waTAzZk1peFNad0E?oc=5",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-18 06:06:41",
     "source": "[매크로규제·긴급호재] 동아경제",
     "headline": "中 “美와 무역휴전 추가 연장할 것”",
@@ -2797,6 +2783,20 @@
     "source": "[업황실적·긴급호재] SBS Biz",
     "headline": "새해 월가 톱픽은?...마이크론 71% 추가상승 여력",
     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE42LWlfZ0x0RUVwS000cm92VTFqZjNVMjlTMXU3MmMyZ21fZmRRWmJIRVYxSS12OXRZSzh6LTktXzNBVWhzc2lOUFkxbEpibDdBbzVB0gFYQVVfeXFMT0JLYkstLU9GWXk4eFlFOTd3QjQ3QjNzQVM3R2dLaW5Ia0hOSWxSQWx5cWhHdUJ3TEk3VjNIc29zLW1IbFVjLU5sRndld0EtUDR5QUJGaFM0SQ?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-30 06:11:01",
+    "source": "[Fed 통화정책]",
+    "headline": "Federal Reserve issues FOMC statement",
+    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-30 06:11:01",
+    "source": "[Fed 통화정책]",
+    "headline": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
     "priority": 5
   }
 ]
