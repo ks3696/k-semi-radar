@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-18 06:01:45",
-    "source": "[매크로규제·긴급악재] 연합뉴스",
-    "headline": "\"中기업, 엔비디아칩 동남아밀반입 막자 '한국 경유' 경로 개척\"",
-    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE53cFcwNlVxN3V5bDFGLWZCVkNjN2dLQlhUMzMxQnl6SWtsTFM5RmhqczM2T1ZvVEY5Xy0tUk5VMDZJNzdyNUtkMjJrU1JvZEZkZUFYeDhHU1NZQkV1Q0hXWdIBYEFVX3lxTE53cFcwNlVxN3V5bDFGLWZCVkNjN2dLQlhUMzMxQnl6SWtsTFM5RmhqczM2T1ZvVEY5Xy0tUk5VMDZJNzdyNUtkMjJrU1JvZEZkZUFYeDhHU1NZQkV1Q0hXWQ?oc=5",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-18 06:01:51",
     "source": "[업황실적·핵심팩트] SBS Biz",
     "headline": "엔비디아, GPU 임대 수익 배분 구체화…시간당 5달러 우선 수취",
@@ -2797,6 +2790,13 @@
     "source": "[업황실적·긴급악재] 한국경제",
     "headline": "넷리스트 \"삼성·마이크론서 15억佛 특허료 수입\"",
     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE10aGdDNkdlWmt6dXZnV0VKZm9iTWdIREJjTnZnVmhKRWtYNFg3UEFMZ1NwU29ycXozUFNoa09HenZ1YWxNMHF6NEVIUk55SUFnc3VwTzJzSndXZw?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-29 17:45:49",
+    "source": "[업황실적·긴급호재] 한국경제",
+    "headline": "삼성전기 'AI서버 호황'…영업익 2조 시대 열었다",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAtalNDczdRWFd5ZXNlNUpZQlZ6bG0zeTNCMnlpTjBwVDRfSUJwNUcyNERvSHBaa05WcU9YNHM2LW9ZYmV2bkVmR052MEZ5NVRKT0MwN044SHlSdw?oc=5",
     "priority": 5
   }
 ]
