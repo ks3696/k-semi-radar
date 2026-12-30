@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-18 11:01:06",
-    "source": "[AI수요충격·긴급호재] 연합마켓",
-    "headline": "221조원 오라클 데이터센터 프로젝트에 중대 이정표",
-    "link": "https://www.yna.co.kr/view/AKR20261218069900009",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-18 11:05:47",
     "source": "[업황실적·긴급호재] 조선비즈",
     "headline": "米マイクロン、来年のHBM完売　AI需要拡大で価格上げ",
@@ -2797,6 +2790,13 @@
     "source": "[Fed 통화정책]",
     "headline": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
     "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-31 06:05:58",
+    "source": "[AI수요충격·긴급악재] SBS Biz",
+    "headline": "흔들리는 엔비디아 제국...구글로 눈 돌리는 고객들",
+    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9jd1JDUEhLSFdnRzhnSEpWcXdsdllNRGFuTlRlYlRlbW1pZXJpY21VSFB2Z2I5ZENNZ0FLQ281cFE5MXNoZmVkZHFyMmZKQlpCbGdZ0gFYQVVfeXFMTmx2eXh1ZmItRHhJV0tFUEI2MklQcm93aVoyN3pCREY3UmFRTXJaRGY5ZlJ2anU4dlBkR2x6aWZuSVh3Mk1tU3pPRUM5R3UycUhFQmIwQXVXYw?oc=5",
     "priority": 5
   }
 ]
