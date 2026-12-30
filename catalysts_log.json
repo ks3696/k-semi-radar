@@ -1,19 +1,5 @@
 [
   {
-    "time_kst": "2026-12-18 07:15:44",
-    "source": "[업황실적·긴급호재] 매일경제 마켓",
-    "headline": "마이크론 매출 366%↑ 역대 최대…\"내년 HBM 완판\"",
-    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1sUzZiZ2lkdjl6SnNVX2llQU9XNkxkTTctYmlEYllncUg2Z0drNWRwczZpNFFkZW0xTFR6WWp1S3NVV2FiSGQ1UEQyX2FkNVRzOEE?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-18 07:20:35",
-    "source": "[글로벌 순간투매] 엔비디아",
-    "headline": "엔비디아 (NVDA) 10분 내 -1.52% 수직급락 (137.77 → 135.67)",
-    "link": "https://finance.yahoo.com/quote/NVDA",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-18 07:20:35",
     "source": "[글로벌 순간투매] 마이크론",
     "headline": "마이크론 (MU) 10분 내 -5.50% 수직급락 (859.81 → 812.50)",
@@ -2797,6 +2783,20 @@
     "source": "[업황실적·긴급호재] 매경속보",
     "headline": "[단독] 산업은행 ‘李정부 메가프로젝트’ 4조규모 전용대출 만든다",
     "link": "https://www.mk.co.kr/news/economy/12245880",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-30 12:10:47",
+    "source": "[매크로규제·긴급악재] WSJ",
+    "headline": "싱가포르가 엔비디아 AI 칩이 탑재된 서버의 불법 이전 혐의로 기업을 기소하면서 반도체 공급망 통제 우려가 심화됨.",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRkJWU1h2S21zSXVwMjdHakptSTU5Rnk2VEN6Vzhab0o2Z05pb21Ya0lpZkEzdy03dzk1NjFHQVlULUxzXzQ2WGVSYmxuTFA1S3VwNnN1bnFlYmc5aHRwSXlNUllxV21YaUlmRTh3eHprOXRuaEJaUVk3SG5DZkhSbW8yNXo4Mmo3TDlFckM1YWE4SHhXT0ktSjVXMGU2Z3NmM19WS1FnRzc0dUhIU01xYXlQTmk?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-30 12:10:50",
+    "source": "[AI수요충격·핵심팩트] Reuters",
+    "headline": "오라클이 오픈AI의 차세대 칩 구매를 위해 최대 160억 달러 규모의 차입을 추진하며 AI 인프라 자금조달 동향에 변동이 생겼습니다.",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPYWE4UTVHdE9tWDYyRm8xOG5QTk9oOXFIYnZzXzY0a3VEbVRZUkZqWFFENmthTzRuWVdEUUQ0cEgzcTVaSzgtTVZnQmZjUmstd2JUajNoaHgweFhoNzZ3RWlLc2FCQXBINzhVV3I2d3lDdHlCRWxCampvNElTWi03dG05OUJ6ZVo4aHVPS1IxQlVZcmR1aldmZHVqaFpfcGRpakVnN2tVSjRzeGIxdjJGYXNrczhKWGZXN3RmUXFEM2o?oc=5",
     "priority": 5
   }
 ]
