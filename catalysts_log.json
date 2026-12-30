@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-18 10:11:45",
-    "source": "[순간급락 트리거] 코스피",
-    "headline": "코스피 6분 만에 -0.55% 수직낙하 (5,218.43 → 5,189.57 / 전일대비 +0.70%)",
-    "link": "https://m.stock.naver.com/domestic/index/KOSPI/total",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-18 10:25:26",
     "source": "[장중고점붕괴] 코스피",
     "headline": "코스피 당일고점 대비 -1.40% 이탈 (현재 5,163.04 / 장중고점 5,236.44 / 전일대비 +0.18%)",
@@ -2797,6 +2790,13 @@
     "source": "[Fed 통화정책]",
     "headline": "Federal Reserve issues FOMC statement",
     "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916a.htm",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-30 20:50:52",
+    "source": "[Fed 통화정책]",
+    "headline": "Federal Reserve Board and Federal Open Market Committee release economic projections from the September 15-16 FOMC meeting",
+    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916b.htm",
     "priority": 5
   }
 ]
