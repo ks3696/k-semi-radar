@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-18 07:05:54",
-    "source": "[업황실적·긴급호재] 매경속보",
-    "headline": "매경이 전하는 세상의 지식 (매-세-지, 12월 18일)",
-    "link": "https://www.mk.co.kr/news/society/12237033",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-18 07:15:44",
     "source": "[업황실적·긴급호재] 매일경제 마켓",
     "headline": "마이크론 매출 366%↑ 역대 최대…\"내년 HBM 완판\"",
@@ -2797,6 +2790,13 @@
     "source": "[업황실적·긴급악재] 한국경제",
     "headline": "흔들리는 ‘엔비디아 천하’…구글, 내년 AI 반도체 생산량 따라잡는다",
     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBVVmdOTnhaci1YZHhOTTdoRDk2ZWNsNmE0NkhSX2R3YkVQTE9ZRVpsYlp6UzFkbGE5YW5JR21LV20zY1loSENMUDNYdVB6WC1Wd2xocDN6d3Nvdw?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-30 11:25:54",
+    "source": "[업황실적·긴급호재] 매경속보",
+    "headline": "[단독] 산업은행 ‘李정부 메가프로젝트’ 4조규모 전용대출 만든다",
+    "link": "https://www.mk.co.kr/news/economy/12245880",
     "priority": 5
   }
 ]
