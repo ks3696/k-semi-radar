@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-18 11:05:47",
-    "source": "[업황실적·긴급호재] 조선비즈",
-    "headline": "米マイクロン、来年のHBM完売　AI需要拡大で価格上げ",
-    "link": "https://biz.chosun.com/jp/jp-it/2026/12/18/JJ2OQWGKINF7NBS5XYHPGRCXQ4/",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-18 11:05:52",
     "source": "[업황실적·긴급호재] 조선비즈",
     "headline": "‘메모리 풍향계’ 마이크론 “내년 HBM 완판, 내후년 전체 물량 절반 계약”",
@@ -2797,6 +2790,13 @@
     "source": "[AI수요충격·긴급악재] SBS Biz",
     "headline": "흔들리는 엔비디아 제국...구글로 눈 돌리는 고객들",
     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9jd1JDUEhLSFdnRzhnSEpWcXdsdllNRGFuTlRlYlRlbW1pZXJpY21VSFB2Z2I5ZENNZ0FLQ281cFE5MXNoZmVkZHFyMmZKQlpCbGdZ0gFYQVVfeXFMTmx2eXh1ZmItRHhJV0tFUEI2MklQcm93aVoyN3pCREY3UmFRTXJaRGY5ZlJ2anU4dlBkR2x6aWZuSVh3Mk1tU3pPRUM5R3UycUhFQmIwQXVXYw?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-31 06:16:06",
+    "source": "[업황실적·긴급악재] 매경속보",
+    "headline": "“삼전닉스 줍줍했는데 어떡해요”…낸드가격 내년 1분기 하락전망",
+    "link": "https://www.mk.co.kr/news/business/12246606",
     "priority": 5
   }
 ]
