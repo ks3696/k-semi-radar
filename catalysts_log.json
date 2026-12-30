@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-18 08:40:41",
-    "source": "[AI수요충격·긴급악재] 연합국제",
-    "headline": "모건스탠리 \"AI 관련 채권 발행 2027년 정점\"",
-    "link": "https://www.yna.co.kr/view/AKR20261218026900009",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-18 09:01:03",
     "source": "[매크로규제·긴급악재] 연합국제",
     "headline": "로비비 8배 늘리고 관료 퇴출 압박…엔비디아의 수출통제 허물기",
@@ -2797,6 +2790,13 @@
     "source": "[업황실적·긴급호재] Reuters",
     "headline": "SK하이닉스가 ASML과 69억 달러 규모의 DUV 노광장비 구매 계약을 체결하며 생산 능력 확대를 본격화했습니다.",
     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQUprS1UxWGJiZFhDWXo5LU5DLVJYbGdzNnVkR2M0Q214a1lkZzA2bFVWTmczNExDZDV5cmdTcDJDdXExZVhqWmtncGtHa0p4TGZYbTVaM0U5eFdqRlNlMEVXZEJJZXJjSnptZ1F1ZFRzYW9KSk9ZMlJkeldkRDNpT2dxSlFOMVBRdmpwSzhxZWtSYXdOaVB3LTRzejhyY1dHMUdUeTF6WVlHMzBYMWdCVWJvNA?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-30 19:15:53",
+    "source": "[업황실적·긴급악재] 매일경제",
+    "headline": "\"메모리 가격 너무 올라 안 산다\"…업계 '저사양' 선호에 낸드 역풍",
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1Rd0tYT2VUbnk5X3p4R1NxVVdLeEZ1bDNMWGY0bVZBNG1TOFFKTHg3TDJ6QmczYkMwNnVvZUdEVnlEcGlrS1ViX0FFOW91NS1HY0J5V3VB?oc=5",
     "priority": 5
   }
 ]
