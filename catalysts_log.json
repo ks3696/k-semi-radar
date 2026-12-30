@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-18 10:00:53",
-    "source": "[글로벌급변] 엔비디아",
-    "headline": "엔비디아 (NVDA) 전일대비 +9.54% (현재 135.04 / 기준 123.28)",
-    "link": "https://finance.yahoo.com/quote/NVDA",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-18 10:00:54",
     "source": "[글로벌급변] 브로드컴",
     "headline": "브로드컴 (AVGO) 전일대비 +6.47% (현재 384.00 / 기준 360.68)",
@@ -2797,6 +2790,13 @@
     "source": "[Fed 통화정책]",
     "headline": "Federal Reserve issues FOMC statement",
     "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-30 20:35:45",
+    "source": "[Fed 통화정책]",
+    "headline": "Minutes of the Board's discount rate meetings on August 17, September 9, and September 16, 2026",
+    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261013a.htm",
     "priority": 5
   }
 ]
