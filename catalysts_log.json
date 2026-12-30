@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-18 08:40:27",
-    "source": "[선물·피어 고점이탈] 마이크론",
-    "headline": "마이크론 최근고점 대비 -9.39% 급락 (현재 782.66 / 고점 863.78)",
-    "link": "https://finance.yahoo.com/quote/MU",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-18 08:40:41",
     "source": "[AI수요충격·긴급악재] 연합국제",
     "headline": "모건스탠리 \"AI 관련 채권 발행 2027년 정점\"",
@@ -2797,6 +2790,13 @@
     "source": "[업황실적·핵심팩트] 한국경제",
     "headline": "3년 재직 임직원에 평균 1억2870만원…한미반도체, 31일 자사주 지급",
     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE40VFgzazJDbWMtdFEzRlpVcmRkYTZLaFNtNmVFaWlsSU5wWW9FcHBvdTdKbmtYWEhNOU9MODRRczduR1QzVW9ZRkI2SGNiTVJNVU9LQ241cnk1Zw?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-30 17:25:34",
+    "source": "[업황실적·긴급호재] Reuters",
+    "headline": "SK하이닉스가 ASML과 69억 달러 규모의 DUV 노광장비 구매 계약을 체결하며 생산 능력 확대를 본격화했습니다.",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQUprS1UxWGJiZFhDWXo5LU5DLVJYbGdzNnVkR2M0Q214a1lkZzA2bFVWTmczNExDZDV5cmdTcDJDdXExZVhqWmtncGtHa0p4TGZYbTVaM0U5eFdqRlNlMEVXZEJJZXJjSnptZ1F1ZFRzYW9KSk9ZMlJkeldkRDNpT2dxSlFOMVBRdmpwSzhxZWtSYXdOaVB3LTRzejhyY1dHMUdUeTF6WVlHMzBYMWdCVWJvNA?oc=5",
     "priority": 5
   }
 ]
