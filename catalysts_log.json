@@ -1,40 +1,5 @@
 [
   {
-    "time_kst": "2026-12-18 09:06:21",
-    "source": "[장중고점붕괴] SK하이닉스",
-    "headline": "SK하이닉스 당일고점 대비 -2.52% 이탈 (현재 1,199,000 / 장중고점 1,230,000 / 전일대비 -2.04%)",
-    "link": "https://m.stock.naver.com/domestic/stock/000660/total",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-18 09:10:44",
-    "source": "[AI수요충격·긴급악재] 연합뉴스",
-    "headline": "오픈AI, 첫 AI기기 출시 또 연기…내년 2월→3∼4월 밀려",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE80a3NZN3lvdTBoZ0ZQbUExTGlnSlNhRzRfM2Q2b1h6NDd4cHdORFBoQV9xNElCU21jVnFUWm52SllOUFhtUXA4U3Z4VXZVb0xuMjBSNF8tVXZwSGPSAWBBVV95cUxNYnEwcllfbHRva3J0VWo4QlhiNWc0dkFsQzE5WjdtZUxMMjBxUkdPZUtGSW1RdE4zLWQ5aDNERHhlZ2RlSi0wd0VYTEV3Zks3N1oyXzRGbVRxWVhBY2MtMjY?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-18 09:10:45",
-    "source": "[매크로규제·긴급악재] Chosunbiz",
-    "headline": "“中, 한국 거쳐 엔비디아 칩 밀반입”… 美 동남아 단속 풍선효과",
-    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZ3pBOVpvQ2ZhT3AwQ1hSWmVRMTRCSnoyZ0NkcW9GOWk2XzN4SHpQUkFwQmktbjFOZVpMbV9rVDBCWnVkNVh5X2w2N0s4OE93bWthdTVnclNlaExhMG5aOU1jSXZDcGNsUzluVDVYNHY3Y0RNT09id0pFbTY2cS1DcWtfbWh3VFF2T0xHaE9rc0luZDJacXAxcFVDZWY4UdIBsgFBVV95cUxPeTc1Ui1HSm5NZGdlejdBZzE2TnNMelUxdGhIYnNkRVAxWGhjY0FRcl91Z2lzZl9DWklCMkUzdHhlRVVCeXQ2SElEVUx2cGFwSXBCSEVMaGJYNlZqa29jLWEyZmZ2czJYb1lfcUtWRkdqem1xQnJxQU9qOUVfb3NhVDRxY3cxajNKbXpOYWJNVkdnVC1rejhRdEJYWDRZeGJ5R2xmNnBwUnJ4NVVuM3pSbkF3?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-18 09:31:39",
-    "source": "[AI수요충격·긴급악재] 연합국제",
-    "headline": "\"中 빅테크, 삼성·SK 메모리 장기계약 물량 축소 추진\"",
-    "link": "https://www.yna.co.kr/view/AKR20261218040800009",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-18 09:35:37",
-    "source": "[업황실적·긴급악재] Reuters",
-    "headline": "마이크론이 대중국 수출 통제와 중국 시장 수요 약세로 인한 칩 수요 압박을 공식 경고했습니다.",
-    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOQjBfSTVZaGxKWTVNczluN0ZIQ09xUFNNRXlsY2JUTVFPV21PTjd3dENJaWk1X3A5UC1jMjhnTDhERENQMzVoekVrbFlwUFM2ZUhMSXJxVENLcWdUbS1rSUIyMzc2aGExTHRxOWVfSXFWUzVHbTEyNzliLS04cC1TMmRZUnoyZ05DZ0ZDcUU4Y1B1TE1KSjN6djdDd1RBaHZRdWhac0ZqTDQ2a3RSa3lzckJjdHFLcG9DbVlwdTk3VS1FdmdWdEFXbTlOQ3g5M3d2?oc=5",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-18 10:00:53",
     "source": "[글로벌급변] 엔비디아",
     "headline": "엔비디아 (NVDA) 전일대비 +9.54% (현재 135.04 / 기준 123.28)",
@@ -2797,6 +2762,41 @@
     "source": "[KIND 반도체공시]",
     "headline": "[코]티에스이 [투자주의]투자경고종목 지정해제 및 재지정 예고 (터치 시 원문)",
     "link": "http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261230001282&docno=",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-30 20:25:49",
+    "source": "[업황실적·긴급호재] 한국경제",
+    "headline": "엔비디아 잡으려 칩값까지 빌려준다…브로드컴의 21조원 승부",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1qWW5nRk1HdFNmMV8xaWJSejJYOXNPb2VFVnhqRFMxdHpnX09CeTZtaVpxMEF2UTVhZGhSRVhUWFptdjF4cnlDcWRoSVFGbnNQb0puTHNYTDdMZw?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-30 20:26:01",
+    "source": "[Fed 통화정책]",
+    "headline": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
+    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-30 20:26:01",
+    "source": "[Fed 통화정책]",
+    "headline": "Minutes of the Federal Open Market Committee, October 27-28, 2026",
+    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261118a.htm",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-30 20:26:01",
+    "source": "[Fed 통화정책]",
+    "headline": "Federal Reserve announces revised tentative schedule of Federal Open Market Committee meetings in 2027",
+    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-30 20:26:01",
+    "source": "[Fed 통화정책]",
+    "headline": "Federal Reserve issues FOMC statement",
+    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
     "priority": 5
   }
 ]
