@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-18 07:00:56",
-    "source": "[업황실적·핵심팩트] Reuters",
-    "headline": "마이크론이 예상을 웃도는 매출을 전망했음에도 수요 압박을 경고하며 업황 불확실성을 시사했습니다.",
-    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOQjBfSTVZaGxKWTVNczluN0ZIQ09xUFNNRXlsY2JUTVFPV21PTjd3dENJaWk1X3A5UC1jMjhnTDhERENQMzVoekVrbFlwUFM2ZUhMSXJxVENLcWdUbS1rSUIyMzc2aGExTHRxOWVfSXFWUzVHbTEyNzliLS04cC1TMmRZUnoyZ05DZ0ZDcUU4Y1B1TE1KSjN6djdDd1RBaHZRdWhac0ZqTDQ2a3RSa3lzckJjdHFLcG9DbVlwdTk3VS1FdmdWdEFXbTlOQ3g5M3d2?oc=5",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-18 07:05:54",
     "source": "[업황실적·긴급호재] 매경속보",
     "headline": "매경이 전하는 세상의 지식 (매-세-지, 12월 18일)",
@@ -2797,6 +2790,13 @@
     "source": "[AI수요충격·긴급악재] 연합마켓",
     "headline": "EU 대규모 데이터센터 구상 차질…이탈리아도 포기",
     "link": "https://www.yna.co.kr/view/AKR20261230059800009",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-30 10:55:44",
+    "source": "[업황실적·긴급악재] 한국경제",
+    "headline": "흔들리는 ‘엔비디아 천하’…구글, 내년 AI 반도체 생산량 따라잡는다",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBVVmdOTnhaci1YZHhOTTdoRDk2ZWNsNmE0NkhSX2R3YkVQTE9ZRVpsYlp6UzFkbGE5YW5JR21LV20zY1loSENMUDNYdVB6WC1Wd2xocDN6d3Nvdw?oc=5",
     "priority": 5
   }
 ]
