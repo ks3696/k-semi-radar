@@ -1,47 +1,5 @@
 [
   {
-    "time_kst": "2026-12-18 10:25:26",
-    "source": "[장중고점붕괴] 코스피",
-    "headline": "코스피 당일고점 대비 -1.40% 이탈 (현재 5,163.04 / 장중고점 5,236.44 / 전일대비 +0.18%)",
-    "link": "https://m.stock.naver.com/domestic/index/KOSPI/total",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-18 10:25:28",
-    "source": "[장중고점붕괴] KODEX 하이닉스2배(0193T0)",
-    "headline": "KODEX 하이닉스2배(0193T0) 당일고점 대비 -5.26% 이탈 (현재 4,415 / 장중고점 4,660 / 전일대비 +1.49%)",
-    "link": "https://m.stock.naver.com/domestic/stock/0193T0/total",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-18 10:25:29",
-    "source": "[순간급락 트리거] 코스피",
-    "headline": "코스피 5분 만에 -0.65% 수직낙하 (5,196.93 → 5,163.04 / 전일대비 +0.18%)",
-    "link": "https://m.stock.naver.com/domestic/index/KOSPI/total",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-18 10:26:29",
-    "source": "[장중고점붕괴] TIGER 반도체TOP10레버(488080)",
-    "headline": "TIGER 반도체TOP10레버(488080) 당일고점 대비 -4.57% 이탈 (현재 14,410 / 장중고점 15,100 / 전일대비 +0.42%)",
-    "link": "https://m.stock.naver.com/domestic/stock/488080/total",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-18 10:26:29",
-    "source": "[알고리즘 바스켓 투매 경보] 동시다발 수직낙하",
-    "headline": "프로그램 투매 시작 징후 포착 (즉시 호가·스탑 점검):",
-    "link": "https://m.stock.naver.com/domestic/stock/000660/total",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-18 10:55:32",
-    "source": "[AI수요충격·긴급호재] 한국경제",
-    "headline": "현대차그룹, 새만금 AI 데이터센터에 10조 투입…내년 3월 첫 삽",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFByeUJxWm9TSjJ0MS0wQ0lKY095TjZsbWVVTDJldUFhd25QbmVQMVQ3bGdVZWdCS3VMUXUtOVZuN1NrNEpNSW1MelNaZ29mYXl2dWR1WXo3Z2dzQQ?oc=5",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-18 11:01:06",
     "source": "[AI수요충격·긴급호재] 연합마켓",
     "headline": "221조원 오라클 데이터센터 프로젝트에 중대 이정표",
@@ -2797,6 +2755,48 @@
     "source": "[Fed 통화정책]",
     "headline": "Federal Reserve Board and Federal Open Market Committee release economic projections from the September 15-16 FOMC meeting",
     "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916b.htm",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-31 06:01:07",
+    "source": "[글로벌급변] 나스닥100선물",
+    "headline": "나스닥100선물 (NQ=F) 전일대비 -1.15% (현재 27,698.25 / 기준 28,020.75)",
+    "link": "https://finance.yahoo.com/quote/NQ%3DF",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-31 06:01:16",
+    "source": "[AI수요충격·긴급악재] Reuters",
+    "headline": "일론 머스크가 스페이스X와 테슬라에서 안트로픽의 AI 사용을 중단시켰으며, 이는 AI 수요 생태계 내 잡음과 불확실성을 높이는 요인입니다.",
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPOGU0OFkwd29QRjd0blh2REdMOC1sZGItYWcyeU02NlZ3OEdWaHZIbU9DOUE3ZzZSa3k1Tm9EdGMtUm9JLVdiTDhVaE1IazFWc001WnJ5enl5c3V4ZnhpX2FHQmlFanJyc1NwaXpabVVMV3dIcWplRmdZemdxWmlUTUtKaXNxanFhMDhSMEdfRjF5WjVMRXhaYTgyOEQ1ZmxucVg1UHNGWHNuNXhCWkx0NS04VHVzNzRSYWlEN2J4SWUwU3Bw?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-31 06:01:19",
+    "source": "[매크로규제·핵심팩트] Bloomberg",
+    "headline": "미 연준 의사록에서 모든 위원이 12월 금리 인상을 지지한 것으로 확인되었습니다.",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVU9UZVZ6bzFTQThieVV5b1c1Ri0tUnFxV3IyS21sUmprcnJHTTJ4ZFBIWVRpajBUc3FHdEpkTF9GN1FVbjhubVlrcG1ES1pBVUFCNnFINklkRmZBSW8zczNpbHpaQzMteWxCdEZVOW9MNnVKaXBjdTR4QzkzRTdiMVBhQTBBWXZTMENPbTRiT0Ffc1FlRV9JMnVLMDhfOEhhSUVKSVpMajB0UXkxRlFz?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-31 06:01:23",
+    "source": "[AI수요충격·긴급악재] Reuters",
+    "headline": "월스트리트가 AI 불확실성 확대 우려로 급락세를 보이며 국내 반도체 투자 심리에 악영향을 미치고 있습니다.",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTWZ0LUpLNE11bGl0Qm1kLUktMUhORGNkUERseUJkdTJHc0ZmZERaOHQzMThScE9ZeFZRbXdEWnQtU0l0a2N1NnlkU0w4aENmX0ZVN0FsZjNIaDJNNFlYTzAwUDlZUTYtY1puSHdZWWVUOE9Ic19Qb0VGZnByVTl1WEhmNHEzUTNWRF9QWklkU3VwRVVLenVuaVJ2M0hlS09fVjI5SGZGQXIzLVNrYTlURQ?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-31 06:01:45",
+    "source": "[AI수요충격·긴급호재] SBS Biz",
+    "headline": "오라클, 브로드컴서 대출받아 오픈AI칩 산다...'탈엔비디아' 가속 外 [글로벌 비즈 브리핑]",
+    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5iRUx0cU9yUUpyY3NjYjNZNlZSZVhmVHhScGFLdWh4TXppYU1VcVFrcTV4ZXdhRUxnNGZtamNjWWJKZDlRS0M0OVJrcF9jdjNUVUFv0gFYQVVfeXFMUG9kYjIxLW1xLXVIdDFjRktjWXpIZTdKc2dpUHdMZGc1MTZLMmY1aHdUek5rWmUxWVNLNmlibGZ2ejMtcUo4blp3aDBzUnpRSjdiSHdhck9ISw?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-31 06:02:19",
+    "source": "[Fed 통화정책]",
+    "headline": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
     "priority": 5
   }
 ]
