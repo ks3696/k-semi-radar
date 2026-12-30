@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-18 07:20:35",
-    "source": "[글로벌 순간투매] 마이크론",
-    "headline": "마이크론 (MU) 10분 내 -5.50% 수직급락 (859.81 → 812.50)",
-    "link": "https://finance.yahoo.com/quote/MU",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-18 07:20:44",
     "source": "[업황실적·긴급악재] SBS Biz",
     "headline": "SK하이닉스, 20조 자사주 매입 끝…일 9천억 수급 공백 우려",
@@ -2797,6 +2790,13 @@
     "source": "[AI수요충격·핵심팩트] Reuters",
     "headline": "오라클이 오픈AI의 차세대 칩 구매를 위해 최대 160억 달러 규모의 차입을 추진하며 AI 인프라 자금조달 동향에 변동이 생겼습니다.",
     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPYWE4UTVHdE9tWDYyRm8xOG5QTk9oOXFIYnZzXzY0a3VEbVRZUkZqWFFENmthTzRuWVdEUUQ0cEgzcTVaSzgtTVZnQmZjUmstd2JUajNoaHgweFhoNzZ3RWlLc2FCQXBINzhVV3I2d3lDdHlCRWxCampvNElTWi03dG05OUJ6ZVo4aHVPS1IxQlVZcmR1aldmZHVqaFpfcGRpakVnN2tVSjRzeGIxdjJGYXNrczhKWGZXN3RmUXFEM2o?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-30 14:35:37",
+    "source": "[AI수요충격·긴급호재] 매일경제",
+    "headline": "천안에 80MW급 AI 데이터센터 들어선다…대우건설, 6500억 공사 수주",
+    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBKTzlrVWZydDFBWVMtSmJHeS0tRjVpNWRyck1icFo0QmxYY3A2UzE1U1QtVFIwd3VZdVNFZnZVYU1idXdld1poOTE3RU1KS2JMZlZtbnFacUc?oc=5",
     "priority": 5
   }
 ]
