@@ -1,8 +1,4 @@
 [
-  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261228000660&docno=",
-  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261228000659&docno=",
-  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261228000655&docno=",
-  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261228000643&docno=",
   "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261228000089&docno=",
   "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261228000096&docno=",
   "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261228000112&docno=",
@@ -5498,5 +5494,9 @@
   "KR63:‘샐러리맨 신화’ 윤윤수 미스토홀딩스 명예회장 별세",
   "KR63:고물가에 성난 유권자…세계 주요국 번지는 감세·현금 지원 경쟁",
   "KR63:총선 앞두고 감세 나선 이탈리아…세계 주요국 '돈 풀기' 경쟁",
-  "KR63:\"5년 내 인력 감축\" 섬뜩한 전망…AI 직격탄 맞는 '직업'"
+  "KR63:\"5년 내 인력 감축\" 섬뜩한 전망…AI 직격탄 맞는 '직업'",
+  "US63:Oracle borrowing up to $16 billion to buy OpenAI's Jalapeño chips, the Information reports",
+  "KR63:\"용접은 싫다\"던 청년들…'이 직업' 제안하자 손 번쩍",
+  "KR63:국힘 “신년 인사회 안 한다…曺 탄핵정국 투쟁 집중”",
+  "KR63:박찬욱 감독, '정가네' 지원사격 나선다..입'소'문 GV 개최"
 ]
