@@ -1,19 +1,5 @@
 [
   {
-    "time_kst": "2026-12-18 06:45:34",
-    "source": "[글로벌 순간투매] 마이크론",
-    "headline": "마이크론 (MU) 10분 내 -6.45% 수직급락 (859.81 → 804.39)",
-    "link": "https://finance.yahoo.com/quote/MU",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-18 07:00:46",
-    "source": "[선물·피어 고점이탈] 엔비디아",
-    "headline": "엔비디아 최근고점 대비 -2.57% 급락 (현재 135.12 / 고점 138.69)",
-    "link": "https://finance.yahoo.com/quote/NVDA",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-18 07:00:56",
     "source": "[업황실적·핵심팩트] Reuters",
     "headline": "마이크론이 예상을 웃도는 매출을 전망했음에도 수요 압박을 경고하며 업황 불확실성을 시사했습니다.",
@@ -2797,6 +2783,20 @@
     "source": "[글로벌급변] 마이크론",
     "headline": "마이크론 (MU) 전일대비 -4.50% (현재 712.70 / 기준 746.26)",
     "link": "https://finance.yahoo.com/quote/MU",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-30 10:20:46",
+    "source": "[AI수요충격·긴급악재] 연합마켓",
+    "headline": "\"AI설비투자, 현금흐름 추월 전망…크레딧 시장서 조달수요 확대\"",
+    "link": "https://www.yna.co.kr/view/AKR20261230058300008",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-30 10:20:47",
+    "source": "[AI수요충격·긴급악재] 연합마켓",
+    "headline": "EU 대규모 데이터센터 구상 차질…이탈리아도 포기",
+    "link": "https://www.yna.co.kr/view/AKR20261230059800009",
     "priority": 5
   }
 ]
