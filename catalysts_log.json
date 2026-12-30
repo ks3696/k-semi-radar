@@ -1,13 +1,6 @@
 [
   {
     "time_kst": "2026-12-18 06:40:31",
-    "source": "[글로벌 순간투매] 마이크론",
-    "headline": "마이크론 (MU) 10분 내 -5.84% 수직급락 (859.81 → 809.61)",
-    "link": "https://finance.yahoo.com/quote/MU",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-18 06:40:31",
     "source": "[글로벌급변] 마이크론",
     "headline": "마이크론 (MU) 전일대비 -5.84% (현재 809.61 / 기준 859.81)",
     "link": "https://finance.yahoo.com/quote/MU",
@@ -2797,6 +2790,13 @@
     "source": "[KIND 반도체공시]",
     "headline": "[유]SK스퀘어 풍문 또는 보도에 대한 해명(미확정)(자회사의 주요경영사항) (터치 시 원문)",
     "link": "http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261230000081&docno=",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-30 09:40:45",
+    "source": "[업황실적·긴급호재] 한국경제",
+    "headline": "“MLCC에 AI기판까지 쓸어담았다”…삼성전기, 영업익 2조 돌파 전망",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAtalNDczdRWFd5ZXNlNUpZQlZ6bG0zeTNCMnlpTjBwVDRfSUJwNUcyNERvSHBaa05WcU9YNHM2LW9ZYmV2bkVmR052MEZ5NVRKT0MwN044SHlSdw?oc=5",
     "priority": 5
   }
 ]
