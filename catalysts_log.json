@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-18 07:55:51",
-    "source": "[매크로규제·긴급악재] Bloomberg.com",
-    "headline": "미국 당국이 엔비디아에 대한 제재 및 최고경영자 관련 조사 가능성을 시사하여 규제 리스크가 부각되었습니다.",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNUxBUW05M2hmbHlrSldDdUxYZHg5OXg4N1RoUVdPci1MQjRmWGZIaTV5V1dDMmNTdmRCSnpVYmstWnZLQW8yWkJfbWhGTFZoSDZGWl94V3VjZ0IxdGdlVjBZN3ozLUJUS0FYNW14cDdYbEVwTGNkWFhHRU91dThsNklxdnF5bzJGSnpoOElSeVhjSEJZZ3BXYmlzWHViSVJFWkpEODVRUGVWSHNfRko1Uzdn?oc=5",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-18 08:01:10",
     "source": "[매크로규제·긴급악재] Reuters",
     "headline": "미국 정부가 반도체 유통 추적 요건 도입을 추진 중이라고 밝혀 규제 리스크가 부각되었습니다.",
@@ -2797,6 +2790,13 @@
     "source": "[업황실적·긴급호재] 한국경제",
     "headline": "엔비디아 턱밑까지 추격한 구글…몸값 높아지는 韓 HBM",
     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBpNnNXeVJ1TmctOExHOVU0cXBPOEFGYVdJYzRwbDNfaXJwZHF1VWIzalViamhOX3M0blZpcFlzMUh6TjVhdWFrRHZ5QUdIMUIyVUtBc09SR1ZVUQ?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-30 15:51:03",
+    "source": "[업황실적·핵심팩트] 조선비즈",
+    "headline": "동부건설, 3213억 용인 SK하이닉스 공사 수주… 올해 반도체 수주액 1조 돌파",
+    "link": "https://biz.chosun.com/real_estate/real_estate_general/2026/12/30/INTOFVEC7NDSBCIJRBSRBCHTAI/",
     "priority": 5
   }
 ]
