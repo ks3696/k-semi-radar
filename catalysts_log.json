@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-18 11:05:52",
-    "source": "[업황실적·긴급호재] 조선비즈",
-    "headline": "‘메모리 풍향계’ 마이크론 “내년 HBM 완판, 내후년 전체 물량 절반 계약”",
-    "link": "https://biz.chosun.com/it-science/ict/2026/12/18/FA6WJN6EAREDRDYWFEVAFG43YA/",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-18 11:11:05",
     "source": "[매크로규제·긴급악재] SBS Biz",
     "headline": "엔비디아 中밀반입 6월에 파악…美상무부 조치안해",
@@ -2797,6 +2790,13 @@
     "source": "[업황실적·긴급악재] 매경속보",
     "headline": "“삼전닉스 줍줍했는데 어떡해요”…낸드가격 내년 1분기 하락전망",
     "link": "https://www.mk.co.kr/news/business/12246606",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-31 08:36:02",
+    "source": "[매크로규제·핵심팩트] Bloomberg",
+    "headline": "중국이 트럼프 행정부의 AI 반도체 규제 집행 여부를 지켜보기로 함에 따라 대미 반도체 정책 불확실성이 지속되고 있습니다.",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWWNCNVhyTVBrb3N4bzBuYmpFOXlUNnE0MFBQbm1KbWtDbThYa0w0aFZVeG9Hd3NEWm9hUDUzYXFxVlF6RFUzOWVBdmd0VzR0dzdFSEFJRXZMYlk4TWg4RE53VGh2QmFLb1FDb2I5TFZ4VUM3RU5Fd19tNE84eUtNdjk3WEEtTk5xQU1UbjMyTVNuT3JVdW1tODY4WnB6alVJNnVOMV9vaDhneVV5d3VEazc5NTc3WGxzX1FVaw?oc=5",
     "priority": 5
   }
 ]
