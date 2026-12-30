@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-18 08:15:30",
-    "source": "[글로벌급변] 마이크론",
-    "headline": "마이크론 (MU) 전일대비 -7.81% (현재 792.69 / 기준 859.81)",
-    "link": "https://finance.yahoo.com/quote/MU",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-18 08:40:27",
     "source": "[글로벌급변] 엔비디아",
     "headline": "엔비디아 (NVDA) 전일대비 -3.45% (현재 133.02 / 기준 137.77)",
@@ -2797,6 +2790,13 @@
     "source": "[DART 1급공시] 한미반도체",
     "headline": "주요사항보고서(자기주식처분결정) (터치 시 공시 원문)",
     "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230000740",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-30 16:10:39",
+    "source": "[KIND 반도체공시]",
+    "headline": "[유]한미반도체 자기주식 처분 결정 (터치 시 원문)",
+    "link": "http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261230000783&docno=",
     "priority": 5
   }
 ]
