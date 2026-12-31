@@ -1,19 +1,5 @@
 [
   {
-    "time_kst": "2026-12-18 11:15:47",
-    "source": "[장중고점붕괴] KODEX 하이닉스2배(0193T0)",
-    "headline": "KODEX 하이닉스2배(0193T0) 당일고점 대비 -7.19% 이탈 (현재 4,325 / 장중고점 4,660 / 전일대비 -0.57%)",
-    "link": "https://m.stock.naver.com/domestic/stock/0193T0/total",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-18 11:17:03",
-    "source": "[장중고점붕괴] SK하이닉스",
-    "headline": "SK하이닉스 당일고점 대비 -4.10% 이탈 (현재 1,215,000 / 장중고점 1,267,000 / 전일대비 -0.74%)",
-    "link": "https://m.stock.naver.com/domestic/stock/000660/total",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-18 11:25:35",
     "source": "[업황실적·핵심팩트] Bloomberg",
     "headline": "메이저 장기 투자사인 베일리 기포드가 앤스로픽 지분을 확대하고 엔비디아 강세 전망을 유지하여 AI 펀더멘털 신뢰를 지지했습니다.",
@@ -2797,6 +2783,20 @@
     "source": "[매크로규제·긴급악재] 연합마켓",
     "headline": "블룸버그 \"中, 美 반도체통제법에 단계적 보복\"",
     "link": "https://www.yna.co.kr/view/AKR20261231024900009",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-31 09:16:15",
+    "source": "[매크로규제·긴급악재] 매경속보",
+    "headline": "美 연준 ‘빅스텝’ 거론에 다우 5만선 붕괴 [뉴욕증시]",
+    "link": "https://www.mk.co.kr/news/economy/12246683",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-31 09:16:20",
+    "source": "[AI수요충격·긴급악재] 매경속보",
+    "headline": "“중국만 AI 훔치는줄 알았더니”…머스크의 그록, 클로드로 학습했다",
+    "link": "https://www.mk.co.kr/news/it/12246672",
     "priority": 5
   }
 ]
