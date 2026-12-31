@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-18 14:30:56",
-    "source": "[매크로규제·긴급악재] 연합국제",
-    "headline": "대만 美대표부, '엔비디아 칩 대규모 中유입' 본국에 경고(종합)",
-    "link": "https://www.yna.co.kr/view/AKR20261218051751009",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-18 14:35:45",
     "source": "[업황실적·긴급악재] 동아경제",
     "headline": "‘메모리 업계 풍향계’ 마이크론, 영업익 70조원 최대 실적…‘고점론’ 재점화",
@@ -2797,6 +2790,13 @@
     "source": "[업황실적·핵심팩트] 한국경제",
     "headline": "[단독] '샘플링' 관행 깼다…삼성전기 X레이로 AI 부품 전수검사",
     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE85TzFDaFZPaDJpcW12R3FMSGNVSFl6anpHa1RuaHdnOFhQT3JRMzVCSjJ1dFYxSF9aOE5PMndEbnpaSTJrWFlvejhualpXTURYRlgxUzNRNUlVZw?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-31 14:35:54",
+    "source": "[업황실적·긴급호재] 조선비즈",
+    "headline": "삼성전자, 하이NA EUV 내년부터 본격 검증… “D램 생산효율 3배 높인다”",
+    "link": "https://biz.chosun.com/it-science/ict/2026/12/31/S2CV2EGD6NBMLDUVGLVJGTG7NA/",
     "priority": 5
   }
 ]
