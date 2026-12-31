@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-18 14:50:43",
-    "source": "[업황실적·핵심팩트] 한국경제",
-    "headline": "키옥시아, 도시바 필리핀 공장 인수…AI發 낸드 수요 대응",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9YWGpWUzIwTEJOZXoyQW82dFBqMDFzSF8xdWRJRVU2YkZQamZiRHFueUFvQmN6R0NpMl9OeEExaHJETkt1UUlHOTd3VkZsZTgwSFhIQ29QWUltQQ?oc=5",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-18 14:51:31",
     "source": "[장중고점붕괴] 코스피",
     "headline": "코스피 당일고점 대비 -2.06% 이탈 (현재 5,128.83 / 장중고점 5,236.44 / 전일대비 -0.48%)",
@@ -2797,6 +2790,13 @@
     "source": "[업황실적·긴급호재] 매경속보",
     "headline": "“내년엔 꼭 사라”…월가 7곳이 동시에 찍은 브로드컴",
     "link": "https://www.mk.co.kr/news/economy/12247048",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-31 16:35:54",
+    "source": "[매크로규제·긴급악재] 동아경제",
+    "headline": "美, 삼성·SK 中공장 장비 반입 허가 미뤄…불확실성 확대",
+    "link": "https://www.donga.com/news/Economy/article/all/20261231/135298876/1",
     "priority": 5
   }
 ]
