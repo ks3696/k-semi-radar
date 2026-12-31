@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-18 13:35:45",
-    "source": "[Fed 통화정책]",
-    "headline": "Federal Reserve issues FOMC statement",
-    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-18 13:35:46",
     "source": "[Fed 통화정책]",
     "headline": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
@@ -2797,6 +2790,13 @@
     "source": "[업황실적·긴급악재] MAI 에이전트",
     "headline": "\"메모리 가격 너무 올라 안 산다\"…업계 '저사양' 선호에 낸드 역풍 : AI해설",
     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBMck1mUnV5S2ZnaEVLRXpZdkFfQXBwMENZaUdTNW9nMXVfLS1sN3FBd2FsNjhoSXdOZHJPVjh0cTc2WWExZTNfM2lPMXFZUlc5aWpWOTZSUi11QlIydlhPYUI4UkNzczNhcVFnc0N2Yw?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-31 14:20:47",
+    "source": "[업황실적·긴급호재] 한국경제",
+    "headline": "[단독] 엔비디아, 삼성전기 기판 설비에 9조 투자",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0xWklmTEdIUDlNV09Xejc1eVh1eEFySTU4RG4xWmlNR2MtZlhUb1V6N3pJQmx6aXozM2ZUSndKWmlITVoxTmdKbmNQSV9RZ19TUUNzaWV3aGpjZw?oc=5",
     "priority": 5
   }
 ]
