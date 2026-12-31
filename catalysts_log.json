@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-18 14:45:48",
-    "source": "[업황실적·핵심팩트] 연합산업",
-    "headline": "삼성전자, 올해 연간 D램 매출 1위 탈환 전망…SK하닉은 2위",
-    "link": "https://www.yna.co.kr/view/AKR20261218110200003",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-18 14:50:43",
     "source": "[업황실적·핵심팩트] 한국경제",
     "headline": "키옥시아, 도시바 필리핀 공장 인수…AI發 낸드 수요 대응",
@@ -2797,6 +2790,13 @@
     "source": "[업황실적·긴급호재] 매경속보",
     "headline": "SK하이닉스, 9.3조 규모 DUV 노광 장비 도입",
     "link": "https://www.mk.co.kr/news/business/12246954",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-31 16:25:46",
+    "source": "[업황실적·긴급호재] 매경속보",
+    "headline": "“내년엔 꼭 사라”…월가 7곳이 동시에 찍은 브로드컴",
+    "link": "https://www.mk.co.kr/news/economy/12247048",
     "priority": 5
   }
 ]
