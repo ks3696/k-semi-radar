@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-18 11:31:06",
-    "source": "[매크로규제·긴급악재] WSJ",
-    "headline": "러트닉 장관이 상원 청문회에서 엔비디아의 대중국 칩 수출과 관련해 강경한 입장을 고수하며 규제 리스크가 부각되었습니다.",
-    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUFJpdGYyY0lpLTliSWtLUjJOOWdrRGpoM2VmSXBSZFBYX09FZzlLMllYazI5VURZdENyX2NJSHhFOG91bXI3R2h6WC1PRzVwaWMwNzZqQWV2WlBqdFNxaHpwbkFyZnNIWElPSUg2THZ3azE3SXFzS3NwbzZPcWVEaTFKMWJzTEZRNE04OThJSlN2eXl0Mlc0RkpQbGZpOEUyN1ljQVRVZk9KYTRTMDdnb01YR0hBNEpMNGUzWDY5bkxMZGs?oc=5",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-18 11:41:01",
     "source": "[매크로규제·긴급악재] WSJ",
     "headline": "러트닉 상무장관이 상원 청문회에서 엔비디아의 대중국 칩 밀반입 문제를 강하게 질타하며 규제 강화 가능성을 시사했습니다. 반도체 수출 통제 리스크가 재부각되어 투자 심리에 부정적입니다.",
@@ -2797,6 +2790,13 @@
     "source": "[글로벌급변] 엔비디아",
     "headline": "엔비디아 (NVDA) 전일대비 -2.97% (현재 135.95 / 기준 140.11)",
     "link": "https://finance.yahoo.com/quote/NVDA",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-31 10:40:57",
+    "source": "[매크로규제·긴급악재] WSJ",
+    "headline": "미 연준 의사록에서 금리 인상 기대감이 강화되며 안전자산인 금값이 하락했습니다. 이는 고금리 장기화 우려를 키워 반도체 등 기술주 투자 심리에 부정적입니다.",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUmFrY2dTU3VjMXBfbkZpdVNwM0toS0M0NW9TVk9URjJZd1BIYk85V3RlZ3pyb0RaREtNd3ZqMDZGcDVJZU4xSjZiSTh4Z1VoNU9vWDhCZVRubi1lZzZUWjUwV3U5b2dxNkZYVUtxdG5fTEd3YnFmcnFRRE5jTERMN3hKWTktNUlZa2tvYlBqYldXUzFUdDNMV1M0RmZraFlkLWh5VEJRdF8wSzZwb0JhUg?oc=5",
     "priority": 5
   }
 ]
