@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-18 13:35:46",
-    "source": "[Fed 통화정책]",
-    "headline": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
-    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-18 14:30:56",
     "source": "[매크로규제·긴급악재] 연합국제",
     "headline": "대만 美대표부, '엔비디아 칩 대규모 中유입' 본국에 경고(종합)",
@@ -2797,6 +2790,13 @@
     "source": "[업황실적·긴급호재] 한국경제",
     "headline": "[단독] 엔비디아, 삼성전기 기판 설비에 9조 투자",
     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0xWklmTEdIUDlNV09Xejc1eVh1eEFySTU4RG4xWmlNR2MtZlhUb1V6N3pJQmx6aXozM2ZUSndKWmlITVoxTmdKbmNQSV9RZ19TUUNzaWV3aGpjZw?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-31 14:31:17",
+    "source": "[업황실적·핵심팩트] 한국경제",
+    "headline": "[단독] '샘플링' 관행 깼다…삼성전기 X레이로 AI 부품 전수검사",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE85TzFDaFZPaDJpcW12R3FMSGNVSFl6anpHa1RuaHdnOFhQT3JRMzVCSjJ1dFYxSF9aOE5PMndEbnpaSTJrWFlvejhualpXTURYRlgxUzNRNUlVZw?oc=5",
     "priority": 5
   }
 ]
