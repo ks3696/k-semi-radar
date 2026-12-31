@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-18 14:51:31",
-    "source": "[장중고점붕괴] 코스피",
-    "headline": "코스피 당일고점 대비 -2.06% 이탈 (현재 5,128.83 / 장중고점 5,236.44 / 전일대비 -0.48%)",
-    "link": "https://m.stock.naver.com/domestic/index/KOSPI/total",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-18 14:55:26",
     "source": "[장중고점붕괴] TIGER 반도체TOP10레버(488080)",
     "headline": "TIGER 반도체TOP10레버(488080) 당일고점 대비 -7.19% 이탈 (현재 14,015 / 장중고점 15,100 / 전일대비 -2.33%)",
@@ -2797,6 +2790,13 @@
     "source": "[매크로규제·긴급악재] 동아경제",
     "headline": "美, 삼성·SK 中공장 장비 반입 허가 미뤄…불확실성 확대",
     "link": "https://www.donga.com/news/Economy/article/all/20261231/135298876/1",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-31 16:41:13",
+    "source": "[Fed 통화정책]",
+    "headline": "Federal Reserve issues FOMC statement",
+    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
     "priority": 5
   }
 ]
