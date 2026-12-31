@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-18 14:35:45",
-    "source": "[업황실적·긴급악재] 동아경제",
-    "headline": "‘메모리 업계 풍향계’ 마이크론, 영업익 70조원 최대 실적…‘고점론’ 재점화",
-    "link": "https://www.donga.com/news/Economy/article/all/20261218/135225227/1",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-18 14:45:48",
     "source": "[업황실적·핵심팩트] 연합산업",
     "headline": "삼성전자, 올해 연간 D램 매출 1위 탈환 전망…SK하닉은 2위",
@@ -2797,6 +2790,13 @@
     "source": "[업황실적·긴급호재] 조선비즈",
     "headline": "삼성전자, 하이NA EUV 내년부터 본격 검증… “D램 생산효율 3배 높인다”",
     "link": "https://biz.chosun.com/it-science/ict/2026/12/31/S2CV2EGD6NBMLDUVGLVJGTG7NA/",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-31 15:06:00",
+    "source": "[업황실적·긴급호재] 매경속보",
+    "headline": "SK하이닉스, 9.3조 규모 DUV 노광 장비 도입",
+    "link": "https://www.mk.co.kr/news/business/12246954",
     "priority": 5
   }
 ]
