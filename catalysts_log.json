@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-18 14:56:20",
-    "source": "[장중고점붕괴] 삼성전자",
-    "headline": "삼성전자 당일고점 대비 -2.54% 이탈 (현재 176,300 / 장중고점 180,900 / 전일대비 -1.51%)",
-    "link": "https://m.stock.naver.com/domestic/stock/005930/total",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-18 15:25:38",
     "source": "[업황실적·핵심팩트] Reuters",
     "headline": "화웨이가 2027년 AI 칩 200만 개 이상 생산을 목표로 하고 있으나, 메모리 부족 현상이 주요 걸림돌로 지목되었습니다.",
@@ -2797,6 +2790,13 @@
     "source": "[Fed 통화정책]",
     "headline": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
     "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-31 17:35:42",
+    "source": "[매크로규제·긴급악재] 한경국제",
+    "headline": "트럼프, 미루던 구리관세 15% 기습인상",
+    "link": "https://www.hankyung.com/article/2026123140751",
     "priority": 5
   }
 ]
