@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-18 11:50:37",
-    "source": "[업황실적·긴급악재] CNBC",
-    "headline": "마이크론이 호실적과 상향된 가이던스를 발표했음에도 주가 반응이 부진하며, 밸류에이션 부담과 AI 수요 피크아웃 우려가 확산되고 있습니다.",
-    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUzFJLUxZTnBheUFmQTRZc0VSbHFNa1pfVEVGQklIb2JnSW8xZk9DcFZyS0EtZDU3WGNKX2EydFhUdHpIOFUzM2lTVWxhd0VIYVBtakRUVnp6ZF91dG02Nng4cEF6eHh2QkxMNXZQOV9aaFJVMU9Uamc1UGw2MXRDQ1VFSWZpdlktYm5WV2dhV3V5VE0?oc=5",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-18 13:35:45",
     "source": "[Fed 통화정책]",
     "headline": "Federal Reserve issues FOMC statement",
@@ -2797,6 +2790,13 @@
     "source": "[매크로규제·핵심팩트] Reuters",
     "headline": "중국의 반도체 장비 자급률이 여전히 해외 의존도가 높다는 사실이 확인됨. 미 정부의 추가 수출 통제 시 중국 반도체 생산 차질 및 국내 반도체 장비·소재 기업의 반사이익 가능성 상존.",
     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYlAyczI1YzRJWUxseV9xdkt0VnlJX2I2cDhHNDlqc0hIZ0lzeTNEQU85ZjlNdGVpRWZZWTdaZWZfRFNtZ25iVkRuNThSZzlacFpheGJ2YkY5Wm1wNFFOLVlLZFlCWHlISmZMV05rdXA2Ni03SnV1X1QwcWJWbkhaT2psNUZvX3pPTHAyS1ptZk9xWDI4S2dvVEVBcVlibGNyakk0THpQUm1wcHdkWlh3NnZB?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2026-12-31 12:01:23",
+    "source": "[업황실적·긴급악재] MAI 에이전트",
+    "headline": "\"메모리 가격 너무 올라 안 산다\"…업계 '저사양' 선호에 낸드 역풍 : AI해설",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBMck1mUnV5S2ZnaEVLRXpZdkFfQXBwMENZaUdTNW9nMXVfLS1sN3FBd2FsNjhoSXdOZHJPVjh0cTc2WWExZTNfM2lPMXFZUlc5aWpWOTZSUi11QlIydlhPYUI4UkNzczNhcVFnc0N2Yw?oc=5",
     "priority": 5
   }
 ]
