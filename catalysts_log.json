@@ -1,40 +1,5 @@
 [
   {
-    "time_kst": "2026-12-18 18:00:57",
-    "source": "[AI수요충격·긴급악재] 한국경제",
-    "headline": "\"엔비디아 칩 너무 비싸\"…빅테크, 자체 가성비칩 쏟아낸다",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4teHdEdExTb1RadjRyYWdkc0ZTUUtsMmF3dDBhQ0FJOU9fX0RjZUlQbU0zNnhTMktNWmZsaWtaUVhtZ0MzMHNSNU11S0pwbm9LTlhZdWJoVWI4dw?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-18 18:10:42",
-    "source": "[매크로규제·긴급악재] Bloomberg",
-    "headline": "일본은행(BOJ)이 1995년 이후 최고 수준으로 금리를 인상하고 추가 인상을 시사해 글로벌 금융시장 변동성이 확대되었습니다.",
-    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSDd1MEducnAwdXZYVHRYQ2JQUkkwRE1ES1FOQjlMX0l5SlNwRTk1RThuM0NlQVdtSjJQdU5fR3k1YkdhSzNGNlV0OWpSNnBsQ0MwN1dJMmxvU3VxMFdUcjVVTFpSVklJdlRldERkTXoxUHRYRjB3R05QWWxUOW1kbU8zQ00yN3JJa3JFUGgzNXhPcm15MEhPdGJSdmFHZEl1RTF4RFUwNFJFQ0E?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-18 18:25:45",
-    "source": "[업황실적·핵심팩트] 연합산업",
-    "headline": "엔비디아, 삼성전기 세종 신공장 찾아 기판 샘플 투입식",
-    "link": "https://www.yna.co.kr/view/AKR20261218162300003",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-18 19:05:36",
-    "source": "[AI수요충격·긴급호재] 매일경제 마켓",
-    "headline": "현대차그룹, 새만금 AI 데이터센터 10조 투자",
-    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1WcllVV09WdV8yVEZCbWVmX0pFTFcwOUl6SlhWYnF0OGFsdDZncXIzRFJqc3ZNSGRzMmdvZ0FzWG9zYXVUMF83UHJLWjhzM0lLN2c?oc=5",
-    "priority": 5
-  },
-  {
-    "time_kst": "2026-12-18 20:45:39",
-    "source": "[업황실적·긴급악재] Reuters",
-    "headline": "마이크론의 실적 부진 여파로 미국 선물시장에서 반도체 랠리가 주춤하며 국내 증시 투자 심리에 하방 압력으로 작용할 전망입니다.",
-    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZk4tZkxOY3IxdlFSRjk5M2w2ZnlYRzY1ZGlhUkZmajFLcTV5bjFwcnZCYmlLUmduWjZoUUY2Rm9teVBMZXFBdi1FdnNvNkdCZkc1bUt3R2w1NXBPRVVhaUh0T1AyVW9SV2N5MjRlV2pGODlTNjB1eGtEbEVGalpLOUduLXBBTGZoTlpTajhESlNsTVYzYXRSWnZZR3JWYWFpM21naS1UakZOdGc1eUtMeGFpQURyUQ?oc=5",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-21 06:00:51",
     "source": "[매크로규제·긴급악재] AP News",
     "headline": "미 의회가 엔비디아 조사 여파로 AI 반도체 수출 통제를 한층 더 강화하기 위해 서두르고 있습니다.",
@@ -2797,6 +2762,41 @@
     "source": "[매크로규제·긴급악재] Reuters",
     "headline": "트럼프의 정제 구리 수입 관세 부과로 원자재 가격 변동성이 확대되어 반도체 투자 심리에 부담으로 작용할 전망이다.",
     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWXpIMlZpQVJEd0Z3Rm10UmxQY3Awd2JFejFxdHR3cTlrazg3VzdGMjFFRzhVcDU5M2xWOWVjbHdFekhRb2dQSDFUNllibXBBWWNCX3cyaTJKakYyWlJIMWFaTzVRdURSLUhoNDg5amh2Q29XZHdiRGljY0hFQWhCM2hpWGlWSVE2alljVkhsZUF4UjZEVFJZdHFmRlhsbG1YUXhYRDVMMUtYNjVOR1ZUQVd6MA?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2027-01-01 06:00:47",
+    "source": "[글로벌급변] 나스닥100선물",
+    "headline": "나스닥100선물 (NQ=F) 전일대비 -1.32% (현재 27,451.75 / 기준 27,819.25)",
+    "link": "https://finance.yahoo.com/quote/NQ%3DF",
+    "priority": 5
+  },
+  {
+    "time_kst": "2027-01-01 06:00:54",
+    "source": "[매크로규제·긴급악재] Bloomberg",
+    "headline": "구리와 유가 급등으로 인플레이션 우려가 재부각되면서 미국 선물 지수가 급락하여 국내 반도체 투심에 부담으로 작용할 전망이다.",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcjFuejE1dmFTSVJHSzBwTi1MS1hJVEMyc0VNZ2JEM2ZyZTlsTjhuR2lqblg2UUdlZEQzZ3JOay12eDQ5TGEwSDJXYjFRRk0zbjdVMFN2eW9ERXZaZDlQcDNnU2V6SC0tWnZxeHQ5SlRDSG9CcDVqbE1tR3hNWG4xNmI4em0tcTh3TW95RFlSRTdLd3N2VmlFMWNScFZ3a3VMZTE3Nk56NXVKQi15R2lKSmVMMTU?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2027-01-01 06:01:11",
+    "source": "[매크로규제·긴급악재] Reuters",
+    "headline": "트레이더들이 인플레이션 리스크 상승으로 연준의 6월까지 3차례 금리 인상을 예상하며 반도체 투심에 부담으로 작용.",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTFRvOTJDZmJIemJfN0M3OHNkaWNsZmExUklvWUxuRGN2RmNnNmpTVzVjQUVORE54UnNkN0tsZHRoejhkYjdGWnJjT2ZvRFlJZDJ3Z1Y1S1lNS3F1OElTX3Qzc0pmcmttMmF5NHhkand4MHFlR1UxOWwwcXdtbzRqV0ljMVctYlRES2Q2ZEttMnVpdmVWTXBqd2JwalFtN2RuY1JnbXd4cUhZWGpYVFE?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2027-01-01 06:01:12",
+    "source": "[매크로규제·긴급악재] Reuters",
+    "headline": "트럼프의 대이란 타격 검토로 유가가 7% 급등하여 원자재 가격 변동성 확대 및 인플레이션 우려로 반도체 투자 심리에 부담.",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMkF0elRIakw4V0NmeFFla2VLbmR5REJwSEl5RTVkem9jTDZvRUxRMUJaczZwNlE5TWhFUUFoNXpKam1hczNZQTlpS1JLWmg2NGgyU1JIcXUwRjJMeWNxTUN0bU5ld09UcERENTFmanNiRGM2TVljcTZCZ0cwUER3Y3h1SWFyOXRlYmlZclRxQUlSZC1jZks1NEJDQmU3dGdTNXBFb29ORUdaVmpjZGQxNDFKSQ?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2027-01-01 06:01:13",
+    "source": "[업황실적·긴급호재] 중앙일보",
+    "headline": "美, 엔비디아 투자 스타클라우드의 우주 데이터센터 승인…위성 최대 8만8000기｜Global Money Club",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1keGlDSzJyOWM2UjQ1cnRDclFVQzlfUEgxcVBrZVNiZERoSy1FUnpYLWpnZ3NQRWw0aHNyV2Zob3BfMG5jNnVJbm8zUVpHQVhLNWNQUmhVZXp0M0U?oc=5",
     "priority": 5
   }
 ]
