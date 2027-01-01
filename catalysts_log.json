@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-21 06:15:37",
-    "source": "[업황실적·핵심팩트] 연합뉴스",
-    "headline": "삼성전자 올해 영업익 70% 범용 D램서 번다…HBM은 한자릿수",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE03ZWdEZkNpMXFUTlZHY0d4bVBybmNvOXNxMFc0ai1TNUVTbVQ5cHF1blRGQ0xWNWt3S1BkbU9MQjJ1ei04OUhpV2sxWFQzOWVLOWJ5bGxpRXktYjTSAWBBVV95cUxQYllzay1NMUdya18tY21DenJ0S2cya2JsTFhRcEYyVDlVZGlDdHRORjZZdy0tUjh6VDU3SzNhUlJHd1dLam9zMzdaSm9yWWd1ZDhQOV9Nb0NJa0Y2OUlTZE4?oc=5",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-21 07:05:46",
     "source": "[매크로규제·핵심팩트] SBS Biz",
     "headline": "엔비디아, 젠슨 황 복귀 과정서 美 정부 접촉 인정",
@@ -2797,6 +2790,13 @@
     "source": "[매크로규제·긴급악재] 한국경제",
     "headline": "트럼프 \"미국 내 공장 더 지으면 車 수입관세 10%로 낮춰주겠다\"",
     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE03YVFHUUhVWEx0VFMwelBoN0owenY4elhSOE8yd3FoSV91ZnRMNTZEa3laeXpTYkExRERXRGhqX3BaalJZZGUzanpYRlhzYzFHNklydVNRVE5HUQ?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2027-01-01 19:40:34",
+    "source": "[AI수요충격·긴급호재] 매일경제 마켓",
+    "headline": "라이엇 플랫폼스, 2분기 매출 1억7420만 달러·191MW AI 데이터센터 20년 대형계약 체결",
+    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9iN2dpaGxiVllROHpISlRMblZmRVRVWEY3M1kwSjc5RkpxWjBWcmY1Y2lTTWt6RUxaa0hsQkkyQlNUWUszTzVLTnFuSlNzazFEeVE?oc=5",
     "priority": 5
   }
 ]
