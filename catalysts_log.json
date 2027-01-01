@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-21 06:05:41",
-    "source": "[AI수요충격·긴급악재] SBS Biz",
-    "headline": "오픈AI, 대출도 난항...기업공개 앞두고 가시밭길",
-    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1rdThPZ0JYeUJVMkplTm9lRml6RXVxaW9WcG9kVlRmc1VkSFdvbm1wMzFEVFlkYjVuczVEWjBCaDgxcVI4Qmw5RFp5VUlIdGZrenNR0gFYQVVfeXFMT2tuLXRQWDdkRHZEd2xoX0xZbGhIMVRqTnQwU2pKb1V4dkYxa1EtZWtFa2dwMWNJLXA1SUwxc0hCb2VfRDVyR3ItZjNrelBxYlBKaVZHNU0yMg?oc=5",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-21 06:05:43",
     "source": "[업황실적·긴급호재] SBS Biz",
     "headline": "무색해진 '메모리 정점론'...내년 D램값 40% 넘게 더 오른다 外 [글로벌 비즈 브리핑]",
@@ -2797,6 +2790,13 @@
     "source": "[글로벌급변] 마이크론",
     "headline": "마이크론 (MU) 전일대비 -3.24% (현재 675.62 / 기준 698.22)",
     "link": "https://finance.yahoo.com/quote/MU",
+    "priority": 5
+  },
+  {
+    "time_kst": "2027-01-01 10:16:33",
+    "source": "[업황실적·긴급호재] 매경속보",
+    "headline": "“스마트폰 교체 계획 미뤄야겠네”…모바일 D램값 최대 21% 상승할 듯",
+    "link": "https://www.mk.co.kr/news/business/12247644",
     "priority": 5
   }
 ]
