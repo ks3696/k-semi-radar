@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-21 06:10:43",
-    "source": "[업황실적·긴급호재] 한국경제",
-    "headline": "올해 삼전닉스 반도체 설비투자 120조대 전망…중장기 속도전",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5JRk9fdGFOc3Y2QVJLelhUSGhKeG9iRTlnSE41NWtOZnVLNnFrVlNsSEw5R2VJY25TZ2ZkQnN3YzF4dm5KZWhlYUZlR01KSmNqTEFSUy0wUTliZw?oc=5",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-21 06:10:45",
     "source": "[매크로규제·긴급악재] SBS Biz",
     "headline": "中 첨단 AI칩 접근 막는 수출통제법, 美상원 넘었다",
@@ -2797,6 +2790,13 @@
     "source": "[업황실적·핵심팩트] 한국경제",
     "headline": "SK하이닉스 용인 팹에 용수 공급 시작…하루 최대 26만5000톤",
     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9RVk5aVGpwdmxKamJWZ3R6cUtPUUtVdjQ1aEpsVjRuVEktR0NVVjNxVnVfbHFXUVhlczBkdUFjdHhkTlVmOXB5QUFqWUxIdmd5MDE2RlZBTUYwQQ?oc=5",
+    "priority": 5
+  },
+  {
+    "time_kst": "2027-01-01 16:00:59",
+    "source": "[업황실적·핵심팩트] 한국경제",
+    "headline": "서학개미 4조원 담은 마이크론, 11년 만에 최장 하락…월가선 \"두 배 뛴다\"",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1pVXcwZC1qbUktYm5OUklnRnpQNERJRlVpZ09Xa2R3aFZxQTlVSlc4Nk00cEFtY093ei1FU2ozVmtsMFF5Y25GQS1wbTZIZm1mZVdfN0hlTFhRUQ?oc=5",
     "priority": 5
   }
 ]
