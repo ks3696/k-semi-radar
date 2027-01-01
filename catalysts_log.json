@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-21 06:05:44",
-    "source": "[AI수요충격·긴급악재] SBS Biz",
-    "headline": "모건스탠리 AI 자금 조달 2027년 정점",
-    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5YNG8zcUdGLWNlNVFlRnJuemN0WE9pcnVvOE10aW9INl96cExfYU02NE90NjdPS3hfVEFaQmZiZl8tT0JmbTRqV0FJR3ByNVYwUnpZ0gFYQVVfeXFMTnpXV1FwclEwMDRhWGVmV0k5eTc1VFhNUFUxT2RNeVA2WVRncEdVSm1ydFFpWDVwVGszb2F4MU45OXNGNm11cF82Q05fcExaMEF1QTZZT3ZuQg?oc=5",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-21 06:10:43",
     "source": "[업황실적·긴급호재] 한국경제",
     "headline": "올해 삼전닉스 반도체 설비투자 120조대 전망…중장기 속도전",
@@ -2797,6 +2790,13 @@
     "source": "[업황실적·긴급호재] 연합마켓",
     "headline": "월가, 올해 엔비디아 전망 '낙관'…\"자사주 확대 등 반전 조치\"",
     "link": "https://www.yna.co.kr/view/AKR20270101033200009",
+    "priority": 5
+  },
+  {
+    "time_kst": "2027-01-01 14:35:35",
+    "source": "[업황실적·핵심팩트] 한국경제",
+    "headline": "SK하이닉스 용인 팹에 용수 공급 시작…하루 최대 26만5000톤",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9RVk5aVGpwdmxKamJWZ3R6cUtPUUtVdjQ1aEpsVjRuVEktR0NVVjNxVnVfbHFXUVhlczBkdUFjdHhkTlVmOXB5QUFqWUxIdmd5MDE2RlZBTUYwQQ?oc=5",
     "priority": 5
   }
 ]
