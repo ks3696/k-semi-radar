@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-21 06:00:56",
-    "source": "[매크로규제·긴급악재] Reuters",
-    "headline": "미 상원이 엔비디아 관련 우려 속에서 대반도체 수출 통제 법안을 통과시키며 규제 리스크가 심화되었습니다.",
-    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONG93STZKakpfLXJJbVdVZTJUYnRCbXQ2WnUzQTFnSjVITnhqLVNFYWRyejBxQnVTNnl2cDJMRl9DT0x1SEE2djRVVFVRZldMa2VXQlRrS0VSY3hFN0Z4cW53YXdNa0Faazl2dWFCUHFkWE9FS2NaYXkzc1QtR2JMZnlZZ2lkaWhTS09uOHA4R1BjQ1RscFZyRzlVZlF2aWlSQTdaaHVQUlgta0lhOWpFYlFVMFBxVnoz?oc=5",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-21 06:00:58",
     "source": "[업황실적·핵심팩트] WSJ",
     "headline": "삼성전자가 미국 반도체 투자 계획을 1,330억 달러 규모로 대폭 상향 조정했습니다.",
@@ -2797,6 +2790,13 @@
     "source": "[매크로규제·긴급악재] 연합국제",
     "headline": "트럼프, 캐나다 車관세 35%로 인상…\"韓도 막대한 흑자국\" 거론",
     "link": "https://www.yna.co.kr/view/AKR20270101015300071",
+    "priority": 5
+  },
+  {
+    "time_kst": "2027-01-01 09:46:00",
+    "source": "[업황실적·긴급호재] 동아경제",
+    "headline": "애플마저 30% 인상 수용?…새해 스마트폰 가격 비상",
+    "link": "https://www.donga.com/news/Economy/article/all/20270101/135301663/1",
     "priority": 5
   }
 ]
