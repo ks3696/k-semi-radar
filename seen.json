@@ -1,11 +1,4 @@
 [
-  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261230000591&docno=",
-  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261230000569&docno=",
-  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261230000551&docno=",
-  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261230000530&docno=",
-  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261230000553&docno=",
-  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261230000587&docno=",
-  "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261230000586&docno=",
   "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261230000561&docno=",
   "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261230000535&docno=",
   "KIND:http://kind.krx.co.kr:80/common/disclsviewer.do?method=searchInitInfo&acptNo=20261230000581&docno=",
@@ -5498,5 +5491,12 @@
   "KR63:테슬라, 최대 170만원 기습 가격인상…4999만원 ‘모델Y’는 동결",
   "KR63:박정원 두산 회장 “적기 투자로 AI시대 성장 기반 공고히 해야”",
   "KR63:[쇼츠] \"살려줘!\" 공포의 관람차…비명 지르고 '아수라장'",
-  "KR63:테슬라 또 올랐다…국내판매 모델3-모델Y 최대 170만원 인상"
+  "KR63:테슬라 또 올랐다…국내판매 모델3-모델Y 최대 170만원 인상",
+  "US63:Flash floods hit Indonesia’s Sulawesi island, leaving at least 4 people dead and 13 missing",
+  "US63:North Korean leader Kim visits missile factory and warship under construction",
+  "US63:Havana residents hope for peace as New Year arrives in Cuba",
+  "KR63:오늘의 프리미엄9 콘텐츠 다이제스트(1월 1일)",
+  "KR63:中 비만약 온다…가성비로 마운자로에 도전",
+  "KR63:[팩플] 새해부터 기업용 IT 서비스 요금 줄인상, AI발 인플레이션 시작되나",
+  "KR63:‘시가 테슬라’ 반년만에 또 인상…모델3-Y 최대 170만원 올려"
 ]
