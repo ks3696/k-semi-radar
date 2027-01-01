@@ -1,12 +1,5 @@
 [
   {
-    "time_kst": "2026-12-21 06:00:58",
-    "source": "[업황실적·핵심팩트] WSJ",
-    "headline": "삼성전자가 미국 반도체 투자 계획을 1,330억 달러 규모로 대폭 상향 조정했습니다.",
-    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTXBMQVA3MlVzT0lqTDlNdV93aWhURHREUmk4TEhhd0k4ZUhnMTVkLWdjek9QLTUyMHA5R2JzQjItdkhpQlNuaDNXRk9FVXlEYlZPNGhEa1ZLTkc0SEFzaWZTTUw2blN4Z09kRTJoX0ljMTRhWlRaVDBhNVNBN01aZ2U5c0M3UVdLdFBWX0hhQ1FTbDRHYU1JU05ZVHZ2WG8?oc=5",
-    "priority": 5
-  },
-  {
     "time_kst": "2026-12-21 06:05:41",
     "source": "[AI수요충격·긴급악재] SBS Biz",
     "headline": "오픈AI, 대출도 난항...기업공개 앞두고 가시밭길",
@@ -2797,6 +2790,13 @@
     "source": "[업황실적·긴급호재] 동아경제",
     "headline": "애플마저 30% 인상 수용?…새해 스마트폰 가격 비상",
     "link": "https://www.donga.com/news/Economy/article/all/20270101/135301663/1",
+    "priority": 5
+  },
+  {
+    "time_kst": "2027-01-01 10:00:51",
+    "source": "[글로벌급변] 마이크론",
+    "headline": "마이크론 (MU) 전일대비 -3.24% (현재 675.62 / 기준 698.22)",
+    "link": "https://finance.yahoo.com/quote/MU",
     "priority": 5
   }
 ]
